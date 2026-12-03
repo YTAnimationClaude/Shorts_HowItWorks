@@ -6,13 +6,15 @@ detail lives in `docs/`.
 
 ## Standing rules from the owner (do not relax these)
 
-1. **Free voice first.** All narration is made with the local Kokoro voice (`pipeline/narrate.py`) until
-   the owner gives final approval for a paid voice. The narrator is a **man's voice** (owner's decision):
-   Kokoro `am_michael` now; `channel/voice.json` is the single source for both the free and the paid voice.
+1. **Free voice first.** Every draft, and every video until the owner approves its paid narration, is
+   made with the local Kokoro voice (`pipeline/narrate.py`, `am_michael`). The narrator is a **man's
+   voice** (owner's decision). The channel's paid voice is **ElevenLabs "Brian"**, chosen by the owner on
+   2026-12-03. `channel/voice.json` is the single source for both voices and their settings.
 2. **No ElevenLabs credits without the owner's yes in chat** for that specific use. State what you would
    generate and roughly how many credits first. Free calls (list voices, check balance) are fine.
-   Subagents never call ElevenLabs. The chosen paid voice (ElevenLabs "Brian", proposed, not approved)
-   is in `channel/voice.json` and `docs/BRAND.md`; do not generate with it.
+   Subagents never call ElevenLabs. The owner approved Brian for the pilot's narration (2026-12-03);
+   that approval covered that one use. For each later video, ask before generating — unless the owner has
+   since given a standing approval, in which case record it here.
 3. **Subagents run on Opus 5.5 at high effort**, always (`model: "opus"`, `effort: "high"`).
 4. **Do not launch or publish anything** unless the owner asks: no accounts, no uploads, no scheduling,
    no automation. Make the video, check it, send the MP4 to the owner.

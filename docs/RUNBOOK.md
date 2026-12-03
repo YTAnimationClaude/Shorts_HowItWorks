@@ -77,11 +77,14 @@ Finished videos are never committed to `main` (large binaries); they live on `me
 other sessions can fetch them. Then send the MP4 to the owner as a download attachment with a two-line note.
 
 ### 9. Paid voice — only after the owner's yes in chat
-State first what will be generated and the cost (about 600 characters ≈ 600 credits per episode). After
-the yes: `python -m pipeline.build <ep> --engine elevenlabs --owner-approved "<the owner's words and
-date>"`. Voice, model and settings come from `channel/voice.json` → `paid` and are never changed per
-episode. This path has not been exercised yet (no credits may be spent before approval): on first use
-check `build/narration_qa.json` and the reported pace, and tune `voice_settings.speed` once.
+State first what will be generated and the cost (about 550 characters; the pilot was billed 238
+credits). After the yes: `python -m pipeline.narrate <ep> --engine elevenlabs --owner-approved "<the
+owner's words and date>"`, then `python -m pipeline.build <ep> --from sounds`. Voice, model and settings come from `channel/voice.json` → `paid` and are never changed per
+episode. First used on the pilot (2026-12-03): it worked first time, 191 wpm at speed 1.0, every line heard
+word-for-word, 238 credits for 539 characters. Generate ONCE with `python -m pipeline.narrate <ep>
+--engine elevenlabs --owner-approved "…"`, check the log, then build with `--from sounds` so the paid
+narration is not generated a second time. Keep the raw narration (`build/voice_raw.wav`) with the
+final files — `tools/publish_media.sh` publishes whatever is in `final/`.
 
 ### 10. Publish — only when the owner asks
 Not automated in this repository. A publisher needs `final/<ep>.mp4`, `final/<ep>.thumb.jpg` and

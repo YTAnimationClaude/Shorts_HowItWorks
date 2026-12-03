@@ -23,6 +23,10 @@ DUCK_DB = 5.0                   # extra dip while the voice is speaking
 SFX_TRIM_DB = -1.0              # global trim for all effects
 IMPACTS = {"thunk", "clunk", "buzz", "ding"}   # the loud, tonal effects
 ON_WORD_DB = 3.0                # extra reduction for an impact that overlaps a spoken word
+# True-peak-safe limiter: limit at 4x oversampling (inter-sample peaks) and leave headroom for the AAC
+# encode, which adds a few tenths of a dB. A plain sample-peak limiter let a deep voice through at -0.1 dBTP.
+CEILING_DB = MASTER_TP - 1.0
+LIMITER = f"aresample=192000:resampler=soxr,alimiter=limit={10 ** (CEILING_DB / 20):.4f}:attack=2:release=60:level=disabled,aresample={SR}:resampler=soxr"
 
 
 def db(x):
@@ -87,12 +91,12 @@ def main(ep):
     i_lufs, tp = lufs(out / "premaster.wav")
     gain = MASTER_LUFS - i_lufs
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", out / "premaster.wav", "-af",
-         f"volume={gain:.2f}dB,alimiter=limit={db(MASTER_TP - 0.3):.4f}:attack=3:release=60:level=disabled,aresample={SR}",
+         f"volume={gain:.2f}dB,{LIMITER}",
          "-ar", SR, "-c:a", "pcm_s24le", out / "master.wav"])
     f_lufs, f_tp = lufs(out / "master.wav")
     if abs(f_lufs - MASTER_LUFS) > 0.4:      # the limiter ate some loudness: one corrective pass
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", out / "premaster.wav", "-af",
-             f"volume={gain + (MASTER_LUFS - f_lufs):.2f}dB,alimiter=limit={db(MASTER_TP - 0.3):.4f}:attack=3:release=60:level=disabled,aresample={SR}",
+             f"volume={gain + (MASTER_LUFS - f_lufs):.2f}dB,{LIMITER}",
              "-ar", SR, "-c:a", "pcm_s24le", out / "master.wav"])
         f_lufs, f_tp = lufs(out / "master.wav")
     for tmp in ("_v.wav", "_m.wav"):

@@ -46,8 +46,8 @@ def synth_lines_elevenlabs(script, approval: str):
     Only reachable with:  python -m pipeline.narrate <ep> --engine elevenlabs --owner-approved "<what the owner said, and when>"
     The owner's rule (CLAUDE.md): never run this without the owner's yes in chat for this specific use.
     Voice, model and settings come from channel/voice.json so every episode sounds the same.
-    NOTE: written from the API documentation and NOT yet exercised, because no credits may be spent
-    before approval. First use: run one episode, read narration_qa.json, check the pace.
+    First used on episode 001 (2026-12-03, owner-approved): worked first time, 191 wpm at speed 1.0.
+    Run it ONCE per episode, then build with `--from sounds` so it is not generated again.
     """
     import json, os, subprocess, tempfile
     from .common import ROOT
@@ -201,7 +201,8 @@ def make_captions(lines):
 def main(ep, engine="kokoro", approval=""):
     script = load_json(ep_dir(ep) / "script.json")
     out = build_dir(ep)
-    print(f"[narrate] {ep}: {len(script['lines'])} lines, engine={engine}, voice={script.get('voice')} speed={script.get('speed')}")
+    shown = f"voice={script.get('voice')} speed={script.get('speed')}" if engine == "kokoro" else "voice and settings from channel/voice.json"
+    print(f"[narrate] {ep}: {len(script['lines'])} lines, engine={engine}, {shown}")
     if engine == "elevenlabs":
         audio = synth_lines_elevenlabs(script, approval)
     elif engine == "kokoro":

@@ -52,16 +52,18 @@ fire sprinkler bulb, train wheels (why they are cones), bicycle freewheel, click
   The single source of truth is `channel/voice.json`.
   - **Now (free, local):** Kokoro `am_michael`, speed 1.0 — the male Kokoro voice the research
     recommends; measured 184 wpm and heard word-for-word on the pilot.
-  - **Chosen paid voice (proposed, not approved, nothing generated):** ElevenLabs **"Brian — Deep,
+  - **The channel's paid voice (chosen by the owner 2026-12-03; pilot narration generated with it):**
+    ElevenLabs **"Brian — Deep,
     Resonant and Comforting"** (`nPczCjzI2devNBz1zQrb`), model `eleven_multilingual_v2` (ElevenLabs'
-    voice-over model), stability 0.5, similarity 0.75, style 0, speaker boost on, speed tuned once so the
-    pace lands at 175–195 wpm.
+    voice-over model), stability 0.5, similarity 0.75, style 0, speaker boost on, speed 1.0 (191 wpm on
+    the pilot — inside the 175–195 target, so it stays).
     - Why Brian: the research names it as the alternative to the overused "Adam"; it is American, deep
       and even, which is the register that performs; and it is already in the account, so nothing has to
       be added and no library owner can withdraw it.
     - Runners-up (both library voices that would have to be added to the account — ask the owner
       first): "Max — Elearning and Documentary", "Todd — Clear, Engaging and Educational".
-    - Cost: a 107-word script is about 600 characters ≈ 600 credits per episode, ~1,200 with a retake.
+    - Cost: the pilot's 539 characters were billed 238 credits. Budget 250–600 per episode.
+    - Each further generation needs the owner's yes in chat (CLAUDE.md rule 2).
     - How it was chosen: free calls only — voice lists and the public preview samples, measured for
       pace, clarity (speech-recogniser confidence) and pitch. **No session can hear; the owner's ear
       decides.** Listen to the three previews before approving.

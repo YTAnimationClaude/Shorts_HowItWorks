@@ -31,9 +31,9 @@ Pilot made; channel **not launched** (no accounts, nothing uploaded, nothing sch
 ## Open items for the owner
 
 1. **Listen to the pilot on a phone.** Sessions check audio by measurement only.
-2. **Voice:** the pilot uses the free Kokoro voice `am_michael` (a man's voice, as you asked). The chosen
-   ElevenLabs voice is "Brian" (`channel/voice.json`, about 600 credits per episode); nothing has been
-   generated with it. Listen to its preview and the two runners-up before approving.
+2. **Voice:** the pilot's final narration is ElevenLabs "Brian" (your choice, approved for the pilot;
+   238 credits). Drafts use the free Kokoro voice `am_michael`. Say whether Brian may be used for every
+   final video without asking each time, or whether you want to approve each one.
 3. **Name:** "Glass Gearbox" appeared free on YouTube on 2026-12-03; a trademark search is still to do.
 4. **Next topics** (evidence in `research/04-…`): fire sprinkler, train wheels, bicycle freewheel, click pen.
 

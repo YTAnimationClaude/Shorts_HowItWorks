@@ -1,5 +1,5 @@
 {
-  "_note": "The channel's narrator: one calm, even, 'documentary-curious' American male voice (owner's decision 2026-12-03: a man's voice, chosen from the research). 'free' is used for every draft and for all work until the owner approves the paid voice in chat. 'paid' is the chosen ElevenLabs voice: PROPOSED, NOT YET APPROVED — nothing has been generated with it. See docs/BRAND.md § Voice.",
+  "_note": "The channel's narrator: one calm, even, 'documentary-curious' American male voice (owner's decision 2026-12-03). 'free' (Kokoro) is used for every draft. 'paid' (ElevenLabs Brian) is the channel's chosen voice: the owner picked it on 2026-12-03 and approved generating the pilot's narration with it. Every further generation still needs the owner's yes in chat for that use (CLAUDE.md rule 2) unless the owner gives a standing approval.",
   "free": {
     "engine": "kokoro",
     "voice": "am_michael",
@@ -8,24 +8,50 @@
   },
   "paid": {
     "engine": "elevenlabs",
-    "status": "proposed — awaiting the owner's yes in chat",
+    "status": "chosen by the owner 2026-12-03; pilot narration approved and generated. Each further use needs the owner's yes.",
     "voice_name": "Brian - Deep, Resonant and Comforting",
     "voice_id": "nPczCjzI2devNBz1zQrb",
     "in_account": true,
     "model_id": "eleven_multilingual_v2",
     "output_format": "pcm_24000",
-    "voice_settings": { "stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": true, "speed": 1.0 },
-    "delivery": "Even, confident, unhurried; no hype. Adjust voice_settings.speed (0.9–1.1) until pipeline.narrate reports 175–195 wpm, then never change it again.",
-    "target_wpm": [175, 195],
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.0,
+      "use_speaker_boost": true,
+      "speed": 1.0
+    },
+    "delivery": "Even, confident, unhurried; no hype. Speed 1.0 gives 191 wpm on the pilot — keep it. Do not change settings per episode.",
+    "target_wpm": [
+      175,
+      195
+    ],
     "credits_per_character": 1.0,
     "preview_url": "https://api.elevenlabs.io/v1/voices/nPczCjzI2devNBz1zQrb",
     "preview_note": "In the ElevenLabs app: Voices → search 'Brian' → play. The API link above returns the voice record; its preview_url field is the sample MP3 (it needs the account key).",
     "runners_up": [
-      { "voice_name": "Max - Elearning and Documentary", "voice_id": "Gfpl8Yo74Is0W6cPUWWT", "in_account": false,
-        "why": "Made for exactly this register; the most-used educational male voice in the library. Would have to be added to the account (free, uses a voice slot) — propose to the owner, do not add." },
-      { "voice_name": "Todd - Clear, Engaging and Educational", "voice_id": "g14YnDYCsy3k7XLlcKlO", "in_account": false,
-        "why": "Younger and brighter, closest to the Zack D. register; natural pace 187 wpm. Also a library voice." }
+      {
+        "voice_name": "Max - Elearning and Documentary",
+        "voice_id": "Gfpl8Yo74Is0W6cPUWWT",
+        "in_account": false,
+        "why": "Made for exactly this register; the most-used educational male voice in the library. Would have to be added to the account (free, uses a voice slot) — propose to the owner, do not add."
+      },
+      {
+        "voice_name": "Todd - Clear, Engaging and Educational",
+        "voice_id": "g14YnDYCsy3k7XLlcKlO",
+        "in_account": false,
+        "why": "Younger and brighter, closest to the Zack D. register; natural pace 187 wpm. Also a library voice."
+      }
     ],
-    "rejected": "Adam (the default faceless-channel voice — the research calls it overused); British voices (Daniel, George: the niche's leaders are American); character and social-media voices."
+    "rejected": "Adam (the default faceless-channel voice — the research calls it overused); British voices (Daniel, George: the niche's leaders are American); character and social-media voices.",
+    "first_use": {
+      "episode": "001-pin-tumbler-lock",
+      "date": "2026-12-03",
+      "characters": 539,
+      "credits_charged": 238,
+      "pace_wpm": 191,
+      "result": "every line heard word-for-word; speed 1.0 lands inside the 175–195 wpm target, so speed stays 1.0"
+    },
+    "credits_note": "Billed 238 credits for 539 characters on first use (less than one per character on this plan). Budget ~250–600 per episode until more episodes confirm the rate."
   }
 }
