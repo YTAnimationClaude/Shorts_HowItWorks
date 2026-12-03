@@ -111,8 +111,8 @@ def make_bed(duration: float, seed: int = 1) -> np.ndarray:
             f = midi(note)
             L = int(0.5 * SR)
             tt = np.arange(L) / SR
-            p = (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(2 * np.pi * 2 * f * tt)) * np.exp(-tt / 0.11) * np.minimum(1, tt / 0.003)
-            vel = 0.045 * (1.0 if e % 2 == 0 else 0.6) * (0.9 + 0.2 * rng.random())
+            p = (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(2 * np.pi * 2 * f * tt) + 0.14 * np.sin(2 * np.pi * 3 * f * tt)) * np.exp(-tt / 0.11) * np.minimum(1, tt / 0.003)
+            vel = 0.07 * (1.0 if e % 2 == 0 else 0.6) * (0.9 + 0.2 * rng.random())
             add(p * vel, b * bar + e * beat / 2, pan=0.55 if e % 2 else -0.55)
             add(p * vel * 0.35, b * bar + e * beat / 2 + beat * 0.75, pan=-0.55 if e % 2 else 0.55)   # echo
 

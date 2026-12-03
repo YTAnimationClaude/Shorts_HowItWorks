@@ -9,6 +9,7 @@ Automated checks:
   loudness    integrated -14 LUFS (±1), true peak <= -1 dBTP
   motion      no stretch longer than 2.5 s where the picture does not change
   loop        the last frame flows into the first (difference comparable to a normal frame step)
+  sync        caption cards change on the frame their first word is spoken (picture matches narration)
   captions    caption pixels stay inside the Shorts-safe zone
   speech      a speech recogniser hears the script word-for-word in the FINAL mix (music and effects on)
   pace        words per minute inside 150–200
@@ -73,7 +74,37 @@ def main(ep, draft=False):
     check("motion", longest / FPS <= 2.5, f"longest still stretch {longest / FPS:.2f}s (ends at {where / FPS:.1f}s); median frame change {np.median(d):.2f}")
     seam = np.abs(top[-1] - top[0]).mean()
     typical = float(np.percentile(d, 90))
-    check("loop", seam <= max(2.5, typical * 3), f"last->first frame difference {seam:.2f} vs normal step p90 {typical:.2f}")
+    check("loop", seam <= max(2.0, typical * 1.6), f"last->first frame difference {seam:.2f} vs normal step p90 {typical:.2f}")
+
+    # picture/voice sync, part 1: both frame layers were rendered against THIS narration.
+    import hashlib
+    sha = hashlib.sha1((b / "timings.json").read_bytes()).hexdigest()
+    fdir = b / ("frames_draft" if draft else "frames")
+    metas = {k: load_json(fdir / k / "render.json") for k in ("scene", "captions")}
+    fresh = all(m.get("timings") == sha and m.get("complete") for m in metas.values())
+    check("frames_match_narration", fresh, "scene and caption frames were rendered from the current timings.json" if fresh
+          else "frames are stale or incomplete — re-run the render step")
+
+    # part 2: every caption card appears on the frame its first word is spoken (measured on the caption layer).
+    try:
+        from PIL import Image
+        caps = load_json(b / "captions.json")
+        files = sorted((fdir / "captions").glob("*.png"))
+        sig = []
+        for f in files:
+            a = np.asarray(Image.open(f).getchannel("A").resize((135, 240)), dtype=np.float32)
+            sig.append(a[150:180])
+        sig = np.stack(sig)
+        dc = np.abs(np.diff(sig, axis=0)).mean(axis=(1, 2))
+        hits, worst = 0, 0
+        for c in caps[1:]:
+            n = int(np.ceil(c["start"] * FPS - 1e-6))
+            lo, hi = max(0, n - 8), min(len(dc), n + 7)
+            off = lo + int(np.argmax(dc[lo:hi])) - (n - 1)
+            worst = max(worst, abs(off)); hits += abs(off) <= 1
+        check("sync", hits == len(caps) - 1, f"{hits}/{len(caps) - 1} caption cards change within 1 frame of their word; worst offset {worst} frames")
+    except ImportError:
+        notes["sync"] = "skipped (Pillow not installed)"
     dark = float((g.mean(axis=(1, 2)) < 8).mean())
     check("no_black_frames", dark == 0, f"{dark * 100:.1f}% of frames are near-black")
 

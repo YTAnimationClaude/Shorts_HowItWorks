@@ -42,7 +42,7 @@ shots are described by what they frame, not by camera coordinates.
 | go | `#39d98a` | Free, open, correct, aligned |
 | stop | `#ff4d5e` | Blocked, locked, wrong |
 | cold | `#2ea8ff` | First coded part — or water/cold when temperature or liquid is the subject |
-| hot | `#ff5a36` | Second coded part — or heat/pressure/fire when that is the subject |
+| hot | `#ff8a1f` | Second coded part — or heat/pressure/fire when that is the subject |
 | air | `#5eead4` | Third coded part — or air/gas/vacuum |
 | ghost | `#9fc6ff` | Glass shells |
 | steel / darkSteel / brass / copper | see `brand.js` | Structure. Structure is never a signal colour. |
@@ -52,6 +52,8 @@ Rules:
 - A coded part keeps its colour for the whole episode and its caption word is highlighted in the same
   colour when it is named.
 - Green and red are states, not parts. Never paint a part green or red; light the line/segment/marker.
+- A "blocked" marker must not rely on red alone: draw it as a thick red bar with a white core (or a red
+  ring) that sticks out past the part, so it reads on top of an orange part and for colour-blind viewers.
 - **Cut faces** (where a part is sliced) are flat, matte, lighter versions of the part's own colour, so the
   boundary between neighbouring parts stays obvious.
 
@@ -77,6 +79,9 @@ closes.
 - Never static: every shot has a slow orbit or push-in plus a tiny handheld-like drift.
 - Moves are eased, in "shot space" (orbit and zoom), never straight-line slides through the object.
 - A new shot or a clear camera move every 3–5 s; a visual event every 1.5–2.5 s.
+- **Changing sets is a whip-pan, not a hard cut.** The outgoing shot swings ~40° toward where the next
+  view looks from (last 0.2 s), the incoming shot arrives from the opposite side (first 0.28 s), with a
+  whoosh. It tells the viewer "same object, we walked round it". See `whipOut` / `whipIn` in episode 001.
 - Close-ups keep the object clear of the caption zone (frame width ≥ ~2.7 units for a 2.6-unit-tall
   object).
 - A small camera shake (≤ 0.05 units, 0.3 s) marks impacts: something jams, something locks home.
@@ -112,9 +117,11 @@ nothing to license and nothing that can trigger a Content ID claim.
   (success), `buzz` (blocked), `thunk` (hard stop), `clunk` (mechanism completes), `slide`, `turn`,
   `whoosh` (cuts and fast moves), `pop` (label), `shimmer` (the glass move, at 0.0 s in every episode).
   New sounds are added to the palette file, not to an episode.
+- **Result sounds land just after the word, not on it.** A ding, thunk or clunk is placed at the end of
+  the word or clause that announces it (in the gap), so no effect masks a key word.
 - **Effects are timed by the animation.** `scene.js` returns sound events computed from the same motion
   functions that move the parts, so a click cannot drift from its pin.
-- **Music:** one recipe — warm pad over four chords, soft clockwork pulse, sub — at ~19 LU under the
+- **Music:** one recipe — warm pad over four chords, soft clockwork pulse, sub — at ~16.5 LU under the
   voice, ducking a further 5 dB under speech. The tempo is fitted so the episode is a whole number of
   4-bar cycles and the music loops with the picture.
 - **Master:** -14 LUFS integrated, true peak ≤ -1 dBTP, 48 kHz stereo AAC 256 kb/s.

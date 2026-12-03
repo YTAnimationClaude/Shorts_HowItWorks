@@ -7,3 +7,4 @@ models/
 episodes/*/build/
 .cache/
 .DS_Store
+*.draft.mp4

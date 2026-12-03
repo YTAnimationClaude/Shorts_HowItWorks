@@ -18,7 +18,7 @@ from .common import SR, MASTER_LUFS, MASTER_TP, build_dir, ep_dir, load_json, sa
 from . import sfx as sfxlib
 from .music import make_bed
 
-MUSIC_BELOW_VOICE_LU = 19.0     # music bed loudness relative to the voice
+MUSIC_BELOW_VOICE_LU = 16.5     # music bed loudness relative to the voice
 DUCK_DB = 5.0                   # extra dip while the voice is speaking
 SFX_TRIM_DB = -1.0              # global trim for all effects
 

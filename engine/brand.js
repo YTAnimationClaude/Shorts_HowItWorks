@@ -11,7 +11,7 @@ export const BRAND = {
     bgBottom: '#0a0e16',
     // Signal colours — each has ONE meaning, in every episode.
     accent: '#ffc53d',   // "look here": the active part, active caption word, hook card
-    hot: '#ff5a36',      // heat, fire, pressure, danger, force
+    hot: '#ff8a1f',      // heat, fire, pressure, force (orange — kept well apart from stop-red)
     cold: '#2ea8ff',     // water, cold, flow of liquid
     air: '#5eead4',      // air, gas, vacuum
     go: '#39d98a',       // correct / open / released state

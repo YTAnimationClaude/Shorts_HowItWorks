@@ -29,12 +29,14 @@ Not every topic needs the twist; every topic needs the hook, the payoff and the 
    true. Numbers must be defensible ("a fraction of a millimeter", not "0.1 mm" unless sourced).
 6. **No filler.** Banned: "did you know", "ever wondered", "in this video", "basically", "actually",
    "let's", "so how does it work", any call to action.
-7. **The hook card is not the first line.** Voice says one thing, card asks another; both true.
-8. **The loop must make sense both ways.** Read last line → first line aloud. On first watch the ending
+7. **The picture shows what the sentence says, at the moment it says it** — including the state of
+   the mechanism (free, blocked, open). If a sentence describes something working, show it working.
+8. **The hook card is not the first line.** Voice says one thing, card asks another; both true.
+9. **The loop must make sense both ways.** Read last line → first line aloud. On first watch the ending
    should feel like a breath, not a mistake.
-9. **Write for the voice.** Avoid heteronyms Kokoro gets wrong (lead, wind, live, close, bass, axes,
+10. **Write for the voice.** Avoid heteronyms Kokoro gets wrong (lead, wind, live, close, bass, axes,
    read, tear, minute). Spell out numbers and units ("five", "millimeter"). US spelling.
-10. **Pace check.** After `pipeline.narrate`, the log shows words per minute. Target 180–195; outside
+11. **Pace check.** After `pipeline.narrate`, the log shows words per minute. Target 180–195; outside
     150–200 QA fails.
 
 ## `script.json`
@@ -42,7 +44,7 @@ Not every topic needs the twist; every topic needs the hook, the payoff and the 
 ```json
 {
   "id": "001-pin-tumbler-lock",
-  "title": "Why only YOUR key opens your door",
+  "title": "Why the wrong key won't turn",
   "voice": "af_heart", "speed": 0.95,
   "gap": 0.2,
   "lines": [
@@ -65,13 +67,21 @@ Not every topic needs the twist; every topic needs the hook, the payoff and the 
 - One line = one sentence or two short ones that belong together. Kokoro sounds most natural on whole
   sentences of 6–25 words.
 
-## Reference: episode 001 (105 words, 32.3 s)
+## Reference: episode 001 (107 words, 32.6 s)
 
 > Your key isn't just turning a lock. It's solving a puzzle. / Inside is a brass cylinder called the
 > plug. Turn it, and the door unlocks. / But five spring-loaded pin stacks push down into it, and jam it.
 > / Each stack is two pins: a key pin, with a driver pin on top. / The right key lifts each stack by a
 > different amount, until every gap lines up with the edge of the plug: the shear line. / Now nothing
-> crosses that line, so the plug turns. / The wrong key leaves one pin a fraction of a millimeter off.
-> Still locked. / So every time you open your door, ⟲
+> crosses that line, so the plug turns. / With the wrong key, even one pin a fraction of a millimeter
+> off keeps it locked. / So every time you open your door, ⟲
 
-Hook card: **WHY ONLY YOUR KEY WORKS**. Title: "Why only YOUR key opens your door".
+Hook card: **WHY THE WRONG KEY WON'T TURN**. Title: "Why the wrong key won't turn".
+
+Two lessons from this script's review, now rules:
+- **Check every claim for the pedantic reading.** The first hook was "Why only YOUR key works" — but
+  key codes are shared by thousands of locks, so it was false. The first twist line said the wrong key
+  "leaves one pin off" — a wrong key usually leaves several off; "even one pin" is both true and stronger.
+- **Never let the picture contradict the sentence being spoken.** The first cut showed a jammed plug
+  while the voice said "Turn it, and the door unlocks". Now the plug turns freely on that line, and the
+  pins drop in on the next one.

@@ -120,7 +120,9 @@ under the voice and masters to -14 LUFS / -1 dBTP. `mix_report.json` records the
 ### 4. Render — `tools/render.mjs`
 Headless Chromium loads `engine/player.html?ep=<ep>&layer=…`, and for each frame calls
 `window.__renderFrame(n)` then screenshots the page. Three workers render interleaved frames; finished
-frames are kept, so an interrupted render resumes. Final quality is about 1.5–2 s per frame (ambient
+frames are kept, so an interrupted render resumes. The cache is stamped with a hash of the engine, the
+scene, `timings.json` and `captions.json`: if any of them changes, cached frames are discarded, so a video
+can never mix frames from two versions. Final quality is about 1.5–2 s per frame (ambient
 occlusion is the expensive part); the caption layer is about 10 ms per frame.
 
 Captions are their own transparent layer so wording or caption styling can change without re-rendering
@@ -154,8 +156,10 @@ attachment with a two-line note. Do not publish.
   punctuation removed; "spring-loaded" is `springloaded`).
 - **A caption or label is cut off / fails `captions_safe`** — shorten the phrase or split the card;
   captions auto-shrink but stop at 52 px.
-- **Something flares white** — a material is missing `noFlare` or an emissive colour is multiplied too
-  high; annotations should sit around 1.5–2.3× their colour.
+- **Something flares white** — a material is missing `noFlare`, an emissive colour is multiplied too
+  high (annotations should sit around 1.5–2.3× their colour), or a custom shader produced a NaN (clamp
+  the argument of every `pow`, `sqrt` and `normalize`): one NaN pixel makes the bloom pass wash out the
+  frame. Check both draft and final quality — the ambient-occlusion pass can hide it.
 - **Hugging Face download fails** — the Xet backend is blocked here; `HF_HUB_DISABLE_XET=1` (set in
   `pipeline/common.py` and `tools/setup.sh`).
 - **Chromium has no WebGL** — launch flags `--ignore-gpu-blocklist --enable-unsafe-swiftshader` are set

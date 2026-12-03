@@ -8,7 +8,7 @@ headless Chromium, a free local voice (Kokoro), synthesised sound and music, ass
 
 - **Rules for making videos:** [`CLAUDE.md`](CLAUDE.md), then [`docs/`](docs/)
 - **Why the channel is the way it is:** [`research/00-summary.md`](research/00-summary.md)
-- **Pilot:** [`episodes/001-pin-tumbler-lock/`](episodes/001-pin-tumbler-lock/) — "Why only YOUR key opens your door"
+- **Pilot:** [`episodes/001-pin-tumbler-lock/`](episodes/001-pin-tumbler-lock/) — "Why the wrong key won't turn"
 
 ## Quick start
 

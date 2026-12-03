@@ -72,7 +72,7 @@ fire sprinkler bulb, train wheels (why they are cones), bicycle freewheel, click
 ## Titles and descriptions
 
 - Title: a framed hook, 40 characters or fewer. Never plain "How X works".
-  - Good: "Why only YOUR key opens your door" · "Sprinklers don't work like in movies" · "Train wheels
+  - Good: "Why the wrong key won't turn" · "Sprinklers don't work like in movies" · "Train wheels
     aren't flat. Here's why"
 - Description: one sentence stating the principle, one line of sources, up to three hashtags
   (`#howitworks #engineering` plus one topic tag).

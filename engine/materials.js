@@ -75,7 +75,9 @@ export const mat = {
         #include <clipping_planes_pars_fragment>
         void main(){
           #include <clipping_planes_fragment>
-          float f = pow(1.0 - abs(dot(normalize(vN), normalize(vV))), uPower);
+          // clamp: the dot product can exceed 1 by rounding, and pow() of a negative number is NaN — one NaN
+          // pixel is enough for the bloom pass to wash the whole frame white.
+          float f = pow(clamp(1.0 - abs(dot(normalize(vN), normalize(vV))), 0.0, 1.0), uPower);
           float a = clamp(uOpacity + uRim * f, 0.0, 1.0);
           // stay below the bloom threshold: glass must never flare, however many layers overlap
           gl_FragColor = vec4(uColor * (0.7 + 0.45 * f), a);

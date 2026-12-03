@@ -21,6 +21,7 @@ import http from 'http';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import crypto from 'crypto';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
@@ -67,6 +68,20 @@ const server = http.createServer((req, res) => {
 const port = server.address().port;
 
 const W = Math.round(1080 * scale), H = Math.round(1920 * scale);
+
+// Stamp of everything a frame depends on. If any input changes, cached frames are thrown away —
+// a render can never mix frames from two versions of the narration, scene or engine.
+function inputStamp() {
+  const h = crypto.createHash('sha1');
+  const files = [];
+  const walk = (dir) => { for (const f of fs.readdirSync(dir).sort()) { const p = path.join(dir, f); if (fs.statSync(p).isDirectory()) walk(p); else files.push(p); } };
+  walk(path.join(ROOT, 'engine'));
+  for (const f of ['scene.js', 'build/timings.json', 'build/captions.json']) { const p = path.join(epDir, f); if (fs.existsSync(p)) files.push(p); }
+  for (const p of files) { h.update(path.relative(ROOT, p)); h.update(fs.readFileSync(p)); }
+  h.update(JSON.stringify({ layer, scale, format, W, H }));
+  return h.digest('hex');
+}
+const timingsSha = () => { const p = path.join(epDir, 'build', 'timings.json'); return fs.existsSync(p) ? crypto.createHash('sha1').update(fs.readFileSync(p)).digest('hex') : null; };
 const browser = await chromium.launch({ args: ['--ignore-gpu-blocklist', '--enable-unsafe-swiftshader'] });
 
 async function openPage() {
@@ -122,8 +137,18 @@ if (opt('sounds', false)) {
   const from = parseInt(opt('from', '0'), 10);
   const to = Math.min(totalFrames, parseInt(opt('to', String(totalFrames)), 10));
   const outDir = path.resolve(opt('out', path.join(epDir, 'build', 'frames', layer)));
-  fs.mkdirSync(outDir, { recursive: true });
   const ext = format === 'jpeg' ? 'jpg' : 'png';
+  const stamp = inputStamp();
+  const metaFile = path.join(outDir, 'render.json');
+  let prev = null;
+  try { prev = JSON.parse(fs.readFileSync(metaFile, 'utf8')); } catch {}
+  if (fs.existsSync(outDir) && (!prev || prev.stamp !== stamp)) {
+    const stale = fs.readdirSync(outDir).filter((f) => /^\d{5}\./.test(f));
+    if (stale.length) console.log(`[render] inputs changed — discarding ${stale.length} cached frames`);
+    fs.rmSync(outDir, { recursive: true, force: true });
+  }
+  fs.mkdirSync(outDir, { recursive: true });
+  fs.writeFileSync(metaFile, JSON.stringify({ ep, layer, W, H, fps, frames: totalFrames, ext, stamp, timings: timingsSha(), complete: false }, null, 1));
   const todo = [];
   for (let f = from; f < to; f++) {
     const file = path.join(outDir, String(f).padStart(5, '0') + '.' + ext);
@@ -147,7 +172,7 @@ if (opt('sounds', false)) {
       }
     }
   }));
-  fs.writeFileSync(path.join(outDir, 'render.json'), JSON.stringify({ ep, layer, W, H, fps, frames: totalFrames, ext }, null, 1));
+  fs.writeFileSync(metaFile, JSON.stringify({ ep, layer, W, H, fps, frames: totalFrames, ext, stamp, timings: timingsSha(), complete: true }, null, 1));
   console.log(`[render] done -> ${path.relative(ROOT, outDir)} in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
 }
 await browser.close();

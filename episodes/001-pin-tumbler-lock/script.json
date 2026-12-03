@@ -1,6 +1,6 @@
 {
   "id": "001-pin-tumbler-lock",
-  "title": "Why only YOUR key opens your door",
+  "title": "Why the wrong key won't turn",
   "voice": "af_heart",
   "speed": 0.95,
   "gap": 0.2,
@@ -12,7 +12,7 @@
     { "id": "stack", "text": "Each stack is two pins: a key pin, with a driver pin on top.", "emph": { "key pin": "cold", "driver pin": "hot" } },
     { "id": "lift",  "text": "The right key lifts each stack by a different amount, until every gap lines up with the edge of the plug: the shear line.", "emph": { "shear line": "go" } },
     { "id": "turn",  "text": "Now nothing crosses that line, so the plug turns.", "emph": { "turns": "go" } },
-    { "id": "wrong", "text": "The wrong key leaves one pin a fraction of a millimeter off. Still locked.", "emph": { "wrong": "stop", "locked": "stop" } },
+    { "id": "wrong", "text": "With the wrong key, even one pin a fraction of a millimeter off keeps it locked.", "emph": { "wrong": "stop", "locked": "stop" } },
     { "id": "loop",  "text": "So every time you open your door,", "gap_after": 0.0 }
   ]
 }
