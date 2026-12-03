@@ -23,7 +23,7 @@ detail lives in `docs/`.
 bash tools/setup.sh                                   # once per fresh container
 cp -r episodes/_template episodes/00N-topic-slug      # then write script.json and scene.js
 python -m pipeline.build 00N-topic-slug --draft       # half-res preview, ~5 min
-python -m pipeline.build 00N-topic-slug               # final, ~30–40 min
+python -m pipeline.build 00N-topic-slug               # final, ~15 min
 ```
 
 Read in this order before starting an episode:

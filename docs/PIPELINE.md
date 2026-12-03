@@ -13,7 +13,7 @@ episodes/NNN-slug/scene.js ────sounds───▶ build/sounds.json     
 One command runs all of it:
 
 ```bash
-python -m pipeline.build 001-pin-tumbler-lock            # final quality, ~30–40 min
+python -m pipeline.build 001-pin-tumbler-lock            # final quality, ~15 min
 python -m pipeline.build 001-pin-tumbler-lock --draft    # half-res, no AO, ~5 min
 python -m pipeline.build 001-pin-tumbler-lock --from mix # resume at a step
 python -m pipeline.build 001-pin-tumbler-lock --only qa
@@ -119,10 +119,10 @@ under the voice and masters to -14 LUFS / -1 dBTP. `mix_report.json` records the
 
 ### 4. Render — `tools/render.mjs`
 Headless Chromium loads `engine/player.html?ep=<ep>&layer=…`, and for each frame calls
-`window.__renderFrame(n)` then screenshots the page. Three workers render interleaved frames; finished
-frames are kept, so an interrupted render resumes. The cache is stamped with a hash of the engine, the
+`window.__renderFrame(n)` then screenshots the page. Four workers — each its own browser process, because software GL is single-threaded per browser —
+render interleaved frames; finished frames are kept, so an interrupted render resumes. The cache is stamped with a hash of the engine, the
 scene, `timings.json` and `captions.json`: if any of them changes, cached frames are discarded, so a video
-can never mix frames from two versions. Final quality is about 1.5–2 s per frame (ambient
+can never mix frames from two versions. Final quality averages about 0.7 s per frame across the four workers (ambient
 occlusion is the expensive part); the caption layer is about 10 ms per frame.
 
 Captions are their own transparent layer so wording or caption styling can change without re-rendering
@@ -146,7 +146,7 @@ attachment with a two-line note. Do not publish.
 |---|---|---|
 | narrate | 40 s | 40 s |
 | mix | 15 s | 15 s |
-| render scene (≈ 970 frames) | 3–4 min | 25–35 min |
+| render scene (≈ 970 frames) | 1.5–3 min | 11–13 min |
 | render captions | 10 s | 15 s |
 | assemble + qa | 40 s | 1.5 min |
 

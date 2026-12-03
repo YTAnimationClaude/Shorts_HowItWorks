@@ -16,7 +16,7 @@ headless Chromium, a free local voice (Kokoro), synthesised sound and music, ass
 bash tools/setup.sh                                  # node deps, python venv, Kokoro + Whisper models
 . .venv/bin/activate
 python -m pipeline.build 001-pin-tumbler-lock --draft   # ~5 min preview
-python -m pipeline.build 001-pin-tumbler-lock           # ~35 min final -> episodes/001-…/final/*.mp4
+python -m pipeline.build 001-pin-tumbler-lock           # ~15 min final -> episodes/001-…/final/*.mp4
 ```
 
 Needs: Node 20+, Python 3.12, ffmpeg, Playwright with Chromium (pre-installed in the cloud container),

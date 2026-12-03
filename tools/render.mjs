@@ -7,7 +7,7 @@
 //   --from N --to N              frame range, inclusive-exclusive (default: whole episode)
 //   --stills 0.5,3.2,10          render single frames at these times (seconds) into build/stills/
 //   --every S                    with --stills omitted: render a still every S seconds (QA contact sheets)
-//   --workers N                  parallel pages (default 3)
+//   --workers N                  parallel browser processes (default 4 = one per CPU core)
 //   --scale F                    resolution scale, e.g. 0.5 for 540x960 previews (default 1)
 //   --format png|jpeg            frame image format (default png; jpeg is ~30% faster, for drafts)
 //   --sounds                     write the scene's sound events to build/sounds.json and exit
@@ -45,7 +45,7 @@ if (!fs.existsSync(epDir)) { console.error('no such episode: ' + epDir); process
 const layer = opt('layer', 'scene');
 const scale = parseFloat(opt('scale', '1'));
 const format = layer === 'captions' ? 'png' : opt('format', 'png');   // captions need alpha
-const workers = parseInt(opt('workers', '3'), 10);
+const workers = parseInt(opt('workers', '4'), 10);
 const force = !!opt('force', false);
 const stillsArg = opt('stills', null);
 const everyArg = opt('every', null);
@@ -82,9 +82,13 @@ function inputStamp() {
   return h.digest('hex');
 }
 const timingsSha = () => { const p = path.join(epDir, 'build', 'timings.json'); return fs.existsSync(p) ? crypto.createHash('sha1').update(fs.readFileSync(p)).digest('hex') : null; };
-const browser = await chromium.launch({ args: ['--ignore-gpu-blocklist', '--enable-unsafe-swiftshader'] });
+// One browser PROCESS per worker: Chromium's software GL runs in a single GPU process per browser, so
+// several pages in one browser render one after another. Separate browsers use all CPU cores (~3x faster).
+const browsers = [];
 
 async function openPage() {
+  const browser = await chromium.launch({ args: ['--ignore-gpu-blocklist', '--enable-unsafe-swiftshader'] });
+  browsers.push(browser);
   const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
   page.on('pageerror', (e) => { console.error('[page error]', e.message); process.exitCode = 1; });
   page.on('console', (m) => {
@@ -175,5 +179,5 @@ if (opt('sounds', false)) {
   fs.writeFileSync(metaFile, JSON.stringify({ ep, layer, W, H, fps, frames: totalFrames, ext, stamp, timings: timingsSha(), complete: true }, null, 1));
   console.log(`[render] done -> ${path.relative(ROOT, outDir)} in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
 }
-await browser.close();
+await Promise.all(browsers.map((b) => b.close()));
 server.close();

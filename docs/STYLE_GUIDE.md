@@ -117,6 +117,8 @@ nothing to license and nothing that can trigger a Content ID claim.
   (success), `buzz` (blocked), `thunk` (hard stop), `clunk` (mechanism completes), `slide`, `turn`,
   `whoosh` (cuts and fast moves), `pop` (label), `shimmer` (the glass move, at 0.0 s in every episode).
   New sounds are added to the palette file, not to an episode.
+- The mixer automatically drops any impact (`thunk`, `clunk`, `buzz`, `ding`) by 3 dB if it overlaps a
+  spoken word.
 - **Result sounds land just after the word, not on it.** A ding, thunk or clunk is placed at the end of
   the word or clause that announces it (in the gap), so no effect masks a key word.
 - **Effects are timed by the animation.** `scene.js` returns sound events computed from the same motion

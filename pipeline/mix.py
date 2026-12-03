@@ -21,6 +21,8 @@ from .music import make_bed
 MUSIC_BELOW_VOICE_LU = 16.5     # music bed loudness relative to the voice
 DUCK_DB = 5.0                   # extra dip while the voice is speaking
 SFX_TRIM_DB = -1.0              # global trim for all effects
+IMPACTS = {"thunk", "clunk", "buzz", "ding"}   # the loud, tonal effects
+ON_WORD_DB = 3.0                # extra reduction for an impact that overlaps a spoken word
 
 
 def db(x):
@@ -50,8 +52,14 @@ def main(ep):
     # --- effects
     fx = np.zeros((n, 2), dtype=np.float32)
     events = load_json(out / "sounds.json") if (out / "sounds.json").exists() else []
+    words = [w for ln in timings["lines"] for w in ln["words"]]
+    on_word = 0
     for e in events:
-        s = sfxlib.render(e) * db(float(e.get("gain", 0)) + SFX_TRIM_DB)
+        gain = float(e.get("gain", 0)) + SFX_TRIM_DB
+        # An impact that lands while a word is being spoken is pulled down so it cannot mask the word.
+        if e["sfx"] in IMPACTS and any(w["start"] - 0.03 <= float(e["t"]) <= w["end"] for w in words):
+            gain -= ON_WORD_DB; on_word += 1
+        s = sfxlib.render(e) * db(gain)
         i = int(round(float(e["t"]) * SR))
         if i >= n:
             continue
@@ -90,7 +98,7 @@ def main(ep):
     for tmp in ("_v.wav", "_m.wav"):
         (out / tmp).unlink(missing_ok=True)
     report = {"duration": duration, "voice_lufs": round(v_lufs, 2), "music_lufs_before_duck": round(v_lufs - MUSIC_BELOW_VOICE_LU, 2),
-              "sfx_events": len(events), "music": info, "master_lufs": f_lufs, "master_true_peak_db": f_tp}
+              "sfx_events": len(events), "impacts_ducked_on_words": on_word, "music": info, "master_lufs": f_lufs, "master_true_peak_db": f_tp}
     save_json(out / "mix_report.json", report)
     print(f"[mix] {len(events)} sfx, music {info['bpm']} bpm / {info['bars']} bars, master {f_lufs:.1f} LUFS, peak {f_tp:.1f} dBTP")
 
