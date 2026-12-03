@@ -1,0 +1,9 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+models/
+# per-episode build products (frames, intermediates). Final MP4s live in episodes/*/final/ and ARE committed.
+episodes/*/build/
+.cache/
+.DS_Store

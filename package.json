@@ -1,0 +1,14 @@
+{
+  "name": "shorts-howitworks",
+  "private": true,
+  "type": "module",
+  "description": "Code-rendered 'how things work' YouTube Shorts: Three.js scenes rendered frame-by-frame in headless Chromium, narrated with Kokoro, mixed and assembled with ffmpeg.",
+  "scripts": {
+    "render": "node tools/render.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0",
+    "@fontsource/montserrat": "^5.1.0",
+    "@fontsource/inter": "^5.1.0"
+  }
+}
