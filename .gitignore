@@ -3,8 +3,10 @@ node_modules/
 __pycache__/
 *.pyc
 models/
-# per-episode build products (frames, intermediates). Final MP4s live in episodes/*/final/ and ARE committed.
+# per-episode build products (frames, intermediates)
 episodes/*/build/
+# finished MP4s and thumbnails are large binaries: they are pushed to media/* branches, not to main
+episodes/*/final/
 .cache/
 .DS_Store
 *.draft.mp4

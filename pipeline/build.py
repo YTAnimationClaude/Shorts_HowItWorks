@@ -27,7 +27,8 @@ def node(*args):
 
 
 def main(argv):
-    ep = next(a for a in argv if not a.startswith("--"))
+    values = {argv[i + 1] for i, a in enumerate(argv[:-1]) if a in ("--from", "--only", "--engine", "--owner-approved")}
+    ep = next(a for a in argv if not a.startswith("--") and a not in values)
     draft = "--draft" in argv
     start = argv[argv.index("--from") + 1] if "--from" in argv else STEPS[0]
     only = argv[argv.index("--only") + 1] if "--only" in argv else None
@@ -37,7 +38,9 @@ def main(argv):
     for step in steps:
         print(f"\n=== {step} ===", flush=True)
         if step == "narrate":
-            from . import narrate; narrate.main(ep)
+            from . import narrate
+            opt = lambda k, d="": argv[argv.index(k) + 1] if k in argv else d
+            narrate.main(ep, engine=opt("--engine", "kokoro"), approval=opt("--owner-approved"))
             # narration timing changed -> every frame is stale
             for d in ("frames", "frames_draft"):
                 shutil.rmtree(b / d, ignore_errors=True)

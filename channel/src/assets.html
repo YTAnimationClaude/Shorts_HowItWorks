@@ -1,0 +1,101 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: 'Montserrat'; font-weight: 900; src: url('/node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Inter'; font-weight: 600; src: url('/node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Inter'; font-weight: 700; src: url('/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2') format('woff2'); }
+  html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+  #root { position: absolute; left: 0; top: 0; overflow: hidden; }
+  .studio { background:
+      radial-gradient(ellipse 60% 55% at 50% 46%, rgba(92,124,186,0.50), rgba(60,84,136,0.16) 55%, rgba(40,60,110,0) 100%),
+      linear-gradient(180deg, #070a11 0%, #111827 55%, #0a0e16 100%); }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+// Channel artwork, drawn from the same palette as the videos (engine/brand.js).
+//   assets.html?asset=profile | banner | watermark
+import { BRAND } from '/engine/brand.js';
+const C = BRAND.color;
+const asset = new URLSearchParams(location.search).get('asset') || 'profile';
+const root = document.getElementById('root');
+
+/** Gear outline as an SVG path (centre 0,0). */
+function gearPath(teeth, rOuter, rRoot, { hole = 0, toothFrac = 0.5, rot = 0 } = {}) {
+  const pts = [];
+  for (let i = 0; i < teeth; i++) {
+    const a0 = rot + (i / teeth) * Math.PI * 2, da = (Math.PI * 2) / teeth, f = toothFrac / 2;
+    const P = (a, r) => pts.push([Math.cos(a) * r, Math.sin(a) * r]);
+    P(a0 + da * (0.5 - f) * 0.55, rRoot); P(a0 + da * (0.5 - f * 0.72), rOuter); P(a0 + da * (0.5 + f * 0.72), rOuter); P(a0 + da * (1 - (0.5 - f) * 0.55), rRoot);
+  }
+  let d = 'M' + pts.map((p) => p.map((v) => v.toFixed(2)).join(',')).join(' L') + ' Z';
+  if (hole) d += ` M${hole},0 A${hole},${hole} 0 1,0 ${-hole},0 A${hole},${hole} 0 1,0 ${hole},0 Z`;
+  return d;
+}
+
+/** The emblem: a glass gear with a solid golden gear at work inside it — "see inside the machine". */
+function emblem(size, { glassStroke = 0.035, onDark = true } = {}) {
+  const s = size / 2;
+  const id = 'g' + Math.random().toString(36).slice(2, 7);
+  return `
+  <svg width="${size}" height="${size}" viewBox="${-s} ${-s} ${size} ${size}" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="${id}a" x1="0" y1="-1" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffe08a"/><stop offset="0.55" stop-color="${C.accent}"/><stop offset="1" stop-color="#e79a12"/>
+      </linearGradient>
+      <radialGradient id="${id}b" cx="0.35" cy="0.25" r="0.9">
+        <stop offset="0" stop-color="rgba(214,232,255,0.34)"/><stop offset="0.6" stop-color="rgba(159,198,255,0.12)"/><stop offset="1" stop-color="rgba(159,198,255,0.05)"/>
+      </radialGradient>
+      <filter id="${id}glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="${(s * 0.03).toFixed(2)}"/></filter>
+    </defs>
+    <!-- glass gear -->
+    <path d="${gearPath(10, s * 0.86, s * 0.69, { rot: 0.16 })}" fill="url(#${id}b)" stroke="#bcd8ff" stroke-width="${(s * glassStroke * 2).toFixed(2)}" stroke-linejoin="round"/>
+    <path d="${gearPath(10, s * 0.86, s * 0.69, { rot: 0.16 })}" fill="none" stroke="#eaf3ff" stroke-opacity="0.55" stroke-width="${(s * 0.012).toFixed(2)}" stroke-linejoin="round" transform="scale(0.955)"/>
+    <!-- golden gear inside -->
+    <path d="${gearPath(7, s * 0.47, s * 0.345, { hole: s * 0.13, rot: -0.3 })}" fill="${C.accent}" opacity="0.5" filter="url(#${id}glow)" fill-rule="evenodd"/>
+    <path d="${gearPath(7, s * 0.47, s * 0.345, { hole: s * 0.13, rot: -0.3 })}" fill="url(#${id}a)" stroke="#7a4b00" stroke-opacity="0.35" stroke-width="${(s * 0.012).toFixed(2)}" fill-rule="evenodd" stroke-linejoin="round"/>
+    <!-- glass highlight -->
+    <path d="M ${-s * 0.60},${-s * 0.34} A ${s * 0.70},${s * 0.70} 0 0 1 ${-s * 0.10},${-s * 0.68}" fill="none" stroke="#ffffff" stroke-opacity="0.75" stroke-width="${(s * 0.03).toFixed(2)}" stroke-linecap="round"/>
+  </svg>`;
+}
+
+const el = (html) => { const d = document.createElement('div'); d.innerHTML = html; return d.firstElementChild; };
+
+if (asset === 'profile') {
+  // 800x800. YouTube crops it to a circle: everything important sits inside the central 86%.
+  Object.assign(root.style, { width: '800px', height: '800px' });
+  root.className = 'studio';
+  root.appendChild(el(`<div style="position:absolute;left:60px;top:60px;">${emblem(680)}</div>`));
+} else if (asset === 'watermark') {
+  // 150x150, transparent. Shown small in the corner of long-form videos.
+  Object.assign(root.style, { width: '150px', height: '150px' });
+  root.appendChild(el(`<div style="position:absolute;left:3px;top:3px;">${emblem(144, { glassStroke: 0.05 })}</div>`));
+} else if (asset === 'banner') {
+  // 2560x1440. Phones show only the central 1546x423 strip: wordmark, tagline and art all sit inside it.
+  Object.assign(root.style, { width: '2560px', height: '1440px' });
+  root.className = 'studio';
+  const safe = { x: (2560 - 1546) / 2, y: (1440 - 423) / 2, w: 1546, h: 423 };
+  // faint blueprint rings outside the safe strip so the TV crop is not empty
+  root.appendChild(el(`<svg width="2560" height="1440" style="position:absolute;left:0;top:0" xmlns="http://www.w3.org/2000/svg">
+    ${[[330, 300, 250, 16, 0.2], [2260, 1160, 300, 18, 0.5], [2180, 250, 150, 11, 0.1], [420, 1180, 170, 12, 0.7]].map(([x, y, r, n, rot]) =>
+      `<path transform="translate(${x},${y})" d="${gearPath(n, r, r * 0.84, { hole: r * 0.3, rot })}" fill="rgba(159,198,255,0.035)" stroke="rgba(159,198,255,0.16)" stroke-width="3" fill-rule="evenodd"/>`).join('')}
+  </svg>`));
+  // key art: the pilot's lock cutaway, feathered into the studio
+  root.appendChild(el(`<img src="/channel/src/lock-art.png" style="position:absolute;left:${safe.x + safe.w - 560}px;top:${safe.y - 12}px;height:${safe.h + 24}px;
+     -webkit-mask-image: radial-gradient(ellipse 58% 62% at 50% 50%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 58% 62% at 50% 50%, #000 62%, transparent 100%);">`));
+  root.appendChild(el(`<div style="position:absolute;left:${safe.x + 6}px;top:${safe.y + 74}px;">${emblem(270)}</div>`));
+  root.appendChild(el(`<div style="position:absolute;left:${safe.x + 306}px;top:${safe.y + 96}px;width:760px;">
+    <div style="font:900 104px/0.98 'Montserrat';color:#fff;letter-spacing:-0.01em;text-transform:uppercase;text-shadow:0 8px 30px rgba(0,0,0,.6)">Glass<br><span style="color:${C.accent}">Gearbox</span></div>
+    <div style="font:600 34px/1.25 'Inter';color:${C.textDim};margin-top:20px;letter-spacing:0.01em">The clever trick inside everyday things.</div>
+  </div>`));
+}
+await document.fonts.ready;
+await Promise.all([document.fonts.load("900 100px 'Montserrat'"), document.fonts.load("600 30px 'Inter'")]);
+await Promise.all([...document.images].map((im) => im.decode().catch(() => {})));
+window.__ready = true;
+</script>
+</body>
+</html>

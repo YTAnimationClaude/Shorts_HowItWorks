@@ -1,0 +1,27 @@
+{
+  "_note": "The channel's narrator. 'free' is used for every draft and for all work until the owner approves the paid voice in chat. 'paid' is the chosen ElevenLabs voice: PROPOSED, NOT YET APPROVED, nothing has been generated with it. See docs/BRAND.md § Voice.",
+  "free": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 0.95
+  },
+  "paid": {
+    "engine": "elevenlabs",
+    "status": "proposed — awaiting the owner's yes in chat",
+    "voice_name": "Matilda - Knowledgable, Professional",
+    "voice_id": "XrExE9yKIg1WjnnlVkGX",
+    "in_account": true,
+    "model_id": "eleven_multilingual_v2",
+    "output_format": "pcm_24000",
+    "voice_settings": { "stability": 0.45, "similarity_boost": 0.8, "style": 0.0, "use_speaker_boost": true, "speed": 1.0 },
+    "target_wpm": [180, 195],
+    "credits_per_character": 1.0,
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/premade/voices/XrExE9yKIg1WjnnlVkGX/b930e18d-6b4d-466e-bab2-0ae97c6d8535.mp3",
+    "runners_up": [
+      { "voice_name": "Hope - Professional, Clear and Natural", "voice_id": "WZlYpi1yf6zJhNWXih74", "in_account": false,
+        "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/sD92HnMHS9WZLXKNTKxmnC8XmJ32/voices/WZlYpi1yf6zJhNWXih74/s3SNMV6LwXSMvoHFgP48.mp3" },
+      { "voice_name": "Eryn - Informative, Neutral and Measured", "voice_id": "RaFzMbMIfqBcIurH6XF9", "in_account": false,
+        "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/DXCrxxc55DZsEPNKieedZbV9YeB3/voices/RaFzMbMIfqBcIurH6XF9/6v6VQ7XdoZ5F7Mg1JIUk.mp3" }
+    ]
+  }
+}

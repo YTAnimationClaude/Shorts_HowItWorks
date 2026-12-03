@@ -1,6 +1,7 @@
 """Step 1 — narration.
 
-    python -m pipeline.narrate <episode-id>
+    python -m pipeline.narrate <episode-id>                      # free local Kokoro voice (default, always for drafts)
+    python -m pipeline.narrate <episode-id> --engine elevenlabs --owner-approved "<owner's words, date>"   # paid, needs the owner's yes
 
 Reads episodes/<ep>/script.json, speaks every line with the local Kokoro voice (free, no credits),
 measures exactly when every word is spoken, and writes into episodes/<ep>/build/:
@@ -36,6 +37,41 @@ def synth_lines(script):
         a, sr = k.create(text, voice=ln.get("voice", voice), speed=float(ln.get("speed", speed)), lang="en-us")
         assert sr == KOKORO_SR
         out.append(trim(np.asarray(a, dtype=np.float32)))
+    return out
+
+
+def synth_lines_elevenlabs(script, approval: str):
+    """PAID VOICE — costs ElevenLabs credits (about one per character).
+
+    Only reachable with:  python -m pipeline.narrate <ep> --engine elevenlabs --owner-approved "<what the owner said, and when>"
+    The owner's rule (CLAUDE.md): never run this without the owner's yes in chat for this specific use.
+    Voice, model and settings come from channel/voice.json so every episode sounds the same.
+    NOTE: written from the API documentation and NOT yet exercised, because no credits may be spent
+    before approval. First use: run one episode, read narration_qa.json, check the pace.
+    """
+    import json, os, subprocess, tempfile
+    from .common import ROOT
+    if not approval or len(approval.strip()) < 8:
+        sys.exit("refusing: --owner-approved must quote the owner's approval for THIS use (see CLAUDE.md)")
+    cfg = load_json(ROOT / "channel" / "voice.json")["paid"]
+    lines = script["lines"]
+    chars = sum(len(l.get("say", l["text"])) for l in lines)
+    print(f"[narrate] ElevenLabs {cfg['voice_name']} / {cfg['model_id']}: {chars} characters ≈ {int(chars * cfg['credits_per_character'])} credits. Approval on record: {approval!r}")
+    key = os.environ.get("ELEVENLABS_API_KEY", "proxy-injected")   # in the cloud container the proxy injects the real key
+    out = []
+    for i, ln in enumerate(lines):
+        body = {"text": ln.get("say", ln["text"]), "model_id": cfg["model_id"], "voice_settings": cfg["voice_settings"]}
+        if i > 0: body["previous_text"] = lines[i - 1].get("say", lines[i - 1]["text"])
+        if i + 1 < len(lines): body["next_text"] = lines[i + 1].get("say", lines[i + 1]["text"])
+        with tempfile.NamedTemporaryFile(suffix=".pcm") as f:
+            r = subprocess.run(["curl", "-sS", "-f", "-X", "POST", "-H", f"xi-api-key: {key}", "-H", "content-type: application/json",
+                                "-d", json.dumps(body), "-o", f.name,
+                                f"https://api.elevenlabs.io/v1/text-to-speech/{cfg['voice_id']}?output_format={cfg['output_format']}"],
+                               capture_output=True, text=True)
+            if r.returncode != 0:
+                sys.exit(f"ElevenLabs request failed for line {ln['id']}: {r.stderr.strip()}")
+            pcm = np.fromfile(f.name, dtype="<i2").astype(np.float32) / 32768.0
+        out.append(trim(pcm))
     return out
 
 
@@ -162,11 +198,16 @@ def make_captions(lines):
     return cards
 
 
-def main(ep):
+def main(ep, engine="kokoro", approval=""):
     script = load_json(ep_dir(ep) / "script.json")
     out = build_dir(ep)
-    print(f"[narrate] {ep}: {len(script['lines'])} lines, voice={script.get('voice')} speed={script.get('speed')}")
-    audio = synth_lines(script)
+    print(f"[narrate] {ep}: {len(script['lines'])} lines, engine={engine}, voice={script.get('voice')} speed={script.get('speed')}")
+    if engine == "elevenlabs":
+        audio = synth_lines_elevenlabs(script, approval)
+    elif engine == "kokoro":
+        audio = synth_lines(script)
+    else:
+        sys.exit(f"unknown engine {engine!r} (kokoro | elevenlabs)")
 
     from faster_whisper import WhisperModel
     asr = WhisperModel("small.en", device="cpu", compute_type="int8")
@@ -219,4 +260,6 @@ def main(ep):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    argv = sys.argv[1:]
+    opt = lambda k, d="": argv[argv.index(k) + 1] if k in argv else d
+    main(next(a for a in argv if not a.startswith("--")), engine=opt("--engine", "kokoro"), approval=opt("--owner-approved"))

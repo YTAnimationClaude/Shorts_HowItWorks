@@ -96,13 +96,17 @@ def main(ep, draft=False):
             sig.append(a[150:180])
         sig = np.stack(sig)
         dc = np.abs(np.diff(sig, axis=0)).mean(axis=(1, 2))
-        hits, worst = 0, 0
+        hits, worst = 0, []
         for c in caps[1:]:
             n = int(np.ceil(c["start"] * FPS - 1e-6))
             lo, hi = max(0, n - 8), min(len(dc), n + 7)
-            off = lo + int(np.argmax(dc[lo:hi])) - (n - 1)
-            worst = max(worst, abs(off)); hits += abs(off) <= 1
-        check("sync", hits == len(caps) - 1, f"{hits}/{len(caps) - 1} caption cards change within 1 frame of their word; worst offset {worst} frames")
+            # the card must appear at frame n (±1). A card vanishing a few frames earlier (after a pause) is
+            # an equally large change, so look for a strong change AT the expected frame, not just the largest.
+            near = dc[max(0, n - 2): n + 1].max()
+            ok = near >= 0.4 * dc[lo:hi].max() and near > 0.5
+            if not ok: worst.append(round(c["start"], 2))
+            hits += ok
+        check("sync", hits == len(caps) - 1, f"{hits}/{len(caps) - 1} caption cards appear within 1 frame of their word" + (f"; late/early at {worst}" if worst else ""))
     except ImportError:
         notes["sync"] = "skipped (Pillow not installed)"
     dark = float((g.mean(axis=(1, 2)) < 8).mean())
