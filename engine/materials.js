@@ -6,10 +6,21 @@ import { BRAND } from './brand.js';
 const C = BRAND.color;
 const col = (c) => new THREE.Color(c);
 
+// Bloom is reserved for annotations (glowing lines, arrows, flow). Physical surfaces are clamped just
+// below the bloom threshold so a reflection of a studio light can never flare over the mechanism.
+const SURFACE_MAX = 1.2;
+function noFlare(material) {
+  material.onBeforeCompile = (shader) => {
+    shader.fragmentShader = shader.fragmentShader.replace('#include <opaque_fragment>', `#include <opaque_fragment>\n  gl_FragColor.rgb = min(gl_FragColor.rgb, vec3(${SURFACE_MAX.toFixed(2)}));`);
+  };
+  material.customProgramCacheKey = () => 'noflare';
+  return material;
+}
+
 export const mat = {
   /** Polished/brushed metal. */
   metal: (color = C.steel, roughness = 0.32, extra = {}) =>
-    new THREE.MeshStandardMaterial({ color: col(color), metalness: 1, roughness, envMapIntensity: 1.1, ...extra }),
+    noFlare(new THREE.MeshStandardMaterial({ color: col(color), metalness: 1, roughness, envMapIntensity: 1.1, ...extra })),
   steel: (extra) => mat.metal(C.steel, 0.28, extra),
   darkSteel: (extra) => mat.metal(C.darkSteel, 0.42, extra),
   brass: (extra) => mat.metal(C.brass, 0.3, extra),
@@ -17,15 +28,15 @@ export const mat = {
 
   /** Satin plastic / painted part. This is the default for colour-coded parts. */
   plastic: (color = C.plastic, roughness = 0.45, extra = {}) =>
-    new THREE.MeshPhysicalMaterial({ color: col(color), metalness: 0, roughness, clearcoat: 0.35, clearcoatRoughness: 0.35, ...extra }),
+    noFlare(new THREE.MeshPhysicalMaterial({ color: col(color), metalness: 0, roughness, clearcoat: 0.35, clearcoatRoughness: 0.35, ...extra })),
   rubber: (color = C.rubber) => new THREE.MeshStandardMaterial({ color: col(color), metalness: 0, roughness: 0.85 }),
 
   /** Exposed cut face of a sectioned part: flat, warm, slightly lighter than the part. */
-  cut: (color = C.cut) => new THREE.MeshStandardMaterial({ color: col(color), metalness: 0, roughness: 0.8, side: THREE.DoubleSide }),
+  cut: (color = C.cut) => noFlare(new THREE.MeshStandardMaterial({ color: col(color), metalness: 0, roughness: 0.8, side: THREE.DoubleSide })),
 
   /** Colour-coded part that also glows a little (the "look here" part). `glow` can be animated 0..1. */
   signal: (color = C.accent, glow = 0.25) =>
-    new THREE.MeshPhysicalMaterial({ color: col(color), metalness: 0, roughness: 0.4, clearcoat: 0.4, emissive: col(color), emissiveIntensity: glow }),
+    noFlare(new THREE.MeshPhysicalMaterial({ color: col(color), metalness: 0, roughness: 0.45, clearcoat: 0.15, clearcoatRoughness: 0.5, emissive: col(color), emissiveIntensity: glow })),
 
   /** Pure emissive (arrows, flow particles, heat). Picked up by bloom. */
   emissive: (color = C.accent, intensity = 2.2) =>
@@ -66,7 +77,8 @@ export const mat = {
           #include <clipping_planes_fragment>
           float f = pow(1.0 - abs(dot(normalize(vN), normalize(vV))), uPower);
           float a = clamp(uOpacity + uRim * f, 0.0, 1.0);
-          gl_FragColor = vec4(uColor * (0.75 + 1.2 * f), a);
+          // stay below the bloom threshold: glass must never flare, however many layers overlap
+          gl_FragColor = vec4(uColor * (0.7 + 0.45 * f), a);
         }`,
     });
     m.clipping = true;

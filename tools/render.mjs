@@ -10,6 +10,7 @@
 //   --workers N                  parallel pages (default 3)
 //   --scale F                    resolution scale, e.g. 0.5 for 540x960 previews (default 1)
 //   --format png|jpeg            frame image format (default png; jpeg is ~30% faster, for drafts)
+//   --sounds                     write the scene's sound events to build/sounds.json and exit
 //   --force                      re-render frames that already exist
 //   --out DIR                    override output directory
 //
@@ -42,7 +43,7 @@ if (!fs.existsSync(epDir)) { console.error('no such episode: ' + epDir); process
 
 const layer = opt('layer', 'scene');
 const scale = parseFloat(opt('scale', '1'));
-const format = opt('format', 'png');
+const format = layer === 'captions' ? 'png' : opt('format', 'png');   // captions need alpha
 const workers = parseInt(opt('workers', '3'), 10);
 const force = !!opt('force', false);
 const stillsArg = opt('stills', null);
@@ -94,7 +95,13 @@ const { fps, frames: totalFrames, duration } = info;
 console.log(`[render] ${ep} layer=${layer} ${W}x${H} fps=${fps} frames=${totalFrames} duration=${duration.toFixed(2)}s gl="${info.gl}"`);
 
 const t0 = Date.now();
-if (stillsArg || everyArg) {
+if (opt('sounds', false)) {
+  // Dump the scene's sound events (computed from the same motion functions as the picture).
+  const sounds = await first.evaluate('window.__sounds || []');
+  fs.mkdirSync(path.join(epDir, 'build'), { recursive: true });
+  fs.writeFileSync(path.join(epDir, 'build', 'sounds.json'), JSON.stringify(sounds.sort((a, b) => a.t - b.t), null, 1));
+  console.log(`[render] ${sounds.length} sound events -> episodes/${ep}/build/sounds.json`);
+} else if (stillsArg || everyArg) {
   let times;
   if (stillsArg) times = String(stillsArg).split(',').map(Number);
   else { const s = parseFloat(everyArg); times = []; for (let t = 0; t < duration; t += s) times.push(+t.toFixed(3)); }

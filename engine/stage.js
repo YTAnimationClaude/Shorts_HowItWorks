@@ -23,6 +23,7 @@ function buildStudioEnvironment(renderer) {
   panel(4, 12, 0x9fc6ff, 5.0, [-7, 5, -9]);    // rim strip, cool, back left
   panel(4, 12, 0xffd9b0, 3.2, [9, 4, -8]);     // rim strip, warm, back right
   panel(16, 16, 0x8c9bb8, 0.7, [0, 14, 0]);    // ceiling bounce
+  panel(26, 18, 0xe6ecf7, 1.25, [0, 3, 16]);   // big frontal fill so flat metal facing the camera never goes black
   panel(30, 30, 0x1a2130, 0.9, [0, -8, 0]);    // floor bounce (brand navy)
   const pmrem = new THREE.PMREMGenerator(renderer);
   const tex = pmrem.fromScene(env, 0.035).texture;
@@ -77,7 +78,7 @@ export function createStage({ scale = 1, quality = 'final', mount }) {
   renderer.domElement.style.width = W + 'px';
   renderer.domElement.style.height = H + 'px';
   renderer.shadowMap.enabled = true;
-  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.shadowMap.type = THREE.PCFShadowMap;
   renderer.toneMapping = THREE.NeutralToneMapping;
   renderer.toneMappingExposure = 1.0;
   renderer.localClippingEnabled = true;
@@ -138,7 +139,7 @@ export function createStage({ scale = 1, quality = 'final', mount }) {
     gtao.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 6, rings: 2, samples: 12 });
     composer.addPass(gtao);
   }
-  const bloom = new UnrealBloomPass(new THREE.Vector2(w, h), 0.22, 0.55, 0.92);
+  const bloom = new UnrealBloomPass(new THREE.Vector2(w, h), 0.3, 0.5, 1.35);
   composer.addPass(bloom);
   composer.addPass(new OutputPass());
   const finish = new ShaderPass(FinishShader);

@@ -1,0 +1,85 @@
+# Brand
+
+## The channel in one line
+
+**Glass Gearbox — the clever trick inside everyday things.**
+
+You have used the thing your whole life. In thirty seconds the outside turns to glass, you watch the one
+clever part do its job, and you never look at the thing the same way again.
+
+## Why this, and why now (from `research/00-summary.md`)
+
+- The biggest "how it works" Shorts channel (Zack D. Films, ~30M subscribers) proved the demand, and its
+  look has since been cloned by hundreds of AI-assisted channels. YouTube now demonetises "generic or
+  repetitive" content and labels photoreal AI video.
+- The engineering animators who are trusted for accuracy (Jared Owen, Animagraffs, Branch Education)
+  hardly post Shorts.
+- So the open position is: **their accuracy, at Shorts pace, with a look that cannot be mistaken for AI
+  video.** That is Glass Gearbox.
+
+## Promise to the viewer
+
+1. **It is true.** No "what if" fantasy, no invented physics. If the popular explanation is wrong, we say
+   what really happens.
+2. **You will actually see it.** The mechanism is modelled part by part and moves the way the real one
+   moves. Nothing is hidden behind a cut.
+3. **It is short.** One idea. No intro, no outro, no begging for likes.
+
+## Scope
+
+**In:** everyday objects and machines with a hidden mechanism that can be shown moving — locks, pens,
+zips, taps, toilets, sprinklers, seatbelts, lighters, clocks, bikes, cars, trains, lifts, appliances,
+tools, household electronics at the level of moving parts and flows.
+
+**Out:** "what happens if" body-horror and disaster scenarios (the saturated Zack D. territory), medical
+advice, weapons mechanics, anything we cannot verify from two reliable sources, news, opinion, and topics
+whose mechanism is invisible or abstract (software, finance).
+
+**Topic test — all four must be yes:**
+1. Has nearly everyone used or seen it?
+2. Is there one specific clever part most people have never seen?
+3. Can that part be modelled from simple geometry and shown moving?
+4. Do two reliable sources agree on exactly how it works?
+
+The evidence-ranked backlog is in `research/04-topics-positioning-naming.md`. Next up after the pilot:
+fire sprinkler bulb, train wheels (why they are cones), bicycle freewheel, click-pen cam.
+
+## Voice and tone
+
+- **Narrator:** one calm, clear, slightly warm voice. Curious, never hyped. She explains to a smart friend.
+  - Now: Kokoro `af_heart`, speed 0.95 (free, local).
+  - Proposed paid voice for after the owner's approval: ElevenLabs **"Matilda — Knowledgable,
+    Professional"** (American, female, `XrExE9yKIg1WjnnlVkGX`), the closest match to the current voice so
+    the channel's sound does not change. A 100-word script is about 600 characters, so roughly 600
+    credits per episode, about 1,200 with one retake. **Not generated yet — needs the owner's yes.**
+- **Writing:** second person, present tense, concrete nouns, short sentences. Real part names, each
+  introduced once and shown on screen at the moment it is said.
+- **Never:** "Did you know", "In this video", "Let's dive in", "Subscribe", exclamation marks, jokes that
+  cost a second.
+
+## Signature elements (what makes a Short recognisably ours)
+
+| Element | Rule |
+|---|---|
+| The glass move | In the first second the object's shell turns to glass and the inside is already moving. Every episode. |
+| The studio | Midnight-navy studio, soft pool of light, object floating above its shadow. Never an environment. |
+| The glowing line | One glowing line or flow carries the key idea (a shear line, a water path, a pressure front). |
+| Colour meanings | Yellow look-here, green free, red blocked, blue/orange the two key parts. |
+| The wordmark | "GLASS GEARBOX", small, top centre, always. |
+| The sound | The same small palette of mechanical clicks, a glass shimmer at the start, the same music bed recipe. |
+| The loop | The last clause hands back to the first line; the picture returns to frame 0. |
+
+## Titles and descriptions
+
+- Title: a framed hook, 40 characters or fewer. Never plain "How X works".
+  - Good: "Why only YOUR key opens your door" · "Sprinklers don't work like in movies" · "Train wheels
+    aren't flat. Here's why"
+- Description: one sentence stating the principle, one line of sources, up to three hashtags
+  (`#howitworks #engineering` plus one topic tag).
+- Pinned comment (when the channel launches): the sources, with links.
+
+## Name status
+
+"Glass Gearbox": on 2026-12-03 no YouTube channel used the name and the handle appeared free. **A
+trademark search (USPTO, EUIPO) has not been done** — do it before launch. Runners-up: Cog & Cutaway,
+Unseen Parts.

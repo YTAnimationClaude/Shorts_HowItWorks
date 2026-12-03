@@ -18,6 +18,15 @@ export function createOverlay({ mount, camera, showScene = true, showCaptions = 
   const captionLayer = el('div', { position: 'absolute', inset: 0, display: showCaptions ? 'block' : 'none' }, root);
   if (!showScene) svg.style.display = 'none';
 
+  // Channel wordmark: small, constant, top centre — every episode, every frame.
+  if (showScene) {
+    const tag = el('div', {
+      position: 'absolute', left: 0, top: '96px', width: W + 'px', textAlign: 'center', font: `700 30px ${BRAND.font.label}`,
+      letterSpacing: '0.34em', color: 'rgba(255,255,255,0.7)', textShadow: '0 2px 10px rgba(0,0,0,0.6)',
+    }, sceneLayer);
+    tag.textContent = BRAND.name.toUpperCase();
+  }
+
   const labels = [];
   const cards = [];
   const v = new THREE.Vector3();
@@ -90,19 +99,8 @@ export function createOverlay({ mount, camera, showScene = true, showCaptions = 
   }, captionLayer);
   let capIndex = -2;
   let capSpans = [];
-  const measure = document.createElement('canvas').getContext('2d');
 
-  function setCaptions(list) {
-    caps = (list || []).map((c) => {
-      // Choose a font size so the card fits on one line inside the safe width.
-      const text = c.words.map((w) => w.text.toUpperCase()).join(' ');
-      let size = BRAND.caption.size;
-      measure.font = `900 ${size}px Montserrat`;
-      const wpx = measure.measureText(text).width;
-      if (wpx > S.captionMaxWidth) size = Math.max(60, Math.floor(size * S.captionMaxWidth / wpx));
-      return { ...c, size };
-    });
-  }
+  function setCaptions(list) { caps = (list || []).map((c) => ({ ...c, size: 0 })); }
 
   function drawCaptions(t) {
     let idx = -1;
@@ -113,19 +111,31 @@ export function createOverlay({ mount, camera, showScene = true, showCaptions = 
       capSpans = [];
       if (idx >= 0) {
         const c = caps[idx];
-        capBox.style.font = `900 ${c.size}px/1.1 ${BRAND.font.caption}`;
-        capBox.style.webkitTextStroke = `${Math.round(c.size * BRAND.caption.stroke / BRAND.caption.size)}px #070a11`;
-        c.words.forEach((w, i) => {
-          const s = el('span', { display: 'inline-block', margin: '0 0.13em', transformOrigin: '50% 60%' }, capBox);
+        const row = el('div', { display: 'inline-block', whiteSpace: 'nowrap' }, capBox);
+        c.words.forEach((w) => {
+          const s = el('span', { display: 'inline-block', margin: '0 0.19em', transformOrigin: '50% 60%' }, row);
           s.textContent = w.text;
           capSpans.push(s);
         });
+        const setSize = (px) => {
+          capBox.style.font = `900 ${px}px/1.1 ${BRAND.font.caption}`;
+          capBox.style.webkitTextStroke = `${Math.round(px * BRAND.caption.stroke / BRAND.caption.size)}px #070a11`;
+        };
+        // Fit the card on one line inside the safe width (measured in the DOM, once per card),
+        // leaving headroom for the word pop and the stroke.
+        if (!c.size) {
+          setSize(BRAND.caption.size);
+          const max = S.captionMaxWidth / 1.06 - BRAND.caption.stroke;
+          const w = row.offsetWidth;
+          c.size = w > max ? Math.max(52, Math.floor(BRAND.caption.size * max / w)) : BRAND.caption.size;
+        }
+        setSize(c.size);
       }
     }
     if (idx < 0) { capBox.style.opacity = 0; return; }
     const c = caps[idx];
     const pop = lerp(0.82, 1, ramp(t, c.start, c.start + 0.1, ease.outBack));
-    capBox.style.opacity = ramp(t, c.start - 0.001, c.start + 0.05, 'linear');
+    capBox.style.opacity = 1;
     capBox.style.transform = `translate(0px, ${S.captionY - c.size * 0.55}px) scale(${pop})`;
     c.words.forEach((w, i) => {
       const s = capSpans[i];
@@ -134,8 +144,9 @@ export function createOverlay({ mount, camera, showScene = true, showCaptions = 
       const spoken = t >= w.start;
       const hi = w.emph ? C[w.emph] || C.accent : C.accent;
       s.style.color = active ? hi : C.text;
-      s.style.opacity = spoken ? 1 : 0.55;
-      const k = active ? lerp(1.0, 1.1, ramp(t, w.start, w.start + 0.07, ease.outBack)) : 1;
+      s.style.opacity = spoken ? 1 : 0.62;
+      // brief pop when the word is spoken, then back to size (a held scale would eat the word gaps)
+      const k = 1 + 0.09 * Math.max(0, Math.sin(Math.PI * ramp(t, w.start, w.start + 0.17, 'linear')));
       s.style.transform = `scale(${k})`;
     });
   }

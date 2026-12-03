@@ -1,0 +1,16 @@
+{
+  "id": "000-topic-slug",
+  "title": "A framed hook, 40 characters or fewer",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "gap": 0.2,
+  "lines": [
+    { "id": "hook",   "text": "Second person, present tense. Reframe something familiar.", "emph": { "familiar": "accent" } },
+    { "id": "part",   "text": "Name the one part that matters, and what it is for." },
+    { "id": "problem","text": "Say what stops it, or what it has to overcome." },
+    { "id": "how",    "text": "Step by step, one idea per sentence, each with its own event on screen." },
+    { "id": "payoff", "text": "The shortest sentence. The thing happens.", "emph": { "happens": "go" } },
+    { "id": "twist",  "text": "The contrast that proves it." },
+    { "id": "loop",   "text": "A dangling clause the first line completes,", "gap_after": 0.0 }
+  ]
+}

@@ -52,6 +52,7 @@ try {
     const ctx = { THREE, BRAND, stage, scene: stage.scene, camera: stage.camera, overlay, anim, parts, mat, setOpacity, setColorMix, cue, cues, duration, fps, timings };
     const built = await mod.build(ctx);
     update = built.update;
+    window.__sounds = built.sounds || [];
   }
 
   window.__info = { fps, frames, duration, layer, gl: stage ? (() => { const gl = stage.renderer.getContext(); const e = gl.getExtension('WEBGL_debug_renderer_info'); return e ? gl.getParameter(e.UNMASKED_RENDERER_WEBGL) : 'unknown'; })() : 'none' };
