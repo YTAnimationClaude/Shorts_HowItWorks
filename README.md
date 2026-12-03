@@ -8,7 +8,9 @@ headless Chromium, a free local voice (Kokoro), synthesised sound and music, ass
 
 - **Rules for making videos:** [`CLAUDE.md`](CLAUDE.md), then [`docs/`](docs/)
 - **Why the channel is the way it is:** [`research/00-summary.md`](research/00-summary.md)
-- **Pilot:** [`episodes/001-pin-tumbler-lock/`](episodes/001-pin-tumbler-lock/) — "Why the wrong key won't turn"
+- **From a one-line topic to a finished video:** [`docs/RUNBOOK.md`](docs/RUNBOOK.md)
+- **Channel kit for YouTube Studio:** [`channel/`](channel/)
+- **Pilot:** [`episodes/001-pin-tumbler-lock/`](episodes/001-pin-tumbler-lock/) — "Why the wrong key won't turn"; the finished MP4 and thumbnail are on branch `media/pilot`
 
 ## Quick start
 
@@ -16,7 +18,7 @@ headless Chromium, a free local voice (Kokoro), synthesised sound and music, ass
 bash tools/setup.sh                                  # node deps, python venv, Kokoro + Whisper models
 . .venv/bin/activate
 python -m pipeline.build 001-pin-tumbler-lock --draft   # ~5 min preview
-python -m pipeline.build 001-pin-tumbler-lock           # ~15 min final -> episodes/001-…/final/*.mp4
+python -m pipeline.build 001-pin-tumbler-lock           # ~15 min final -> episodes/001-…/final/ (MP4, thumbnail, post text)
 ```
 
 Needs: Node 20+, Python 3.12, ffmpeg, Playwright with Chromium (pre-installed in the cloud container),
@@ -29,8 +31,9 @@ Pilot made; channel **not launched** (no accounts, nothing uploaded, nothing sch
 ## Open items for the owner
 
 1. **Listen to the pilot on a phone.** Sessions check audio by measurement only.
-2. **Voice:** the pilot uses the free Kokoro voice. A matching ElevenLabs voice is proposed in
-   `docs/BRAND.md` (about 600 credits per episode); nothing has been generated with it.
+2. **Voice:** the pilot uses the free Kokoro voice `am_michael` (a man's voice, as you asked). The chosen
+   ElevenLabs voice is "Brian" (`channel/voice.json`, about 600 credits per episode); nothing has been
+   generated with it. Listen to its preview and the two runners-up before approving.
 3. **Name:** "Glass Gearbox" appeared free on YouTube on 2026-12-03; a trademark search is still to do.
 4. **Next topics** (evidence in `research/04-…`): fire sprinkler, train wheels, bicycle freewheel, click pen.
 

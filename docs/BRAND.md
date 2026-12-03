@@ -46,12 +46,27 @@ fire sprinkler bulb, train wheels (why they are cones), bicycle freewheel, click
 
 ## Voice and tone
 
-- **Narrator:** one calm, clear, slightly warm voice. Curious, never hyped. She explains to a smart friend.
-  - Now: Kokoro `af_heart`, speed 0.95 (free, local).
-  - Proposed paid voice for after the owner's approval: ElevenLabs **"Matilda — Knowledgable,
-    Professional"** (American, female, `XrExE9yKIg1WjnnlVkGX`), the closest match to the current voice so
-    the channel's sound does not change. A 100-word script is about 600 characters, so roughly 600
-    credits per episode, about 1,200 with one retake. **Not generated yet — needs the owner's yes.**
+- **Narrator:** one calm, even, confident American male voice — the "documentary-curious" read the
+  research found in the niche's leaders (about 170–200 words a minute, mostly level, emphasis on verbs
+  and numbers). Never hyped. He explains to a smart friend. The owner chose a man's voice on 2026-12-03.
+  The single source of truth is `channel/voice.json`.
+  - **Now (free, local):** Kokoro `am_michael`, speed 1.0 — the male Kokoro voice the research
+    recommends; measured 184 wpm and heard word-for-word on the pilot.
+  - **Chosen paid voice (proposed, not approved, nothing generated):** ElevenLabs **"Brian — Deep,
+    Resonant and Comforting"** (`nPczCjzI2devNBz1zQrb`), model `eleven_multilingual_v2` (ElevenLabs'
+    voice-over model), stability 0.5, similarity 0.75, style 0, speaker boost on, speed tuned once so the
+    pace lands at 175–195 wpm.
+    - Why Brian: the research names it as the alternative to the overused "Adam"; it is American, deep
+      and even, which is the register that performs; and it is already in the account, so nothing has to
+      be added and no library owner can withdraw it.
+    - Runners-up (both library voices that would have to be added to the account — ask the owner
+      first): "Max — Elearning and Documentary", "Todd — Clear, Engaging and Educational".
+    - Cost: a 107-word script is about 600 characters ≈ 600 credits per episode, ~1,200 with a retake.
+    - How it was chosen: free calls only — voice lists and the public preview samples, measured for
+      pace, clarity (speech-recogniser confidence) and pitch. **No session can hear; the owner's ear
+      decides.** Listen to the three previews before approving.
+    - To use it after approval: `python -m pipeline.build <ep> --engine elevenlabs --owner-approved
+      "<the owner's words and date>"`.
 - **Writing:** second person, present tense, concrete nouns, short sentences. Real part names, each
   introduced once and shown on screen at the moment it is said.
 - **Never:** "Did you know", "In this video", "Let's dive in", "Subscribe", exclamation marks, jokes that

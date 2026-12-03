@@ -13,6 +13,7 @@ const ep = q.get('ep');
 const layer = q.get('layer') || 'scene';
 const scale = parseFloat(q.get('scale') || '1');
 const quality = q.get('quality') || (scale < 1 ? 'draft' : 'final');
+const thumb = q.get('thumb') === '1';
 
 const getJSON = async (url) => { const r = await fetch(url); return r.ok ? r.json() : null; };
 
@@ -39,7 +40,7 @@ try {
   let stage = null, update = () => {};
   const cameraForOverlay = wantScene ? null : new THREE.PerspectiveCamera();
   if (wantScene) stage = createStage({ scale, quality, mount: frameEl });
-  const overlay = createOverlay({ mount: frameEl, camera: stage ? stage.camera : cameraForOverlay, showScene: wantScene, showCaptions: wantCaptions });
+  const overlay = createOverlay({ mount: frameEl, camera: stage ? stage.camera : cameraForOverlay, showScene: wantScene, showCaptions: wantCaptions, thumb });
   if (wantCaptions) overlay.setCaptions(captions || []);
 
   if (wantScene) {

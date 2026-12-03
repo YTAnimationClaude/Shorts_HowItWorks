@@ -30,7 +30,7 @@ _norm = lambda w: re.sub(r"[^a-z0-9']", "", w.lower().replace("’", "'"))
 def synth_lines(script):
     from kokoro_onnx import Kokoro
     k = Kokoro(str(MODELS / "kokoro-v1.0.onnx"), str(MODELS / "voices-v1.0.bin"))
-    voice, speed = script.get("voice", "af_heart"), float(script.get("speed", 1.0))
+    voice, speed = script.get("voice", "am_michael"), float(script.get("speed", 1.0))
     out = []
     for ln in script["lines"]:
         text = ln.get("say", ln["text"])            # "say" = respelling for the voice; "text" = what captions show

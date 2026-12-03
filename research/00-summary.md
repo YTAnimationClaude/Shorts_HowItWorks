@@ -79,7 +79,7 @@ approximate; the patterns below are supported by several independent sources eac
 | Format | One object, one "aha", 28–36 s, loops | §4. |
 | Look | "Midnight studio cutaway": dark navy studio, real 3D, sectioned parts, glass shells, colour-coded parts, one glowing line/flow per idea | 3D cutaways win (§4); a fixed studio makes every video recognisable; clearly not AI video. |
 | How it is made | three.js scenes rendered frame by frame in headless Chromium, assembled with ffmpeg | Measured in this container: 0.4–2 s per frame at 1080x1920. Blender Cycles on 4 CPU cores would take hours per Short. Fully deterministic and scriptable. |
-| Voice | Kokoro `af_heart` (free, local) until the owner approves a paid voice | Owner's rule; `af_heart` is Kokoro's top-graded voice (A), the male voices grade C+. A calm female narrator also stands apart from the sea of "Adam"-style AI voices. |
+| Voice | A calm, even American male narrator: Kokoro `am_michael` (free, local) now; ElevenLabs "Brian" proposed for after approval | Owner's rule (free voice first) and the owner's choice of a man's voice. The research: the performing read is confident, even, "documentary-curious" at 170–200 wpm; `am_michael` is the recommended male Kokoro voice; "Adam" is overused and "Brian" is the named alternative. (Kokoro's top-graded voices are female — `af_heart` A vs C+ for the best male voices — so the free voice is a compromise until the paid one is approved.) |
 | Pace | ~185–195 wpm, 95–110 words | Inside the 160–215 range of the leaders, slightly brisk so 30 s carries a full explanation. |
 | Hook | Mechanism moving in frame 0 + a 3–5 word card + second-person first line | §4. |
 | Ending | No outro; last clause feeds the first line; picture returns to frame 0 | §4. |

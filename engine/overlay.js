@@ -9,7 +9,8 @@ const C = BRAND.color, S = BRAND.safe;
 const el = (tag, style = {}, parent) => { const e = document.createElement(tag); Object.assign(e.style, style); if (parent) parent.appendChild(e); return e; };
 const svgEl = (tag, attrs = {}, parent) => { const e = document.createElementNS('http://www.w3.org/2000/svg', tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
 
-export function createOverlay({ mount, camera, showScene = true, showCaptions = false }) {
+export function createOverlay({ mount, camera, showScene = true, showCaptions = false, thumb = false }) {
+  // thumb = thumbnail mode: the hook card is always shown, labels are hidden.
   const W = BRAND.frame.width, H = BRAND.frame.height;
   const root = el('div', { position: 'absolute', left: 0, top: 0, width: W + 'px', height: H + 'px', overflow: 'hidden', pointerEvents: 'none' }, mount);
   const svg = svgEl('svg', { width: W, height: H, viewBox: `0 0 ${W} ${H}` }, root);
@@ -155,18 +156,18 @@ export function createOverlay({ mount, camera, showScene = true, showCaptions = 
   function update(t) {
     if (showScene) {
       for (const K of cards) {
-        const a = K.instant ? (t <= K.to ? 1 - ramp(t, K.to - 0.25, K.to, 'inOut') : 0) : window01(t, K.from, K.to, 0.22, 0.25);
+        const a = thumb ? (K === cards[0] ? 1 : 0) : K.instant ? (t <= K.to ? 1 - ramp(t, K.to - 0.25, K.to, 'inOut') : 0) : window01(t, K.from, K.to, 0.22, 0.25);
         K.box.style.opacity = a;
         K.box.style.display = a <= 0.001 ? 'none' : 'block';
         if (a > 0.001) {
           const h = K.box.offsetHeight;
-          const inS = K.instant ? 1 : lerp(0.8, 1, ramp(t, K.from, K.from + 0.22, ease.outBack));
-          const outY = -40 * ramp(t, K.to - 0.25, K.to, 'inQuad');
+          const inS = K.instant || thumb ? 1 : lerp(0.8, 1, ramp(t, K.from, K.from + 0.22, ease.outBack));
+          const outY = thumb ? 0 : -40 * ramp(t, K.to - 0.25, K.to, 'inQuad');
           K.box.style.transform = `translate(0px, ${K.y - h / 2 + outY}px) scale(${inS})`;
         }
       }
       for (const L of labels) {
-        const a = window01(t, L.from, L.to, 0.3, 0.2);
+        const a = thumb ? 0 : window01(t, L.from, L.to, 0.3, 0.2);
         const vis = a > 0.001;
         L.pill.style.display = vis ? 'block' : 'none';
         for (const e of [L.line, L.dot, L.dotHalo]) e.style.display = vis ? 'block' : 'none';

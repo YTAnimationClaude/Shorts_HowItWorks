@@ -85,7 +85,8 @@ if (asset === 'profile') {
   </svg>`));
   // key art: the pilot's lock cutaway, feathered into the studio
   root.appendChild(el(`<img src="/channel/src/lock-art.png" style="position:absolute;left:${safe.x + safe.w - 560}px;top:${safe.y - 12}px;height:${safe.h + 24}px;
-     -webkit-mask-image: radial-gradient(ellipse 58% 62% at 50% 50%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 58% 62% at 50% 50%, #000 62%, transparent 100%);">`));
+     -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 11%, #000 91%, transparent 100%), linear-gradient(180deg, transparent 0%, #000 7%, #000 93%, transparent 100%);
+     -webkit-mask-composite: source-in; mask-composite: intersect;">`));
   root.appendChild(el(`<div style="position:absolute;left:${safe.x + 6}px;top:${safe.y + 74}px;">${emblem(270)}</div>`));
   root.appendChild(el(`<div style="position:absolute;left:${safe.x + 306}px;top:${safe.y + 96}px;width:760px;">
     <div style="font:900 104px/0.98 'Montserrat';color:#fff;letter-spacing:-0.01em;text-transform:uppercase;text-shadow:0 8px 30px rgba(0,0,0,.6)">Glass<br><span style="color:${C.accent}">Gearbox</span></div>

@@ -8,6 +8,7 @@ episodes/NNN-slug/scene.js ────sounds───▶ build/sounds.json     
                                           build/frames/captions/*.png (transparent caption layer)
                                assemble ▶ final/NNN-slug.mp4
                                qa ──────▶ build/qa/report.json + contact sheets
+episodes/NNN-slug/post.json ───post────▶ final/NNN-slug.post.txt, final/NNN-slug.thumb.png/.jpg
 ```
 
 One command runs all of it:
@@ -19,7 +20,10 @@ python -m pipeline.build 001-pin-tumbler-lock --from mix # resume at a step
 python -m pipeline.build 001-pin-tumbler-lock --only qa
 ```
 
-`build/` is disposable and not in git. `final/*.mp4` is committed.
+`build/` is disposable and not in git. `final/` (MP4, thumbnail, post text) is not on `main` either:
+push it to a `media/<episode>` branch with `bash tools/publish_media.sh <ep>`.
+
+For the stage-by-stage path from a one-line topic, see `docs/RUNBOOK.md`.
 
 ## Setup (once per container)
 
@@ -136,8 +140,14 @@ ffmpeg overlays captions on the scene frames, converts to BT.709 yuv420p, encode
 See `docs/QA_CHECKLIST.md`. The build fails if an automated check fails. The contact sheets still have
 to be looked at by eye.
 
-### 7. Hand over
-Commit and push (scripts, scene, README, `final/*.mp4`). Send the MP4 to the owner as a download
+### 7. Post texts and thumbnail — `python -m pipeline.post <ep> --thumb`
+Validates `post.json` (title, description, hashtags, sources) and writes `final/<ep>.post.txt`. With
+`--thumb` it renders the cover frame: the moment named by `thumbnail.cue` in `post.json`, hook card on,
+labels and captions off. A final `pipeline.build` runs this automatically as its last step.
+
+### 8. Hand over
+Commit and push `main` (scripts, scene, README, post.json), then `bash tools/publish_media.sh <ep>` to
+put the MP4, thumbnail and post text on a `media/<ep>` branch. Send the MP4 to the owner as a download
 attachment with a two-line note. Do not publish.
 
 ## Timing guide (4 CPU cores, no GPU)

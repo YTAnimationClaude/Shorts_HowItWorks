@@ -6,7 +6,7 @@ Combines build/voice.wav + the scene's sound events (build/sounds.json) + the mu
 build/master.wav (48 kHz stereo), mastered to -14 LUFS integrated / -1 dBTP.
 
 Balance rules (docs/STYLE_GUIDE.md § Sound): the voice is always on top; music sits ~20 LU under it
-and ducks a further few dB while she speaks; effects are short, mechanical and never mask a word.
+and ducks a further few dB while he speaks; effects are short, mechanical and never mask a word.
 """
 from __future__ import annotations
 import json, re, sys

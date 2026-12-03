@@ -12,12 +12,16 @@ Steps, in order:
     render    scene.js    -> frames/scene/*.png and frames/captions/*.png   (headless Chromium + three.js)
     assemble  frames + master.wav -> final/<episode>.mp4
     qa        automated checks + contact sheets
+    post      post.json -> final/<episode>.post.txt, and (final builds) the thumbnail final/<episode>.thumb.png/.jpg
+
+Paid voice, only after the owner's yes in chat (CLAUDE.md):
+    python -m pipeline.build <episode-id> --engine elevenlabs --owner-approved "<the owner's words, date>"
 """
 from __future__ import annotations
 import shutil, subprocess, sys, time
 from .common import ROOT, build_dir, ep_dir
 
-STEPS = ["narrate", "sounds", "mix", "render", "assemble", "qa"]
+STEPS = ["narrate", "sounds", "mix", "render", "assemble", "qa", "post"]
 
 
 def node(*args):
@@ -59,6 +63,12 @@ def main(argv):
             from . import qa; rep = qa.main(ep, draft=draft)
             if not rep["passed"]:
                 sys.exit(1)
+        elif step == "post":
+            from . import post
+            if (ep_dir(ep) / "post.json").exists():
+                post.main(ep, thumb=not draft)      # post texts always; thumbnail with the final build
+            else:
+                print("[post] no post.json yet — write it (docs/RUNBOOK.md stage 6) and run: python -m pipeline.post", ep, "--thumb")
         else:
             sys.exit(f"unknown step {step}; steps: {STEPS}")
     print(f"\n[build] finished in {(time.time() - t0) / 60:.1f} min")

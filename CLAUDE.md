@@ -7,26 +7,35 @@ detail lives in `docs/`.
 ## Standing rules from the owner (do not relax these)
 
 1. **Free voice first.** All narration is made with the local Kokoro voice (`pipeline/narrate.py`) until
-   the owner gives final approval for a paid voice.
+   the owner gives final approval for a paid voice. The narrator is a **man's voice** (owner's decision):
+   Kokoro `am_michael` now; `channel/voice.json` is the single source for both the free and the paid voice.
 2. **No ElevenLabs credits without the owner's yes in chat** for that specific use. State what you would
    generate and roughly how many credits first. Free calls (list voices, check balance) are fine.
-   Subagents never call ElevenLabs. The proposed paid voice is in `docs/BRAND.md`; do not generate with it.
+   Subagents never call ElevenLabs. The chosen paid voice (ElevenLabs "Brian", proposed, not approved)
+   is in `channel/voice.json` and `docs/BRAND.md`; do not generate with it.
 3. **Subagents run on Opus 5.5 at high effort**, always (`model: "opus"`, `effort: "high"`).
 4. **Do not launch or publish anything** unless the owner asks: no accounts, no uploads, no scheduling,
    no automation. Make the video, check it, send the MP4 to the owner.
-5. Commit and push to `main` as you go. The owner is usually on a phone: send finished MP4s as download
-   attachments and keep messages short and plain.
+5. Commit and push to `main` as you go. Finished MP4s and thumbnails are **not** committed to `main`;
+   push them to a `media/<episode>` branch with `bash tools/publish_media.sh <ep>` so other sessions can
+   fetch them. The owner is usually on a phone: send finished MP4s as download attachments and keep
+   messages short and plain.
 
 ## Make the next video
 
+**`docs/RUNBOOK.md` is the step-by-step path from a one-line topic to a finished video, with one
+command per stage and no step that needs a person.** In short:
+
 ```bash
-bash tools/setup.sh                                   # once per fresh container
-cp -r episodes/_template episodes/00N-topic-slug      # then write script.json and scene.js
-python -m pipeline.build 00N-topic-slug --draft       # half-res preview, ~5 min
-python -m pipeline.build 00N-topic-slug               # final, ~15 min
+bash tools/setup.sh && . .venv/bin/activate           # once per fresh container
+python -m pipeline.new topic-slug "one-line topic"    # creates episodes/NNN-topic-slug/
+# write README.md (sources), script.json, scene.js, post.json
+python -m pipeline.build NNN-topic-slug --draft       # free-voice draft, ~4 min
+python -m pipeline.build NNN-topic-slug               # final + thumbnail + post text, ~15 min
+bash tools/publish_media.sh NNN-topic-slug            # MP4 + thumbnail -> branch media/NNN-topic-slug
 ```
 
-Read in this order before starting an episode:
+Read in this order before starting an episode (after `docs/RUNBOOK.md`):
 
 1. `docs/BRAND.md` — what the channel is and is not; topic rules
 2. `docs/SCRIPT_GUIDE.md` — hook, structure, word budget, loop ending
@@ -62,11 +71,14 @@ CLAUDE.md               this file
 docs/                   brand, script, style, pipeline, QA rules
 research/               the evidence the rules are based on (start with 00-summary.md)
 engine/                 browser-side render engine (three.js): stage, materials, parts, camera, overlay
-pipeline/               python build steps: narrate, sfx, music, mix, assemble, qa, build
-tools/                  render.mjs (frame renderer), setup.sh
-episodes/NNN-slug/      script.json, scene.js, README.md (sources, title, description), final/*.mp4
+pipeline/               python build steps: new, narrate, sfx, music, mix, assemble, qa, post, build
+tools/                  render.mjs (frame renderer), setup.sh, publish_media.sh, make_channel_assets.mjs
+channel/                YouTube channel kit: profile picture, banner, watermark, thumbnail template,
+                        description, keywords, name and handle options, voice.json
+episodes/NNN-slug/      script.json, scene.js, post.json, README.md (sources, shot list, QA record)
 episodes/_template/     starting point for a new episode
-models/, .venv/, node_modules/, episodes/*/build/   not in git; recreated by setup and build
+models/, .venv/, node_modules/, episodes/*/build/, episodes/*/final/   not on main; recreated by setup
+                        and build. Finished media is on the media/* branches.
 ```
 
 ## Environment notes (cloud container)

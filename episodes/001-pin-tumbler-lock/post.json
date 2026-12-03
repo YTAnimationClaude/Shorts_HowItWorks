@@ -1,0 +1,11 @@
+{
+  "title": "Why the wrong key won't turn",
+  "description": "A pin-tumbler lock only turns when the key lifts every pin stack so the gap between its two pins sits exactly on the shear line. One pin a fraction of a millimeter off, and the plug stays jammed.",
+  "hashtags": ["#howitworks", "#engineering", "#locks"],
+  "sources": [
+    "Wikipedia, \"Pin tumbler lock\" — https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+    "\"MIT Guide to Lock Picking\" (Ted the Tool, 1991), chapters 2–3"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Pin tumbler lock\"; the MIT Guide to Lock Picking (1991). Simplified: real keyways have side wards, and the too-high pin is drawn about twice as far off as a real one would be so you can see it.",
+  "thumbnail": { "cue": "lift.end", "offset": 0.0 }
+}

@@ -45,7 +45,7 @@ Not every topic needs the twist; every topic needs the hook, the payoff and the 
 {
   "id": "001-pin-tumbler-lock",
   "title": "Why the wrong key won't turn",
-  "voice": "af_heart", "speed": 0.95,
+  "voice": "am_michael", "speed": 1.0,
   "gap": 0.2,
   "lines": [
     { "id": "hook", "text": "Your key isn't just turning a lock. It's solving a puzzle.",
@@ -67,7 +67,7 @@ Not every topic needs the twist; every topic needs the hook, the payoff and the 
 - One line = one sentence or two short ones that belong together. Kokoro sounds most natural on whole
   sentences of 6–25 words.
 
-## Reference: episode 001 (107 words, 32.6 s)
+## Reference: episode 001 (107 words, 34.8 s)
 
 > Your key isn't just turning a lock. It's solving a puzzle. / Inside is a brass cylinder called the
 > plug. Turn it, and the door unlocks. / But five spring-loaded pin stacks push down into it, and jam it.

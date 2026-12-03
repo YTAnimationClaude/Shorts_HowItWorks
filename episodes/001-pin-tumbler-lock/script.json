@@ -1,8 +1,8 @@
 {
   "id": "001-pin-tumbler-lock",
   "title": "Why the wrong key won't turn",
-  "voice": "af_heart",
-  "speed": 0.95,
+  "voice": "am_michael",
+  "speed": 1.0,
   "gap": 0.2,
   "tail": 0.0,
   "lines": [

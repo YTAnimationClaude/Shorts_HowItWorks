@@ -11,6 +11,8 @@
 //   --scale F                    resolution scale, e.g. 0.5 for 540x960 previews (default 1)
 //   --format png|jpeg            frame image format (default png; jpeg is ~30% faster, for drafts)
 //   --sounds                     write the scene's sound events to build/sounds.json and exit
+//   --thumb T                    write final/<ep>.thumb.png/.jpg: the frame at T seconds with the hook card on,
+//                                labels and captions off (the Shorts thumbnail / cover frame)
 //   --force                      re-render frames that already exist
 //   --out DIR                    override output directory
 //
@@ -49,6 +51,7 @@ const workers = parseInt(opt('workers', '4'), 10);
 const force = !!opt('force', false);
 const stillsArg = opt('stills', null);
 const everyArg = opt('every', null);
+const thumbArg = opt('thumb', null);
 
 const MIME = {
   '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json',
@@ -96,7 +99,7 @@ async function openPage() {
     if (m.type() === 'error' || (m.type() === 'warning' && !/GPU stall|GL Driver Message/.test(t))) console.error('[page ' + m.type() + ']', t);
     else if (t.startsWith('[hiw]')) console.log(t);
   });
-  await page.goto(`http://localhost:${port}/engine/player.html?ep=${encodeURIComponent(ep)}&layer=${layer}&scale=${scale}`);
+  await page.goto(`http://localhost:${port}/engine/player.html?ep=${encodeURIComponent(ep)}&layer=${layer}&scale=${scale}${thumbArg !== null ? '&thumb=1' : ''}`);
   await page.waitForFunction('window.__ready === true || window.__error', null, { timeout: 120000 });
   const err = await page.evaluate('window.__error || null');
   if (err) throw new Error('player failed: ' + err);
@@ -120,6 +123,14 @@ if (opt('sounds', false)) {
   fs.mkdirSync(path.join(epDir, 'build'), { recursive: true });
   fs.writeFileSync(path.join(epDir, 'build', 'sounds.json'), JSON.stringify(sounds.sort((a, b) => a.t - b.t), null, 1));
   console.log(`[render] ${sounds.length} sound events -> episodes/${ep}/build/sounds.json`);
+} else if (thumbArg !== null) {
+  const t = parseFloat(thumbArg);
+  const outDir = path.join(epDir, 'final');
+  fs.mkdirSync(outDir, { recursive: true });
+  await first.evaluate((f) => window.__renderFrame(f), Math.min(totalFrames - 1, Math.round(t * fps)));
+  await first.screenshot({ path: path.join(outDir, `${ep}.thumb.png`), type: 'png' });
+  await first.screenshot({ path: path.join(outDir, `${ep}.thumb.jpg`), type: 'jpeg', quality: 92 });
+  console.log(`[render] thumbnail at ${t}s -> episodes/${ep}/final/${ep}.thumb.png + .jpg`);
 } else if (stillsArg || everyArg) {
   let times;
   if (stillsArg) times = String(stillsArg).split(',').map(Number);
