@@ -6,7 +6,7 @@
 two pins sits exactly on the shear line. Sources: Wikipedia "Pin tumbler lock"; MIT Guide to Lock Picking.
 #howitworks #engineering #locks
 
-**Final file:** `final/001-pin-tumbler-lock.mp4` (1080×1920, 30 fps, 32.6 s)
+**Final file:** `final/001-pin-tumbler-lock.mp4` (1080×1920, 30 fps, 34.8 s, Kokoro `am_michael`) — on branch `media/pilot`, with `…thumb.jpg` and `…post.txt`
 
 ## Script (107 words)
 
@@ -25,14 +25,14 @@ two pins sits exactly on the shear line. Sources: Wikipedia "Pin tumbler lock"; 
 | Time | Set | Voice | Picture |
 |---|---|---|---|
 | 0.0 | side | Your key isn't just turning a lock. It's solving a puzzle. | Shell turns to glass as the key slides in; pins ride the cuts; gaps confirm one by one; line goes green |
-| 3.3 | front | Inside is a brass cylinder called the plug. Turn it, and the door unlocks. | Plug glows, is labelled, turns freely (pins held up in the housing) |
-| 8.1 | side | But five spring-loaded pin stacks push down into it, and jam it. | Five stacks counted, released one by one, bounce into the plug; red bars where they cross; shake |
-| 12.0 | side, close | Each stack is two pins: a key pin, with a driver pin on top. | Drivers lift off for a moment; labels KEY PIN, DRIVER PIN |
-| 16.1 | side | The right key lifts each stack… until every gap lines up… the shear line. | Key in, pins dance; each gap turns green; whole line green; label SHEAR LINE |
-| 23.2 | front | Now nothing crosses that line, so the plug turns. | Plug turns, carrying the key pin; driver stays in the housing; glass key shows the turn |
-| 26.4 | side → close | With the wrong key, even one pin a fraction of a millimeter off… | Square-headed blue key in; four gaps green, one red; push in; label TOO HIGH |
-| 29.9 | front | …keeps it locked. | Pin crosses the ring; plug tries twice and stops; red ring |
-| 30.9 | side | So every time you open your door, | Wrong key out; shell solid again; right key arrives; hook card returns → frame 0 |
+| 3.6 | front | Inside is a brass cylinder called the plug. Turn it, and the door unlocks. | Plug glows, is labelled, turns freely (pins held up in the housing) |
+| 8.6 | side | But five spring-loaded pin stacks push down into it, and jam it. | Five stacks counted, released one by one, bounce into the plug; red bars where they cross; shake |
+| 12.7 | side, close | Each stack is two pins: a key pin, with a driver pin on top. | Drivers lift off for a moment; labels KEY PIN, DRIVER PIN |
+| 17.0 | side | The right key lifts each stack… until every gap lines up… the shear line. | Key in, pins dance; each gap turns green; whole line green; label SHEAR LINE |
+| 24.4 | front | Now nothing crosses that line, so the plug turns. | Plug turns, carrying the key pin; driver stays in the housing; glass key shows the turn |
+| 27.6 | side → close | With the wrong key, even one pin a fraction of a millimeter off… | Square-headed blue key in; four gaps green, one red; push in; label TOO HIGH |
+| 31.4 | front | …keeps it locked. | Pin crosses the ring; plug tries twice and stops; red ring |
+| 32.8 | side | So every time you open your door, | Wrong key out; shell solid again; right key arrives; hook card returns → frame 0 |
 
 ## Sources and the claims they support
 
@@ -80,6 +80,37 @@ Two sets (see `scene.js`):
 Colour code: key pins blue, driver pins orange, shear line white → green where a gap is on the line →
 red bar with a white core where something crosses it.
 
-## QA record
+## QA record (final build, 2026-12-03, free voice `am_michael`)
 
-See the end of this file once the final build has run (`build/qa/report.json` is not in git).
+Automated (`python -m pipeline.qa`): **all passed**.
+
+| Check | Result |
+|---|---|
+| format | PASS — 1080x1920 30.00fps h264/yuv420p + aac 48000Hz, 34.83s, 26.6 MB |
+| length | PASS — 34.83s (channel window 25–40 s) |
+| pace | PASS — 184.3 wpm, 107 words |
+| loudness | PASS — -14.0 LUFS integrated, -1.8 dBTP, LRA 1.5 LU |
+| motion | PASS — longest still stretch 0.00s (ends at 0.0s); median frame change 0.56 |
+| loop | PASS — last->first frame difference 0.81 vs normal step p90 3.89 |
+| frames_match_narration | PASS — scene and caption frames were rendered from the current timings.json |
+| sync | PASS — 44/44 caption cards appear within 1 frame of their word |
+| no_black_frames | PASS — 0.0% of frames are near-black |
+| captions_safe | PASS — caption pixels span x 164–914, y 1291–1383 (allowed x 60–940, y 1180–1440) |
+| speech_in_mix | PASS — recogniser match 99.1% |
+
+Mix: voice -16.6 LUFS, music -33.1 LUFS before ducking, 102 effects
+(6 impacts lowered because they overlap a word), master -14.0 LUFS / -1.8 dBTP,
+music 82.68 bpm over 12 bars (loops with the picture).
+
+The one word the recogniser heard differently in the final mix is "sheer" for "shear" (same sound).
+
+Facts and picture: an independent reviewer (Opus 5.5, high effort) checked the first draft; its blockers
+(picture out of step with the voice from a stale frame cache, a jammed plug shown while the voice said
+"the door unlocks", a white flare on the turn) and its other findings (red-on-red markers, hard cuts,
+effects on key words, two over-claims in the script) were all fixed before this render. The reviewer
+could not load the source pages (network limits) — see the note under Sources.
+
+Frames: every contact sheet of the final file (3–4 frames per second) was looked at, plus full-size
+frames at the start, each label, each set change and the loop point. No flares, flicker or clipped text.
+
+Ears: not checked by a person yet. **The owner listens on a phone before anything is published.**
