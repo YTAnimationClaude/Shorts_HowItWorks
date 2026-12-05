@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Print every video on this channel's YouTube: one line per video, then "<n> videos":
 #   UPLOAD <tab> id <tab> date <tab> privacy <tab> length <tab> title
+#   STATS <tab> id <tab> views=N <tab> likes=N <tab> comments=N   (right after each UPLOAD line; the data for new ideas)
 # Every date is UTC, e.g. 2026-11-27T18:00:00Z (YouTube's publishAt, the release time, for a scheduled video;
 # publishedAt otherwise): convert it to Europe/Berlin before comparing it with a posting slot or with a
 # publish_at in post.json (Central European time).
@@ -29,7 +30,7 @@ attempt() {   # $1 = 4-second checks while waiting for the run to start, $2 = 5-
   [ "$st" = completed ] || { echo "The uploads run $run did not finish in time." >&2; return 1; }
   [ "$(gh api "repos/$repo/actions/runs/$run" --jq .conclusion)" = success ] || { echo "The uploads run $run did not succeed." >&2; return 1; }
   job=$(gh api "repos/$repo/actions/runs/$run/jobs" --jq '.jobs[0].id') || return 1
-  out=$(gh api "repos/$repo/actions/jobs/$job/logs" | grep -E "UPLOAD|videos$|not set up|ERROR" | sed -E 's/^[0-9TZ:.-]+ //') || true
+  out=$(gh api "repos/$repo/actions/jobs/$job/logs" | grep -E "UPLOAD|STATS|videos$|not set up|ERROR" | sed -E 's/^[0-9TZ:.-]+ //') || true
   [ -n "$out" ] || { echo "The uploads run $run printed no list." >&2; return 1; }
   printf '%s\n' "$out"
 }
