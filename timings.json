@@ -1,0 +1,746 @@
+{
+ "episode": "004-washing-machine-concrete-block",
+ "fps": 30,
+ "frames": 906,
+ "duration": 30.2,
+ "words": 103,
+ "wpm": 204.6,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.88,
+  "hook:your": 0.0,
+  "hook:washing": 0.14,
+  "hook:machine": 0.56,
+  "hook:is": 0.88,
+  "hook:carrying": 1.08,
+  "hook:a": 1.32,
+  "hook:block": 1.52,
+  "hook:of": 1.72,
+  "hook:concrete": 1.88,
+  "hook:around": 2.34,
+  "part": 3.08,
+  "part.end": 7.04,
+  "part:the": 3.08,
+  "part:drum": 3.22,
+  "part:spins": 3.46,
+  "part:inside": 3.88,
+  "part:a": 4.32,
+  "part:tub": 4.52,
+  "part:that": 4.74,
+  "part:hangs": 4.98,
+  "part:on": 5.22,
+  "part:springs": 5.44,
+  "part:free": 6.18,
+  "part:to": 6.36,
+  "part:swing": 6.52,
+  "problem": 7.24,
+  "problem.end": 10.93,
+  "problem:in": 7.24,
+  "problem:a": 7.36,
+  "problem:fast": 7.5,
+  "problem:spin": 7.74,
+  "problem:wet": 8.46,
+  "problem:laundry": 8.68,
+  "problem:bunches": 9.08,
+  "problem:up": 9.48,
+  "problem:on": 9.68,
+  "problem:one": 9.88,
+  "problem:side": 10.08,
+  "problem:of": 10.32,
+  "problem:the": 10.46,
+  "problem:drum": 10.5,
+  "yank": 11.13,
+  "yank.end": 14.9,
+  "yank:that": 11.13,
+  "yank:lump": 11.31,
+  "yank:whirls": 11.61,
+  "yank:round": 12.07,
+  "yank:twenty": 12.35,
+  "yank:times": 12.67,
+  "yank:a": 13.03,
+  "yank:second": 13.17,
+  "yank:yanking": 13.93,
+  "yank:on": 14.13,
+  "yank:the": 14.35,
+  "yank:tub": 14.49,
+  "bolt": 15.1,
+  "bolt.end": 18.74,
+  "bolt:but": 15.1,
+  "bolt:the": 15.22,
+  "bolt:concrete": 15.36,
+  "bolt:is": 15.84,
+  "bolt:bolted": 16.08,
+  "bolt:to": 16.38,
+  "bolt:the#2": 16.66,
+  "bolt:tub": 16.8,
+  "bolt:so": 17.28,
+  "bolt:the#3": 17.4,
+  "bolt:tub#2": 17.56,
+  "bolt:is#2": 17.78,
+  "bolt:very": 17.94,
+  "bolt:heavy": 18.26,
+  "mass": 18.94,
+  "mass.end": 22.41,
+  "mass:the": 18.94,
+  "mass:same": 19.08,
+  "mass:yank": 19.38,
+  "mass:has": 19.72,
+  "mass:to": 19.9,
+  "mass:move": 20.04,
+  "mass:all": 20.18,
+  "mass:that": 20.36,
+  "mass:mass": 20.52,
+  "mass:so": 20.98,
+  "mass:the#2": 21.16,
+  "mass:tub": 21.3,
+  "mass:barely": 21.48,
+  "mass:shifts": 21.82,
+  "payoff": 22.61,
+  "payoff.end": 23.81,
+  "payoff:the": 22.61,
+  "payoff:weight": 22.75,
+  "payoff:keeps": 22.95,
+  "payoff:it": 23.21,
+  "payoff:steady": 23.35,
+  "twist": 24.01,
+  "twist.end": 27.6,
+  "twist:without": 24.01,
+  "twist:it": 24.27,
+  "twist:the": 24.73,
+  "twist:same": 24.81,
+  "twist:spin": 25.09,
+  "twist:would": 25.49,
+  "twist:shake": 25.67,
+  "twist:the#2": 25.93,
+  "twist:machine": 26.11,
+  "twist:right": 26.39,
+  "twist:across": 26.67,
+  "twist:the#3": 26.99,
+  "twist:floor": 27.19,
+  "loop": 27.8,
+  "loop.end": 30.2,
+  "loop:so": 27.8,
+  "loop:every": 27.98,
+  "loop:time": 28.24,
+  "loop:your": 28.46,
+  "loop:washer": 28.66,
+  "loop:hits": 29.08,
+  "loop:full": 29.3,
+  "loop:spin": 29.58
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your washing machine is carrying a block of concrete around.",
+   "start": 0.0,
+   "end": 2.88,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "text": "washing",
+     "start": 0.14,
+     "end": 0.56
+    },
+    {
+     "text": "machine",
+     "start": 0.56,
+     "end": 0.88
+    },
+    {
+     "text": "is",
+     "start": 0.88,
+     "end": 1.08
+    },
+    {
+     "text": "carrying",
+     "start": 1.08,
+     "end": 1.32
+    },
+    {
+     "text": "a",
+     "start": 1.32,
+     "end": 1.52
+    },
+    {
+     "text": "block",
+     "start": 1.52,
+     "end": 1.72
+    },
+    {
+     "text": "of",
+     "start": 1.72,
+     "end": 1.88
+    },
+    {
+     "text": "concrete",
+     "start": 1.88,
+     "end": 2.34
+    },
+    {
+     "text": "around.",
+     "start": 2.34,
+     "end": 2.66
+    }
+   ],
+   "emph": {
+    "concrete": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "The drum spins inside a tub that hangs on springs, free to swing.",
+   "start": 3.08,
+   "end": 7.04,
+   "words": [
+    {
+     "text": "The",
+     "start": 3.08,
+     "end": 3.22
+    },
+    {
+     "text": "drum",
+     "start": 3.22,
+     "end": 3.46
+    },
+    {
+     "text": "spins",
+     "start": 3.46,
+     "end": 3.88
+    },
+    {
+     "text": "inside",
+     "start": 3.88,
+     "end": 4.32
+    },
+    {
+     "text": "a",
+     "start": 4.32,
+     "end": 4.52
+    },
+    {
+     "text": "tub",
+     "start": 4.52,
+     "end": 4.74
+    },
+    {
+     "text": "that",
+     "start": 4.74,
+     "end": 4.98
+    },
+    {
+     "text": "hangs",
+     "start": 4.98,
+     "end": 5.22
+    },
+    {
+     "text": "on",
+     "start": 5.22,
+     "end": 5.44
+    },
+    {
+     "text": "springs,",
+     "start": 5.44,
+     "end": 5.82
+    },
+    {
+     "text": "free",
+     "start": 6.18,
+     "end": 6.36
+    },
+    {
+     "text": "to",
+     "start": 6.36,
+     "end": 6.52
+    },
+    {
+     "text": "swing.",
+     "start": 6.52,
+     "end": 6.8
+    }
+   ],
+   "emph": {
+    "tub": "cold"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "In a fast spin, wet laundry bunches up on one side of the drum.",
+   "start": 7.24,
+   "end": 10.93,
+   "words": [
+    {
+     "text": "In",
+     "start": 7.24,
+     "end": 7.36
+    },
+    {
+     "text": "a",
+     "start": 7.36,
+     "end": 7.5
+    },
+    {
+     "text": "fast",
+     "start": 7.5,
+     "end": 7.74
+    },
+    {
+     "text": "spin,",
+     "start": 7.74,
+     "end": 8.18
+    },
+    {
+     "text": "wet",
+     "start": 8.46,
+     "end": 8.68
+    },
+    {
+     "text": "laundry",
+     "start": 8.68,
+     "end": 9.08
+    },
+    {
+     "text": "bunches",
+     "start": 9.08,
+     "end": 9.48
+    },
+    {
+     "text": "up",
+     "start": 9.48,
+     "end": 9.68
+    },
+    {
+     "text": "on",
+     "start": 9.68,
+     "end": 9.88
+    },
+    {
+     "text": "one",
+     "start": 9.88,
+     "end": 10.08
+    },
+    {
+     "text": "side",
+     "start": 10.08,
+     "end": 10.32
+    },
+    {
+     "text": "of",
+     "start": 10.32,
+     "end": 10.46
+    },
+    {
+     "text": "the",
+     "start": 10.46,
+     "end": 10.5
+    },
+    {
+     "text": "drum.",
+     "start": 10.5,
+     "end": 10.72
+    }
+   ],
+   "emph": {
+    "wet laundry": "hot"
+   }
+  },
+  {
+   "id": "yank",
+   "text": "That lump whirls round twenty times a second, yanking on the tub.",
+   "start": 11.13,
+   "end": 14.9,
+   "words": [
+    {
+     "text": "That",
+     "start": 11.13,
+     "end": 11.31
+    },
+    {
+     "text": "lump",
+     "start": 11.31,
+     "end": 11.61
+    },
+    {
+     "text": "whirls",
+     "start": 11.61,
+     "end": 12.07
+    },
+    {
+     "text": "round",
+     "start": 12.07,
+     "end": 12.35
+    },
+    {
+     "text": "twenty",
+     "start": 12.35,
+     "end": 12.67
+    },
+    {
+     "text": "times",
+     "start": 12.67,
+     "end": 13.03
+    },
+    {
+     "text": "a",
+     "start": 13.03,
+     "end": 13.17
+    },
+    {
+     "text": "second,",
+     "start": 13.17,
+     "end": 13.51
+    },
+    {
+     "text": "yanking",
+     "start": 13.93,
+     "end": 14.13
+    },
+    {
+     "text": "on",
+     "start": 14.13,
+     "end": 14.35
+    },
+    {
+     "text": "the",
+     "start": 14.35,
+     "end": 14.49
+    },
+    {
+     "text": "tub.",
+     "start": 14.49,
+     "end": 14.69
+    }
+   ],
+   "emph": {
+    "yanking": "hot"
+   }
+  },
+  {
+   "id": "bolt",
+   "text": "But the concrete is bolted to the tub, so the tub is very heavy.",
+   "start": 15.1,
+   "end": 18.74,
+   "words": [
+    {
+     "text": "But",
+     "start": 15.1,
+     "end": 15.22
+    },
+    {
+     "text": "the",
+     "start": 15.22,
+     "end": 15.36
+    },
+    {
+     "text": "concrete",
+     "start": 15.36,
+     "end": 15.84
+    },
+    {
+     "text": "is",
+     "start": 15.84,
+     "end": 16.08
+    },
+    {
+     "text": "bolted",
+     "start": 16.08,
+     "end": 16.38
+    },
+    {
+     "text": "to",
+     "start": 16.38,
+     "end": 16.66
+    },
+    {
+     "text": "the",
+     "start": 16.66,
+     "end": 16.8
+    },
+    {
+     "text": "tub,",
+     "start": 16.8,
+     "end": 17.1
+    },
+    {
+     "text": "so",
+     "start": 17.28,
+     "end": 17.4
+    },
+    {
+     "text": "the",
+     "start": 17.4,
+     "end": 17.56
+    },
+    {
+     "text": "tub",
+     "start": 17.56,
+     "end": 17.78
+    },
+    {
+     "text": "is",
+     "start": 17.78,
+     "end": 17.94
+    },
+    {
+     "text": "very",
+     "start": 17.94,
+     "end": 18.26
+    },
+    {
+     "text": "heavy.",
+     "start": 18.26,
+     "end": 18.56
+    }
+   ],
+   "emph": {
+    "concrete": "accent",
+    "very heavy": "accent"
+   }
+  },
+  {
+   "id": "mass",
+   "text": "The same yank has to move all that mass, so the tub barely shifts.",
+   "start": 18.94,
+   "end": 22.41,
+   "words": [
+    {
+     "text": "The",
+     "start": 18.94,
+     "end": 19.08
+    },
+    {
+     "text": "same",
+     "start": 19.08,
+     "end": 19.38
+    },
+    {
+     "text": "yank",
+     "start": 19.38,
+     "end": 19.72
+    },
+    {
+     "text": "has",
+     "start": 19.72,
+     "end": 19.9
+    },
+    {
+     "text": "to",
+     "start": 19.9,
+     "end": 20.04
+    },
+    {
+     "text": "move",
+     "start": 20.04,
+     "end": 20.18
+    },
+    {
+     "text": "all",
+     "start": 20.18,
+     "end": 20.36
+    },
+    {
+     "text": "that",
+     "start": 20.36,
+     "end": 20.52
+    },
+    {
+     "text": "mass,",
+     "start": 20.52,
+     "end": 20.84
+    },
+    {
+     "text": "so",
+     "start": 20.98,
+     "end": 21.16
+    },
+    {
+     "text": "the",
+     "start": 21.16,
+     "end": 21.3
+    },
+    {
+     "text": "tub",
+     "start": 21.3,
+     "end": 21.48
+    },
+    {
+     "text": "barely",
+     "start": 21.48,
+     "end": 21.82
+    },
+    {
+     "text": "shifts.",
+     "start": 21.82,
+     "end": 22.16
+    }
+   ],
+   "emph": {
+    "barely shifts": "go"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "The weight keeps it steady.",
+   "start": 22.61,
+   "end": 23.81,
+   "words": [
+    {
+     "text": "The",
+     "start": 22.61,
+     "end": 22.75
+    },
+    {
+     "text": "weight",
+     "start": 22.75,
+     "end": 22.95
+    },
+    {
+     "text": "keeps",
+     "start": 22.95,
+     "end": 23.21
+    },
+    {
+     "text": "it",
+     "start": 23.21,
+     "end": 23.35
+    },
+    {
+     "text": "steady.",
+     "start": 23.35,
+     "end": 23.59
+    }
+   ],
+   "emph": {
+    "steady": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Without it, the same spin would shake the machine right across the floor.",
+   "start": 24.01,
+   "end": 27.6,
+   "words": [
+    {
+     "text": "Without",
+     "start": 24.01,
+     "end": 24.27
+    },
+    {
+     "text": "it,",
+     "start": 24.27,
+     "end": 24.49
+    },
+    {
+     "text": "the",
+     "start": 24.73,
+     "end": 24.81
+    },
+    {
+     "text": "same",
+     "start": 24.81,
+     "end": 25.09
+    },
+    {
+     "text": "spin",
+     "start": 25.09,
+     "end": 25.49
+    },
+    {
+     "text": "would",
+     "start": 25.49,
+     "end": 25.67
+    },
+    {
+     "text": "shake",
+     "start": 25.67,
+     "end": 25.93
+    },
+    {
+     "text": "the",
+     "start": 25.93,
+     "end": 26.11
+    },
+    {
+     "text": "machine",
+     "start": 26.11,
+     "end": 26.39
+    },
+    {
+     "text": "right",
+     "start": 26.39,
+     "end": 26.67
+    },
+    {
+     "text": "across",
+     "start": 26.67,
+     "end": 26.99
+    },
+    {
+     "text": "the",
+     "start": 26.99,
+     "end": 27.19
+    },
+    {
+     "text": "floor.",
+     "start": 27.19,
+     "end": 27.41
+    }
+   ],
+   "emph": {
+    "shake": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So every time your washer hits full spin,",
+   "start": 27.8,
+   "end": 30.2,
+   "words": [
+    {
+     "text": "So",
+     "start": 27.8,
+     "end": 27.98
+    },
+    {
+     "text": "every",
+     "start": 27.98,
+     "end": 28.24
+    },
+    {
+     "text": "time",
+     "start": 28.24,
+     "end": 28.46
+    },
+    {
+     "text": "your",
+     "start": 28.46,
+     "end": 28.66
+    },
+    {
+     "text": "washer",
+     "start": 28.66,
+     "end": 29.08
+    },
+    {
+     "text": "hits",
+     "start": 29.08,
+     "end": 29.3
+    },
+    {
+     "text": "full",
+     "start": 29.3,
+     "end": 29.58
+    },
+    {
+     "text": "spin,",
+     "start": 29.58,
+     "end": 29.94
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

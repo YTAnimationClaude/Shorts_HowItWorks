@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "script": "Your washing machine is carrying a block of concrete around.",
+  "heard": "Your washing machine is carrying a block of concrete around.",
+  "match": 1.0
+ },
+ {
+  "id": "part",
+  "script": "The drum spins inside a tub that hangs on springs, free to swing.",
+  "heard": "The drum spins inside a tub that hangs on springs, free to swing.",
+  "match": 1.0
+ },
+ {
+  "id": "problem",
+  "script": "In a fast spin, wet laundry bunches up on one side of the drum.",
+  "heard": "In a fast spin, wet laundry bunches up on one side of the drum.",
+  "match": 1.0
+ },
+ {
+  "id": "yank",
+  "script": "That lump whirls round twenty times a second, yanking on the tub.",
+  "heard": "That lump whirls round twenty times a second, yanking on the tub.",
+  "match": 1.0
+ },
+ {
+  "id": "bolt",
+  "script": "But the concrete is bolted to the tub, so the tub is very heavy.",
+  "heard": "But the concrete is bolted to the tub, so the tub is very heavy.",
+  "match": 1.0
+ },
+ {
+  "id": "mass",
+  "script": "The same yank has to move all that mass, so the tub barely shifts.",
+  "heard": "The same yank has to move all that mass, so the tub barely shifts.",
+  "match": 1.0
+ },
+ {
+  "id": "payoff",
+  "script": "The weight keeps it steady.",
+  "heard": "The weight keeps it steady.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "Without it, the same spin would shake the machine right across the floor.",
+  "heard": "Without it, the same spin would shake the machine right across the floor.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So every time your washer hits full spin,",
+  "heard": "so every time your washer hits full spin,",
+  "match": 1.0
+ }
+]
