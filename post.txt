@@ -1,0 +1,12 @@
+TITLE
+Why a falling elevator stops itself
+
+DESCRIPTION
+A spinning governor watches your elevator's speed. If the car runs too fast, its flyweights trip a jaw that stops a thin rope, and the stopped rope pulls wedges up against the guide rails until friction stops the car.
+
+Sources: Wikipedia, "Elevator" (safety: overspeed governor and safety gear) — https://en.wikipedia.org/wiki/Elevator; ASME A17.1 / EN 81-20 safety code: governor-actuated safety gear on every traction elevator car — https://www.asme.org/codes-standards/find-codes-standards/a17-1-csa-b44-safety-code-elevators-escalators
+
+#howitworks #engineering #elevator
+
+PINNED COMMENT
+Sources: Wikipedia "Elevator" (overspeed governor and safety gear); the ASME A17.1 / EN 81-20 elevator safety codes. Simplified: real governors first cut the motor's power with a switch before the jaw grips, the wedge travel is drawn larger and slower than the real fraction-of-a-second bite, and the rope's tie lever is shown working the safety directly.
