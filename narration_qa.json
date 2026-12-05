@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "script": "In movies, smoke sets off every sprinkler at once. Real ones react to heat.",
+  "heard": "In movies, smoke sets off every sprinkler at once. Real ones react to heat.",
+  "match": 1.0
+ },
+ {
+  "id": "bulb",
+  "script": "Each head is plugged by a small glass bulb, jammed against a metal cap.",
+  "heard": "Each head is plugged by a small glass bulb, jammed against a metal cap.",
+  "match": 1.0
+ },
+ {
+  "id": "water",
+  "script": "Behind the cap, the pipe is full of water, pushing to get out.",
+  "heard": "Behind the cap, the pipe is full of water, pushing to get out.",
+  "match": 1.0
+ },
+ {
+  "id": "liquid",
+  "script": "The bulb holds a liquid that expands as it warms.",
+  "heard": "The bulb holds a liquid that expands as it warms.",
+  "match": 1.0
+ },
+ {
+  "id": "heat",
+  "script": "A fire's heat rises to the ceiling. The liquid swells, and pressure builds.",
+  "heard": "A fire's heat rises to the ceiling. The liquid swells, and pressure builds.",
+  "match": 1.0
+ },
+ {
+  "id": "burst",
+  "script": "Then the glass bursts, and the water shoves the cap out.",
+  "heard": "Then the glass bursts, and the water shoves the cap out.",
+  "match": 1.0
+ },
+ {
+  "id": "spray",
+  "script": "It hits the deflector and sprays the fire below.",
+  "heard": "It hits the deflector and sprays the fire below.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "Each head has its own bulb, so only heads over the fire open.",
+  "heard": "Each head has its own bulb, so only heads over the fire open.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So a whole ceiling pouring at once only happens",
+  "heard": "So a whole ceiling pouring at once only happens",
+  "match": 1.0
+ }
+]

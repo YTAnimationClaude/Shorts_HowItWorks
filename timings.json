@@ -1,0 +1,764 @@
+{
+ "episode": "004-fire-sprinkler-glass-bulb",
+ "fps": 30,
+ "frames": 993,
+ "duration": 33.1,
+ "words": 106,
+ "wpm": 192.1,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 4.64,
+  "hook:in": 0.0,
+  "hook:movies": 0.14,
+  "hook:smoke": 1.04,
+  "hook:sets": 1.08,
+  "hook:off": 1.34,
+  "hook:every": 1.58,
+  "hook:sprinkler": 1.9,
+  "hook:at": 2.36,
+  "hook:once": 2.52,
+  "hook:real": 3.44,
+  "hook:ones": 3.54,
+  "hook:react": 3.84,
+  "hook:to": 4.16,
+  "hook:heat": 4.36,
+  "bulb": 4.84,
+  "bulb.end": 9.08,
+  "bulb:each": 4.84,
+  "bulb:head": 5.04,
+  "bulb:is": 5.26,
+  "bulb:plugged": 5.44,
+  "bulb:by": 5.72,
+  "bulb:a": 5.96,
+  "bulb:small": 6.1,
+  "bulb:glass": 6.42,
+  "bulb:bulb": 6.7,
+  "bulb:jammed": 7.54,
+  "bulb:against": 7.84,
+  "bulb:a#2": 8.16,
+  "bulb:metal": 8.36,
+  "bulb:cap": 8.56,
+  "water": 9.28,
+  "water.end": 12.59,
+  "water:behind": 9.28,
+  "water:the": 9.56,
+  "water:cap": 9.74,
+  "water:the#2": 10.14,
+  "water:pipe": 10.22,
+  "water:is": 10.42,
+  "water:full": 10.6,
+  "water:of": 10.8,
+  "water:water": 10.96,
+  "water:pushing": 11.66,
+  "water:to": 11.84,
+  "water:get": 12.14,
+  "water:out": 12.28,
+  "liquid": 12.79,
+  "liquid.end": 15.55,
+  "liquid:the": 12.79,
+  "liquid:bulb": 12.91,
+  "liquid:holds": 13.19,
+  "liquid:a": 13.49,
+  "liquid:liquid": 13.65,
+  "liquid:that": 13.95,
+  "liquid:expands": 14.15,
+  "liquid:as": 14.59,
+  "liquid:it": 14.87,
+  "liquid:warms": 15.01,
+  "heat": 15.75,
+  "heat.end": 20.87,
+  "heat:a": 15.75,
+  "heat:fire's": 15.91,
+  "heat:heat": 16.39,
+  "heat:rises": 16.67,
+  "heat:to": 17.11,
+  "heat:the": 17.43,
+  "heat:ceiling": 17.55,
+  "heat:the#2": 18.71,
+  "heat:liquid": 18.85,
+  "heat:swells": 19.15,
+  "heat:and": 19.95,
+  "heat:pressure": 19.99,
+  "heat:builds": 20.25,
+  "burst": 21.07,
+  "burst.end": 24.09,
+  "burst:then": 21.07,
+  "burst:the": 21.25,
+  "burst:glass": 21.39,
+  "burst:bursts": 21.67,
+  "burst:and": 22.55,
+  "burst:the#2": 22.63,
+  "burst:water": 22.75,
+  "burst:shoves": 22.99,
+  "burst:the#3": 23.39,
+  "burst:cap": 23.55,
+  "burst:out": 23.77,
+  "spray": 24.29,
+  "spray.end": 26.7,
+  "spray:it": 24.29,
+  "spray:hits": 24.43,
+  "spray:the": 24.63,
+  "spray:deflector": 24.81,
+  "spray:and": 25.35,
+  "spray:sprays": 25.47,
+  "spray:the#2": 25.85,
+  "spray:fire": 25.99,
+  "spray:below": 26.25,
+  "twist": 26.9,
+  "twist.end": 29.97,
+  "twist:each": 26.9,
+  "twist:head": 27.1,
+  "twist:has": 27.32,
+  "twist:its": 27.52,
+  "twist:own": 27.64,
+  "twist:bulb": 27.84,
+  "twist:so": 28.36,
+  "twist:only": 28.48,
+  "twist:heads": 28.74,
+  "twist:over": 28.96,
+  "twist:the": 29.16,
+  "twist:fire": 29.3,
+  "twist:open": 29.54,
+  "loop": 30.17,
+  "loop.end": 33.07,
+  "loop:so": 30.17,
+  "loop:a": 30.37,
+  "loop:whole": 30.51,
+  "loop:ceiling": 30.75,
+  "loop:pouring": 31.17,
+  "loop:at": 31.49,
+  "loop:once": 31.67,
+  "loop:only": 32.05,
+  "loop:happens": 32.51
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In movies, smoke sets off every sprinkler at once. Real ones react to heat.",
+   "start": 0.0,
+   "end": 4.64,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "text": "movies,",
+     "start": 0.14,
+     "end": 0.54
+    },
+    {
+     "text": "smoke",
+     "start": 1.04,
+     "end": 1.08
+    },
+    {
+     "text": "sets",
+     "start": 1.08,
+     "end": 1.34
+    },
+    {
+     "text": "off",
+     "start": 1.34,
+     "end": 1.58
+    },
+    {
+     "text": "every",
+     "start": 1.58,
+     "end": 1.9
+    },
+    {
+     "text": "sprinkler",
+     "start": 1.9,
+     "end": 2.36
+    },
+    {
+     "text": "at",
+     "start": 2.36,
+     "end": 2.52
+    },
+    {
+     "text": "once.",
+     "start": 2.52,
+     "end": 2.86
+    },
+    {
+     "text": "Real",
+     "start": 3.44,
+     "end": 3.54
+    },
+    {
+     "text": "ones",
+     "start": 3.54,
+     "end": 3.84
+    },
+    {
+     "text": "react",
+     "start": 3.84,
+     "end": 4.16
+    },
+    {
+     "text": "to",
+     "start": 4.16,
+     "end": 4.36
+    },
+    {
+     "text": "heat.",
+     "start": 4.36,
+     "end": 4.54
+    }
+   ],
+   "emph": {
+    "heat": "hot"
+   }
+  },
+  {
+   "id": "bulb",
+   "text": "Each head is plugged by a small glass bulb, jammed against a metal cap.",
+   "start": 4.84,
+   "end": 9.08,
+   "words": [
+    {
+     "text": "Each",
+     "start": 4.84,
+     "end": 5.04
+    },
+    {
+     "text": "head",
+     "start": 5.04,
+     "end": 5.26
+    },
+    {
+     "text": "is",
+     "start": 5.26,
+     "end": 5.44
+    },
+    {
+     "text": "plugged",
+     "start": 5.44,
+     "end": 5.72
+    },
+    {
+     "text": "by",
+     "start": 5.72,
+     "end": 5.96
+    },
+    {
+     "text": "a",
+     "start": 5.96,
+     "end": 6.1
+    },
+    {
+     "text": "small",
+     "start": 6.1,
+     "end": 6.42
+    },
+    {
+     "text": "glass",
+     "start": 6.42,
+     "end": 6.7
+    },
+    {
+     "text": "bulb,",
+     "start": 6.7,
+     "end": 7.16
+    },
+    {
+     "text": "jammed",
+     "start": 7.54,
+     "end": 7.84
+    },
+    {
+     "text": "against",
+     "start": 7.84,
+     "end": 8.16
+    },
+    {
+     "text": "a",
+     "start": 8.16,
+     "end": 8.36
+    },
+    {
+     "text": "metal",
+     "start": 8.36,
+     "end": 8.56
+    },
+    {
+     "text": "cap.",
+     "start": 8.56,
+     "end": 8.92
+    }
+   ],
+   "emph": {
+    "glass bulb": "accent",
+    "cap": "accent"
+   }
+  },
+  {
+   "id": "water",
+   "text": "Behind the cap, the pipe is full of water, pushing to get out.",
+   "start": 9.28,
+   "end": 12.59,
+   "words": [
+    {
+     "text": "Behind",
+     "start": 9.28,
+     "end": 9.56
+    },
+    {
+     "text": "the",
+     "start": 9.56,
+     "end": 9.74
+    },
+    {
+     "text": "cap,",
+     "start": 9.74,
+     "end": 10.0
+    },
+    {
+     "text": "the",
+     "start": 10.14,
+     "end": 10.22
+    },
+    {
+     "text": "pipe",
+     "start": 10.22,
+     "end": 10.42
+    },
+    {
+     "text": "is",
+     "start": 10.42,
+     "end": 10.6
+    },
+    {
+     "text": "full",
+     "start": 10.6,
+     "end": 10.8
+    },
+    {
+     "text": "of",
+     "start": 10.8,
+     "end": 10.96
+    },
+    {
+     "text": "water,",
+     "start": 10.96,
+     "end": 11.32
+    },
+    {
+     "text": "pushing",
+     "start": 11.66,
+     "end": 11.84
+    },
+    {
+     "text": "to",
+     "start": 11.84,
+     "end": 12.14
+    },
+    {
+     "text": "get",
+     "start": 12.14,
+     "end": 12.28
+    },
+    {
+     "text": "out.",
+     "start": 12.28,
+     "end": 12.48
+    }
+   ],
+   "emph": {
+    "water": "cold"
+   }
+  },
+  {
+   "id": "liquid",
+   "text": "The bulb holds a liquid that expands as it warms.",
+   "start": 12.79,
+   "end": 15.55,
+   "words": [
+    {
+     "text": "The",
+     "start": 12.79,
+     "end": 12.91
+    },
+    {
+     "text": "bulb",
+     "start": 12.91,
+     "end": 13.19
+    },
+    {
+     "text": "holds",
+     "start": 13.19,
+     "end": 13.49
+    },
+    {
+     "text": "a",
+     "start": 13.49,
+     "end": 13.65
+    },
+    {
+     "text": "liquid",
+     "start": 13.65,
+     "end": 13.95
+    },
+    {
+     "text": "that",
+     "start": 13.95,
+     "end": 14.15
+    },
+    {
+     "text": "expands",
+     "start": 14.15,
+     "end": 14.59
+    },
+    {
+     "text": "as",
+     "start": 14.59,
+     "end": 14.87
+    },
+    {
+     "text": "it",
+     "start": 14.87,
+     "end": 15.01
+    },
+    {
+     "text": "warms.",
+     "start": 15.01,
+     "end": 15.45
+    }
+   ],
+   "emph": {
+    "liquid": "hot"
+   }
+  },
+  {
+   "id": "heat",
+   "text": "A fire's heat rises to the ceiling. The liquid swells, and pressure builds.",
+   "start": 15.75,
+   "end": 20.87,
+   "words": [
+    {
+     "text": "A",
+     "start": 15.75,
+     "end": 15.91
+    },
+    {
+     "text": "fire's",
+     "start": 15.91,
+     "end": 16.39
+    },
+    {
+     "text": "heat",
+     "start": 16.39,
+     "end": 16.67
+    },
+    {
+     "text": "rises",
+     "start": 16.67,
+     "end": 17.11
+    },
+    {
+     "text": "to",
+     "start": 17.11,
+     "end": 17.43
+    },
+    {
+     "text": "the",
+     "start": 17.43,
+     "end": 17.55
+    },
+    {
+     "text": "ceiling.",
+     "start": 17.55,
+     "end": 17.91
+    },
+    {
+     "text": "The",
+     "start": 18.71,
+     "end": 18.85
+    },
+    {
+     "text": "liquid",
+     "start": 18.85,
+     "end": 19.15
+    },
+    {
+     "text": "swells,",
+     "start": 19.15,
+     "end": 19.73
+    },
+    {
+     "text": "and",
+     "start": 19.95,
+     "end": 19.99
+    },
+    {
+     "text": "pressure",
+     "start": 19.99,
+     "end": 20.25
+    },
+    {
+     "text": "builds.",
+     "start": 20.25,
+     "end": 20.61
+    }
+   ],
+   "emph": {
+    "pressure": "hot"
+   }
+  },
+  {
+   "id": "burst",
+   "text": "Then the glass bursts, and the water shoves the cap out.",
+   "start": 21.07,
+   "end": 24.09,
+   "words": [
+    {
+     "text": "Then",
+     "start": 21.07,
+     "end": 21.25
+    },
+    {
+     "text": "the",
+     "start": 21.25,
+     "end": 21.39
+    },
+    {
+     "text": "glass",
+     "start": 21.39,
+     "end": 21.67
+    },
+    {
+     "text": "bursts,",
+     "start": 21.67,
+     "end": 22.05
+    },
+    {
+     "text": "and",
+     "start": 22.55,
+     "end": 22.63
+    },
+    {
+     "text": "the",
+     "start": 22.63,
+     "end": 22.75
+    },
+    {
+     "text": "water",
+     "start": 22.75,
+     "end": 22.99
+    },
+    {
+     "text": "shoves",
+     "start": 22.99,
+     "end": 23.39
+    },
+    {
+     "text": "the",
+     "start": 23.39,
+     "end": 23.55
+    },
+    {
+     "text": "cap",
+     "start": 23.55,
+     "end": 23.77
+    },
+    {
+     "text": "out.",
+     "start": 23.77,
+     "end": 23.99
+    }
+   ],
+   "emph": {
+    "bursts": "accent"
+   }
+  },
+  {
+   "id": "spray",
+   "text": "It hits the deflector and sprays the fire below.",
+   "start": 24.29,
+   "end": 26.7,
+   "words": [
+    {
+     "text": "It",
+     "start": 24.29,
+     "end": 24.43
+    },
+    {
+     "text": "hits",
+     "start": 24.43,
+     "end": 24.63
+    },
+    {
+     "text": "the",
+     "start": 24.63,
+     "end": 24.81
+    },
+    {
+     "text": "deflector",
+     "start": 24.81,
+     "end": 25.35
+    },
+    {
+     "text": "and",
+     "start": 25.35,
+     "end": 25.47
+    },
+    {
+     "text": "sprays",
+     "start": 25.47,
+     "end": 25.85
+    },
+    {
+     "text": "the",
+     "start": 25.85,
+     "end": 25.99
+    },
+    {
+     "text": "fire",
+     "start": 25.99,
+     "end": 26.25
+    },
+    {
+     "text": "below.",
+     "start": 26.25,
+     "end": 26.51
+    }
+   ],
+   "emph": {
+    "deflector": "accent"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Each head has its own bulb, so only heads over the fire open.",
+   "start": 26.9,
+   "end": 29.97,
+   "words": [
+    {
+     "text": "Each",
+     "start": 26.9,
+     "end": 27.1
+    },
+    {
+     "text": "head",
+     "start": 27.1,
+     "end": 27.32
+    },
+    {
+     "text": "has",
+     "start": 27.32,
+     "end": 27.52
+    },
+    {
+     "text": "its",
+     "start": 27.52,
+     "end": 27.64
+    },
+    {
+     "text": "own",
+     "start": 27.64,
+     "end": 27.84
+    },
+    {
+     "text": "bulb,",
+     "start": 27.84,
+     "end": 28.18
+    },
+    {
+     "text": "so",
+     "start": 28.36,
+     "end": 28.48
+    },
+    {
+     "text": "only",
+     "start": 28.48,
+     "end": 28.74
+    },
+    {
+     "text": "heads",
+     "start": 28.74,
+     "end": 28.96
+    },
+    {
+     "text": "over",
+     "start": 28.96,
+     "end": 29.16
+    },
+    {
+     "text": "the",
+     "start": 29.16,
+     "end": 29.3
+    },
+    {
+     "text": "fire",
+     "start": 29.3,
+     "end": 29.54
+    },
+    {
+     "text": "open.",
+     "start": 29.54,
+     "end": 29.8
+    }
+   ],
+   "emph": {
+    "only": "go"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So a whole ceiling pouring at once only happens",
+   "start": 30.17,
+   "end": 33.07,
+   "words": [
+    {
+     "text": "So",
+     "start": 30.17,
+     "end": 30.37
+    },
+    {
+     "text": "a",
+     "start": 30.37,
+     "end": 30.51
+    },
+    {
+     "text": "whole",
+     "start": 30.51,
+     "end": 30.75
+    },
+    {
+     "text": "ceiling",
+     "start": 30.75,
+     "end": 31.17
+    },
+    {
+     "text": "pouring",
+     "start": 31.17,
+     "end": 31.49
+    },
+    {
+     "text": "at",
+     "start": 31.49,
+     "end": 31.67
+    },
+    {
+     "text": "once",
+     "start": 31.67,
+     "end": 32.05
+    },
+    {
+     "text": "only",
+     "start": 32.05,
+     "end": 32.51
+    },
+    {
+     "text": "happens",
+     "start": 32.51,
+     "end": 32.85
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
