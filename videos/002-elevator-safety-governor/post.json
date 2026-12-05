@@ -1,0 +1,13 @@
+{
+  "approved": true,
+  "publish_at": "2026-12-05 18:00",
+  "youtube": {
+    "title": "Why a falling elevator stops itself",
+    "description": "A spinning governor watches your elevator's speed. If the car runs too fast, its flyweights trip a jaw that stops a thin rope, and the stopped rope pulls wedges up against the guide rails until friction stops the car.\n\n#howitworks #engineering #elevator",
+    "tags": [],
+    "category_id": "28",
+    "made_for_kids": false,
+    "synthetic_media": false,
+    "thumbnail": "thumbnail.jpg"
+  }
+}

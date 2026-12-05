@@ -55,6 +55,9 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-05): no reviewer,
   wedges tighter" is the self-tightening part, true up to that limit.
 
 ## QA record
-- Automated checks: (filled in after the final build)
-- Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: contact sheet before the paid take
+- Automated checks: ALL PASSED on the final (ElevenLabs Brian, one take): 30.53 s, 98 words, 192.6 wpm,
+  -14.1 LUFS / -2.1 dBTP, 41/41 caption cards in sync, captions safe, recogniser match 98.5%, loop difference 0.59.
+- Fact review: none (owner's automatic flow, 2026-12-05).
+- Frames looked at: draft contact sheets (fixed: speed arrow off the right edge, green markers in the caption zone),
+  final contact sheets and thumbnail.
+- Narration: one ElevenLabs take, 518 characters, saved on branch `voice/002-elevator-safety-governor`.
