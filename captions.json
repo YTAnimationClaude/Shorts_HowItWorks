@@ -1,0 +1,850 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "loose",
+    "start": 0.12,
+    "end": 0.34
+   },
+   {
+    "text": "hook",
+    "start": 0.34,
+    "end": 0.62
+   }
+  ],
+  "start": 0.0,
+  "end": 0.62
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "on",
+    "start": 0.62,
+    "end": 0.82
+   },
+   {
+    "text": "your",
+    "start": 0.82,
+    "end": 0.98
+   },
+   {
+    "text": "tape",
+    "start": 0.98,
+    "end": 1.18
+   }
+  ],
+  "start": 0.62,
+  "end": 1.18
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "measure",
+    "start": 1.18,
+    "end": 1.54
+   },
+   {
+    "text": "isn't",
+    "start": 1.54,
+    "end": 1.92
+   }
+  ],
+  "start": 1.18,
+  "end": 1.92
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "broken",
+    "start": 1.92,
+    "end": 2.26
+   }
+  ],
+  "start": 1.92,
+  "end": 2.46
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "It",
+    "start": 2.8,
+    "end": 2.96
+   },
+   {
+    "text": "moves",
+    "start": 2.96,
+    "end": 3.18
+   },
+   {
+    "text": "on",
+    "start": 3.18,
+    "end": 3.42
+   }
+  ],
+  "start": 2.8,
+  "end": 3.42
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "purpose",
+    "start": 3.42,
+    "end": 3.76,
+    "emph": "accent"
+   }
+  ],
+  "start": 3.42,
+  "end": 3.96
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "It's",
+    "start": 4.25,
+    "end": 4.45
+   },
+   {
+    "text": "riveted",
+    "start": 4.45,
+    "end": 4.93
+   }
+  ],
+  "start": 4.25,
+  "end": 4.93
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "through",
+    "start": 4.93,
+    "end": 5.19
+   },
+   {
+    "text": "two",
+    "start": 5.19,
+    "end": 5.43
+   },
+   {
+    "text": "long",
+    "start": 5.43,
+    "end": 5.79
+   }
+  ],
+  "start": 4.93,
+  "end": 5.79
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "slots",
+    "start": 5.79,
+    "end": 6.17,
+    "emph": "accent"
+   }
+  ],
+  "start": 5.79,
+  "end": 6.17
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "so",
+    "start": 6.17,
+    "end": 6.51
+   },
+   {
+    "text": "it",
+    "start": 6.51,
+    "end": 6.63
+   },
+   {
+    "text": "can",
+    "start": 6.63,
+    "end": 6.77
+   }
+  ],
+  "start": 6.17,
+  "end": 6.77
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "slide",
+    "start": 6.77,
+    "end": 7.21
+   },
+   {
+    "text": "along",
+    "start": 7.21,
+    "end": 7.49
+   },
+   {
+    "text": "the",
+    "start": 7.49,
+    "end": 7.67
+   }
+  ],
+  "start": 6.77,
+  "end": 7.67
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "blade",
+    "start": 7.67,
+    "end": 7.89
+   }
+  ],
+  "start": 7.67,
+  "end": 8.31
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "But",
+    "start": 8.31,
+    "end": 8.43
+   },
+   {
+    "text": "the",
+    "start": 8.43,
+    "end": 8.57
+   },
+   {
+    "text": "hook",
+    "start": 8.57,
+    "end": 8.71
+   }
+  ],
+  "start": 8.31,
+  "end": 8.71
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "has",
+    "start": 8.71,
+    "end": 8.97
+   },
+   {
+    "text": "thickness",
+    "start": 8.97,
+    "end": 9.43,
+    "emph": "accent"
+   }
+  ],
+  "start": 8.71,
+  "end": 9.75
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "and",
+    "start": 9.75,
+    "end": 9.91
+   },
+   {
+    "text": "you",
+    "start": 9.91,
+    "end": 10.01
+   },
+   {
+    "text": "measure",
+    "start": 10.01,
+    "end": 10.33
+   }
+  ],
+  "start": 9.75,
+  "end": 10.33
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "from",
+    "start": 10.33,
+    "end": 10.59
+   },
+   {
+    "text": "both",
+    "start": 10.59,
+    "end": 10.85
+   },
+   {
+    "text": "of",
+    "start": 10.85,
+    "end": 11.01
+   }
+  ],
+  "start": 10.33,
+  "end": 11.01
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "its",
+    "start": 11.01,
+    "end": 11.13
+   },
+   {
+    "text": "faces",
+    "start": 11.13,
+    "end": 11.45
+   }
+  ],
+  "start": 11.01,
+  "end": 11.65
+ },
+ {
+  "line": "edge",
+  "words": [
+   {
+    "text": "Hook",
+    "start": 11.94,
+    "end": 12.1
+   },
+   {
+    "text": "it",
+    "start": 12.1,
+    "end": 12.24
+   },
+   {
+    "text": "over",
+    "start": 12.24,
+    "end": 12.42
+   }
+  ],
+  "start": 11.94,
+  "end": 12.42
+ },
+ {
+  "line": "edge",
+  "words": [
+   {
+    "text": "an",
+    "start": 12.42,
+    "end": 12.6
+   },
+   {
+    "text": "edge",
+    "start": 12.6,
+    "end": 12.88
+   }
+  ],
+  "start": 12.42,
+  "end": 13.08
+ },
+ {
+  "line": "edge",
+  "words": [
+   {
+    "text": "and",
+    "start": 13.36,
+    "end": 13.58
+   },
+   {
+    "text": "the",
+    "start": 13.58,
+    "end": 13.7
+   },
+   {
+    "text": "pull",
+    "start": 13.7,
+    "end": 13.96
+   }
+  ],
+  "start": 13.36,
+  "end": 13.96
+ },
+ {
+  "line": "edge",
+  "words": [
+   {
+    "text": "slides",
+    "start": 13.96,
+    "end": 14.36
+   },
+   {
+    "text": "it",
+    "start": 14.36,
+    "end": 14.52
+   },
+   {
+    "text": "out",
+    "start": 14.52,
+    "end": 14.78
+   }
+  ],
+  "start": 13.96,
+  "end": 14.94
+ },
+ {
+  "line": "edge",
+  "words": [
+   {
+    "text": "so",
+    "start": 14.94,
+    "end": 15.14
+   },
+   {
+    "text": "its",
+    "start": 15.14,
+    "end": 15.3
+   },
+   {
+    "text": "inside",
+    "start": 15.3,
+    "end": 15.74
+   }
+  ],
+  "start": 14.94,
+  "end": 15.74
+ },
+ {
+  "line": "edge",
+  "words": [
+   {
+    "text": "face",
+    "start": 15.74,
+    "end": 16.06
+   },
+   {
+    "text": "sits",
+    "start": 16.06,
+    "end": 16.3
+   },
+   {
+    "text": "at",
+    "start": 16.3,
+    "end": 16.52
+   }
+  ],
+  "start": 15.74,
+  "end": 16.52
+ },
+ {
+  "line": "edge",
+  "words": [
+   {
+    "text": "zero",
+    "start": 16.52,
+    "end": 16.72,
+    "emph": "go"
+   }
+  ],
+  "start": 16.52,
+  "end": 16.92
+ },
+ {
+  "line": "wall",
+  "words": [
+   {
+    "text": "Push",
+    "start": 17.18,
+    "end": 17.34
+   },
+   {
+    "text": "it",
+    "start": 17.34,
+    "end": 17.48
+   },
+   {
+    "text": "against",
+    "start": 17.48,
+    "end": 17.68
+   }
+  ],
+  "start": 17.18,
+  "end": 17.68
+ },
+ {
+  "line": "wall",
+  "words": [
+   {
+    "text": "a",
+    "start": 17.68,
+    "end": 17.88
+   },
+   {
+    "text": "wall",
+    "start": 17.88,
+    "end": 18.18
+   }
+  ],
+  "start": 17.68,
+  "end": 18.38
+ },
+ {
+  "line": "wall",
+  "words": [
+   {
+    "text": "and",
+    "start": 18.38,
+    "end": 18.42
+   },
+   {
+    "text": "it",
+    "start": 18.4,
+    "end": 18.54
+   },
+   {
+    "text": "slides",
+    "start": 18.54,
+    "end": 18.82
+   }
+  ],
+  "start": 18.38,
+  "end": 18.82
+ },
+ {
+  "line": "wall",
+  "words": [
+   {
+    "text": "in",
+    "start": 18.82,
+    "end": 19.22
+   }
+  ],
+  "start": 18.82,
+  "end": 19.62
+ },
+ {
+  "line": "wall",
+  "words": [
+   {
+    "text": "so",
+    "start": 19.62,
+    "end": 19.86
+   },
+   {
+    "text": "its",
+    "start": 19.86,
+    "end": 20.0
+   },
+   {
+    "text": "outside",
+    "start": 20.0,
+    "end": 20.44
+   }
+  ],
+  "start": 19.62,
+  "end": 20.44
+ },
+ {
+  "line": "wall",
+  "words": [
+   {
+    "text": "face",
+    "start": 20.44,
+    "end": 20.76
+   },
+   {
+    "text": "sits",
+    "start": 20.76,
+    "end": 20.98
+   },
+   {
+    "text": "at",
+    "start": 20.98,
+    "end": 21.16
+   }
+  ],
+  "start": 20.44,
+  "end": 21.16
+ },
+ {
+  "line": "wall",
+  "words": [
+   {
+    "text": "zero",
+    "start": 21.16,
+    "end": 21.34,
+    "emph": "go"
+   }
+  ],
+  "start": 21.16,
+  "end": 21.79
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Either",
+    "start": 21.79,
+    "end": 22.01
+   },
+   {
+    "text": "way",
+    "start": 22.01,
+    "end": 22.43
+   }
+  ],
+  "start": 21.79,
+  "end": 22.67
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "your",
+    "start": 22.67,
+    "end": 22.81
+   },
+   {
+    "text": "measurement",
+    "start": 22.81,
+    "end": 23.21
+   }
+  ],
+  "start": 22.67,
+  "end": 23.21
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "starts",
+    "start": 23.21,
+    "end": 23.65
+   },
+   {
+    "text": "at",
+    "start": 23.65,
+    "end": 23.85
+   }
+  ],
+  "start": 23.21,
+  "end": 23.85
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "true",
+    "start": 23.85,
+    "end": 24.07,
+    "emph": "go"
+   },
+   {
+    "text": "zero",
+    "start": 24.07,
+    "end": 24.27,
+    "emph": "go"
+   }
+  ],
+  "start": 23.85,
+  "end": 24.47
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "It",
+    "start": 24.75,
+    "end": 24.89
+   },
+   {
+    "text": "slides",
+    "start": 24.89,
+    "end": 25.21
+   }
+  ],
+  "start": 24.75,
+  "end": 25.21
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "exactly",
+    "start": 25.21,
+    "end": 25.67
+   },
+   {
+    "text": "its",
+    "start": 25.67,
+    "end": 25.95
+   },
+   {
+    "text": "own",
+    "start": 25.95,
+    "end": 26.11
+   }
+  ],
+  "start": 25.21,
+  "end": 26.11
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "thickness",
+    "start": 26.11,
+    "end": 26.55
+   }
+  ],
+  "start": 26.11,
+  "end": 26.75
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Rivet",
+    "start": 27.33,
+    "end": 27.47
+   },
+   {
+    "text": "it",
+    "start": 27.47,
+    "end": 27.59
+   },
+   {
+    "text": "tight",
+    "start": 27.59,
+    "end": 27.85
+   }
+  ],
+  "start": 27.33,
+  "end": 28.15
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "and",
+    "start": 28.15,
+    "end": 28.21
+   },
+   {
+    "text": "one",
+    "start": 28.21,
+    "end": 28.37
+   },
+   {
+    "text": "of",
+    "start": 28.37,
+    "end": 28.49
+   }
+  ],
+  "start": 28.15,
+  "end": 28.49
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "those",
+    "start": 28.49,
+    "end": 28.65
+   },
+   {
+    "text": "readings",
+    "start": 28.65,
+    "end": 28.91
+   }
+  ],
+  "start": 28.49,
+  "end": 28.91
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "is",
+    "start": 28.91,
+    "end": 29.11
+   },
+   {
+    "text": "off",
+    "start": 29.11,
+    "end": 29.37,
+    "emph": "stop"
+   }
+  ],
+  "start": 28.91,
+  "end": 29.76
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 29.76,
+    "end": 29.92
+   },
+   {
+    "text": "the",
+    "start": 29.92,
+    "end": 30.06
+   },
+   {
+    "text": "next",
+    "start": 30.06,
+    "end": 30.24
+   }
+  ],
+  "start": 29.76,
+  "end": 30.24
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "time",
+    "start": 30.24,
+    "end": 30.46
+   },
+   {
+    "text": "you",
+    "start": 30.46,
+    "end": 30.6
+   },
+   {
+    "text": "hook",
+    "start": 30.6,
+    "end": 30.76
+   }
+  ],
+  "start": 30.24,
+  "end": 30.76
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "a",
+    "start": 30.76,
+    "end": 30.92
+   },
+   {
+    "text": "board",
+    "start": 30.92,
+    "end": 31.2
+   }
+  ],
+  "start": 30.76,
+  "end": 31.45
+ }
+]

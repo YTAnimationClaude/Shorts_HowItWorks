@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hook",
+  "script": "The loose hook on your tape measure isn't broken. It moves on purpose.",
+  "heard": "The loose hook on your tape measure isn't broken. It moves on purpose.",
+  "match": 1.0
+ },
+ {
+  "id": "part",
+  "script": "It's riveted through two long slots, so it can slide along the blade.",
+  "heard": "It's riveted through two long slots, so it can slide along the blade.",
+  "match": 1.0
+ },
+ {
+  "id": "problem",
+  "script": "But the hook has thickness, and you measure from both of its faces.",
+  "heard": "But the hook has thickness, and you measure from both of its faces.",
+  "match": 1.0
+ },
+ {
+  "id": "edge",
+  "script": "Hook it over an edge, and the pull slides it out, so its inside face sits at zero.",
+  "heard": "Hook it over an edge, and the pull slides it out, so its inside face sits at zero.",
+  "match": 1.0
+ },
+ {
+  "id": "wall",
+  "script": "Push it against a wall, and it slides in, so its outside face sits at zero.",
+  "heard": "Push it against a wall, and it slides in, so its outside face sits at zero.",
+  "match": 1.0
+ },
+ {
+  "id": "payoff",
+  "script": "Either way, your measurement starts at true zero.",
+  "heard": "Either way, your measurement starts at true zero.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "It slides exactly its own thickness. Rivet it tight, and one of those readings is off.",
+  "heard": "It slides exactly its own thickness. Rivet it tight, and one of those readings is off.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So the next time you hook a board,",
+  "heard": "so the next time you hook a board,",
+  "match": 1.0
+ }
+]
