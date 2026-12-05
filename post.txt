@@ -1,0 +1,12 @@
+TITLE
+Sprinklers don't work like in movies
+
+DESCRIPTION
+Each fire sprinkler head is plugged by its own glass bulb full of liquid. Heat makes the liquid expand until the bulb bursts, so only the heads over the fire open.
+
+Sources: Wikipedia, "Fire sprinkler" (sprinkler heads, glass-bulb operation, temperature ratings) — https://en.wikipedia.org/wiki/Fire_sprinkler; NFPA 13, Standard for the Installation of Sprinkler Systems (National Fire Protection Association): automatic sprinklers open individually when their heat-responsive element operates
+
+#howitworks #engineering #firesafety
+
+PINNED COMMENT
+Sources: Wikipedia "Fire sprinkler"; NFPA 13, the US standard for sprinkler systems. Simplified: the head and its bulb are drawn far larger than life (a real bulb is about 3 to 5 mm thick); the bulb heats in seconds here, much faster than in a real fire; real fires also make smoke, which a glass bulb ignores. Deluge systems, used in a few special places, do open every head at once.
