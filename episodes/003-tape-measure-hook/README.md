@@ -38,5 +38,11 @@ thickness and you measure from both of its faces (1); pulled: inside face at zer
 | loop | whole | whip-pan; back to the opening shot, case solid again, hook rattling |
 
 ## QA record
-- Automated checks: …
-- Frames looked at: …
+- Voice: one ElevenLabs take (Brian, 532 characters), every line heard word-for-word; it came out at 200.2 wpm,
+  over QA's 200 limit, so the same take was re-spaced (line gaps 0.20 -> 0.33 s, no new synthesis; `respace.py`
+  on branch `voice/003-tape-measure-hook`) to 194.4 wpm, 32.40 s. `script.json` gap set to 0.33 to match.
+- Automated checks (final, paid voice): ALL AUTOMATED CHECKS PASSED — 32.40 s, 194.4 wpm, -14.0 LUFS / -2.5 dBTP,
+  44/44 captions in sync, captions safe, speech_in_mix 99%, loop 0.21 vs 2.88.
+- Frames looked at: stills every 0.5 s while building (two fix rounds: highlights in the "problem" line, wall sliced
+  so it never covers the hook, opening framing, label placement); final contact sheet 4 and the thumbnail.
+- No independent reviewer and no fact-check (owner's standing instruction for the automatic flow).

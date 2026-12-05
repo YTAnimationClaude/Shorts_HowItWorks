@@ -3,7 +3,7 @@
   "title": "Why your tape measure hook wobbles",
   "voice": "am_michael",
   "speed": 1.0,
-  "gap": 0.2,
+  "gap": 0.33,
   "tail": 0.0,
   "lines": [
     { "id": "hook",    "text": "The loose hook on your tape measure isn't broken. It moves on purpose.", "emph": { "purpose": "accent" } },
