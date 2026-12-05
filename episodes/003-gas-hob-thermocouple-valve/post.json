@@ -1,0 +1,11 @@
+{
+  "title": "Why you must hold the gas knob down",
+  "description": "Pressing a gas stove's knob pushes its valve open by hand. A thermocouple in the flame then makes a tiny current that powers an electromagnet to hold the valve open, so if the flame goes out, a spring shuts the gas off.",
+  "hashtags": ["#howitworks", "#engineering", "#kitchen"],
+  "sources": [
+    "Wikipedia, \"Thermocouple\" (use in gas appliances: flame-failure safety valves) — https://en.wikipedia.org/wiki/Thermocouple",
+    "EN 30-1-1 domestic cooking appliances burning gas: flame supervision device on every hob burner (BS EN 30-1-1, European standard)"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Thermocouple\" (flame-failure safety valves in gas appliances); EN 30-1-1, the European safety standard for gas cookers, which requires a flame supervision device on hob burners. Simplified: the magnet can hold the valve but is too weak to pull it open, which is why you push; the tip takes several seconds to heat and to cool, shown faster here; the knob also turns to set the flame size, which is left out.",
+  "thumbnail": { "cue": "push:burner", "offset": 0.6 }
+}

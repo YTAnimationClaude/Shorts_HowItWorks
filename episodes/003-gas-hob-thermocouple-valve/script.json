@@ -1,0 +1,18 @@
+{
+  "id": "003-gas-hob-thermocouple-valve",
+  "title": "Why you must hold the gas knob down",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",   "text": "Your stove makes you hold the knob down. It's waiting for proof of fire.", "emph": { "fire": "accent" } },
+    { "id": "valve",  "text": "Behind the knob sits a gas valve, pushed shut by a spring.", "emph": { "gas valve": "cold", "spring": "accent" } },
+    { "id": "push",   "text": "Pressing the knob shoves the valve open, and gas flows to the burner.", "emph": { "open": "go" } },
+    { "id": "thermo", "text": "In the flame sits a thermocouple: two different metals joined at the tip.", "emph": { "thermocouple": "hot" } },
+    { "id": "amp",    "text": "Heat makes it produce a tiny current that powers an electromagnet.", "emph": { "electromagnet": "accent" } },
+    { "id": "hold",   "text": "The magnet holds the valve open by itself. Now you can let go.", "emph": { "let go": "go" } },
+    { "id": "twist",  "text": "If the flame blows out, the tip cools and the magnet lets go. The spring snaps the gas off.", "emph": { "off": "stop" } },
+    { "id": "loop",   "text": "So every time you light it,", "gap_after": 0.0 }
+  ]
+}
