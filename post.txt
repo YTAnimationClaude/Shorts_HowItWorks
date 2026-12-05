@@ -1,0 +1,12 @@
+TITLE
+Why your soda can tab stays on
+
+DESCRIPTION
+The tab on a drink can is a lever riveted to the lid. Lifting it makes its nose crack the scored groove, then push the panel down into the can on a hinge, so nothing comes off.
+
+Sources: Wikipedia, "Beverage can" (opening: the stay-on tab, scored panel and rivet) — https://en.wikipedia.org/wiki/Beverage_can; D. F. Cudzik (Reynolds Metals), US patent 3,967,752, "Easy-open wall" (1976): the non-detachable tab that pushes a scored panel into the can — https://patents.google.com/patent/US3967752A
+
+#howitworks #engineering #sodacan
+
+PINNED COMMENT
+Sources: Wikipedia "Beverage can"; Daniel Cudzik's stay-on-tab patent for Reynolds Metals (US 3,967,752). Simplified: the lid around the rivet also flexes as you lift, the tear is shown in slow motion, and the metal is drawn thicker than its real fraction of a millimeter.
