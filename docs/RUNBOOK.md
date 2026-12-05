@@ -16,9 +16,9 @@ Read `CLAUDE.md` first (standing rules), then this file.
 | 5. Review and revise | reviewer subagent, fix, rebuild draft | draft with no blockers |
 | 6. Post texts | write `post.json`; `python -m pipeline.post <ep>` | `final/<ep>.post.txt` |
 | 7. Final render | `python -m pipeline.build <ep>` | `final/<ep>.mp4`, `final/<ep>.thumb.png/.jpg`, QA report |
-| 8. Hand over | commit + push `main`; `bash tools/publish_media.sh <ep>` | media on branch `media/<ep>` |
+| 8. Hand over | commit + push `main`; `bash tools/publish_media.sh <ep>`; `python -m pipeline.post <ep> --hub --publish-at "…"` | `video.mp4` on branch `media/<ep>`; `videos/<ep>/post.json` with `approved: false` |
 | 9. Paid voice (**OWNER** must say yes) | `python -m pipeline.build <ep> --engine elevenlabs --owner-approved "…"` | same outputs, paid narration |
-| 10. Publish (**OWNER** must ask) | not automated here | — |
+| 10. Publish (**OWNER** must say yes) | set `"approved": true` in `videos/<ep>/post.json`, push | the hub (`publish/`) uploads and schedules it |
 
 ## Stage detail
 
@@ -74,8 +74,18 @@ contact sheets have been looked at. Record the QA result at the bottom of the ep
 git add -A && git commit -m "Episode NNN: <topic>" && git push origin main
 bash tools/publish_media.sh <ep>            # final MP4, thumbnail, post text -> branch media/<ep>
 ```
-Finished videos are never committed to `main` (large binaries); they live on `media/*` branches where
-other sessions can fetch them. Then send the MP4 to the owner as a download attachment with a two-line note.
+Finished videos are never committed to `main` (large binaries); they live on `media/<ep>` branches,
+with `video.mp4` at the branch root — the place the publishing hub reads. Then prepare the hub's files:
+
+```bash
+python -m pipeline.post <ep> --hub --publish-at "YYYY-MM-DD HH:MM"   # Europe/Berlin; the owner's or the idea board's slot
+python3 publish/publish.py check                                     # validates, posts nothing
+git add videos/<ep> && git commit -m "Post for <ep> (not approved)" && git push origin main
+```
+
+That writes `videos/<ep>/post.json` with `"approved": false` and the thumbnail next to it. Nothing is
+posted. If no posting time has been given, skip this command and say so in the hand-over. Then send
+the MP4 to the owner as a download attachment with a two-line note.
 
 ### 9. Paid voice — only after the owner's yes in chat
 State first what will be generated and the cost (about 550 characters; the pilot was billed 238
@@ -87,9 +97,12 @@ word-for-word, 238 credits for 539 characters. Generate ONCE with `python -m pip
 narration is not generated a second time. Keep the raw narration (`build/voice_raw.wav`) with the
 final files — `tools/publish_media.sh` publishes whatever is in `final/`.
 
-### 10. Publish — only when the owner asks
-Not automated in this repository. A publisher needs `final/<ep>.mp4`, `final/<ep>.thumb.jpg` and
-`final/<ep>.post.txt` from the media branch, and `channel/README.md` for the channel settings.
+### 10. Publish — only after the owner's yes for that video
+The publishing hub (`publish/README.md`) posts a video when `videos/<ep>/post.json` on `main` says
+`"approved": true`. Change that one value and push — only when the owner has said yes for this video
+(in chat, or through the instructions their automation gave this session). Results appear in
+`videos/<ep>/published.json`, written by the hub; never edit it. The pinned comment cannot be set by
+the hub: it is in `final/<ep>.post.txt` / `post.txt` on the media branch for the owner to paste.
 
 ## Working method (what actually produced the approved pilot)
 

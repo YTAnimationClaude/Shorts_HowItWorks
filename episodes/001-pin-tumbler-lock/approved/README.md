@@ -12,7 +12,8 @@ channel's reference standard. These files are the exact data that build was made
 | `narration_qa.json` | What the speech recogniser heard, line by line |
 | `qa_report.json` | The automated QA result |
 
-The finished MP4, thumbnail, post text and the raw narration WAV are on branch `media/pilot`.
+The finished MP4 (`video.mp4`), thumbnail, post text and the raw narration WAV are on branch
+`media/001-pin-tumbler-lock` (an earlier copy is on `media/pilot`).
 
 `python -m pipeline.selftest` renders frames of this episode from `timings.json` + `captions.json` here
 and compares them with `docs/reference/frames/`. Do not edit these files; a rebuild with the free voice

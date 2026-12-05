@@ -6,7 +6,7 @@
 two pins sits exactly on the shear line. Sources: Wikipedia "Pin tumbler lock"; MIT Guide to Lock Picking.
 #howitworks #engineering #locks
 
-**Final file:** `final/001-pin-tumbler-lock.mp4` (1080×1920, 30 fps, 33.6 s, narrated by ElevenLabs "Brian") — on branch `media/pilot`, with the thumbnail, the post text and the raw narration (`…narration-brian.wav`)
+**Final file:** `final/001-pin-tumbler-lock.mp4` (1080×1920, 30 fps, 33.6 s, narrated by ElevenLabs "Brian") — on branch `media/001-pin-tumbler-lock` as `video.mp4`, with the thumbnail, the post text and the raw narration (`…narration-brian.wav`)
 
 ## Script (107 words)
 

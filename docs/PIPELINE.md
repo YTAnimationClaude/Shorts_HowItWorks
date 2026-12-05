@@ -21,7 +21,8 @@ python -m pipeline.build 001-pin-tumbler-lock --only qa
 ```
 
 `build/` is disposable and not in git. `final/` (MP4, thumbnail, post text) is not on `main` either:
-push it to a `media/<episode>` branch with `bash tools/publish_media.sh <ep>`.
+push it to a `media/<episode>` branch with `bash tools/publish_media.sh <ep>` (`video.mp4` at the branch
+root, where the publishing hub reads it).
 
 For the stage-by-stage path from a one-line topic, see `docs/RUNBOOK.md`.
 

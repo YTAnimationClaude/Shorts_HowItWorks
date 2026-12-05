@@ -10,7 +10,8 @@ headless Chromium, a free local voice (Kokoro), synthesised sound and music, ass
 - **Why the channel is the way it is:** [`research/00-summary.md`](research/00-summary.md)
 - **From a one-line topic to a finished video:** [`docs/RUNBOOK.md`](docs/RUNBOOK.md)
 - **Channel kit for YouTube Studio:** [`channel/`](channel/)
-- **Pilot:** [`episodes/001-pin-tumbler-lock/`](episodes/001-pin-tumbler-lock/) — "Why the wrong key won't turn"; the finished MP4 and thumbnail are on branch `media/pilot`
+- **Publishing (posts approved videos):** [`publish/README.md`](publish/README.md)
+- **Pilot:** [`episodes/001-pin-tumbler-lock/`](episodes/001-pin-tumbler-lock/) — "Why the wrong key won't turn"; the finished MP4 and thumbnail are on branch `media/001-pin-tumbler-lock` (and the earlier `media/pilot`)
 
 ## Quick start
 

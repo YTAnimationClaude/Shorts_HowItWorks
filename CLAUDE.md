@@ -21,11 +21,12 @@ that one was made.
    that approval covered that one use. For each later video, ask before generating — unless the owner has
    since given a standing approval, in which case record it here.
 3. **Subagents run on Opus 5.5 at high effort**, always (`model: "opus"`, `effort: "high"`).
-4. **Do not launch or publish anything** unless your own instructions from the owner say so: no
-   accounts, no uploads, no scheduling, no automation set up from here. The owner runs the posting
-   automation; a session in this repository makes the video, checks it, publishes the files to the
-   `media/<episode>` branch and reports. It uploads only when the owner's instructions for that session
-   tell it to.
+4. **Do not publish anything on your own.** Posting is done by the publishing hub (`publish/`, GitHub
+   Actions), and it posts a video only when `videos/<episode>/post.json` says `"approved": true`. A
+   session here prepares that file with `"approved": false` and stops. `"approved": true` is written
+   only after the owner's yes for that video (their "publish" in chat, or the instructions their
+   automation gives the session). Never create accounts, never edit `published.json`, never change
+   `publish/` or the workflows unless the owner asks. See "Publishing" below.
 5. Commit and push to `main` as you go. Finished MP4s and thumbnails are **not** committed to `main`;
    push them to a `media/<episode>` branch with `bash tools/publish_media.sh <ep>` so other sessions can
    fetch them. The owner is usually on a phone: send finished MP4s as download attachments and keep
@@ -36,7 +37,7 @@ that one was made.
 Episode 001 (`episodes/001-pin-tumbler-lock/`) is the reference for everything: script shape, scene
 structure, look, sound, pacing, QA record. `docs/reference/approved-pilot.jpg` shows what it looks like;
 `episodes/001-pin-tumbler-lock/approved/` holds the data of the approved build; the finished file is on
-branch `media/pilot`.
+branch `media/001-pin-tumbler-lock` (as `video.mp4`).
 
 What "the same standard" means in numbers (the pilot's own):
 
@@ -74,6 +75,25 @@ After setup on a new machine, and after any change to `engine/` or `tools/render
 `python -m pipeline.selftest`. It re-renders frames of the pilot and compares them with the approved
 ones. If it fails and you did not mean to change the look, undo your change.
 
+## Publishing
+
+The publishing hub in `publish/` (see `publish/README.md`) was set up by the owner's go-live session. This
+is how the production pipeline hands a video to it:
+
+| The hub reads | Made by |
+|---|---|
+| branch `media/<episode>` with `video.mp4` at its root | `bash tools/publish_media.sh <episode>` |
+| `videos/<episode>/post.json` (title, description, tags, `publish_at`, `approved`) | `python -m pipeline.post <episode> --hub --publish-at "YYYY-MM-DD HH:MM"` |
+| `videos/<episode>/thumbnail.jpg` | the same command (copies the episode's cover frame) |
+
+- `episodes/<episode>/post.json` stays the place where title, description, hashtags and sources are
+  written; the `--hub` command converts it. Re-running it keeps `publish_at` and never changes a post
+  that is already approved.
+- The posting time (`publish_at`, Europe/Berlin) comes from the owner or their idea board, not from you.
+- `python3 publish/publish.py check` validates every `videos/*/post.json` without posting.
+- Pushing `post.json` with `"approved": false` posts nothing. Do not push `"approved": true` without the
+  owner's yes for that video.
+
 ## Make the next video
 
 **`docs/RUNBOOK.md` is the step-by-step path from a one-line topic to a finished video, with one
@@ -86,7 +106,8 @@ python -m pipeline.new topic-slug "one-line topic"    # creates episodes/NNN-top
 # write README.md (sources), script.json, scene.js, post.json
 python -m pipeline.build NNN-topic-slug --draft       # free-voice draft, ~4 min
 python -m pipeline.build NNN-topic-slug               # final + thumbnail + post text, ~15 min
-bash tools/publish_media.sh NNN-topic-slug            # MP4 + thumbnail -> branch media/NNN-topic-slug
+bash tools/publish_media.sh NNN-topic-slug            # video.mp4 + thumbnail -> branch media/NNN-topic-slug
+python -m pipeline.post NNN-topic-slug --hub --publish-at "YYYY-MM-DD HH:MM"   # hub files, approved: false
 ```
 
 Read in this order before starting an episode (after `docs/RUNBOOK.md`):
@@ -130,6 +151,8 @@ engine/                 browser-side render engine (three.js): stage, materials,
 pipeline/               python build steps: new, narrate, sfx, music, mix, assemble, qa, post, build,
                         selftest
 tools/                  render.mjs (frame renderer), setup.sh, publish_media.sh, make_channel_assets.mjs
+publish/, .github/, ideas/   the owner's publishing hub (posts approved videos); not part of production
+videos/NNN-slug/        what the hub reads: post.json (approved flag, time), thumbnail.jpg, published.json
 channel/                YouTube channel kit: profile picture, banner, watermark, thumbnail template,
                         description, keywords, name and handle options, voice.json
 episodes/NNN-slug/      script.json, scene.js, post.json, README.md (sources, shot list, QA record)
