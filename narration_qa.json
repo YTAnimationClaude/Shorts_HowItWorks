@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hook",
+  "script": "You don't pull your can open. You push it in.",
+  "heard": "You don't pull your can open. You push it in.",
+  "match": 1.0
+ },
+ {
+  "id": "tab",
+  "script": "The tab is a lever, held by a rivet pressed out of the lid itself.",
+  "heard": "The tab is a lever, held by a rivet pressed out of the lid itself.",
+  "match": 1.0
+ },
+ {
+  "id": "score",
+  "script": "Around the opening, a groove called the score leaves the metal paper thin.",
+  "heard": "Around the opening, a groove called the score leaves the metal paper thin.",
+  "match": 1.0
+ },
+ {
+  "id": "vent",
+  "script": "Lift the ring, and the tab pivots on the rivet. Its nose cracks the score first: that's the hiss.",
+  "heard": "Lift the ring, and the tab pivots on the rivet. Its nose cracks the score first, that's the hiss.",
+  "match": 1.0
+ },
+ {
+  "id": "push",
+  "script": "Keep lifting, and the nose shoves the whole panel down into the can.",
+  "heard": "Keep lifting, and the nose shoves the whole panel down into the can.",
+  "match": 1.0
+ },
+ {
+  "id": "hinge",
+  "script": "It folds in on a hinge, and nothing comes off.",
+  "heard": "It folds in on a hinge, and nothing comes off.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "Old pull tabs ripped off completely and became litter. This one stays on.",
+  "heard": "Old pull tabs ripped off completely and became litter. This one stays on.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So the next time you crack one,",
+  "heard": "So the next time you crack one,",
+  "match": 1.0
+ }
+]

@@ -1,0 +1,718 @@
+{
+ "episode": "003-can-stay-tab-lever",
+ "fps": 30,
+ "frames": 935,
+ "duration": 31.166666666666668,
+ "words": 100,
+ "wpm": 192.5,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.52,
+  "hook:you": 0.0,
+  "hook:don't": 0.14,
+  "hook:pull": 0.4,
+  "hook:your": 0.56,
+  "hook:can": 0.76,
+  "hook:open": 1.06,
+  "hook:you#2": 1.74,
+  "hook:push": 1.82,
+  "hook:it": 2.02,
+  "hook:in": 2.2,
+  "tab": 2.72,
+  "tab.end": 6.67,
+  "tab:the": 2.72,
+  "tab:tab": 2.86,
+  "tab:is": 3.1,
+  "tab:a": 3.28,
+  "tab:lever": 3.4,
+  "tab:held": 4.1,
+  "tab:by": 4.4,
+  "tab:a#2": 4.64,
+  "tab:rivet": 4.78,
+  "tab:pressed": 5.18,
+  "tab:out": 5.42,
+  "tab:of": 5.66,
+  "tab:the#2": 5.76,
+  "tab:lid": 5.86,
+  "tab:itself": 6.02,
+  "score": 6.87,
+  "score.end": 10.96,
+  "score:around": 6.87,
+  "score:the": 7.21,
+  "score:opening": 7.41,
+  "score:a": 7.91,
+  "score:groove": 7.99,
+  "score:called": 8.23,
+  "score:the#2": 8.57,
+  "score:score": 8.75,
+  "score:leaves": 9.21,
+  "score:the#3": 9.73,
+  "score:metal": 9.93,
+  "score:paper": 10.13,
+  "score:thin": 10.39,
+  "vent": 11.16,
+  "vent.end": 17.6,
+  "vent:lift": 11.16,
+  "vent:the": 11.38,
+  "vent:ring": 11.56,
+  "vent:and": 12.3,
+  "vent:the#2": 12.36,
+  "vent:tab": 12.48,
+  "vent:pivots": 12.8,
+  "vent:on": 13.26,
+  "vent:the#3": 13.42,
+  "vent:rivet": 13.54,
+  "vent:its": 14.44,
+  "vent:nose": 14.7,
+  "vent:cracks": 15.1,
+  "vent:the#4": 15.46,
+  "vent:score": 15.68,
+  "vent:first": 15.94,
+  "vent:that's": 16.64,
+  "vent:the#5": 17.06,
+  "vent:hiss": 17.16,
+  "push": 17.8,
+  "push.end": 21.61,
+  "push:keep": 17.8,
+  "push:lifting": 18.04,
+  "push:and": 18.86,
+  "push:the": 19.04,
+  "push:nose": 19.12,
+  "push:shoves": 19.4,
+  "push:the#2": 19.82,
+  "push:whole": 20.0,
+  "push:panel": 20.24,
+  "push:down": 20.52,
+  "push:into": 20.82,
+  "push:the#3": 21.02,
+  "push:can": 21.18,
+  "hinge": 21.81,
+  "hinge.end": 24.45,
+  "hinge:it": 21.81,
+  "hinge:folds": 21.99,
+  "hinge:in": 22.31,
+  "hinge:on": 22.49,
+  "hinge:a": 22.61,
+  "hinge:hinge": 22.73,
+  "hinge:and": 23.41,
+  "hinge:nothing": 23.49,
+  "hinge:comes": 23.73,
+  "hinge:off": 24.03,
+  "twist": 24.65,
+  "twist.end": 29.61,
+  "twist:old": 24.65,
+  "twist:pull": 24.93,
+  "twist:tabs": 25.21,
+  "twist:ripped": 25.67,
+  "twist:off": 25.99,
+  "twist:completely": 26.25,
+  "twist:and": 26.69,
+  "twist:became": 26.95,
+  "twist:litter": 27.21,
+  "twist:this": 28.25,
+  "twist:one": 28.49,
+  "twist:stays": 28.69,
+  "twist:on": 29.03,
+  "loop": 29.81,
+  "loop.end": 31.16,
+  "loop:so": 29.81,
+  "loop:the": 29.95,
+  "loop:next": 30.05,
+  "loop:time": 30.21,
+  "loop:you": 30.41,
+  "loop:crack": 30.53,
+  "loop:one": 30.75
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "You don't pull your can open. You push it in.",
+   "start": 0.0,
+   "end": 2.52,
+   "words": [
+    {
+     "text": "You",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "text": "don't",
+     "start": 0.14,
+     "end": 0.4
+    },
+    {
+     "text": "pull",
+     "start": 0.4,
+     "end": 0.56
+    },
+    {
+     "text": "your",
+     "start": 0.56,
+     "end": 0.76
+    },
+    {
+     "text": "can",
+     "start": 0.76,
+     "end": 1.06
+    },
+    {
+     "text": "open.",
+     "start": 1.06,
+     "end": 1.36
+    },
+    {
+     "text": "You",
+     "start": 1.74,
+     "end": 1.82
+    },
+    {
+     "text": "push",
+     "start": 1.82,
+     "end": 2.02
+    },
+    {
+     "text": "it",
+     "start": 2.02,
+     "end": 2.2
+    },
+    {
+     "text": "in.",
+     "start": 2.2,
+     "end": 2.38
+    }
+   ],
+   "emph": {
+    "push": "accent"
+   }
+  },
+  {
+   "id": "tab",
+   "text": "The tab is a lever, held by a rivet pressed out of the lid itself.",
+   "start": 2.72,
+   "end": 6.67,
+   "words": [
+    {
+     "text": "The",
+     "start": 2.72,
+     "end": 2.86
+    },
+    {
+     "text": "tab",
+     "start": 2.86,
+     "end": 3.1
+    },
+    {
+     "text": "is",
+     "start": 3.1,
+     "end": 3.28
+    },
+    {
+     "text": "a",
+     "start": 3.28,
+     "end": 3.4
+    },
+    {
+     "text": "lever,",
+     "start": 3.4,
+     "end": 3.7
+    },
+    {
+     "text": "held",
+     "start": 4.1,
+     "end": 4.4
+    },
+    {
+     "text": "by",
+     "start": 4.4,
+     "end": 4.64
+    },
+    {
+     "text": "a",
+     "start": 4.64,
+     "end": 4.78
+    },
+    {
+     "text": "rivet",
+     "start": 4.78,
+     "end": 5.18
+    },
+    {
+     "text": "pressed",
+     "start": 5.18,
+     "end": 5.42
+    },
+    {
+     "text": "out",
+     "start": 5.42,
+     "end": 5.66
+    },
+    {
+     "text": "of",
+     "start": 5.66,
+     "end": 5.76
+    },
+    {
+     "text": "the",
+     "start": 5.76,
+     "end": 5.86
+    },
+    {
+     "text": "lid",
+     "start": 5.86,
+     "end": 6.02
+    },
+    {
+     "text": "itself.",
+     "start": 6.02,
+     "end": 6.38
+    }
+   ],
+   "emph": {
+    "lever": "cold",
+    "rivet": "accent"
+   }
+  },
+  {
+   "id": "score",
+   "text": "Around the opening, a groove called the score leaves the metal paper thin.",
+   "start": 6.87,
+   "end": 10.96,
+   "words": [
+    {
+     "text": "Around",
+     "start": 6.87,
+     "end": 7.21
+    },
+    {
+     "text": "the",
+     "start": 7.21,
+     "end": 7.41
+    },
+    {
+     "text": "opening,",
+     "start": 7.41,
+     "end": 7.75
+    },
+    {
+     "text": "a",
+     "start": 7.91,
+     "end": 7.99
+    },
+    {
+     "text": "groove",
+     "start": 7.99,
+     "end": 8.23
+    },
+    {
+     "text": "called",
+     "start": 8.23,
+     "end": 8.57
+    },
+    {
+     "text": "the",
+     "start": 8.57,
+     "end": 8.75
+    },
+    {
+     "text": "score",
+     "start": 8.75,
+     "end": 9.21
+    },
+    {
+     "text": "leaves",
+     "start": 9.21,
+     "end": 9.73
+    },
+    {
+     "text": "the",
+     "start": 9.73,
+     "end": 9.93
+    },
+    {
+     "text": "metal",
+     "start": 9.93,
+     "end": 10.13
+    },
+    {
+     "text": "paper",
+     "start": 10.13,
+     "end": 10.39
+    },
+    {
+     "text": "thin.",
+     "start": 10.39,
+     "end": 10.73
+    }
+   ],
+   "emph": {
+    "score": "accent"
+   }
+  },
+  {
+   "id": "vent",
+   "text": "Lift the ring, and the tab pivots on the rivet. Its nose cracks the score first: that's the hiss.",
+   "start": 11.16,
+   "end": 17.6,
+   "words": [
+    {
+     "text": "Lift",
+     "start": 11.16,
+     "end": 11.38
+    },
+    {
+     "text": "the",
+     "start": 11.38,
+     "end": 11.56
+    },
+    {
+     "text": "ring,",
+     "start": 11.56,
+     "end": 11.82
+    },
+    {
+     "text": "and",
+     "start": 12.3,
+     "end": 12.36
+    },
+    {
+     "text": "the",
+     "start": 12.36,
+     "end": 12.48
+    },
+    {
+     "text": "tab",
+     "start": 12.48,
+     "end": 12.8
+    },
+    {
+     "text": "pivots",
+     "start": 12.8,
+     "end": 13.26
+    },
+    {
+     "text": "on",
+     "start": 13.26,
+     "end": 13.42
+    },
+    {
+     "text": "the",
+     "start": 13.42,
+     "end": 13.54
+    },
+    {
+     "text": "rivet.",
+     "start": 13.54,
+     "end": 14.02
+    },
+    {
+     "text": "Its",
+     "start": 14.44,
+     "end": 14.7
+    },
+    {
+     "text": "nose",
+     "start": 14.7,
+     "end": 15.1
+    },
+    {
+     "text": "cracks",
+     "start": 15.1,
+     "end": 15.46
+    },
+    {
+     "text": "the",
+     "start": 15.46,
+     "end": 15.68
+    },
+    {
+     "text": "score",
+     "start": 15.68,
+     "end": 15.94
+    },
+    {
+     "text": "first:",
+     "start": 15.94,
+     "end": 16.3
+    },
+    {
+     "text": "that's",
+     "start": 16.64,
+     "end": 17.06
+    },
+    {
+     "text": "the",
+     "start": 17.06,
+     "end": 17.16
+    },
+    {
+     "text": "hiss.",
+     "start": 17.16,
+     "end": 17.5
+    }
+   ],
+   "emph": {
+    "pivots": "accent",
+    "hiss": "air"
+   }
+  },
+  {
+   "id": "push",
+   "text": "Keep lifting, and the nose shoves the whole panel down into the can.",
+   "start": 17.8,
+   "end": 21.61,
+   "words": [
+    {
+     "text": "Keep",
+     "start": 17.8,
+     "end": 18.04
+    },
+    {
+     "text": "lifting,",
+     "start": 18.04,
+     "end": 18.46
+    },
+    {
+     "text": "and",
+     "start": 18.86,
+     "end": 19.04
+    },
+    {
+     "text": "the",
+     "start": 19.04,
+     "end": 19.12
+    },
+    {
+     "text": "nose",
+     "start": 19.12,
+     "end": 19.4
+    },
+    {
+     "text": "shoves",
+     "start": 19.4,
+     "end": 19.82
+    },
+    {
+     "text": "the",
+     "start": 19.82,
+     "end": 20.0
+    },
+    {
+     "text": "whole",
+     "start": 20.0,
+     "end": 20.24
+    },
+    {
+     "text": "panel",
+     "start": 20.24,
+     "end": 20.52
+    },
+    {
+     "text": "down",
+     "start": 20.52,
+     "end": 20.82
+    },
+    {
+     "text": "into",
+     "start": 20.82,
+     "end": 21.02
+    },
+    {
+     "text": "the",
+     "start": 21.02,
+     "end": 21.18
+    },
+    {
+     "text": "can.",
+     "start": 21.18,
+     "end": 21.42
+    }
+   ],
+   "emph": {
+    "panel": "hot"
+   }
+  },
+  {
+   "id": "hinge",
+   "text": "It folds in on a hinge, and nothing comes off.",
+   "start": 21.81,
+   "end": 24.45,
+   "words": [
+    {
+     "text": "It",
+     "start": 21.81,
+     "end": 21.99
+    },
+    {
+     "text": "folds",
+     "start": 21.99,
+     "end": 22.31
+    },
+    {
+     "text": "in",
+     "start": 22.31,
+     "end": 22.49
+    },
+    {
+     "text": "on",
+     "start": 22.49,
+     "end": 22.61
+    },
+    {
+     "text": "a",
+     "start": 22.61,
+     "end": 22.73
+    },
+    {
+     "text": "hinge,",
+     "start": 22.73,
+     "end": 23.05
+    },
+    {
+     "text": "and",
+     "start": 23.41,
+     "end": 23.49
+    },
+    {
+     "text": "nothing",
+     "start": 23.49,
+     "end": 23.73
+    },
+    {
+     "text": "comes",
+     "start": 23.73,
+     "end": 24.03
+    },
+    {
+     "text": "off.",
+     "start": 24.03,
+     "end": 24.33
+    }
+   ],
+   "emph": {
+    "hinge": "accent",
+    "nothing comes off": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Old pull tabs ripped off completely and became litter. This one stays on.",
+   "start": 24.65,
+   "end": 29.61,
+   "words": [
+    {
+     "text": "Old",
+     "start": 24.65,
+     "end": 24.93
+    },
+    {
+     "text": "pull",
+     "start": 24.93,
+     "end": 25.21
+    },
+    {
+     "text": "tabs",
+     "start": 25.21,
+     "end": 25.67
+    },
+    {
+     "text": "ripped",
+     "start": 25.67,
+     "end": 25.99
+    },
+    {
+     "text": "off",
+     "start": 25.99,
+     "end": 26.25
+    },
+    {
+     "text": "completely",
+     "start": 26.25,
+     "end": 26.69
+    },
+    {
+     "text": "and",
+     "start": 26.69,
+     "end": 26.95
+    },
+    {
+     "text": "became",
+     "start": 26.95,
+     "end": 27.21
+    },
+    {
+     "text": "litter.",
+     "start": 27.21,
+     "end": 27.51
+    },
+    {
+     "text": "This",
+     "start": 28.25,
+     "end": 28.49
+    },
+    {
+     "text": "one",
+     "start": 28.49,
+     "end": 28.69
+    },
+    {
+     "text": "stays",
+     "start": 28.69,
+     "end": 29.03
+    },
+    {
+     "text": "on.",
+     "start": 29.03,
+     "end": 29.43
+    }
+   ],
+   "emph": {
+    "litter": "stop",
+    "stays on": "go"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So the next time you crack one,",
+   "start": 29.81,
+   "end": 31.16,
+   "words": [
+    {
+     "text": "So",
+     "start": 29.81,
+     "end": 29.95
+    },
+    {
+     "text": "the",
+     "start": 29.95,
+     "end": 30.05
+    },
+    {
+     "text": "next",
+     "start": 30.05,
+     "end": 30.21
+    },
+    {
+     "text": "time",
+     "start": 30.21,
+     "end": 30.41
+    },
+    {
+     "text": "you",
+     "start": 30.41,
+     "end": 30.53
+    },
+    {
+     "text": "crack",
+     "start": 30.53,
+     "end": 30.75
+    },
+    {
+     "text": "one,",
+     "start": 30.75,
+     "end": 30.99
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
