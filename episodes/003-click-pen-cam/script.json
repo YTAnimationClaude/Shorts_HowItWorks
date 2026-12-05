@@ -1,0 +1,19 @@
+{
+  "id": "003-click-pen-cam",
+  "title": "What holds your pen's tip out?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.3,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",   "text": "Your pen's spring isn't what pushes the tip out. Your thumb is.", "emph": { "thumb": "accent" } },
+    { "id": "spring", "text": "Down by the tip, the spring only ever pushes the ink tube back in.", "emph": { "spring": "cold" } },
+    { "id": "cam",    "text": "Up top, your button presses on a toothed cylinder called the cam.", "emph": { "cam": "hot" } },
+    { "id": "teeth",  "text": "Every click, angled teeth twist it a little further round.", "emph": { "angled teeth": "accent" } },
+    { "id": "ledge",  "text": "Let go, and it rises onto a short ledge, holding the tip out.", "emph": { "short ledge": "accent" } },
+    { "id": "slot",   "text": "Click again, and the twist lines it up with a long slot.", "emph": { "long slot": "accent" } },
+    { "id": "home",   "text": "The spring shoves it up, and the tip vanishes.", "emph": { "vanishes": "go" } },
+    { "id": "push",   "text": "Push on the tip, and it won't budge. The ledge holds it, not the spring.", "emph": { "budge": "stop", "ledge": "accent" } },
+    { "id": "loop",   "text": "So the next time you click,", "gap_after": 0.0 }
+  ]
+}
