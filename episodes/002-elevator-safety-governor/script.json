@@ -1,0 +1,18 @@
+{
+  "id": "002-elevator-safety-governor",
+  "title": "Why a falling elevator stops itself",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",  "text": "Your elevator hangs on steel cables. But cables aren't what save you.", "emph": { "save": "accent" } },
+    { "id": "gov",   "text": "Up top spins a wheel called the governor, turned by a thin rope tied to your car.", "emph": { "governor": "accent" } },
+    { "id": "fly",   "text": "Spin it faster, and two flyweights swing outward against a spring.", "emph": { "flyweights": "hot" } },
+    { "id": "trip",  "text": "Too fast, and they trip a jaw that clamps the rope dead still.", "emph": { "still": "stop" } },
+    { "id": "wedge", "text": "Your car keeps falling, so the stopped rope yanks two steel wedges up against the guide rails.", "emph": { "wedges": "cold" } },
+    { "id": "stop",  "text": "Friction drags the wedges tighter, and the car stops.", "emph": { "stops": "go" } },
+    { "id": "twist", "text": "The rope that saves you is the thin one, holding nothing up.", "emph": { "thin one": "accent" } },
+    { "id": "loop",  "text": "So the next time you step inside,", "gap_after": 0.0 }
+  ]
+}
