@@ -51,9 +51,10 @@ def write_hub(ep, post, publish_at=None):
         sys.exit(f"[post] no thumbnail yet — run: python -m pipeline.post {ep} --thumb")
     hub_dir.mkdir(parents=True, exist_ok=True)
     shutil.copy(thumb, hub_dir / "thumbnail.jpg")
-    tags = post.get("tags") or (["how it works", "engineering", "how things work", "mechanism", "explained"]
-                                + [h.lstrip("#") for h in post["hashtags"] if h.lstrip("#") not in ("howitworks", "engineering")])
-    description = post["description"] + "\n\nSources: " + "; ".join(post["sources"]) + "\n\n" + " ".join(post["hashtags"])
+    # Owner's edit of the first video (2026-12-05, live on YouTube): the description is the story text and one hashtag
+    # line, nothing else (no sources line), and no tags. Sources stay in the episode's post.json and pinned comment.
+    tags = []
+    description = post["description"] + "\n\n" + " ".join(post["hashtags"])
     hub = {**old, "approved": False, "publish_at": when,
            "youtube": {**(old.get("youtube") or {}), "title": post["title"], "description": description, "tags": tags,
                        "category_id": (cfg.get("youtube") or {}).get("category_id", "28"), "made_for_kids": False,

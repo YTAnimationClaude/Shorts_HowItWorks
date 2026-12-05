@@ -98,6 +98,10 @@ is how the production pipeline hands a video to it:
   written; the `--hub` command converts it. Re-running it keeps `publish_at` and never changes a post
   that is already approved.
 - The posting time (`publish_at`, Europe/Berlin) comes from the owner or their idea board, not from you.
+- **Titles and descriptions follow the owner's edit of the first video** (2026-12-05, live on YouTube): the title
+  as written ("Why the wrong key won't turn"); the YouTube description is the episode's `description` (one or two
+  sentences) and one hashtag line, with no sources line and no tags. `python -m pipeline.post <ep> --hub` writes it
+  that way; the sources stay in the episode's `post.json` and pinned comment.
 - `python3 publish/publish.py check` validates every `videos/*/post.json` without posting.
 - Pushing `post.json` with `"approved": false` posts nothing. Do not push `"approved": true` without the
   owner's yes for that video.
