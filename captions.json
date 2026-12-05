@@ -1,0 +1,835 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Nobody",
+    "start": 0.0,
+    "end": 0.3
+   },
+   {
+    "text": "tells",
+    "start": 0.3,
+    "end": 0.62
+   },
+   {
+    "text": "the",
+    "start": 0.62,
+    "end": 0.86
+   }
+  ],
+  "start": 0.0,
+  "end": 0.86
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "fuel",
+    "start": 0.86,
+    "end": 1.08
+   },
+   {
+    "text": "nozzle",
+    "start": 1.08,
+    "end": 1.42
+   },
+   {
+    "text": "your",
+    "start": 1.42,
+    "end": 1.66
+   }
+  ],
+  "start": 0.86,
+  "end": 1.66
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "tank",
+    "start": 1.66,
+    "end": 1.94
+   },
+   {
+    "text": "is",
+    "start": 1.94,
+    "end": 2.12
+   },
+   {
+    "text": "full",
+    "start": 2.12,
+    "end": 2.42
+   }
+  ],
+  "start": 1.66,
+  "end": 2.62
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "It",
+    "start": 2.92,
+    "end": 3.02
+   },
+   {
+    "text": "feels",
+    "start": 3.02,
+    "end": 3.28,
+    "emph": "accent"
+   },
+   {
+    "text": "it",
+    "start": 3.28,
+    "end": 3.54
+   }
+  ],
+  "start": 2.92,
+  "end": 3.76
+ },
+ {
+  "line": "tube",
+  "words": [
+   {
+    "text": "Near",
+    "start": 3.76,
+    "end": 3.94
+   },
+   {
+    "text": "the",
+    "start": 3.94,
+    "end": 4.12
+   },
+   {
+    "text": "spout's",
+    "start": 4.12,
+    "end": 4.56
+   }
+  ],
+  "start": 3.76,
+  "end": 4.56
+ },
+ {
+  "line": "tube",
+  "words": [
+   {
+    "text": "tip",
+    "start": 4.56,
+    "end": 4.74
+   },
+   {
+    "text": "sits",
+    "start": 4.74,
+    "end": 4.98
+   },
+   {
+    "text": "a",
+    "start": 4.98,
+    "end": 5.18
+   }
+  ],
+  "start": 4.56,
+  "end": 5.18
+ },
+ {
+  "line": "tube",
+  "words": [
+   {
+    "text": "tiny",
+    "start": 5.18,
+    "end": 5.42
+   },
+   {
+    "text": "hole",
+    "start": 5.42,
+    "end": 5.76,
+    "emph": "accent"
+   }
+  ],
+  "start": 5.18,
+  "end": 5.96
+ },
+ {
+  "line": "tube",
+  "words": [
+   {
+    "text": "A",
+    "start": 6.5,
+    "end": 6.56
+   },
+   {
+    "text": "thin",
+    "start": 6.56,
+    "end": 6.86
+   }
+  ],
+  "start": 6.5,
+  "end": 6.86
+ },
+ {
+  "line": "tube",
+  "words": [
+   {
+    "text": "air",
+    "start": 6.86,
+    "end": 7.08,
+    "emph": "air"
+   },
+   {
+    "text": "tube",
+    "start": 7.08,
+    "end": 7.48,
+    "emph": "air"
+   },
+   {
+    "text": "runs",
+    "start": 7.48,
+    "end": 7.78
+   }
+  ],
+  "start": 6.86,
+  "end": 7.78
+ },
+ {
+  "line": "tube",
+  "words": [
+   {
+    "text": "from",
+    "start": 7.78,
+    "end": 8.06
+   },
+   {
+    "text": "it",
+    "start": 8.06,
+    "end": 8.2
+   },
+   {
+    "text": "to",
+    "start": 8.2,
+    "end": 8.32
+   }
+  ],
+  "start": 7.78,
+  "end": 8.32
+ },
+ {
+  "line": "tube",
+  "words": [
+   {
+    "text": "the",
+    "start": 8.32,
+    "end": 8.44
+   },
+   {
+    "text": "handle",
+    "start": 8.44,
+    "end": 8.74
+   }
+  ],
+  "start": 8.32,
+  "end": 8.94
+ },
+ {
+  "line": "throat",
+  "words": [
+   {
+    "text": "Fuel",
+    "start": 9.755,
+    "end": 10.115
+   },
+   {
+    "text": "rushing",
+    "start": 10.115,
+    "end": 10.555
+   }
+  ],
+  "start": 9.755,
+  "end": 10.555
+ },
+ {
+  "line": "throat",
+  "words": [
+   {
+    "text": "through",
+    "start": 10.555,
+    "end": 10.835
+   },
+   {
+    "text": "a",
+    "start": 10.835,
+    "end": 11.015
+   }
+  ],
+  "start": 10.555,
+  "end": 11.015
+ },
+ {
+  "line": "throat",
+  "words": [
+   {
+    "text": "narrow",
+    "start": 11.015,
+    "end": 11.235,
+    "emph": "accent"
+   },
+   {
+    "text": "throat",
+    "start": 11.235,
+    "end": 11.615,
+    "emph": "accent"
+   },
+   {
+    "text": "in",
+    "start": 11.615,
+    "end": 11.755
+   }
+  ],
+  "start": 11.015,
+  "end": 11.755
+ },
+ {
+  "line": "throat",
+  "words": [
+   {
+    "text": "the",
+    "start": 11.755,
+    "end": 11.855
+   },
+   {
+    "text": "handle",
+    "start": 11.855,
+    "end": 12.175
+   },
+   {
+    "text": "sucks",
+    "start": 12.175,
+    "end": 12.615
+   }
+  ],
+  "start": 11.755,
+  "end": 12.615
+ },
+ {
+  "line": "throat",
+  "words": [
+   {
+    "text": "air",
+    "start": 12.615,
+    "end": 12.955,
+    "emph": "air"
+   },
+   {
+    "text": "in",
+    "start": 12.955,
+    "end": 13.195
+   },
+   {
+    "text": "through",
+    "start": 13.195,
+    "end": 13.395
+   }
+  ],
+  "start": 12.615,
+  "end": 13.395
+ },
+ {
+  "line": "throat",
+  "words": [
+   {
+    "text": "that",
+    "start": 13.395,
+    "end": 13.595
+   },
+   {
+    "text": "tube",
+    "start": 13.595,
+    "end": 13.835
+   }
+  ],
+  "start": 13.395,
+  "end": 14.205
+ },
+ {
+  "line": "open",
+  "words": [
+   {
+    "text": "While",
+    "start": 14.205,
+    "end": 14.365
+   },
+   {
+    "text": "the",
+    "start": 14.365,
+    "end": 14.505
+   },
+   {
+    "text": "hole",
+    "start": 14.505,
+    "end": 14.685
+   }
+  ],
+  "start": 14.205,
+  "end": 14.685
+ },
+ {
+  "line": "open",
+  "words": [
+   {
+    "text": "is",
+    "start": 14.685,
+    "end": 14.845
+   },
+   {
+    "text": "open",
+    "start": 14.845,
+    "end": 15.185,
+    "emph": "go"
+   }
+  ],
+  "start": 14.685,
+  "end": 15.405
+ },
+ {
+  "line": "open",
+  "words": [
+   {
+    "text": "air",
+    "start": 15.405,
+    "end": 15.505
+   },
+   {
+    "text": "streams",
+    "start": 15.505,
+    "end": 15.805
+   },
+   {
+    "text": "in",
+    "start": 15.805,
+    "end": 16.145
+   }
+  ],
+  "start": 15.405,
+  "end": 16.365
+ },
+ {
+  "line": "open",
+  "words": [
+   {
+    "text": "and",
+    "start": 16.365,
+    "end": 16.505
+   },
+   {
+    "text": "the",
+    "start": 16.505,
+    "end": 16.605
+   },
+   {
+    "text": "suction",
+    "start": 16.605,
+    "end": 17.005
+   }
+  ],
+  "start": 16.365,
+  "end": 17.005
+ },
+ {
+  "line": "open",
+  "words": [
+   {
+    "text": "stays",
+    "start": 17.005,
+    "end": 17.305
+   },
+   {
+    "text": "weak",
+    "start": 17.305,
+    "end": 17.645
+   }
+  ],
+  "start": 17.005,
+  "end": 17.965
+ },
+ {
+  "line": "cover",
+  "words": [
+   {
+    "text": "When",
+    "start": 17.965,
+    "end": 18.085
+   },
+   {
+    "text": "the",
+    "start": 18.085,
+    "end": 18.245
+   },
+   {
+    "text": "fuel",
+    "start": 18.245,
+    "end": 18.465
+   }
+  ],
+  "start": 17.965,
+  "end": 18.465
+ },
+ {
+  "line": "cover",
+  "words": [
+   {
+    "text": "rises",
+    "start": 18.465,
+    "end": 18.945
+   },
+   {
+    "text": "over",
+    "start": 18.945,
+    "end": 19.205
+   },
+   {
+    "text": "the",
+    "start": 19.205,
+    "end": 19.325
+   }
+  ],
+  "start": 18.465,
+  "end": 19.325
+ },
+ {
+  "line": "cover",
+  "words": [
+   {
+    "text": "hole",
+    "start": 19.325,
+    "end": 19.565
+   }
+  ],
+  "start": 19.325,
+  "end": 19.725
+ },
+ {
+  "line": "cover",
+  "words": [
+   {
+    "text": "the",
+    "start": 19.725,
+    "end": 19.825
+   },
+   {
+    "text": "air",
+    "start": 19.825,
+    "end": 20.005
+   },
+   {
+    "text": "is",
+    "start": 20.005,
+    "end": 20.165
+   }
+  ],
+  "start": 19.725,
+  "end": 20.165
+ },
+ {
+  "line": "cover",
+  "words": [
+   {
+    "text": "cut",
+    "start": 20.165,
+    "end": 20.325,
+    "emph": "stop"
+   },
+   {
+    "text": "off",
+    "start": 20.325,
+    "end": 20.585,
+    "emph": "stop"
+   }
+  ],
+  "start": 20.165,
+  "end": 20.945
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "The",
+    "start": 20.945,
+    "end": 21.085
+   },
+   {
+    "text": "suction",
+    "start": 21.085,
+    "end": 21.445
+   }
+  ],
+  "start": 20.945,
+  "end": 21.445
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "builds",
+    "start": 21.445,
+    "end": 21.825
+   },
+   {
+    "text": "and",
+    "start": 21.825,
+    "end": 22.065
+   },
+   {
+    "text": "pulls",
+    "start": 22.065,
+    "end": 22.305
+   }
+  ],
+  "start": 21.445,
+  "end": 22.305
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "a",
+    "start": 22.305,
+    "end": 22.465
+   },
+   {
+    "text": "rubber",
+    "start": 22.465,
+    "end": 22.685
+   }
+  ],
+  "start": 22.305,
+  "end": 22.685
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "diaphragm",
+    "start": 22.685,
+    "end": 23.665,
+    "emph": "hot"
+   }
+  ],
+  "start": 22.685,
+  "end": 23.865
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "which",
+    "start": 23.865,
+    "end": 24.045
+   },
+   {
+    "text": "trips",
+    "start": 24.045,
+    "end": 24.345
+   },
+   {
+    "text": "a",
+    "start": 24.345,
+    "end": 24.525
+   }
+  ],
+  "start": 23.865,
+  "end": 24.525
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "latch",
+    "start": 24.525,
+    "end": 24.745,
+    "emph": "accent"
+   }
+  ],
+  "start": 24.525,
+  "end": 25.195
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "A",
+    "start": 25.195,
+    "end": 25.335
+   },
+   {
+    "text": "spring",
+    "start": 25.335,
+    "end": 25.675
+   },
+   {
+    "text": "snaps",
+    "start": 25.675,
+    "end": 26.135
+   }
+  ],
+  "start": 25.195,
+  "end": 26.135
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "the",
+    "start": 26.135,
+    "end": 26.375
+   },
+   {
+    "text": "valve",
+    "start": 26.375,
+    "end": 26.615
+   },
+   {
+    "text": "shut",
+    "start": 26.615,
+    "end": 26.895,
+    "emph": "stop"
+   }
+  ],
+  "start": 26.135,
+  "end": 27.215
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "If",
+    "start": 27.215,
+    "end": 27.375
+   },
+   {
+    "text": "fuel",
+    "start": 27.375,
+    "end": 27.655
+   },
+   {
+    "text": "splashes",
+    "start": 27.655,
+    "end": 28.135
+   }
+  ],
+  "start": 27.215,
+  "end": 28.135
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "back",
+    "start": 28.135,
+    "end": 28.435
+   },
+   {
+    "text": "over",
+    "start": 28.435,
+    "end": 28.615
+   },
+   {
+    "text": "the",
+    "start": 28.615,
+    "end": 28.735
+   }
+  ],
+  "start": 28.135,
+  "end": 28.735
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "hole",
+    "start": 28.735,
+    "end": 29.055
+   }
+  ],
+  "start": 28.735,
+  "end": 29.395
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "it",
+    "start": 29.395,
+    "end": 29.495
+   },
+   {
+    "text": "clicks",
+    "start": 29.495,
+    "end": 29.695
+   },
+   {
+    "text": "off",
+    "start": 29.695,
+    "end": 29.975
+   }
+  ],
+  "start": 29.395,
+  "end": 29.975
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "early",
+    "start": 29.975,
+    "end": 30.315,
+    "emph": "stop"
+   }
+  ],
+  "start": 29.975,
+  "end": 30.515
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 31.127,
+    "end": 31.287
+   },
+   {
+    "text": "every",
+    "start": 31.287,
+    "end": 31.507
+   },
+   {
+    "text": "time",
+    "start": 31.507,
+    "end": 31.707
+   }
+  ],
+  "start": 31.127,
+  "end": 31.707
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you",
+    "start": 31.707,
+    "end": 31.867
+   },
+   {
+    "text": "fill",
+    "start": 31.867,
+    "end": 32.047
+   },
+   {
+    "text": "up",
+    "start": 32.047,
+    "end": 32.267
+   }
+  ],
+  "start": 31.707,
+  "end": 32.517
+ }
+]

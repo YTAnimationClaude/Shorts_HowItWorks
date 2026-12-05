@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "script": "Nobody tells the fuel nozzle your tank is full. It feels it.",
+  "heard": "Nobody tells the fuel nozzle your tank is full. It feels it.",
+  "match": 1.0
+ },
+ {
+  "id": "tube",
+  "script": "Near the spout's tip sits a tiny hole. A thin air tube runs from it to the handle.",
+  "heard": "Near the spout's tip sits a tiny hole. A thin air tube runs from it to the handle.",
+  "match": 1.0
+ },
+ {
+  "id": "throat",
+  "script": "Fuel rushing through a narrow throat in the handle sucks air in through that tube.",
+  "heard": "Fuel rushing through a narrow throat in the handle sucks air in through that tube.",
+  "match": 1.0
+ },
+ {
+  "id": "open",
+  "script": "While the hole is open, air streams in, and the suction stays weak.",
+  "heard": "While the hole is open, air streams in, and the suction stays weak.",
+  "match": 1.0
+ },
+ {
+  "id": "cover",
+  "script": "When the fuel rises over the hole, the air is cut off.",
+  "heard": "When the fuel rises over the hole, the air is cut off.",
+  "match": 1.0
+ },
+ {
+  "id": "lift",
+  "script": "The suction builds and pulls a rubber diaphragm, which trips a latch.",
+  "heard": "The suction builds and pulls a rubber diaphragm, which trips a latch.",
+  "match": 1.0
+ },
+ {
+  "id": "snap",
+  "script": "A spring snaps the valve shut.",
+  "heard": "A spring snaps the valve shut.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "If fuel splashes back over the hole, it clicks off early.",
+  "heard": "If fuel splashes back over the hole, it clicks off early.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So every time you fill up,",
+  "heard": "So every time you fill up,",
+  "match": 1.0
+ }
+]

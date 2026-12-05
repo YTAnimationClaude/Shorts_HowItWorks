@@ -1,0 +1,760 @@
+{
+ "episode": "004-fuel-nozzle-auto-shutoff",
+ "fps": 30,
+ "frames": 971,
+ "duration": 32.36666666666667,
+ "words": 105,
+ "wpm": 194.6,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.56,
+  "hook:nobody": 0.0,
+  "hook:tells": 0.3,
+  "hook:the": 0.62,
+  "hook:fuel": 0.86,
+  "hook:nozzle": 1.08,
+  "hook:your": 1.42,
+  "hook:tank": 1.66,
+  "hook:is": 1.94,
+  "hook:full": 2.12,
+  "hook:it": 2.92,
+  "hook:feels": 3.02,
+  "hook:it#2": 3.28,
+  "tube": 3.76,
+  "tube.end": 9.555,
+  "tube:near": 3.76,
+  "tube:the": 3.94,
+  "tube:spout's": 4.12,
+  "tube:tip": 4.56,
+  "tube:sits": 4.74,
+  "tube:a": 4.98,
+  "tube:tiny": 5.18,
+  "tube:hole": 5.42,
+  "tube:a#2": 6.5,
+  "tube:thin": 6.56,
+  "tube:air": 6.86,
+  "tube:tube": 7.08,
+  "tube:runs": 7.48,
+  "tube:from": 7.78,
+  "tube:it": 8.06,
+  "tube:to": 8.2,
+  "tube:the#2": 8.32,
+  "tube:handle": 8.44,
+  "throat": 9.755,
+  "throat.end": 14.005,
+  "throat:fuel": 9.755,
+  "throat:rushing": 10.115,
+  "throat:through": 10.555,
+  "throat:a": 10.835,
+  "throat:narrow": 11.015,
+  "throat:throat": 11.235,
+  "throat:in": 11.615,
+  "throat:the": 11.755,
+  "throat:handle": 11.855,
+  "throat:sucks": 12.175,
+  "throat:air": 12.615,
+  "throat:in#2": 12.955,
+  "throat:through#2": 13.195,
+  "throat:that": 13.395,
+  "throat:tube": 13.595,
+  "open": 14.205,
+  "open.end": 17.765,
+  "open:while": 14.205,
+  "open:the": 14.365,
+  "open:hole": 14.505,
+  "open:is": 14.685,
+  "open:open": 14.845,
+  "open:air": 15.405,
+  "open:streams": 15.505,
+  "open:in": 15.805,
+  "open:and": 16.365,
+  "open:the#2": 16.505,
+  "open:suction": 16.605,
+  "open:stays": 17.005,
+  "open:weak": 17.305,
+  "cover": 17.965,
+  "cover.end": 20.745,
+  "cover:when": 17.965,
+  "cover:the": 18.085,
+  "cover:fuel": 18.245,
+  "cover:rises": 18.465,
+  "cover:over": 18.945,
+  "cover:the#2": 19.205,
+  "cover:hole": 19.325,
+  "cover:the#3": 19.725,
+  "cover:air": 19.825,
+  "cover:is": 20.005,
+  "cover:cut": 20.165,
+  "cover:off": 20.325,
+  "lift": 20.945,
+  "lift.end": 24.995,
+  "lift:the": 20.945,
+  "lift:suction": 21.085,
+  "lift:builds": 21.445,
+  "lift:and": 21.825,
+  "lift:pulls": 22.065,
+  "lift:a": 22.305,
+  "lift:rubber": 22.465,
+  "lift:diaphragm": 22.685,
+  "lift:which": 23.865,
+  "lift:trips": 24.045,
+  "lift:a#2": 24.345,
+  "lift:latch": 24.525,
+  "snap": 25.195,
+  "snap.end": 27.015,
+  "snap:a": 25.195,
+  "snap:spring": 25.335,
+  "snap:snaps": 25.675,
+  "snap:the": 26.135,
+  "snap:valve": 26.375,
+  "snap:shut": 26.615,
+  "twist": 27.215,
+  "twist.end": 30.927,
+  "twist:if": 27.215,
+  "twist:fuel": 27.375,
+  "twist:splashes": 27.655,
+  "twist:back": 28.135,
+  "twist:over": 28.435,
+  "twist:the": 28.615,
+  "twist:hole": 28.735,
+  "twist:it": 29.395,
+  "twist:clicks": 29.495,
+  "twist:off": 29.695,
+  "twist:early": 29.975,
+  "loop": 31.127,
+  "loop.end": 32.347,
+  "loop:so": 31.127,
+  "loop:every": 31.287,
+  "loop:time": 31.507,
+  "loop:you": 31.707,
+  "loop:fill": 31.867,
+  "loop:up": 32.047
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Nobody tells the fuel nozzle your tank is full. It feels it.",
+   "start": 0.0,
+   "end": 3.56,
+   "words": [
+    {
+     "text": "Nobody",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "text": "tells",
+     "start": 0.3,
+     "end": 0.62
+    },
+    {
+     "text": "the",
+     "start": 0.62,
+     "end": 0.86
+    },
+    {
+     "text": "fuel",
+     "start": 0.86,
+     "end": 1.08
+    },
+    {
+     "text": "nozzle",
+     "start": 1.08,
+     "end": 1.42
+    },
+    {
+     "text": "your",
+     "start": 1.42,
+     "end": 1.66
+    },
+    {
+     "text": "tank",
+     "start": 1.66,
+     "end": 1.94
+    },
+    {
+     "text": "is",
+     "start": 1.94,
+     "end": 2.12
+    },
+    {
+     "text": "full.",
+     "start": 2.12,
+     "end": 2.42
+    },
+    {
+     "text": "It",
+     "start": 2.92,
+     "end": 3.02
+    },
+    {
+     "text": "feels",
+     "start": 3.02,
+     "end": 3.28
+    },
+    {
+     "text": "it.",
+     "start": 3.28,
+     "end": 3.54
+    }
+   ],
+   "emph": {
+    "feels": "accent"
+   }
+  },
+  {
+   "id": "tube",
+   "text": "Near the spout's tip sits a tiny hole. A thin air tube runs from it to the handle.",
+   "start": 3.76,
+   "end": 9.555,
+   "words": [
+    {
+     "text": "Near",
+     "start": 3.76,
+     "end": 3.94
+    },
+    {
+     "text": "the",
+     "start": 3.94,
+     "end": 4.12
+    },
+    {
+     "text": "spout's",
+     "start": 4.12,
+     "end": 4.56
+    },
+    {
+     "text": "tip",
+     "start": 4.56,
+     "end": 4.74
+    },
+    {
+     "text": "sits",
+     "start": 4.74,
+     "end": 4.98
+    },
+    {
+     "text": "a",
+     "start": 4.98,
+     "end": 5.18
+    },
+    {
+     "text": "tiny",
+     "start": 5.18,
+     "end": 5.42
+    },
+    {
+     "text": "hole.",
+     "start": 5.42,
+     "end": 5.76
+    },
+    {
+     "text": "A",
+     "start": 6.5,
+     "end": 6.56
+    },
+    {
+     "text": "thin",
+     "start": 6.56,
+     "end": 6.86
+    },
+    {
+     "text": "air",
+     "start": 6.86,
+     "end": 7.08
+    },
+    {
+     "text": "tube",
+     "start": 7.08,
+     "end": 7.48
+    },
+    {
+     "text": "runs",
+     "start": 7.48,
+     "end": 7.78
+    },
+    {
+     "text": "from",
+     "start": 7.78,
+     "end": 8.06
+    },
+    {
+     "text": "it",
+     "start": 8.06,
+     "end": 8.2
+    },
+    {
+     "text": "to",
+     "start": 8.2,
+     "end": 8.32
+    },
+    {
+     "text": "the",
+     "start": 8.32,
+     "end": 8.44
+    },
+    {
+     "text": "handle.",
+     "start": 8.44,
+     "end": 8.74
+    }
+   ],
+   "emph": {
+    "hole": "accent",
+    "air tube": "air"
+   }
+  },
+  {
+   "id": "throat",
+   "text": "Fuel rushing through a narrow throat in the handle sucks air in through that tube.",
+   "start": 9.755,
+   "end": 14.005,
+   "words": [
+    {
+     "text": "Fuel",
+     "start": 9.755,
+     "end": 10.115
+    },
+    {
+     "text": "rushing",
+     "start": 10.115,
+     "end": 10.555
+    },
+    {
+     "text": "through",
+     "start": 10.555,
+     "end": 10.835
+    },
+    {
+     "text": "a",
+     "start": 10.835,
+     "end": 11.015
+    },
+    {
+     "text": "narrow",
+     "start": 11.015,
+     "end": 11.235
+    },
+    {
+     "text": "throat",
+     "start": 11.235,
+     "end": 11.615
+    },
+    {
+     "text": "in",
+     "start": 11.615,
+     "end": 11.755
+    },
+    {
+     "text": "the",
+     "start": 11.755,
+     "end": 11.855
+    },
+    {
+     "text": "handle",
+     "start": 11.855,
+     "end": 12.175
+    },
+    {
+     "text": "sucks",
+     "start": 12.175,
+     "end": 12.615
+    },
+    {
+     "text": "air",
+     "start": 12.615,
+     "end": 12.955
+    },
+    {
+     "text": "in",
+     "start": 12.955,
+     "end": 13.195
+    },
+    {
+     "text": "through",
+     "start": 13.195,
+     "end": 13.395
+    },
+    {
+     "text": "that",
+     "start": 13.395,
+     "end": 13.595
+    },
+    {
+     "text": "tube.",
+     "start": 13.595,
+     "end": 13.835
+    }
+   ],
+   "emph": {
+    "narrow throat": "accent",
+    "air": "air"
+   }
+  },
+  {
+   "id": "open",
+   "text": "While the hole is open, air streams in, and the suction stays weak.",
+   "start": 14.205,
+   "end": 17.765,
+   "words": [
+    {
+     "text": "While",
+     "start": 14.205,
+     "end": 14.365
+    },
+    {
+     "text": "the",
+     "start": 14.365,
+     "end": 14.505
+    },
+    {
+     "text": "hole",
+     "start": 14.505,
+     "end": 14.685
+    },
+    {
+     "text": "is",
+     "start": 14.685,
+     "end": 14.845
+    },
+    {
+     "text": "open,",
+     "start": 14.845,
+     "end": 15.185
+    },
+    {
+     "text": "air",
+     "start": 15.405,
+     "end": 15.505
+    },
+    {
+     "text": "streams",
+     "start": 15.505,
+     "end": 15.805
+    },
+    {
+     "text": "in,",
+     "start": 15.805,
+     "end": 16.145
+    },
+    {
+     "text": "and",
+     "start": 16.365,
+     "end": 16.505
+    },
+    {
+     "text": "the",
+     "start": 16.505,
+     "end": 16.605
+    },
+    {
+     "text": "suction",
+     "start": 16.605,
+     "end": 17.005
+    },
+    {
+     "text": "stays",
+     "start": 17.005,
+     "end": 17.305
+    },
+    {
+     "text": "weak.",
+     "start": 17.305,
+     "end": 17.645
+    }
+   ],
+   "emph": {
+    "open": "go"
+   }
+  },
+  {
+   "id": "cover",
+   "text": "When the fuel rises over the hole, the air is cut off.",
+   "start": 17.965,
+   "end": 20.745,
+   "words": [
+    {
+     "text": "When",
+     "start": 17.965,
+     "end": 18.085
+    },
+    {
+     "text": "the",
+     "start": 18.085,
+     "end": 18.245
+    },
+    {
+     "text": "fuel",
+     "start": 18.245,
+     "end": 18.465
+    },
+    {
+     "text": "rises",
+     "start": 18.465,
+     "end": 18.945
+    },
+    {
+     "text": "over",
+     "start": 18.945,
+     "end": 19.205
+    },
+    {
+     "text": "the",
+     "start": 19.205,
+     "end": 19.325
+    },
+    {
+     "text": "hole,",
+     "start": 19.325,
+     "end": 19.565
+    },
+    {
+     "text": "the",
+     "start": 19.725,
+     "end": 19.825
+    },
+    {
+     "text": "air",
+     "start": 19.825,
+     "end": 20.005
+    },
+    {
+     "text": "is",
+     "start": 20.005,
+     "end": 20.165
+    },
+    {
+     "text": "cut",
+     "start": 20.165,
+     "end": 20.325
+    },
+    {
+     "text": "off.",
+     "start": 20.325,
+     "end": 20.585
+    }
+   ],
+   "emph": {
+    "cut off": "stop"
+   }
+  },
+  {
+   "id": "lift",
+   "text": "The suction builds and pulls a rubber diaphragm, which trips a latch.",
+   "start": 20.945,
+   "end": 24.995,
+   "words": [
+    {
+     "text": "The",
+     "start": 20.945,
+     "end": 21.085
+    },
+    {
+     "text": "suction",
+     "start": 21.085,
+     "end": 21.445
+    },
+    {
+     "text": "builds",
+     "start": 21.445,
+     "end": 21.825
+    },
+    {
+     "text": "and",
+     "start": 21.825,
+     "end": 22.065
+    },
+    {
+     "text": "pulls",
+     "start": 22.065,
+     "end": 22.305
+    },
+    {
+     "text": "a",
+     "start": 22.305,
+     "end": 22.465
+    },
+    {
+     "text": "rubber",
+     "start": 22.465,
+     "end": 22.685
+    },
+    {
+     "text": "diaphragm,",
+     "start": 22.685,
+     "end": 23.665
+    },
+    {
+     "text": "which",
+     "start": 23.865,
+     "end": 24.045
+    },
+    {
+     "text": "trips",
+     "start": 24.045,
+     "end": 24.345
+    },
+    {
+     "text": "a",
+     "start": 24.345,
+     "end": 24.525
+    },
+    {
+     "text": "latch.",
+     "start": 24.525,
+     "end": 24.745
+    }
+   ],
+   "emph": {
+    "diaphragm": "hot",
+    "latch": "accent"
+   }
+  },
+  {
+   "id": "snap",
+   "text": "A spring snaps the valve shut.",
+   "start": 25.195,
+   "end": 27.015,
+   "words": [
+    {
+     "text": "A",
+     "start": 25.195,
+     "end": 25.335
+    },
+    {
+     "text": "spring",
+     "start": 25.335,
+     "end": 25.675
+    },
+    {
+     "text": "snaps",
+     "start": 25.675,
+     "end": 26.135
+    },
+    {
+     "text": "the",
+     "start": 26.135,
+     "end": 26.375
+    },
+    {
+     "text": "valve",
+     "start": 26.375,
+     "end": 26.615
+    },
+    {
+     "text": "shut.",
+     "start": 26.615,
+     "end": 26.895
+    }
+   ],
+   "emph": {
+    "shut": "stop"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "If fuel splashes back over the hole, it clicks off early.",
+   "start": 27.215,
+   "end": 30.927,
+   "words": [
+    {
+     "text": "If",
+     "start": 27.215,
+     "end": 27.375
+    },
+    {
+     "text": "fuel",
+     "start": 27.375,
+     "end": 27.655
+    },
+    {
+     "text": "splashes",
+     "start": 27.655,
+     "end": 28.135
+    },
+    {
+     "text": "back",
+     "start": 28.135,
+     "end": 28.435
+    },
+    {
+     "text": "over",
+     "start": 28.435,
+     "end": 28.615
+    },
+    {
+     "text": "the",
+     "start": 28.615,
+     "end": 28.735
+    },
+    {
+     "text": "hole,",
+     "start": 28.735,
+     "end": 29.055
+    },
+    {
+     "text": "it",
+     "start": 29.395,
+     "end": 29.495
+    },
+    {
+     "text": "clicks",
+     "start": 29.495,
+     "end": 29.695
+    },
+    {
+     "text": "off",
+     "start": 29.695,
+     "end": 29.975
+    },
+    {
+     "text": "early.",
+     "start": 29.975,
+     "end": 30.315
+    }
+   ],
+   "emph": {
+    "early": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So every time you fill up,",
+   "start": 31.127,
+   "end": 32.347,
+   "words": [
+    {
+     "text": "So",
+     "start": 31.127,
+     "end": 31.287
+    },
+    {
+     "text": "every",
+     "start": 31.287,
+     "end": 31.507
+    },
+    {
+     "text": "time",
+     "start": 31.507,
+     "end": 31.707
+    },
+    {
+     "text": "you",
+     "start": 31.707,
+     "end": 31.867
+    },
+    {
+     "text": "fill",
+     "start": 31.867,
+     "end": 32.047
+    },
+    {
+     "text": "up,",
+     "start": 32.047,
+     "end": 32.267
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
