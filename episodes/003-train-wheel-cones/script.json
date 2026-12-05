@@ -1,0 +1,72 @@
+{
+  "id": "003-train-wheel-cones",
+  "title": "Train wheels aren't flat. Here's why",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Your train has no steering wheel, yet it follows every curve.",
+      "emph": {
+        "every curve": "accent"
+      }
+    },
+    {
+      "id": "axle",
+      "text": "Both wheels are pressed onto one solid axle, so they turn together.",
+      "emph": {
+        "axle": "accent"
+      }
+    },
+    {
+      "id": "curve",
+      "text": "On a curve, the outer rail is longer. That wheel has farther to go.",
+      "emph": {
+        "outer rail": "hot"
+      }
+    },
+    {
+      "id": "cone",
+      "text": "The treads aren't flat. They're slight cones, bigger toward the middle.",
+      "emph": {
+        "cones": "accent"
+      }
+    },
+    {
+      "id": "slide",
+      "text": "In a curve, the axle drifts outward. The outer wheel rolls on its wide part, the inner on its narrow part.",
+      "emph": {
+        "wide part": "hot",
+        "narrow part": "cold"
+      }
+    },
+    {
+      "id": "circle",
+      "text": "A wider circle covers more track with every turn.",
+      "emph": {
+        "more track": "hot"
+      }
+    },
+    {
+      "id": "steer",
+      "text": "So the axle steers itself round.",
+      "emph": {
+        "steers itself": "go"
+      }
+    },
+    {
+      "id": "flange",
+      "text": "The flanges? Just a backstop for sharp curves.",
+      "emph": {
+        "backstop": "accent"
+      }
+    },
+    {
+      "id": "loop",
+      "text": "So every time you take a curve,",
+      "gap_after": 0.0
+    }
+  ]
+}
