@@ -1,0 +1,19 @@
+{
+  "id": "004-washing-machine-concrete-block",
+  "title": "Your washer is hiding a concrete block",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook", "text": "Your washing machine is carrying a block of concrete around.", "emph": { "concrete": "accent" } },
+    { "id": "part", "text": "The drum spins inside a tub that hangs on springs, free to swing.", "emph": { "tub": "cold" } },
+    { "id": "problem", "text": "In a fast spin, wet laundry bunches up on one side of the drum.", "emph": { "wet laundry": "hot" } },
+    { "id": "yank", "text": "That lump whirls round twenty times a second, yanking on the tub.", "emph": { "yanking": "hot" } },
+    { "id": "bolt", "text": "But the concrete is bolted to the tub, so the tub is very heavy.", "emph": { "concrete": "accent", "very heavy": "accent" } },
+    { "id": "mass", "text": "The same yank has to move all that mass, so the tub barely shifts.", "emph": { "barely shifts": "go" } },
+    { "id": "payoff", "text": "The weight keeps it steady.", "emph": { "steady": "go" } },
+    { "id": "twist", "text": "Without it, the same spin would shake the machine right across the floor.", "emph": { "shake": "stop" } },
+    { "id": "loop", "text": "So every time your washer hits full spin,", "gap_after": 0.0 }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Your washer is hiding a concrete block",
+  "description": "A front-loader's tub hangs on springs and carries concrete counterweights. When wet laundry bunches up in a fast spin, the extra mass keeps the tub's wobble small, so the machine stays put.",
+  "hashtags": ["#howitworks", "#engineering", "#washingmachine"],
+  "sources": [
+    "Wikipedia, \"Washing machine\" (front-loader construction: the drum turns inside a tub that is suspended on springs and dampers and weighted with concrete counterweights to limit vibration from unbalanced loads) — https://en.wikipedia.org/wiki/Washing_machine",
+    "Explain That Stuff, \"Washing machines\" and appliance repair manuals (e.g. the counterweight sections of front-loader service guides): the concrete blocks are bolted to the outer tub to add mass and damp the spin's imbalance — https://www.explainthatstuff.com/washingmachines.html"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Washing machine\"; Explain That Stuff \"Washing machines\"; front-loader service manuals (counterweights). Simplified: the drum is shown turning about 1.5 times a second (a real spin is up to about 20 times a second at 1,200 rpm), the tub's wobble is drawn much larger, the tub's mass is shown roughly tripled by the concrete, and the friction dampers are drawn but not explained.",
+  "thumbnail": { "cue": "hook:concrete", "offset": 0.3 }
+}
