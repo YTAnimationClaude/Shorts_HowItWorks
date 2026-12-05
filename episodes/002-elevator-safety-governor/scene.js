@@ -386,8 +386,8 @@ export default {
       ...whipIn(tSafe, { center: [0.0, 0.3, 0], width: 3.4, az: -22, el: 9 }, 45),
       [tWedges + 0.2, { center: [-0.1, 0.15, 0], width: 3.2, az: -14, el: 8 }, 'inOut'],
       [tContact - 0.1, { center: [0.0, 0.25, 0], width: 3.1, az: -10, el: 8 }, 'linear'],
-      [tTighter + 0.3, { center: [0.05, 0.1, 0], width: 2.6, az: -3, el: 6 }, 'inOut'],
-      [tStop - 0.1, { center: [0.05, 0.15, 0], width: 2.7, az: 3, el: 6 }, 'linear'],
+      [tTighter + 0.3, { center: [0.1, 0.15, 0], width: 2.95, az: -3, el: 6 }, 'inOut'],
+      [tStop - 0.1, { center: [0.1, 0.2, 0], width: 3.0, az: 3, el: 6 }, 'linear'],
       [T.twist - 0.25, { center: [0.05, 0.2, 0], width: 3.0, az: 6, el: 7 }, 'inOut'],
       ...whipOut(T.twist, { center: [0.05, 0.2, 0], width: 3.05, az: 6, el: 7 }, 40),
       ...whipIn(T.twist, { center: [-0.7, 0.9, 0], width: 5.0, az: -26, el: 8 }, -45),
@@ -487,7 +487,7 @@ export default {
         fallMat.opacity = fa; fallArrow.visible = fa > 0.01;
         if (fallArrow.visible) { const L = 1.0 + 0.25 * pulse(t, tFall + 0.25, 0.5); fallArrow.setFromTo([0.25, 0.75, CD + 0.06], [0.25, 0.75 - L, CD + 0.06], ramp(t, tFall - 0.1, tFall + 0.3, 'outCubic')); }
         // held by the safeties (twist): green markers
-        const ha = t >= T.twist && t < T.loop ? 1 : 0;
+        const ha = 0;   // (markers removed: they sat in the caption zone)
         holdBars.forEach((m) => { m.visible = ha > 0; m.material.color.copy(GREEN); m.material.opacity = 0.9; });
       } else if (set === 'gov') {
         const th = thetaB(t);
@@ -564,7 +564,7 @@ export default {
         const v = vCar(t) / vMax;
         const sa = ramp(t, tSafe + 0.15, tSafe + 0.45) * (v > 0.03 ? 1 : 0);
         speedMat.opacity = sa; speedArrow.visible = sa > 0.01;
-        if (speedArrow.visible) speedArrow.setFromTo([1.28, 1.3, 0.3], [1.28, 1.3 - 1.25 * v, 0.3]);
+        if (speedArrow.visible) speedArrow.setFromTo([1.12, 1.25, 0.3], [1.12, 1.25 - 1.15 * v, 0.3]);
       }
       scene.updateMatrixWorld();
     }
