@@ -1,0 +1,18 @@
+{
+  "id": "003-can-stay-tab-lever",
+  "title": "Why your soda can tab stays on",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",  "text": "You don't pull your can open. You push it in.", "emph": { "push": "accent" } },
+    { "id": "tab",   "text": "The tab is a lever, held by a rivet pressed out of the lid itself.", "emph": { "lever": "cold", "rivet": "accent" } },
+    { "id": "score", "text": "Around the opening, a groove called the score leaves the metal paper thin.", "emph": { "score": "accent" } },
+    { "id": "vent",  "text": "Lift the ring, and the tab pivots on the rivet. Its nose cracks the score first: that's the hiss.", "emph": { "pivots": "accent", "hiss": "air" } },
+    { "id": "push",  "text": "Keep lifting, and the nose shoves the whole panel down into the can.", "emph": { "panel": "hot" } },
+    { "id": "hinge", "text": "It folds in on a hinge, and nothing comes off.", "emph": { "hinge": "accent", "nothing comes off": "go" } },
+    { "id": "twist", "text": "Old pull tabs ripped off completely and became litter. This one stays on.", "emph": { "litter": "stop", "stays on": "go" } },
+    { "id": "loop",  "text": "So the next time you crack one,", "gap_after": 0.0 }
+  ]
+}
