@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "script": "Your train has no steering wheel, yet it follows every curve.",
+  "heard": "Your train has no steering wheel, yet it follows every curve.",
+  "match": 1.0
+ },
+ {
+  "id": "axle",
+  "script": "Both wheels are pressed onto one solid axle, so they turn together.",
+  "heard": "Both wheels are pressed onto one solid axle, so they turn together.",
+  "match": 1.0
+ },
+ {
+  "id": "curve",
+  "script": "On a curve, the outer rail is longer. That wheel has farther to go.",
+  "heard": "On a curve, the outer rail is longer. That wheel has farther to go.",
+  "match": 1.0
+ },
+ {
+  "id": "cone",
+  "script": "The treads aren't flat. They're slight cones, bigger toward the middle.",
+  "heard": "The treads aren't flat. They're slight cones, bigger toward the middle.",
+  "match": 1.0
+ },
+ {
+  "id": "slide",
+  "script": "In a curve, the axle drifts outward. The outer wheel rolls on its wide part, the inner on its narrow part.",
+  "heard": "In a curve, the axle drifts outward. The outer wheel rolls on its wide part, the inner on its narrow part.",
+  "match": 1.0
+ },
+ {
+  "id": "circle",
+  "script": "A wider circle covers more track with every turn.",
+  "heard": "A wider circle covers more track with every turn.",
+  "match": 1.0
+ },
+ {
+  "id": "steer",
+  "script": "So the axle steers itself round.",
+  "heard": "So the axle steers itself round.",
+  "match": 1.0
+ },
+ {
+  "id": "flange",
+  "script": "The flanges? Just a backstop for sharp curves.",
+  "heard": "The flanges? Just a backstop for sharp curves.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So every time you take a curve,",
+  "heard": "so every time you take a curve,",
+  "match": 1.0
+ }
+]

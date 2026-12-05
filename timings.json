@@ -1,0 +1,722 @@
+{
+ "episode": "003-train-wheel-cones",
+ "fps": 30,
+ "frames": 950,
+ "duration": 31.666666666666668,
+ "words": 99,
+ "wpm": 187.6,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.02,
+  "hook:your": 0.0,
+  "hook:train": 0.12,
+  "hook:has": 0.36,
+  "hook:no": 0.56,
+  "hook:steering": 0.74,
+  "hook:wheel": 1.08,
+  "hook:yet": 1.68,
+  "hook:it": 1.86,
+  "hook:follows": 2.0,
+  "hook:every": 2.22,
+  "hook:curve": 2.52,
+  "axle": 3.22,
+  "axle.end": 7.36,
+  "axle:both": 3.22,
+  "axle:wheels": 3.5,
+  "axle:are": 3.96,
+  "axle:pressed": 4.22,
+  "axle:onto": 4.5,
+  "axle:one": 4.8,
+  "axle:solid": 5.12,
+  "axle:axle": 5.54,
+  "axle:so": 6.18,
+  "axle:they": 6.4,
+  "axle:turn": 6.56,
+  "axle:together": 6.78,
+  "curve": 7.56,
+  "curve.end": 11.59,
+  "curve:on": 7.56,
+  "curve:a": 7.7,
+  "curve:curve": 7.92,
+  "curve:the": 8.36,
+  "curve:outer": 8.42,
+  "curve:rail": 8.64,
+  "curve:is": 8.94,
+  "curve:longer": 9.12,
+  "curve:that": 10.06,
+  "curve:wheel": 10.18,
+  "curve:has": 10.4,
+  "curve:farther": 10.62,
+  "curve:to": 10.92,
+  "curve:go": 11.18,
+  "cone": 11.79,
+  "cone.end": 15.65,
+  "cone:the": 11.79,
+  "cone:treads": 11.91,
+  "cone:aren't": 12.27,
+  "cone:flat": 12.51,
+  "cone:they're": 13.45,
+  "cone:slight": 13.63,
+  "cone:cones": 13.87,
+  "cone:bigger": 14.65,
+  "cone:toward": 14.87,
+  "cone:the#2": 15.15,
+  "cone:middle": 15.31,
+  "slide": 15.85,
+  "slide.end": 22.01,
+  "slide:in": 15.85,
+  "slide:a": 16.01,
+  "slide:curve": 16.21,
+  "slide:the": 16.59,
+  "slide:axle": 16.63,
+  "slide:drifts": 17.01,
+  "slide:outward": 17.39,
+  "slide:the#2": 18.21,
+  "slide:outer": 18.27,
+  "slide:wheel": 18.51,
+  "slide:rolls": 18.81,
+  "slide:on": 19.17,
+  "slide:its": 19.37,
+  "slide:wide": 19.53,
+  "slide:part": 19.83,
+  "slide:the#3": 20.61,
+  "slide:inner": 20.75,
+  "slide:on#2": 20.97,
+  "slide:its#2": 21.21,
+  "slide:narrow": 21.37,
+  "slide:part#2": 21.57,
+  "circle": 22.21,
+  "circle.end": 24.86,
+  "circle:a": 22.21,
+  "circle:wider": 22.37,
+  "circle:circle": 22.69,
+  "circle:covers": 23.09,
+  "circle:more": 23.47,
+  "circle:track": 23.73,
+  "circle:with": 24.07,
+  "circle:every": 24.23,
+  "circle:turn": 24.45,
+  "steer": 25.06,
+  "steer.end": 26.96,
+  "steer:so": 25.06,
+  "steer:the": 25.22,
+  "steer:axle": 25.36,
+  "steer:steers": 25.72,
+  "steer:itself": 26.16,
+  "steer:round": 26.44,
+  "flange": 27.16,
+  "flange.end": 29.95,
+  "flange:the": 27.16,
+  "flange:flanges": 27.3,
+  "flange:just": 28.2,
+  "flange:a": 28.26,
+  "flange:backstop": 28.4,
+  "flange:for": 28.9,
+  "flange:sharp": 29.14,
+  "flange:curves": 29.38,
+  "loop": 30.15,
+  "loop.end": 31.65,
+  "loop:so": 30.15,
+  "loop:every": 30.31,
+  "loop:time": 30.53,
+  "loop:you": 30.73,
+  "loop:take": 30.89,
+  "loop:a": 31.03,
+  "loop:curve": 31.19
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your train has no steering wheel, yet it follows every curve.",
+   "start": 0.0,
+   "end": 3.02,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "text": "train",
+     "start": 0.12,
+     "end": 0.36
+    },
+    {
+     "text": "has",
+     "start": 0.36,
+     "end": 0.56
+    },
+    {
+     "text": "no",
+     "start": 0.56,
+     "end": 0.74
+    },
+    {
+     "text": "steering",
+     "start": 0.74,
+     "end": 1.08
+    },
+    {
+     "text": "wheel,",
+     "start": 1.08,
+     "end": 1.46
+    },
+    {
+     "text": "yet",
+     "start": 1.68,
+     "end": 1.86
+    },
+    {
+     "text": "it",
+     "start": 1.86,
+     "end": 2.0
+    },
+    {
+     "text": "follows",
+     "start": 2.0,
+     "end": 2.22
+    },
+    {
+     "text": "every",
+     "start": 2.22,
+     "end": 2.52
+    },
+    {
+     "text": "curve.",
+     "start": 2.52,
+     "end": 2.82
+    }
+   ],
+   "emph": {
+    "every curve": "accent"
+   }
+  },
+  {
+   "id": "axle",
+   "text": "Both wheels are pressed onto one solid axle, so they turn together.",
+   "start": 3.22,
+   "end": 7.36,
+   "words": [
+    {
+     "text": "Both",
+     "start": 3.22,
+     "end": 3.5
+    },
+    {
+     "text": "wheels",
+     "start": 3.5,
+     "end": 3.96
+    },
+    {
+     "text": "are",
+     "start": 3.96,
+     "end": 4.22
+    },
+    {
+     "text": "pressed",
+     "start": 4.22,
+     "end": 4.5
+    },
+    {
+     "text": "onto",
+     "start": 4.5,
+     "end": 4.8
+    },
+    {
+     "text": "one",
+     "start": 4.8,
+     "end": 5.12
+    },
+    {
+     "text": "solid",
+     "start": 5.12,
+     "end": 5.54
+    },
+    {
+     "text": "axle,",
+     "start": 5.54,
+     "end": 5.96
+    },
+    {
+     "text": "so",
+     "start": 6.18,
+     "end": 6.4
+    },
+    {
+     "text": "they",
+     "start": 6.4,
+     "end": 6.56
+    },
+    {
+     "text": "turn",
+     "start": 6.56,
+     "end": 6.78
+    },
+    {
+     "text": "together.",
+     "start": 6.78,
+     "end": 7.14
+    }
+   ],
+   "emph": {
+    "axle": "accent"
+   }
+  },
+  {
+   "id": "curve",
+   "text": "On a curve, the outer rail is longer. That wheel has farther to go.",
+   "start": 7.56,
+   "end": 11.59,
+   "words": [
+    {
+     "text": "On",
+     "start": 7.56,
+     "end": 7.7
+    },
+    {
+     "text": "a",
+     "start": 7.7,
+     "end": 7.92
+    },
+    {
+     "text": "curve,",
+     "start": 7.92,
+     "end": 8.16
+    },
+    {
+     "text": "the",
+     "start": 8.36,
+     "end": 8.42
+    },
+    {
+     "text": "outer",
+     "start": 8.42,
+     "end": 8.64
+    },
+    {
+     "text": "rail",
+     "start": 8.64,
+     "end": 8.94
+    },
+    {
+     "text": "is",
+     "start": 8.94,
+     "end": 9.12
+    },
+    {
+     "text": "longer.",
+     "start": 9.12,
+     "end": 9.54
+    },
+    {
+     "text": "That",
+     "start": 10.06,
+     "end": 10.18
+    },
+    {
+     "text": "wheel",
+     "start": 10.18,
+     "end": 10.4
+    },
+    {
+     "text": "has",
+     "start": 10.4,
+     "end": 10.62
+    },
+    {
+     "text": "farther",
+     "start": 10.62,
+     "end": 10.92
+    },
+    {
+     "text": "to",
+     "start": 10.92,
+     "end": 11.18
+    },
+    {
+     "text": "go.",
+     "start": 11.18,
+     "end": 11.42
+    }
+   ],
+   "emph": {
+    "outer rail": "hot"
+   }
+  },
+  {
+   "id": "cone",
+   "text": "The treads aren't flat. They're slight cones, bigger toward the middle.",
+   "start": 11.79,
+   "end": 15.65,
+   "words": [
+    {
+     "text": "The",
+     "start": 11.79,
+     "end": 11.91
+    },
+    {
+     "text": "treads",
+     "start": 11.91,
+     "end": 12.27
+    },
+    {
+     "text": "aren't",
+     "start": 12.27,
+     "end": 12.51
+    },
+    {
+     "text": "flat.",
+     "start": 12.51,
+     "end": 12.79
+    },
+    {
+     "text": "They're",
+     "start": 13.45,
+     "end": 13.63
+    },
+    {
+     "text": "slight",
+     "start": 13.63,
+     "end": 13.87
+    },
+    {
+     "text": "cones,",
+     "start": 13.87,
+     "end": 14.39
+    },
+    {
+     "text": "bigger",
+     "start": 14.65,
+     "end": 14.87
+    },
+    {
+     "text": "toward",
+     "start": 14.87,
+     "end": 15.15
+    },
+    {
+     "text": "the",
+     "start": 15.15,
+     "end": 15.31
+    },
+    {
+     "text": "middle.",
+     "start": 15.31,
+     "end": 15.47
+    }
+   ],
+   "emph": {
+    "cones": "accent"
+   }
+  },
+  {
+   "id": "slide",
+   "text": "In a curve, the axle drifts outward. The outer wheel rolls on its wide part, the inner on its narrow part.",
+   "start": 15.85,
+   "end": 22.01,
+   "words": [
+    {
+     "text": "In",
+     "start": 15.85,
+     "end": 16.01
+    },
+    {
+     "text": "a",
+     "start": 16.01,
+     "end": 16.21
+    },
+    {
+     "text": "curve,",
+     "start": 16.21,
+     "end": 16.41
+    },
+    {
+     "text": "the",
+     "start": 16.59,
+     "end": 16.63
+    },
+    {
+     "text": "axle",
+     "start": 16.63,
+     "end": 17.01
+    },
+    {
+     "text": "drifts",
+     "start": 17.01,
+     "end": 17.39
+    },
+    {
+     "text": "outward.",
+     "start": 17.39,
+     "end": 17.73
+    },
+    {
+     "text": "The",
+     "start": 18.21,
+     "end": 18.27
+    },
+    {
+     "text": "outer",
+     "start": 18.27,
+     "end": 18.51
+    },
+    {
+     "text": "wheel",
+     "start": 18.51,
+     "end": 18.81
+    },
+    {
+     "text": "rolls",
+     "start": 18.81,
+     "end": 19.17
+    },
+    {
+     "text": "on",
+     "start": 19.17,
+     "end": 19.37
+    },
+    {
+     "text": "its",
+     "start": 19.37,
+     "end": 19.53
+    },
+    {
+     "text": "wide",
+     "start": 19.53,
+     "end": 19.83
+    },
+    {
+     "text": "part,",
+     "start": 19.83,
+     "end": 20.15
+    },
+    {
+     "text": "the",
+     "start": 20.61,
+     "end": 20.75
+    },
+    {
+     "text": "inner",
+     "start": 20.75,
+     "end": 20.97
+    },
+    {
+     "text": "on",
+     "start": 20.97,
+     "end": 21.21
+    },
+    {
+     "text": "its",
+     "start": 21.21,
+     "end": 21.37
+    },
+    {
+     "text": "narrow",
+     "start": 21.37,
+     "end": 21.57
+    },
+    {
+     "text": "part.",
+     "start": 21.57,
+     "end": 21.89
+    }
+   ],
+   "emph": {
+    "wide part": "hot",
+    "narrow part": "cold"
+   }
+  },
+  {
+   "id": "circle",
+   "text": "A wider circle covers more track with every turn.",
+   "start": 22.21,
+   "end": 24.86,
+   "words": [
+    {
+     "text": "A",
+     "start": 22.21,
+     "end": 22.37
+    },
+    {
+     "text": "wider",
+     "start": 22.37,
+     "end": 22.69
+    },
+    {
+     "text": "circle",
+     "start": 22.69,
+     "end": 23.09
+    },
+    {
+     "text": "covers",
+     "start": 23.09,
+     "end": 23.47
+    },
+    {
+     "text": "more",
+     "start": 23.47,
+     "end": 23.73
+    },
+    {
+     "text": "track",
+     "start": 23.73,
+     "end": 24.07
+    },
+    {
+     "text": "with",
+     "start": 24.07,
+     "end": 24.23
+    },
+    {
+     "text": "every",
+     "start": 24.23,
+     "end": 24.45
+    },
+    {
+     "text": "turn.",
+     "start": 24.45,
+     "end": 24.73
+    }
+   ],
+   "emph": {
+    "more track": "hot"
+   }
+  },
+  {
+   "id": "steer",
+   "text": "So the axle steers itself round.",
+   "start": 25.06,
+   "end": 26.96,
+   "words": [
+    {
+     "text": "So",
+     "start": 25.06,
+     "end": 25.22
+    },
+    {
+     "text": "the",
+     "start": 25.22,
+     "end": 25.36
+    },
+    {
+     "text": "axle",
+     "start": 25.36,
+     "end": 25.72
+    },
+    {
+     "text": "steers",
+     "start": 25.72,
+     "end": 26.16
+    },
+    {
+     "text": "itself",
+     "start": 26.16,
+     "end": 26.44
+    },
+    {
+     "text": "round.",
+     "start": 26.44,
+     "end": 26.76
+    }
+   ],
+   "emph": {
+    "steers itself": "go"
+   }
+  },
+  {
+   "id": "flange",
+   "text": "The flanges? Just a backstop for sharp curves.",
+   "start": 27.16,
+   "end": 29.95,
+   "words": [
+    {
+     "text": "The",
+     "start": 27.16,
+     "end": 27.3
+    },
+    {
+     "text": "flanges?",
+     "start": 27.3,
+     "end": 27.68
+    },
+    {
+     "text": "Just",
+     "start": 28.2,
+     "end": 28.26
+    },
+    {
+     "text": "a",
+     "start": 28.26,
+     "end": 28.4
+    },
+    {
+     "text": "backstop",
+     "start": 28.4,
+     "end": 28.9
+    },
+    {
+     "text": "for",
+     "start": 28.9,
+     "end": 29.14
+    },
+    {
+     "text": "sharp",
+     "start": 29.14,
+     "end": 29.38
+    },
+    {
+     "text": "curves.",
+     "start": 29.38,
+     "end": 29.8
+    }
+   ],
+   "emph": {
+    "backstop": "accent"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So every time you take a curve,",
+   "start": 30.15,
+   "end": 31.65,
+   "words": [
+    {
+     "text": "So",
+     "start": 30.15,
+     "end": 30.31
+    },
+    {
+     "text": "every",
+     "start": 30.31,
+     "end": 30.53
+    },
+    {
+     "text": "time",
+     "start": 30.53,
+     "end": 30.73
+    },
+    {
+     "text": "you",
+     "start": 30.73,
+     "end": 30.89
+    },
+    {
+     "text": "take",
+     "start": 30.89,
+     "end": 31.03
+    },
+    {
+     "text": "a",
+     "start": 31.03,
+     "end": 31.19
+    },
+    {
+     "text": "curve,",
+     "start": 31.19,
+     "end": 31.47
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

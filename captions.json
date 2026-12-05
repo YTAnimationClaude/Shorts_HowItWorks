@@ -1,0 +1,806 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "train",
+    "start": 0.12,
+    "end": 0.36
+   },
+   {
+    "text": "has",
+    "start": 0.36,
+    "end": 0.56
+   }
+  ],
+  "start": 0.0,
+  "end": 0.56
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "no",
+    "start": 0.56,
+    "end": 0.74
+   },
+   {
+    "text": "steering",
+    "start": 0.74,
+    "end": 1.08
+   }
+  ],
+  "start": 0.56,
+  "end": 1.08
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "wheel",
+    "start": 1.08,
+    "end": 1.46
+   }
+  ],
+  "start": 1.08,
+  "end": 1.68
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "yet",
+    "start": 1.68,
+    "end": 1.86
+   },
+   {
+    "text": "it",
+    "start": 1.86,
+    "end": 2.0
+   },
+   {
+    "text": "follows",
+    "start": 2.0,
+    "end": 2.22
+   }
+  ],
+  "start": 1.68,
+  "end": 2.22
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "every",
+    "start": 2.22,
+    "end": 2.52,
+    "emph": "accent"
+   },
+   {
+    "text": "curve",
+    "start": 2.52,
+    "end": 2.82,
+    "emph": "accent"
+   }
+  ],
+  "start": 2.22,
+  "end": 3.22
+ },
+ {
+  "line": "axle",
+  "words": [
+   {
+    "text": "Both",
+    "start": 3.22,
+    "end": 3.5
+   },
+   {
+    "text": "wheels",
+    "start": 3.5,
+    "end": 3.96
+   },
+   {
+    "text": "are",
+    "start": 3.96,
+    "end": 4.22
+   }
+  ],
+  "start": 3.22,
+  "end": 4.22
+ },
+ {
+  "line": "axle",
+  "words": [
+   {
+    "text": "pressed",
+    "start": 4.22,
+    "end": 4.5
+   },
+   {
+    "text": "onto",
+    "start": 4.5,
+    "end": 4.8
+   },
+   {
+    "text": "one",
+    "start": 4.8,
+    "end": 5.12
+   }
+  ],
+  "start": 4.22,
+  "end": 5.12
+ },
+ {
+  "line": "axle",
+  "words": [
+   {
+    "text": "solid",
+    "start": 5.12,
+    "end": 5.54
+   },
+   {
+    "text": "axle",
+    "start": 5.54,
+    "end": 5.96,
+    "emph": "accent"
+   }
+  ],
+  "start": 5.12,
+  "end": 6.18
+ },
+ {
+  "line": "axle",
+  "words": [
+   {
+    "text": "so",
+    "start": 6.18,
+    "end": 6.4
+   },
+   {
+    "text": "they",
+    "start": 6.4,
+    "end": 6.56
+   },
+   {
+    "text": "turn",
+    "start": 6.56,
+    "end": 6.78
+   }
+  ],
+  "start": 6.18,
+  "end": 6.78
+ },
+ {
+  "line": "axle",
+  "words": [
+   {
+    "text": "together",
+    "start": 6.78,
+    "end": 7.14
+   }
+  ],
+  "start": 6.78,
+  "end": 7.56
+ },
+ {
+  "line": "curve",
+  "words": [
+   {
+    "text": "On",
+    "start": 7.56,
+    "end": 7.7
+   },
+   {
+    "text": "a",
+    "start": 7.7,
+    "end": 7.92
+   },
+   {
+    "text": "curve",
+    "start": 7.92,
+    "end": 8.16
+   }
+  ],
+  "start": 7.56,
+  "end": 8.36
+ },
+ {
+  "line": "curve",
+  "words": [
+   {
+    "text": "the",
+    "start": 8.36,
+    "end": 8.42
+   },
+   {
+    "text": "outer",
+    "start": 8.42,
+    "end": 8.64,
+    "emph": "hot"
+   },
+   {
+    "text": "rail",
+    "start": 8.64,
+    "end": 8.94,
+    "emph": "hot"
+   }
+  ],
+  "start": 8.36,
+  "end": 8.94
+ },
+ {
+  "line": "curve",
+  "words": [
+   {
+    "text": "is",
+    "start": 8.94,
+    "end": 9.12
+   },
+   {
+    "text": "longer",
+    "start": 9.12,
+    "end": 9.54
+   }
+  ],
+  "start": 8.94,
+  "end": 9.74
+ },
+ {
+  "line": "curve",
+  "words": [
+   {
+    "text": "That",
+    "start": 10.06,
+    "end": 10.18
+   },
+   {
+    "text": "wheel",
+    "start": 10.18,
+    "end": 10.4
+   },
+   {
+    "text": "has",
+    "start": 10.4,
+    "end": 10.62
+   }
+  ],
+  "start": 10.06,
+  "end": 10.62
+ },
+ {
+  "line": "curve",
+  "words": [
+   {
+    "text": "farther",
+    "start": 10.62,
+    "end": 10.92
+   },
+   {
+    "text": "to",
+    "start": 10.92,
+    "end": 11.18
+   },
+   {
+    "text": "go",
+    "start": 11.18,
+    "end": 11.42
+   }
+  ],
+  "start": 10.62,
+  "end": 11.79
+ },
+ {
+  "line": "cone",
+  "words": [
+   {
+    "text": "The",
+    "start": 11.79,
+    "end": 11.91
+   },
+   {
+    "text": "treads",
+    "start": 11.91,
+    "end": 12.27
+   }
+  ],
+  "start": 11.79,
+  "end": 12.27
+ },
+ {
+  "line": "cone",
+  "words": [
+   {
+    "text": "aren't",
+    "start": 12.27,
+    "end": 12.51
+   },
+   {
+    "text": "flat",
+    "start": 12.51,
+    "end": 12.79
+   }
+  ],
+  "start": 12.27,
+  "end": 12.99
+ },
+ {
+  "line": "cone",
+  "words": [
+   {
+    "text": "They're",
+    "start": 13.45,
+    "end": 13.63
+   },
+   {
+    "text": "slight",
+    "start": 13.63,
+    "end": 13.87
+   }
+  ],
+  "start": 13.45,
+  "end": 13.87
+ },
+ {
+  "line": "cone",
+  "words": [
+   {
+    "text": "cones",
+    "start": 13.87,
+    "end": 14.39,
+    "emph": "accent"
+   }
+  ],
+  "start": 13.87,
+  "end": 14.65
+ },
+ {
+  "line": "cone",
+  "words": [
+   {
+    "text": "bigger",
+    "start": 14.65,
+    "end": 14.87
+   },
+   {
+    "text": "toward",
+    "start": 14.87,
+    "end": 15.15
+   }
+  ],
+  "start": 14.65,
+  "end": 15.15
+ },
+ {
+  "line": "cone",
+  "words": [
+   {
+    "text": "the",
+    "start": 15.15,
+    "end": 15.31
+   },
+   {
+    "text": "middle",
+    "start": 15.31,
+    "end": 15.47
+   }
+  ],
+  "start": 15.15,
+  "end": 15.85
+ },
+ {
+  "line": "slide",
+  "words": [
+   {
+    "text": "In",
+    "start": 15.85,
+    "end": 16.01
+   },
+   {
+    "text": "a",
+    "start": 16.01,
+    "end": 16.21
+   },
+   {
+    "text": "curve",
+    "start": 16.21,
+    "end": 16.41
+   }
+  ],
+  "start": 15.85,
+  "end": 16.59
+ },
+ {
+  "line": "slide",
+  "words": [
+   {
+    "text": "the",
+    "start": 16.59,
+    "end": 16.63
+   },
+   {
+    "text": "axle",
+    "start": 16.63,
+    "end": 17.01
+   },
+   {
+    "text": "drifts",
+    "start": 17.01,
+    "end": 17.39
+   }
+  ],
+  "start": 16.59,
+  "end": 17.39
+ },
+ {
+  "line": "slide",
+  "words": [
+   {
+    "text": "outward",
+    "start": 17.39,
+    "end": 17.73
+   }
+  ],
+  "start": 17.39,
+  "end": 17.93
+ },
+ {
+  "line": "slide",
+  "words": [
+   {
+    "text": "The",
+    "start": 18.21,
+    "end": 18.27
+   },
+   {
+    "text": "outer",
+    "start": 18.27,
+    "end": 18.51
+   },
+   {
+    "text": "wheel",
+    "start": 18.51,
+    "end": 18.81
+   }
+  ],
+  "start": 18.21,
+  "end": 18.81
+ },
+ {
+  "line": "slide",
+  "words": [
+   {
+    "text": "rolls",
+    "start": 18.81,
+    "end": 19.17
+   },
+   {
+    "text": "on",
+    "start": 19.17,
+    "end": 19.37
+   },
+   {
+    "text": "its",
+    "start": 19.37,
+    "end": 19.53
+   }
+  ],
+  "start": 18.81,
+  "end": 19.53
+ },
+ {
+  "line": "slide",
+  "words": [
+   {
+    "text": "wide",
+    "start": 19.53,
+    "end": 19.83,
+    "emph": "hot"
+   },
+   {
+    "text": "part",
+    "start": 19.83,
+    "end": 20.15,
+    "emph": "hot"
+   }
+  ],
+  "start": 19.53,
+  "end": 20.35
+ },
+ {
+  "line": "slide",
+  "words": [
+   {
+    "text": "the",
+    "start": 20.61,
+    "end": 20.75
+   },
+   {
+    "text": "inner",
+    "start": 20.75,
+    "end": 20.97
+   },
+   {
+    "text": "on",
+    "start": 20.97,
+    "end": 21.21
+   }
+  ],
+  "start": 20.61,
+  "end": 21.21
+ },
+ {
+  "line": "slide",
+  "words": [
+   {
+    "text": "its",
+    "start": 21.21,
+    "end": 21.37
+   },
+   {
+    "text": "narrow",
+    "start": 21.37,
+    "end": 21.57,
+    "emph": "cold"
+   },
+   {
+    "text": "part",
+    "start": 21.57,
+    "end": 21.89,
+    "emph": "cold"
+   }
+  ],
+  "start": 21.21,
+  "end": 22.21
+ },
+ {
+  "line": "circle",
+  "words": [
+   {
+    "text": "A",
+    "start": 22.21,
+    "end": 22.37
+   },
+   {
+    "text": "wider",
+    "start": 22.37,
+    "end": 22.69
+   },
+   {
+    "text": "circle",
+    "start": 22.69,
+    "end": 23.09
+   }
+  ],
+  "start": 22.21,
+  "end": 23.09
+ },
+ {
+  "line": "circle",
+  "words": [
+   {
+    "text": "covers",
+    "start": 23.09,
+    "end": 23.47
+   },
+   {
+    "text": "more",
+    "start": 23.47,
+    "end": 23.73,
+    "emph": "hot"
+   }
+  ],
+  "start": 23.09,
+  "end": 23.73
+ },
+ {
+  "line": "circle",
+  "words": [
+   {
+    "text": "track",
+    "start": 23.73,
+    "end": 24.07,
+    "emph": "hot"
+   },
+   {
+    "text": "with",
+    "start": 24.07,
+    "end": 24.23
+   },
+   {
+    "text": "every",
+    "start": 24.23,
+    "end": 24.45
+   }
+  ],
+  "start": 23.73,
+  "end": 24.45
+ },
+ {
+  "line": "circle",
+  "words": [
+   {
+    "text": "turn",
+    "start": 24.45,
+    "end": 24.73
+   }
+  ],
+  "start": 24.45,
+  "end": 25.06
+ },
+ {
+  "line": "steer",
+  "words": [
+   {
+    "text": "So",
+    "start": 25.06,
+    "end": 25.22
+   },
+   {
+    "text": "the",
+    "start": 25.22,
+    "end": 25.36
+   },
+   {
+    "text": "axle",
+    "start": 25.36,
+    "end": 25.72
+   }
+  ],
+  "start": 25.06,
+  "end": 25.72
+ },
+ {
+  "line": "steer",
+  "words": [
+   {
+    "text": "steers",
+    "start": 25.72,
+    "end": 26.16,
+    "emph": "go"
+   },
+   {
+    "text": "itself",
+    "start": 26.16,
+    "end": 26.44,
+    "emph": "go"
+   }
+  ],
+  "start": 25.72,
+  "end": 26.44
+ },
+ {
+  "line": "steer",
+  "words": [
+   {
+    "text": "round",
+    "start": 26.44,
+    "end": 26.76
+   }
+  ],
+  "start": 26.44,
+  "end": 27.16
+ },
+ {
+  "line": "flange",
+  "words": [
+   {
+    "text": "The",
+    "start": 27.16,
+    "end": 27.3
+   },
+   {
+    "text": "flanges",
+    "start": 27.3,
+    "end": 27.68
+   }
+  ],
+  "start": 27.16,
+  "end": 27.88
+ },
+ {
+  "line": "flange",
+  "words": [
+   {
+    "text": "Just",
+    "start": 28.2,
+    "end": 28.26
+   },
+   {
+    "text": "a",
+    "start": 28.26,
+    "end": 28.4
+   },
+   {
+    "text": "backstop",
+    "start": 28.4,
+    "end": 28.9,
+    "emph": "accent"
+   }
+  ],
+  "start": 28.2,
+  "end": 28.9
+ },
+ {
+  "line": "flange",
+  "words": [
+   {
+    "text": "for",
+    "start": 28.9,
+    "end": 29.14
+   },
+   {
+    "text": "sharp",
+    "start": 29.14,
+    "end": 29.38
+   },
+   {
+    "text": "curves",
+    "start": 29.38,
+    "end": 29.8
+   }
+  ],
+  "start": 28.9,
+  "end": 30.15
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 30.15,
+    "end": 30.31
+   },
+   {
+    "text": "every",
+    "start": 30.31,
+    "end": 30.53
+   },
+   {
+    "text": "time",
+    "start": 30.53,
+    "end": 30.73
+   }
+  ],
+  "start": 30.15,
+  "end": 30.73
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you",
+    "start": 30.73,
+    "end": 30.89
+   },
+   {
+    "text": "take",
+    "start": 30.89,
+    "end": 31.03
+   },
+   {
+    "text": "a",
+    "start": 31.03,
+    "end": 31.19
+   }
+  ],
+  "start": 30.73,
+  "end": 31.19
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "curve",
+    "start": 31.19,
+    "end": 31.47
+   }
+  ],
+  "start": 31.19,
+  "end": 31.72
+ }
+]
