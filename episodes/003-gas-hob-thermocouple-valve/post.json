@@ -7,5 +7,5 @@
     "EN 30-1-1 domestic cooking appliances burning gas: flame supervision device on every hob burner (BS EN 30-1-1, European standard)"
   ],
   "pinned_comment": "Sources: Wikipedia \"Thermocouple\" (flame-failure safety valves in gas appliances); EN 30-1-1, the European safety standard for gas cookers, which requires a flame supervision device on hob burners. Simplified: the magnet can hold the valve but is too weak to pull it open, which is why you push; the tip takes several seconds to heat and to cool, shown faster here; the knob also turns to set the flame size, which is left out.",
-  "thumbnail": { "cue": "push:burner", "offset": 0.6 }
+  "thumbnail": { "cue": "hook:waiting", "offset": 0.0 }
 }

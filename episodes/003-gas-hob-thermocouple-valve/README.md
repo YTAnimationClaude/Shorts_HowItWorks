@@ -56,6 +56,9 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-05): no reviewer,
 - The knob's own return spring is hidden inside the knob and not drawn.
 
 ## QA record
-- Automated checks: (filled in after the final build)
+- Automated checks (final build, 2026-12-05, ElevenLabs "Brian", one take): ALL AUTOMATED CHECKS PASSED — 30.53 s,
+  198.5 wpm (101 words; Brian read faster than the free voice's 184 wpm, inside QA's limit, above the 175–195
+  target; kept, one take only), -14.1 LUFS / -2.3 dBTP, 39/39 captions in sync, speech recogniser 100%.
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: contact sheets before the paid take
+- Frames looked at: draft contact sheets and stills before the paid take (one fix round on framing); final contact
+  sheets; thumbnail (hook moment, no reveal).
