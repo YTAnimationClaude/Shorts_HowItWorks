@@ -55,7 +55,7 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-05): no reviewer,
   cam harder against its ledge.
 
 ## QA record
-- Automated checks: (filled in after the final build)
+- Automated checks: ALL AUTOMATED CHECKS PASSED (final, Brian): 31.77 s, 194.5 wpm, -14.1 LUFS / -2.5 dBTP, 44/44 captions in sync, loop diff 0.20
 - Voice: one ElevenLabs take (Brian), every line heard word-for-word; it came out at 203 wpm with 0.3 s pauses, so
   the same take was re-timed from its saved audio with 0.46 s pauses (195 wpm, 31.8 s). No second generation.
   Take on branch `voice/003-click-pen-cam` (first commit as generated, second re-timed).
