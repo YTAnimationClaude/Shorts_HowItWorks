@@ -3,7 +3,7 @@
   "title": "Your washer is hiding a concrete block",
   "voice": "am_michael",
   "speed": 1.0,
-  "gap": 0.2,
+  "gap": 0.42,
   "tail": 0.0,
   "lines": [
     { "id": "hook", "text": "Your washing machine is carrying a block of concrete around.", "emph": { "concrete": "accent" } },
