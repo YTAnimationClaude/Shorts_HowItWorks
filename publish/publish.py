@@ -735,6 +735,8 @@ def uploads(http=None):
             when = st.get("publishAt") or v["snippet"]["publishedAt"]
             print(f"UPLOAD\t{v['id']}\t{when}\t{st['privacyStatus']}\t{v['contentDetails']['duration']}\t{v['snippet']['title']}")
             n = v.get("statistics", {})
+            print(f"TEXT\t{v['id']}\t" + json.dumps({"title": v["snippet"]["title"], "description": v["snippet"].get("description", ""),
+                                                      "tags": v["snippet"].get("tags", [])}, ensure_ascii=False))
             print(f"STATS\t{v['id']}\tviews={n.get('viewCount', '0')}\tlikes={n.get('likeCount', '0')}\tcomments={n.get('commentCount', '0')}")
     print(f"{len(ids)} videos")
 
