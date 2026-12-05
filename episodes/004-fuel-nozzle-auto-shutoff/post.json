@@ -1,0 +1,11 @@
+{
+  "title": "How the pump knows your tank is full",
+  "description": "A fuel nozzle shuts itself off with no electronics. Fuel rushing through a venturi sucks air in through a tiny hole near the spout's tip; when fuel covers the hole, the suction pulls a diaphragm that trips a latch, and a spring snaps the valve shut.",
+  "hashtags": ["#howitworks", "#engineering", "#cars"],
+  "sources": [
+    "HowStuffWorks, \"How Gas Pumps Work\" (the nozzle's automatic shut-off: venturi, sensing hole and tube, diaphragm, latch) — https://auto.howstuffworks.com/gas-pump.htm",
+    "Wikipedia, \"Fuel dispenser\" (automatic shut-off nozzle: venturi, sensing port near the spout's tip, vacuum-operated diaphragm) — https://en.wikipedia.org/wiki/Fuel_dispenser"
+  ],
+  "pinned_comment": "Sources: HowStuffWorks \"How Gas Pumps Work\"; Wikipedia \"Fuel dispenser\". Simplified: the latch is drawn as a plunger held by two balls and a collar hung from the diaphragm (real nozzles use a similar ball latch in a cast body); the trip is shown in slow motion, in reality it is a fraction of a second; the filler neck is drawn straight and see-through; the nozzle's other valves (vapour recovery, the no-pressure check) are left out.",
+  "thumbnail": { "cue": "hook:feels", "offset": 0.0 }
+}

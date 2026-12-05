@@ -1,0 +1,19 @@
+{
+  "id": "004-fuel-nozzle-auto-shutoff",
+  "title": "How the pump knows your tank is full",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",   "text": "Nobody tells the fuel nozzle your tank is full. It feels it.", "emph": { "feels": "accent" } },
+    { "id": "tube",   "text": "Near the spout's tip sits a tiny hole. A thin air tube runs from it to the handle.", "emph": { "hole": "accent", "air tube": "air" } },
+    { "id": "throat", "text": "Fuel rushing through a narrow throat in the handle sucks air in through that tube.", "emph": { "narrow throat": "accent", "air": "air" } },
+    { "id": "open",   "text": "While the hole is open, air streams in, and the suction stays weak.", "emph": { "open": "go" } },
+    { "id": "cover",  "text": "When the fuel rises over the hole, the air is cut off.", "emph": { "cut off": "stop" } },
+    { "id": "lift",   "text": "The suction builds and pulls a rubber diaphragm, which trips a latch.", "emph": { "diaphragm": "hot", "latch": "accent" } },
+    { "id": "snap",   "text": "A spring snaps the valve shut.", "emph": { "shut": "stop" } },
+    { "id": "twist",  "text": "If fuel splashes back over the hole, it clicks off early.", "emph": { "early": "stop" } },
+    { "id": "loop",   "text": "So every time you fill up,", "gap_after": 0.0 }
+  ]
+}
