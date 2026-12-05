@@ -57,6 +57,10 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-05): no reviewer,
   because red means "blocked" in the channel's colours.
 
 ## QA record
-- Automated checks: …
+- Automated checks (final build, 2026-12-05, ElevenLabs "Brian", one take): ALL AUTOMATED CHECKS PASSED — 33.10 s,
+  192 wpm (106 words), -14.0 LUFS / -2.3 dBTP, 44/44 captions in sync, speech recogniser 100%, every line heard
+  word-for-word.
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: …
+- Frames looked at: stills while building (one fix round: softer smoke, a water jet instead of a bead spiral, clearer
+  water arrows); draft contact sheets before the paid take; final contact sheet of the heat/burst stretch; thumbnail
+  (the swelling bulb with the hook card, no reveal).
