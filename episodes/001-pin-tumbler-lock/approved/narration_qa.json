@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hook",
+  "script": "Your key isn't just turning a lock. It's solving a puzzle.",
+  "heard": "Your key isn't just turning a lock. It's solving a puzzle.",
+  "match": 1.0
+ },
+ {
+  "id": "plug",
+  "script": "Inside is a brass cylinder called the plug. Turn it, and the door unlocks.",
+  "heard": "Inside is a brass cylinder called the plug. Turn it, and the door unlocks.",
+  "match": 1.0
+ },
+ {
+  "id": "block",
+  "script": "But five spring-loaded pin stacks push down into it, and jam it.",
+  "heard": "But five spring-loaded pin stacks push down into it, and jam it.",
+  "match": 1.0
+ },
+ {
+  "id": "stack",
+  "script": "Each stack is two pins: a key pin, with a driver pin on top.",
+  "heard": "Each stack is two pins, a key pin, with a driver pin on top.",
+  "match": 1.0
+ },
+ {
+  "id": "lift",
+  "script": "The right key lifts each stack by a different amount, until every gap lines up with the edge of the plug: the shear line.",
+  "heard": "The right key lifts each stack by a different amount, until every gap lines up with the edge of the plug, the shear line.",
+  "match": 1.0
+ },
+ {
+  "id": "turn",
+  "script": "Now nothing crosses that line, so the plug turns.",
+  "heard": "Now nothing crosses that line, so the plug turns.",
+  "match": 1.0
+ },
+ {
+  "id": "wrong",
+  "script": "With the wrong key, even one pin a fraction of a millimeter off keeps it locked.",
+  "heard": "With the wrong key, even one pin a fraction of a millimeter off keeps it locked.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So every time you open your door,",
+  "heard": "so every time you open your door,",
+  "match": 1.0
+ }
+]

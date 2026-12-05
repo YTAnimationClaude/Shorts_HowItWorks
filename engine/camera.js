@@ -45,3 +45,21 @@ export function shotAt(t, keys, { drift = 0.6 } = {}) {
   shot.width *= 1 + wobble(t, 3, 0.4) * 0.004 * drift;
   return shot;
 }
+
+/**
+ * Whip-pan between two "sets" (two views of the same object that are built separately).
+ * The outgoing shot swings `dAz` degrees toward where the next view looks from during its last `d`
+ * seconds; the incoming shot arrives from the opposite side. Spread both into a shots array:
+ *     ...whipOut(tCut, lastShotOfA, -40), ...whipIn(tCut, firstShotOfB, +45),
+ * Pair it with a `whoosh` sound 0.16 s before tCut.
+ */
+export const whipOut = (t, shot, dAz, d = 0.2) => [[t - d, shot, 'linear'], [t, { ...shot, az: shot.az + dAz, width: shot.width * 1.05 }, 'inCubic']];
+export const whipIn = (t, shot, dAz, d = 0.28) => [[t, { ...shot, cut: true, az: shot.az + dAz, width: shot.width * 1.05 }], [t + d, shot, 'outCubic']];
+
+/** Decaying camera shake starting at t0 (add the result to the shot's center x, and 0.4x to y). */
+export const shake = (t, t0, amp = 0.035, dur = 0.38) => (t < t0 || t > t0 + dur ? 0 : amp * Math.sin((t - t0) * 70) * Math.pow(1 - (t - t0) / dur, 2));
+
+/** Throws if shot keys are not in time order — call once after building a shots array from cue times. */
+export function assertShotOrder(shots) {
+  for (let i = 1; i < shots.length; i++) if (shots[i][0] < shots[i - 1][0]) throw new Error(`camera keys out of order at ${i}: ${shots[i - 1][0]} > ${shots[i][0]}`);
+}

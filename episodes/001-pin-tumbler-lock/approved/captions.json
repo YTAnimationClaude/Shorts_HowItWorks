@@ -1,0 +1,864 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "key",
+    "start": 0.16,
+    "end": 0.4
+   },
+   {
+    "text": "isn't",
+    "start": 0.4,
+    "end": 0.66
+   }
+  ],
+  "start": 0.0,
+  "end": 0.66
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "just",
+    "start": 0.66,
+    "end": 0.82
+   },
+   {
+    "text": "turning",
+    "start": 0.82,
+    "end": 1.1
+   },
+   {
+    "text": "a",
+    "start": 1.1,
+    "end": 1.28
+   }
+  ],
+  "start": 0.66,
+  "end": 1.28
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "lock",
+    "start": 1.28,
+    "end": 1.54
+   }
+  ],
+  "start": 1.28,
+  "end": 1.92
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "It's",
+    "start": 1.92,
+    "end": 2.1
+   },
+   {
+    "text": "solving",
+    "start": 2.1,
+    "end": 2.34
+   },
+   {
+    "text": "a",
+    "start": 2.34,
+    "end": 2.54
+   }
+  ],
+  "start": 1.92,
+  "end": 2.54
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "puzzle",
+    "start": 2.54,
+    "end": 2.7,
+    "emph": "accent"
+   }
+  ],
+  "start": 2.54,
+  "end": 3.07
+ },
+ {
+  "line": "plug",
+  "words": [
+   {
+    "text": "Inside",
+    "start": 3.07,
+    "end": 3.55
+   },
+   {
+    "text": "is",
+    "start": 3.55,
+    "end": 3.75
+   },
+   {
+    "text": "a",
+    "start": 3.75,
+    "end": 3.87
+   }
+  ],
+  "start": 3.07,
+  "end": 3.87
+ },
+ {
+  "line": "plug",
+  "words": [
+   {
+    "text": "brass",
+    "start": 3.87,
+    "end": 4.11
+   },
+   {
+    "text": "cylinder",
+    "start": 4.11,
+    "end": 4.57
+   }
+  ],
+  "start": 3.87,
+  "end": 4.57
+ },
+ {
+  "line": "plug",
+  "words": [
+   {
+    "text": "called",
+    "start": 4.57,
+    "end": 4.95
+   },
+   {
+    "text": "the",
+    "start": 4.95,
+    "end": 5.11
+   },
+   {
+    "text": "plug",
+    "start": 5.11,
+    "end": 5.41,
+    "emph": "accent"
+   }
+  ],
+  "start": 4.57,
+  "end": 5.61
+ },
+ {
+  "line": "plug",
+  "words": [
+   {
+    "text": "Turn",
+    "start": 6.03,
+    "end": 6.27
+   },
+   {
+    "text": "it",
+    "start": 6.27,
+    "end": 6.45
+   }
+  ],
+  "start": 6.03,
+  "end": 6.71
+ },
+ {
+  "line": "plug",
+  "words": [
+   {
+    "text": "and",
+    "start": 6.71,
+    "end": 6.75
+   },
+   {
+    "text": "the",
+    "start": 6.75,
+    "end": 6.87
+   },
+   {
+    "text": "door",
+    "start": 6.87,
+    "end": 7.03
+   }
+  ],
+  "start": 6.71,
+  "end": 7.03
+ },
+ {
+  "line": "plug",
+  "words": [
+   {
+    "text": "unlocks",
+    "start": 7.03,
+    "end": 7.37
+   }
+  ],
+  "start": 7.03,
+  "end": 7.57
+ },
+ {
+  "line": "block",
+  "words": [
+   {
+    "text": "But",
+    "start": 8.245,
+    "end": 8.365
+   },
+   {
+    "text": "five",
+    "start": 8.365,
+    "end": 8.706
+   }
+  ],
+  "start": 8.245,
+  "end": 8.706
+ },
+ {
+  "line": "block",
+  "words": [
+   {
+    "text": "spring-loaded",
+    "start": 8.706,
+    "end": 9.245
+   }
+  ],
+  "start": 8.706,
+  "end": 9.245
+ },
+ {
+  "line": "block",
+  "words": [
+   {
+    "text": "pin",
+    "start": 9.245,
+    "end": 9.546
+   },
+   {
+    "text": "stacks",
+    "start": 9.546,
+    "end": 9.886
+   },
+   {
+    "text": "push",
+    "start": 9.886,
+    "end": 10.185
+   }
+  ],
+  "start": 9.245,
+  "end": 10.185
+ },
+ {
+  "line": "block",
+  "words": [
+   {
+    "text": "down",
+    "start": 10.185,
+    "end": 10.445
+   },
+   {
+    "text": "into",
+    "start": 10.445,
+    "end": 10.745
+   },
+   {
+    "text": "it",
+    "start": 10.745,
+    "end": 10.966
+   }
+  ],
+  "start": 10.185,
+  "end": 11.085
+ },
+ {
+  "line": "block",
+  "words": [
+   {
+    "text": "and",
+    "start": 11.085,
+    "end": 11.165
+   },
+   {
+    "text": "jam",
+    "start": 11.165,
+    "end": 11.405,
+    "emph": "stop"
+   },
+   {
+    "text": "it",
+    "start": 11.405,
+    "end": 11.546
+   }
+  ],
+  "start": 11.085,
+  "end": 11.825
+ },
+ {
+  "line": "stack",
+  "words": [
+   {
+    "text": "Each",
+    "start": 11.825,
+    "end": 12.046
+   },
+   {
+    "text": "stack",
+    "start": 12.046,
+    "end": 12.366
+   },
+   {
+    "text": "is",
+    "start": 12.366,
+    "end": 12.546
+   }
+  ],
+  "start": 11.825,
+  "end": 12.546
+ },
+ {
+  "line": "stack",
+  "words": [
+   {
+    "text": "two",
+    "start": 12.546,
+    "end": 12.765
+   },
+   {
+    "text": "pins",
+    "start": 12.765,
+    "end": 13.126
+   }
+  ],
+  "start": 12.546,
+  "end": 13.326
+ },
+ {
+  "line": "stack",
+  "words": [
+   {
+    "text": "a",
+    "start": 13.685,
+    "end": 13.866
+   },
+   {
+    "text": "key",
+    "start": 13.866,
+    "end": 14.125,
+    "emph": "cold"
+   },
+   {
+    "text": "pin",
+    "start": 14.125,
+    "end": 14.486,
+    "emph": "cold"
+   }
+  ],
+  "start": 13.685,
+  "end": 14.825
+ },
+ {
+  "line": "stack",
+  "words": [
+   {
+    "text": "with",
+    "start": 14.825,
+    "end": 15.046
+   },
+   {
+    "text": "a",
+    "start": 15.046,
+    "end": 15.185
+   }
+  ],
+  "start": 14.825,
+  "end": 15.185
+ },
+ {
+  "line": "stack",
+  "words": [
+   {
+    "text": "driver",
+    "start": 15.185,
+    "end": 15.405,
+    "emph": "hot"
+   },
+   {
+    "text": "pin",
+    "start": 15.405,
+    "end": 15.685,
+    "emph": "hot"
+   },
+   {
+    "text": "on",
+    "start": 15.685,
+    "end": 15.866
+   }
+  ],
+  "start": 15.185,
+  "end": 15.866
+ },
+ {
+  "line": "stack",
+  "words": [
+   {
+    "text": "top",
+    "start": 15.866,
+    "end": 16.066
+   }
+  ],
+  "start": 15.866,
+  "end": 16.375
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "The",
+    "start": 16.375,
+    "end": 16.495
+   },
+   {
+    "text": "right",
+    "start": 16.495,
+    "end": 16.735
+   },
+   {
+    "text": "key",
+    "start": 16.735,
+    "end": 16.995
+   }
+  ],
+  "start": 16.375,
+  "end": 16.995
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "lifts",
+    "start": 16.995,
+    "end": 17.275
+   },
+   {
+    "text": "each",
+    "start": 17.275,
+    "end": 17.615
+   },
+   {
+    "text": "stack",
+    "start": 17.615,
+    "end": 18.015
+   }
+  ],
+  "start": 16.995,
+  "end": 18.015
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "by",
+    "start": 18.015,
+    "end": 18.255
+   },
+   {
+    "text": "a",
+    "start": 18.255,
+    "end": 18.395
+   },
+   {
+    "text": "different",
+    "start": 18.395,
+    "end": 18.636
+   }
+  ],
+  "start": 18.015,
+  "end": 18.636
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "amount",
+    "start": 18.636,
+    "end": 19.015
+   }
+  ],
+  "start": 18.636,
+  "end": 19.355
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "until",
+    "start": 19.355,
+    "end": 19.695
+   },
+   {
+    "text": "every",
+    "start": 19.695,
+    "end": 20.035
+   },
+   {
+    "text": "gap",
+    "start": 20.035,
+    "end": 20.275
+   }
+  ],
+  "start": 19.355,
+  "end": 20.275
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "lines",
+    "start": 20.275,
+    "end": 20.615
+   },
+   {
+    "text": "up",
+    "start": 20.615,
+    "end": 20.855
+   },
+   {
+    "text": "with",
+    "start": 20.855,
+    "end": 21.035
+   }
+  ],
+  "start": 20.275,
+  "end": 21.035
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "the",
+    "start": 21.035,
+    "end": 21.155
+   },
+   {
+    "text": "edge",
+    "start": 21.155,
+    "end": 21.316
+   },
+   {
+    "text": "of",
+    "start": 21.316,
+    "end": 21.435
+   }
+  ],
+  "start": 21.035,
+  "end": 21.435
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "the",
+    "start": 21.435,
+    "end": 21.535
+   },
+   {
+    "text": "plug",
+    "start": 21.535,
+    "end": 21.795
+   }
+  ],
+  "start": 21.435,
+  "end": 21.995
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "the",
+    "start": 22.555,
+    "end": 22.675
+   },
+   {
+    "text": "shear",
+    "start": 22.675,
+    "end": 22.975,
+    "emph": "go"
+   },
+   {
+    "text": "line",
+    "start": 22.975,
+    "end": 23.235,
+    "emph": "go"
+   }
+  ],
+  "start": 22.555,
+  "end": 23.435
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "Now",
+    "start": 24.085,
+    "end": 24.285
+   },
+   {
+    "text": "nothing",
+    "start": 24.285,
+    "end": 24.645
+   }
+  ],
+  "start": 24.085,
+  "end": 24.645
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "crosses",
+    "start": 24.645,
+    "end": 25.025
+   },
+   {
+    "text": "that",
+    "start": 25.025,
+    "end": 25.325
+   }
+  ],
+  "start": 24.645,
+  "end": 25.325
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "line",
+    "start": 25.325,
+    "end": 25.625
+   }
+  ],
+  "start": 25.325,
+  "end": 25.865
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "so",
+    "start": 25.865,
+    "end": 26.085
+   },
+   {
+    "text": "the",
+    "start": 26.085,
+    "end": 26.205
+   },
+   {
+    "text": "plug",
+    "start": 26.205,
+    "end": 26.425
+   }
+  ],
+  "start": 25.865,
+  "end": 26.425
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "turns",
+    "start": 26.425,
+    "end": 26.805,
+    "emph": "go"
+   }
+  ],
+  "start": 26.425,
+  "end": 27.005
+ },
+ {
+  "line": "wrong",
+  "words": [
+   {
+    "text": "With",
+    "start": 27.285,
+    "end": 27.405
+   },
+   {
+    "text": "the",
+    "start": 27.405,
+    "end": 27.565
+   },
+   {
+    "text": "wrong",
+    "start": 27.565,
+    "end": 27.785,
+    "emph": "stop"
+   }
+  ],
+  "start": 27.285,
+  "end": 27.785
+ },
+ {
+  "line": "wrong",
+  "words": [
+   {
+    "text": "key",
+    "start": 27.785,
+    "end": 28.185
+   }
+  ],
+  "start": 27.785,
+  "end": 28.625
+ },
+ {
+  "line": "wrong",
+  "words": [
+   {
+    "text": "even",
+    "start": 28.625,
+    "end": 28.725
+   },
+   {
+    "text": "one",
+    "start": 28.725,
+    "end": 29.105
+   },
+   {
+    "text": "pin",
+    "start": 29.105,
+    "end": 29.305
+   }
+  ],
+  "start": 28.625,
+  "end": 29.305
+ },
+ {
+  "line": "wrong",
+  "words": [
+   {
+    "text": "a",
+    "start": 29.305,
+    "end": 29.465
+   },
+   {
+    "text": "fraction",
+    "start": 29.465,
+    "end": 29.785
+   },
+   {
+    "text": "of",
+    "start": 29.785,
+    "end": 30.005
+   }
+  ],
+  "start": 29.305,
+  "end": 30.005
+ },
+ {
+  "line": "wrong",
+  "words": [
+   {
+    "text": "a",
+    "start": 30.005,
+    "end": 30.125
+   },
+   {
+    "text": "millimeter",
+    "start": 30.125,
+    "end": 30.525
+   },
+   {
+    "text": "off",
+    "start": 30.525,
+    "end": 30.785
+   }
+  ],
+  "start": 30.005,
+  "end": 30.785
+ },
+ {
+  "line": "wrong",
+  "words": [
+   {
+    "text": "keeps",
+    "start": 30.785,
+    "end": 31.045
+   },
+   {
+    "text": "it",
+    "start": 31.045,
+    "end": 31.265
+   },
+   {
+    "text": "locked",
+    "start": 31.265,
+    "end": 31.525,
+    "emph": "stop"
+   }
+  ],
+  "start": 30.785,
+  "end": 31.895
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 31.895,
+    "end": 32.055
+   },
+   {
+    "text": "every",
+    "start": 32.055,
+    "end": 32.275
+   },
+   {
+    "text": "time",
+    "start": 32.275,
+    "end": 32.495
+   }
+  ],
+  "start": 31.895,
+  "end": 32.495
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you",
+    "start": 32.495,
+    "end": 32.655
+   },
+   {
+    "text": "open",
+    "start": 32.655,
+    "end": 32.875
+   },
+   {
+    "text": "your",
+    "start": 32.875,
+    "end": 33.055
+   }
+  ],
+  "start": 32.495,
+  "end": 33.055
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "door",
+    "start": 33.055,
+    "end": 33.335
+   }
+  ],
+  "start": 33.055,
+  "end": 33.585
+ }
+]

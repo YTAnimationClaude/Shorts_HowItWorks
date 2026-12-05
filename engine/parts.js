@@ -2,6 +2,7 @@
 // object roughly 4–6 units tall so the stage lighting, shadows and AO radius fit.
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+import { toCreasedNormals } from 'three/addons/utils/BufferGeometryUtils.js';
 import { mat } from './materials.js';
 
 const shadow = (m, cast = true, receive = true) => { m.castShadow = cast; m.receiveShadow = receive; return m; };
@@ -179,3 +180,37 @@ export function arrow(material, { shaft = 0.035, head = 0.11, headLength = 0.24 
 
 /** Group helper. */
 export const group = (...children) => { const g = new THREE.Group(); children.filter(Boolean).forEach((c) => g.add(c)); return g; };
+
+// ---------------------------------------------------------------------------------- section helpers
+// The building blocks of the channel's signature "section + glass" look (see docs/STYLE_GUIDE.md and
+// the SIDE SET / FRONT SET blocks of episodes/001-pin-tumbler-lock/scene.js).
+
+/**
+ * Flat cut face made of rectangles [[x0, y0, x1, y1], ...] in the XY plane at depth z.
+ * Use with mat.cut(colour): it closes a housing that was sliced with a clipping plane.
+ */
+export function cutFace(rects, material, z = 0) {
+  const shapes = rects.map(([x0, y0, x1, y1]) => new THREE.Shape([new THREE.Vector2(x0, y0), new THREE.Vector2(x1, y0), new THREE.Vector2(x1, y1), new THREE.Vector2(x0, y1)]));
+  const m = mesh(new THREE.ShapeGeometry(shapes), material, { cast: false });
+  m.position.z = z;
+  return m;
+}
+
+/** Cylinder whose axis runs along X from x0 to x1 (lock bodies, shafts, pipes). `open` leaves the ends off. */
+export function axisCylinder(r, x0, x1, material, { open = false, seg = 96 } = {}) {
+  const m = mesh(new THREE.CylinderGeometry(r, r, x1 - x0, seg, 1, open), material);
+  m.rotation.z = Math.PI / 2; m.position.x = (x0 + x1) / 2;
+  return m;
+}
+
+/**
+ * ExtrudeGeometry is faceted along curves. This smooths it but keeps the hard edge where the caps meet
+ * the sides, and keeps the material groups (0 = caps, 1 = sides), so [mat.cut(c), mat.metal(c)] still works.
+ */
+export function smoothExtrusion(geometry, creaseAngle = Math.PI / 5) {
+  const groups = geometry.groups.map((x) => ({ ...x }));
+  const out = toCreasedNormals(geometry, creaseAngle);
+  out.clearGroups();
+  groups.forEach((x) => out.addGroup(x.start, x.count, x.materialIndex));
+  return out;
+}

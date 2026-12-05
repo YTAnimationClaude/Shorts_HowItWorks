@@ -1,0 +1,13 @@
+{
+ "duration": 33.6,
+ "voice_lufs": -16.2,
+ "music_lufs_before_duck": -32.7,
+ "sfx_events": 102,
+ "impacts_ducked_on_words": 3,
+ "music": {
+  "bars": 12,
+  "bpm": 85.71
+ },
+ "master_lufs": -14.0,
+ "master_true_peak_db": -2.0
+}

@@ -3,6 +3,8 @@
 #   bash tools/setup.sh
 set -euo pipefail
 cd "$(dirname "$0")/.."
+export PATH="$HOME/.local/bin:$PATH"     # uv, when it was installed for the user
+export HF_HUB_DISABLE_XET=1
 
 echo "== node deps (three.js, fonts) =="
 npm install --no-audit --no-fund
@@ -30,4 +32,6 @@ PY
 echo "== checks =="
 ffmpeg -version | head -1
 node -e "import('playwright').then(()=>console.log('playwright ok')).catch(()=>{try{require('playwright');console.log('playwright ok')}catch(e){console.log('playwright MISSING: npm i -g playwright && npx playwright install chromium')}})"
+echo "== self-test: does this machine draw the approved look? =="
+python -m pipeline.selftest || echo "SELF-TEST FAILED — read docs/RUNBOOK.md 'If something fails' before making a video"
 echo "setup done"

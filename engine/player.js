@@ -6,7 +6,8 @@ import { createStage } from './stage.js';
 import { createOverlay } from './overlay.js';
 import * as anim from './anim.js';
 import * as parts from './parts.js';
-import { mat, setOpacity, setColorMix } from './materials.js';
+import { mat, setOpacity, setColorMix, sectionPlanes, withClip } from './materials.js';
+import * as cameraRig from './camera.js';
 
 const q = new URLSearchParams(location.search);
 const ep = q.get('ep');
@@ -50,7 +51,7 @@ try {
       if (!(id in cues)) throw new Error(`unknown cue "${id}" — known: ${Object.keys(cues).join(', ')}`);
       return cues[id] + offset;
     };
-    const ctx = { THREE, BRAND, stage, scene: stage.scene, camera: stage.camera, overlay, anim, parts, mat, setOpacity, setColorMix, cue, cues, duration, fps, timings };
+    const ctx = { THREE, BRAND, stage, scene: stage.scene, camera: stage.camera, overlay, anim, parts, mat, setOpacity, setColorMix, sectionPlanes, withClip, cameraRig, cue, cues, duration, fps, timings };
     const built = await mod.build(ctx);
     update = built.update;
     window.__sounds = built.sounds || [];

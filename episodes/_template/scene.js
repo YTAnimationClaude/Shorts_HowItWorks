@@ -1,7 +1,14 @@
-// Episode template. Copy this folder to episodes/NNN-slug/, then read docs/PIPELINE.md § "Write the scene".
-// episodes/001-pin-tumbler-lock/scene.js is the full reference.
+// Episode template. Create a copy with `python -m pipeline.new <slug> "<topic>"`, then read
+// docs/RUNBOOK.md and docs/PIPELINE.md § "Write the scene".
+// episodes/001-pin-tumbler-lock/scene.js is the full, owner-approved reference: copy its structure
+// (dimensions -> timeline from cues -> materials -> sets -> overlay -> camera -> update(t) -> sounds).
+// Engine helpers it uses, all available here too:
+//   ctx.sectionPlanes(), ctx.withClip()      slice a housing: solid back half + glass front half
+//   P.cutFace(), P.axisCylinder(), P.smoothExtrusion(), P.spring(), P.extrude(), P.flow(), P.arrow()
+//   mat.metal/brass/cut/signal/ghost/glow    brand materials (never invent a material in a scene)
+//   whipOut(), whipIn(), shake(), assertShotOrder() from /engine/camera.js
 import * as THREE from 'three';
-import { applyShot, shotAt } from '/engine/camera.js';
+import { applyShot, shotAt, whipOut, whipIn, shake, assertShotOrder } from '/engine/camera.js';
 
 export default {
   build(ctx) {
@@ -32,6 +39,7 @@ export default {
       [T.loop, { center: [0, 0, 0], width: 3.6, az: 4, el: 8 }, 'linear'],
       [T.end, OPEN, 'inOut'],
     ];
+    assertShotOrder(shots);
 
     // ---- 5. every frame is a pure function of t ------------------------------------------------------
     function update(t) {

@@ -8,7 +8,7 @@ Read `CLAUDE.md` first (standing rules), then this file.
 
 | Stage | Command | Produces |
 |---|---|---|
-| 0. Setup | `bash tools/setup.sh && . .venv/bin/activate` | venv, models, node modules |
+| 0. Setup | `bash tools/setup.sh && . .venv/bin/activate && python -m pipeline.selftest` | venv, models, node modules; proof that this machine draws the approved look |
 | 1. Start the episode | `python -m pipeline.new <slug> "<one-line topic>"` | `episodes/NNN-slug/` from the template |
 | 2. Research and script | write `README.md` (sources) and `script.json` | fact-checked script, 95–110 words |
 | 3. Scene | write `scene.js` | the animation, timed from narration cues |
@@ -54,9 +54,10 @@ zones, the last second returns to frame 0.
 MP4 is what an owner or an idea board approves before the final render.
 
 ### 5. Review and revise
-Start one reviewer subagent (**Opus 5.5, high effort**; it never calls ElevenLabs) with the draft MP4,
-`script.json`, `build/timings.json`, `build/sounds.json` and the questions in `docs/QA_CHECKLIST.md`
-§§ 2–5. Fix every blocker, rebuild the draft, and look at the contact sheets in `build/qa/` yourself.
+Start one reviewer subagent (**Opus 5.5, high effort**; it never calls ElevenLabs) with the prompt in
+`docs/REVIEWER_BRIEF.md`. Fix every blocker, rebuild the draft, and look at the contact sheets in
+`build/qa/` yourself. On the pilot this step found the three faults that mattered most; none of them
+was visible to the automated checks.
 
 ### 6. Post texts
 Write `post.json` (title ≤ 40 characters and a framed hook, description ≤ 300 characters, 1–3 hashtags,
@@ -90,6 +91,25 @@ final files — `tools/publish_media.sh` publishes whatever is in `final/`.
 Not automated in this repository. A publisher needs `final/<ep>.mp4`, `final/<ep>.thumb.jpg` and
 `final/<ep>.post.txt` from the media branch, and `channel/README.md` for the channel settings.
 
+## Working method (what actually produced the approved pilot)
+
+- **Look at pictures constantly.** After every meaningful change to a scene, render stills
+  (`node tools/render.mjs <ep> --layer all --scale 0.5 --stills …`), join them into a sheet with ffmpeg's
+  `tile` filter, and look. Most defects (text overflow, a label over a part, a flare, a dull stretch)
+  are obvious in a sheet and invisible in code.
+- **Check both qualities.** The draft (no ambient occlusion) and the final can differ; a flare on the
+  pilot only showed in the draft.
+- **Reuse the engine.** Sectioned housings, glass halves, glow lines, whip-pans, shakes, springs, flow
+  particles, arrows and labels are in `engine/`. Episode 001 shows each one in use. Add a new helper to
+  the engine (for every episode) rather than writing a one-off in a scene.
+- **Compute, don't fake.** Where a part's motion follows from geometry (a pin riding a key, a ball in a
+  ramp, a float on water), calculate it from the geometry. It looks right at every frame and the sound
+  events fall out of the same function.
+- **Never hand-time.** Every time is `cue(...)` plus a small offset.
+- **Result beats land just after the word**, not on it.
+- **One generation of paid narration per episode**, then build from `--from sounds`.
+- **Run `python -m pipeline.selftest`** after touching `engine/` or `tools/render.mjs`.
+
 ## If something fails
 
 | Symptom | Do |
@@ -101,3 +121,4 @@ Not automated in this repository. A publisher needs `final/<ep>.mp4`, `final/<ep
 | QA `speech_in_mix` fails | An effect is masking a word: lower its gain or move it into the gap after the word |
 | A white flare | See `docs/PIPELINE.md` § Troubleshooting |
 | Render is slow | It should use four browser processes (~0.5 s per frame final); check `--workers` |
+| `pipeline.selftest` fails | The look changed. Undo the engine change, or — only if the owner approved a new look — `python -m pipeline.selftest --update` |

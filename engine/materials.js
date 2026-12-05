@@ -42,6 +42,12 @@ export const mat = {
   emissive: (color = C.accent, intensity = 2.2) =>
     new THREE.MeshBasicMaterial({ color: col(color).multiplyScalar(intensity), toneMapped: false }),
 
+  /**
+   * Annotation glow: shear lines, status rings, arrows. Unlit, drawn on top of everything, blooms.
+   * Set material.color to brand colour x 1.1–2.4 and animate material.opacity.
+   */
+  glow: () => new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, toneMapped: false, depthTest: false }),
+
   /** Glass / clear plastic (cheap: no transmission pass). */
   glass: (color = '#cfe6ff', opacity = 0.22) =>
     new THREE.MeshPhysicalMaterial({ color: col(color), metalness: 0, roughness: 0.05, transparent: true, opacity, depthWrite: false, envMapIntensity: 1.6, side: THREE.DoubleSide, clearcoat: 1 }),
@@ -101,4 +107,21 @@ export function setOpacity(material, o) {
 export function setColorMix(material, a, b, u) {
   material.color.copy(col(a)).lerp(col(b), u);
   if (material.emissive && material.emissiveIntensity > 0) material.emissive.copy(material.color);
+}
+
+/**
+ * Clipping planes for a lengthwise section through the origin, facing the camera (+Z):
+ * `back` keeps z < 0 (the solid half), `front` keeps z > 0 (the half drawn as glass).
+ * Planes are in world space — never move or rotate a group that uses them.
+ */
+export const sectionPlanes = () => ({
+  back: [new THREE.Plane(new THREE.Vector3(0, 0, -1), 0)],
+  front: [new THREE.Plane(new THREE.Vector3(0, 0, 1), 0)],
+});
+
+/** Attach clipping planes to a material (and to its shadow). Returns the material. */
+export function withClip(material, planes) {
+  material.clippingPlanes = planes;
+  material.clipShadows = true;
+  return material;
 }

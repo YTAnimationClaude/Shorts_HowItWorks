@@ -92,20 +92,21 @@ Engine modules:
 |---|---|
 | `engine/brand.js` | Palette, fonts, safe zones — the only place these numbers live |
 | `engine/stage.js` | The studio: renderer, lights, background, floor shadow, post-processing. `stage.aimKey()` re-aims the key light and its shadow box |
-| `engine/materials.js` | `mat.metal/steel/brass/copper/plastic/rubber/cut/signal/emissive/glass/liquid/ghost`, `setOpacity`, `setColorMix` |
-| `engine/parts.js` | `box, cylinder, sphere, pin, latheCut, extrude, roundRect, circlePts, spring, gearPts, tube, flow, arrow, group` |
-| `engine/camera.js` | `applyShot`, `shotAt` |
+| `engine/materials.js` | `mat.metal/steel/brass/copper/plastic/rubber/cut/signal/emissive/glow/glass/liquid/ghost`, `setOpacity`, `setColorMix`, `sectionPlanes`, `withClip` |
+| `engine/parts.js` | `box, cylinder, sphere, pin, latheCut, extrude, roundRect, circlePts, spring, gearPts, tube, flow, arrow, group`, and the section helpers `cutFace, axisCylinder, smoothExtrusion` |
+| `engine/camera.js` | `applyShot`, `shotAt`, `whipOut`, `whipIn`, `shake`, `assertShotOrder` |
 | `engine/overlay.js` | `overlay.card()`, `overlay.label()`, captions, wordmark |
 | `engine/anim.js` | `ramp, tween, kf, pulse, window01, wobble, rand, ease.*` |
 
 Modelling conventions:
 - Scene units are arbitrary; keep the hero object about 2.5–3 units tall and centred near the origin.
+- `ctx` also carries `sectionPlanes`, `withClip` and `cameraRig` (everything exported by `engine/camera.js`).
 - Build sectioned housings as: clipped solid skin (back half) + flat cut-face shapes + inner walls of the
   cavities + the same skin again in `mat.ghost` for the front half. See the "SIDE SET" block of episode
   001. For end-on sections, extrude the 2D profile (holes included) and give the cap the cut material.
 - Clipping planes are in world space: do not move or rotate a group that uses them. Shake the camera
   instead.
-- Use `toCreasedNormals` on extrusions of curves, or they look faceted.
+- Pass extrusions of curves through `parts.smoothExtrusion`, or they look faceted.
 
 Preview while you work — stills are fast (about 2 s each):
 

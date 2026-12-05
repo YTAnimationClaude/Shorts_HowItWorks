@@ -4,12 +4,11 @@
 //   front — the lock sliced across at one pin: the plug turning (or refusing to)
 // Everything is a pure function of time; narration cues come from build/timings.json via cue().
 import * as THREE from 'three';
-import { applyShot, shotAt } from '/engine/camera.js';
-import { toCreasedNormals } from 'three/addons/utils/BufferGeometryUtils.js';
+import { applyShot, shotAt, whipOut, whipIn, shake, assertShotOrder } from '/engine/camera.js';
 
 export default {
   build(ctx) {
-    const { stage, scene, camera, overlay, anim, parts: P, mat, setOpacity, cue, BRAND, duration } = ctx;
+    const { stage, scene, camera, overlay, anim, parts: P, mat, setOpacity, sectionPlanes, withClip, cue, BRAND, duration } = ctx;
     const { ramp, tween, pulse, clamp, lerp, invLerp, ease, window01 } = anim;
     const C = BRAND.color;
     const col = (c) => new THREE.Color(c);
@@ -99,9 +98,7 @@ export default {
     const visit = (t) => (t < T.block ? 1 : t < T.wrong ? 2 : 3);   // which front-set shot
 
     // ------------------------------------------------------------------ materials
-    const clipBack = [new THREE.Plane(new THREE.Vector3(0, 0, -1), 0)];   // keep z < 0
-    const clipFront = [new THREE.Plane(new THREE.Vector3(0, 0, 1), 0)];   // keep z > 0
-    const withClip = (m, planes) => { m.clippingPlanes = planes; m.clipShadows = true; return m; };
+    const { back: clipBack, front: clipFront } = sectionPlanes();          // keep z < 0 / keep z > 0
     const HOUSING = '#5c6474', HOUSING_CUT = '#7d8799', PLUG_CUT = '#e2bd6b', INNER = '#2c313b';
     const KEY_COL = '#d5d9df', WRONG_COL = '#5f6e92';                    // the wrong key is blued steel, square-headed
 
@@ -125,25 +122,13 @@ export default {
     const driverMat = () => mat.signal(C.hot, 0.18);
 
     // ------------------------------------------------------------------ helpers
-    const rectsMesh = (rects, material, z) => {
-      const shapes = rects.map(([x0, y0, x1, y1]) => new THREE.Shape([new THREE.Vector2(x0, y0), new THREE.Vector2(x1, y0), new THREE.Vector2(x1, y1), new THREE.Vector2(x0, y1)]));
-      const m = P.mesh(new THREE.ShapeGeometry(shapes), material, { cast: false });
-      m.position.z = z;
-      return m;
-    };
-    const xCyl = (r, x0, x1, material, { open = false, seg = 96 } = {}) => {
-      const m = P.mesh(new THREE.CylinderGeometry(r, r, x1 - x0, seg, 1, open), material);
-      m.rotation.z = Math.PI / 2; m.position.x = (x0 + x1) / 2;
-      return m;
-    };
+    const rectsMesh = P.cutFace, xCyl = P.axisCylinder, smooth = P.smoothExtrusion;   // engine/parts.js
     const keyPinGeo = (L) => new THREE.LatheGeometry([
       new THREE.Vector2(0, 0), new THREE.Vector2(0.03, 0), new THREE.Vector2(RPIN, 0.07), new THREE.Vector2(RPIN, L - 0.018), new THREE.Vector2(RPIN - 0.018, L), new THREE.Vector2(0, L),
     ], 48);
     const driverGeo = () => new THREE.LatheGeometry([
       new THREE.Vector2(0, 0), new THREE.Vector2(RPIN - 0.018, 0), new THREE.Vector2(RPIN, 0.018), new THREE.Vector2(RPIN, LD - 0.018), new THREE.Vector2(RPIN - 0.018, LD), new THREE.Vector2(0, LD),
     ], 48);
-    // ExtrudeGeometry is faceted; smooth it but keep hard edges at the caps (material groups survive).
-    const smooth = (g) => { const groups = g.groups.map((x) => ({ ...x })); const o = toCreasedNormals(g, Math.PI / 5); o.clearGroups(); groups.forEach((x) => o.addGroup(x.start, x.count, x.materialIndex)); return o; };
 
     function keyOutline(cuts, bow) {
       const top = keyTop(cuts), pts = [];
@@ -221,7 +206,7 @@ export default {
     const wrongKey = makeKey(WRONG_CUTS, 'square', M.wrongKey); side.add(wrongKey);
     // Shear line: a glowing segment at each pin plus the stretches between. Each pin's segment shows its
     // state: white = undecided, green = gap on the line, red bar with a white core = something crosses.
-    const glowMat = () => new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, toneMapped: false, depthTest: false });
+    const glowMat = mat.glow;
     const SEG = 0.2;
     const segEdges = [XF, ...PIN_X.flatMap((x) => [x - SEG, x + SEG]), XB];
     const lineSegs = [];
@@ -312,8 +297,6 @@ export default {
 
     // ------------------------------------------------------------------ camera
     // The front view looks along the lock from its face; a whip-pan toward that side joins the two sets.
-    const whipOut = (t, shot, dAz, d = 0.2) => [[t - d, shot, 'linear'], [t, { ...shot, az: shot.az + dAz, width: shot.width * 1.05 }, 'inCubic']];
-    const whipIn = (t, shot, dAz, d = 0.28) => [[t, { ...shot, cut: true, az: shot.az + dAz, width: shot.width * 1.05 }], [t + d, shot, 'outCubic']];
     const SIDE0 = { center: [-0.35, 0.45, 0], width: 4.5, az: -25, el: 12 };
     const mid = [0, 0.5, 0];
     const shots = [
@@ -341,8 +324,7 @@ export default {
       ...whipIn(T.loop, { center: mid, width: 3.7, az: 6, el: 9 }, -45),
       [T.end, SIDE0, 'inOut'],
     ];
-    for (let i = 1; i < shots.length; i++) if (shots[i][0] < shots[i - 1][0]) throw new Error(`camera keys out of order at ${i}: ${shots[i - 1][0]} > ${shots[i][0]}`);
-    const shake = (t, t0, amp = 0.035, dur = 0.38) => (t < t0 || t > t0 + dur ? 0 : amp * Math.sin((t - t0) * 70) * Math.pow(1 - (t - t0) / dur, 2));
+    assertShotOrder(shots);
 
     // ------------------------------------------------------------------ per-frame
     const GREEN = col(C.go).multiplyScalar(2.3), RED = col(C.stop).multiplyScalar(2.4), NEUTRAL = col('#fff1c9').multiplyScalar(1.15);

@@ -10,3 +10,4 @@ episodes/*/final/
 .cache/
 .DS_Store
 *.draft.mp4
+episodes/_selftest/

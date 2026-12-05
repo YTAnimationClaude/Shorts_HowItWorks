@@ -26,11 +26,14 @@ Needs: Node 20+, Python 3.12, ffmpeg, Playwright with Chromium (pre-installed in
 
 ## Status
 
-Pilot made; channel **not launched** (no accounts, nothing uploaded, nothing scheduled).
+The owner approved the pilot as the standard on 2026-12-05 and runs the posting from their side.
+Nothing in this repository creates accounts, uploads or schedules anything. `python -m pipeline.selftest`
+checks that a checkout still draws the approved look.
 
 ## Open items for the owner
 
-1. **Listen to the pilot on a phone.** Sessions check audio by measurement only.
+1. **Paid narration:** each video's Brian narration needs your yes in chat (about 240 credits each),
+   unless you give a standing approval — then the rule in `CLAUDE.md` is updated to say so.
 2. **Voice:** the pilot's final narration is ElevenLabs "Brian" (your choice, approved for the pilot;
    238 credits). Drafts use the free Kokoro voice `am_michael`. Say whether Brian may be used for every
    final video without asking each time, or whether you want to approve each one.

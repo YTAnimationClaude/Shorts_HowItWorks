@@ -1,0 +1,37 @@
+{
+ "file": "episodes/001-pin-tumbler-lock/final/001-pin-tumbler-lock.mp4",
+ "passed": true,
+ "checks": {
+  "format": true,
+  "length": true,
+  "pace": true,
+  "loudness": true,
+  "motion": true,
+  "loop": true,
+  "frames_match_narration": true,
+  "sync": true,
+  "no_black_frames": true,
+  "captions_safe": true,
+  "speech_in_mix": true
+ },
+ "notes": {
+  "format": "1080x1920 30.00fps h264/yuv420p + aac 48000Hz, 33.60s, 25.8 MB",
+  "length": "33.60s (channel window 25–40 s)",
+  "pace": "191.1 wpm, 107 words",
+  "loudness": "-14.0 LUFS integrated, -2.0 dBTP, LRA 1.8 LU",
+  "motion": "longest still stretch 0.00s (ends at 0.0s); median frame change 0.59",
+  "loop": "last->first frame difference 0.84 vs normal step p90 3.99",
+  "frames_match_narration": "scene and caption frames were rendered from the current timings.json",
+  "sync": "44/44 caption cards appear within 1 frame of their word",
+  "no_black_frames": "0.0% of frames are near-black",
+  "captions_safe": "caption pixels span x 157–920, y 1291–1383 (allowed x 60–940, y 1180–1440)",
+  "speech_in_mix": "recogniser match 100.0% — heard: \"Your key isn't just turning a lock, it's solving a puzzle. Inside is a brass cylinder called the plug. Turn it and the door unlocks. But five spring-loaded pin stacks push down into it and jam it. Each stack is two pins, a key pin with a driver pin on top. The right key lifts each stack by a different amount until every gap lines up with the edge of the plug, the shear line. Now nothing crosses that line, so the plug turns. With the wrong key, even one pin a fraction of a millimeter off keeps it locked. So every time you open your door.\""
+ },
+ "contact_sheets": [
+  "sheet_01.jpg",
+  "sheet_02.jpg",
+  "sheet_03.jpg",
+  "sheet_04.jpg",
+  "sheet_05.jpg"
+ ]
+}
