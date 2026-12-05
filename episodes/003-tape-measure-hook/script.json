@@ -1,0 +1,18 @@
+{
+  "id": "003-tape-measure-hook",
+  "title": "Why your tape measure hook wobbles",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "The loose hook on your tape measure isn't broken. It moves on purpose.", "emph": { "purpose": "accent" } },
+    { "id": "part",    "text": "It's riveted through two long slots, so it can slide along the blade.", "emph": { "slots": "accent" } },
+    { "id": "problem", "text": "But the hook has thickness, and you measure from both of its faces.", "emph": { "thickness": "accent" } },
+    { "id": "edge",    "text": "Hook it over an edge, and the pull slides it out, so its inside face sits at zero.", "emph": { "zero": "go" } },
+    { "id": "wall",    "text": "Push it against a wall, and it slides in, so its outside face sits at zero.", "emph": { "zero": "go" } },
+    { "id": "payoff",  "text": "Either way, your measurement starts at true zero.", "emph": { "true zero": "go" } },
+    { "id": "twist",   "text": "It slides exactly its own thickness. Rivet it tight, and one of those readings is off.", "emph": { "off": "stop" } },
+    { "id": "loop",    "text": "So the next time you hook a board,", "gap_after": 0.0 }
+  ]
+}

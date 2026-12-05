@@ -1,0 +1,11 @@
+{
+  "title": "Why your tape measure hook wobbles",
+  "description": "The hook on a tape measure slides by exactly its own thickness: pulled against an edge it slides out, pushed against a wall it slides in, so the tape's zero is right both ways.",
+  "hashtags": ["#howitworks", "#engineering", "#tools"],
+  "sources": [
+    "Wikipedia, \"Tape measure\" (the end hook is loose by design and moves by its own thickness for inside and outside measurements) — https://en.wikipedia.org/wiki/Tape_measure",
+    "Stanley Tools, tape measure FAQ / user guide (the \"true zero\" sliding end hook) — https://www.stanleytools.com"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Tape measure\"; Stanley Tools' tape measure guidance on the sliding \"true zero\" hook. Simplified: the hook's thickness and its slide (really about a millimeter, 1/32 inch) are drawn far larger, the blade is drawn flat (real blades are curved), and the case's spring is left out.",
+  "thumbnail": { "cue": "hook:broken", "offset": 0.0 }
+}
