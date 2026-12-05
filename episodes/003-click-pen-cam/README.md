@@ -56,5 +56,8 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-05): no reviewer,
 
 ## QA record
 - Automated checks: (filled in after the final build)
+- Voice: one ElevenLabs take (Brian), every line heard word-for-word; it came out at 203 wpm with 0.3 s pauses, so
+  the same take was re-timed from its saved audio with 0.46 s pauses (195 wpm, 31.8 s). No second generation.
+  Take on branch `voice/003-click-pen-cam` (first commit as generated, second re-timed).
 - Fact review: none (owner's automatic flow, 2026-12-05)
 - Frames looked at: stills every 0.5 s and the draft contact sheet before the paid take

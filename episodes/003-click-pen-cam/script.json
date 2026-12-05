@@ -3,7 +3,7 @@
   "title": "What holds your pen's tip out?",
   "voice": "am_michael",
   "speed": 1.0,
-  "gap": 0.3,
+  "gap": 0.46,
   "tail": 0.0,
   "lines": [
     { "id": "hook",   "text": "Your pen's spring isn't what pushes the tip out. Your thumb is.", "emph": { "thumb": "accent" } },
