@@ -57,4 +57,9 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-05): no reviewer,
 - In the twist the splash is drawn as droplets landing on the hole; foam or spray back up the neck does the same.
 
 ## QA record
-- (filled after the final build)
+- Automated checks (final build, 2026-12-05, ElevenLabs "Brian", one take): ALL AUTOMATED CHECKS PASSED — 32.37 s,
+  194.6 wpm (105 words), -14.1 LUFS / -2.7 dBTP, 41/41 captions in sync, speech recogniser 99.5%; every line heard
+  word-for-word in the take.
+- Fact review: none (owner's automatic flow, 2026-12-05)
+- Frames looked at: stills while building the scene (one fix round on framing); draft contact sheets before the paid
+  take; final contact sheets; thumbnail (hook moment, no reveal).
