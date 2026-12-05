@@ -665,12 +665,43 @@ def youtube_followups(http, now, clients):
     return failures
 
 
+UPLOAD_SCOPES = ("https://www.googleapis.com/auth/youtube.upload",
+                 "https://www.googleapis.com/auth/youtube.readonly")
+
+
+def youtube_dry_run(http, yt):
+    """Read-only: the checks a real upload must pass, without posting anything."""
+    me = yt.identity()
+    want = CONFIG["youtube"].get("channel_id", "")
+    if not want:
+        print(f"  youtube lock: NOT SET (config.json channel_id is empty; set it to {me['id']} or uploads are refused)")
+    elif want == me["id"]:
+        print(f"  youtube lock: OK (config.json channel_id is {me['title']!r})")
+    else:
+        print(f"  youtube lock: MISMATCH (config.json expects {want}, but the key opens {me['id']} {me['title']!r})")
+    token = yt.auth["Authorization"].split(" ", 1)[1]
+    _, _, info = http.request("GET", "https://oauth2.googleapis.com/tokeninfo?access_token="
+                              + urllib.parse.quote(token))
+    have = set((info.get("scope") or "").split())
+    missing = [s.rsplit("/", 1)[1] for s in UPLOAD_SCOPES if s not in have]
+    print("  youtube permissions: " + ("OK (upload, readonly)" if not missing
+                                       else "MISSING " + ", ".join(missing)))
+    _, _, r = http.request("GET", "https://www.googleapis.com/youtube/v3/channels?part=status&mine=true",
+                           headers=yt.auth)
+    st = ((r.get("items") or [{}])[0]).get("status", {})
+    print(f"  youtube channel status: madeForKids={st.get('madeForKids')} "
+          f"longUploads={st.get('longUploadsStatus')} (allowed = phone-verified: custom thumbnails work)")
+
+
 def verify(http=None):
     http = http or Http()
     print("Connected accounts (compare with publish/config.json):")
     for name, cls in CLIENTS.items():
         try:
-            print(f"  {name}: {cls(http).identity()}")
+            client = cls(http)
+            print(f"  {name}: {client.identity()}")
+            if name == "youtube":
+                youtube_dry_run(http, client)
         except SetupMissing as e:
             print(f"  {name}: not set up ({e})")
         except Exception as e:
