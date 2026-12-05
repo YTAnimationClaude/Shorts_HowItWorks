@@ -1,0 +1,17 @@
+{
+  "channel": "Glass Gearbox",
+  "timezone": "Europe/Berlin",
+  "language": "en",
+  "youtube": {
+    "channel_id": "",
+    "category_id": "28"
+  },
+  "instagram": {
+    "username": "",
+    "user_id": "",
+    "api_version": "v27.0"
+  },
+  "tiktok": {
+    "open_id": ""
+  }
+}
