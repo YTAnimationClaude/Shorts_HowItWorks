@@ -1,0 +1,12 @@
+TITLE
+Train wheels aren't flat. Here's why
+
+DESCRIPTION
+A train's two wheels are pressed onto one solid axle, and their treads are slight cones. On a curve the axle drifts outward, so the outer wheel rolls on a wider circle, covers more track per turn, and the wheelset steers itself round.
+
+Sources: Wikipedia, "Wheelset (rail transport)" (coned treads, solid axle, self-steering on curves) — https://en.wikipedia.org/wiki/Wheelset_(rail_transport); Richard Feynman, BBC "Fun to Imagine" (1983) and the standard railway engineering account of wheel conicity (e.g. Esveld, Modern Railway Track): the rolling-radius difference steers the wheelset; flanges are the safety limit — https://en.wikipedia.org/wiki/Hunting_oscillation
+
+#howitworks #engineering #trains
+
+PINNED COMMENT
+Sources: Wikipedia "Wheelset (rail transport)" and "Hunting oscillation"; Feynman's "Fun to Imagine" (BBC, 1983); Esveld, Modern Railway Track. Simplified: real treads taper about 1 in 20 to 1 in 40 and the wheelset shifts only millimetres; both are drawn many times larger here, the curve is drawn far tighter, and the track's transition curve and the bogie are left out.
