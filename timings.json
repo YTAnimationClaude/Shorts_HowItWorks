@@ -1,0 +1,746 @@
+{
+ "episode": "003-click-pen-cam",
+ "fps": 30,
+ "frames": 915,
+ "duration": 30.5,
+ "words": 103,
+ "wpm": 202.6,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.65,
+  "hook:your": 0.0,
+  "hook:pen's": 0.16,
+  "hook:spring": 0.56,
+  "hook:isn't": 0.86,
+  "hook:what": 1.2,
+  "hook:pushes": 1.34,
+  "hook:the": 1.58,
+  "hook:tip": 1.82,
+  "hook:out": 1.98,
+  "hook:your#2": 2.88,
+  "hook:thumb": 3.02,
+  "hook:is": 3.26,
+  "spring": 3.95,
+  "spring.end": 7.18,
+  "spring:down": 3.95,
+  "spring:by": 4.15,
+  "spring:the": 4.33,
+  "spring:tip": 4.47,
+  "spring:the#2": 4.85,
+  "spring:spring": 4.89,
+  "spring:only": 5.11,
+  "spring:ever": 5.35,
+  "spring:pushes": 5.63,
+  "spring:the#3": 5.89,
+  "spring:ink": 6.15,
+  "spring:tube": 6.29,
+  "spring:back": 6.51,
+  "spring:in": 6.77,
+  "cam": 7.48,
+  "cam.end": 10.9,
+  "cam:up": 7.48,
+  "cam:top": 7.66,
+  "cam:your": 8.16,
+  "cam:button": 8.26,
+  "cam:presses": 8.48,
+  "cam:on": 8.84,
+  "cam:a": 9.1,
+  "cam:toothed": 9.28,
+  "cam:cylinder": 9.7,
+  "cam:called": 9.96,
+  "cam:the": 10.26,
+  "cam:cam": 10.44,
+  "teeth": 11.2,
+  "teeth.end": 14.36,
+  "teeth:every": 11.2,
+  "teeth:click": 11.5,
+  "teeth:angled": 12.18,
+  "teeth:teeth": 12.42,
+  "teeth:twist": 12.78,
+  "teeth:it": 13.08,
+  "teeth:a": 13.32,
+  "teeth:little": 13.42,
+  "teeth:further": 13.56,
+  "teeth:round": 13.86,
+  "ledge": 14.66,
+  "ledge.end": 18.29,
+  "ledge:let": 14.66,
+  "ledge:go": 14.84,
+  "ledge:and": 15.48,
+  "ledge:it": 15.64,
+  "ledge:rises": 15.74,
+  "ledge:onto": 16.16,
+  "ledge:a": 16.54,
+  "ledge:short": 16.74,
+  "ledge:ledge": 16.98,
+  "ledge:holding": 17.5,
+  "ledge:the": 17.66,
+  "ledge:tip": 17.86,
+  "ledge:out": 18.02,
+  "slot": 18.59,
+  "slot.end": 21.87,
+  "slot:click": 18.59,
+  "slot:again": 18.81,
+  "slot:and": 19.59,
+  "slot:the": 19.77,
+  "slot:twist": 19.87,
+  "slot:lines": 20.15,
+  "slot:it": 20.55,
+  "slot:up": 20.71,
+  "slot:with": 20.87,
+  "slot:a": 21.03,
+  "slot:long": 21.15,
+  "slot:slot": 21.37,
+  "home": 22.17,
+  "home.end": 24.52,
+  "home:the": 22.17,
+  "home:spring": 22.29,
+  "home:shoves": 22.59,
+  "home:it": 22.99,
+  "home:up": 23.15,
+  "home:and": 23.51,
+  "home:the#2": 23.53,
+  "home:tip": 23.67,
+  "home:vanishes": 23.85,
+  "push": 24.82,
+  "push.end": 29.04,
+  "push:push": 24.82,
+  "push:on": 25.0,
+  "push:the": 25.18,
+  "push:tip": 25.34,
+  "push:and": 25.86,
+  "push:it": 25.98,
+  "push:won't": 26.08,
+  "push:budge": 26.36,
+  "push:the#2": 27.28,
+  "push:ledge": 27.38,
+  "push:holds": 27.6,
+  "push:it#2": 27.9,
+  "push:not": 28.36,
+  "push:the#3": 28.46,
+  "push:spring": 28.6,
+  "loop": 29.34,
+  "loop.end": 30.47,
+  "loop:so": 29.34,
+  "loop:the": 29.5,
+  "loop:next": 29.62,
+  "loop:time": 29.8,
+  "loop:you": 29.98,
+  "loop:click": 30.12
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your pen's spring isn't what pushes the tip out. Your thumb is.",
+   "start": 0.0,
+   "end": 3.65,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "text": "pen's",
+     "start": 0.16,
+     "end": 0.56
+    },
+    {
+     "text": "spring",
+     "start": 0.56,
+     "end": 0.86
+    },
+    {
+     "text": "isn't",
+     "start": 0.86,
+     "end": 1.2
+    },
+    {
+     "text": "what",
+     "start": 1.2,
+     "end": 1.34
+    },
+    {
+     "text": "pushes",
+     "start": 1.34,
+     "end": 1.58
+    },
+    {
+     "text": "the",
+     "start": 1.58,
+     "end": 1.82
+    },
+    {
+     "text": "tip",
+     "start": 1.82,
+     "end": 1.98
+    },
+    {
+     "text": "out.",
+     "start": 1.98,
+     "end": 2.26
+    },
+    {
+     "text": "Your",
+     "start": 2.88,
+     "end": 3.02
+    },
+    {
+     "text": "thumb",
+     "start": 3.02,
+     "end": 3.26
+    },
+    {
+     "text": "is.",
+     "start": 3.26,
+     "end": 3.5
+    }
+   ],
+   "emph": {
+    "thumb": "accent"
+   }
+  },
+  {
+   "id": "spring",
+   "text": "Down by the tip, the spring only ever pushes the ink tube back in.",
+   "start": 3.95,
+   "end": 7.18,
+   "words": [
+    {
+     "text": "Down",
+     "start": 3.95,
+     "end": 4.15
+    },
+    {
+     "text": "by",
+     "start": 4.15,
+     "end": 4.33
+    },
+    {
+     "text": "the",
+     "start": 4.33,
+     "end": 4.47
+    },
+    {
+     "text": "tip,",
+     "start": 4.47,
+     "end": 4.67
+    },
+    {
+     "text": "the",
+     "start": 4.85,
+     "end": 4.89
+    },
+    {
+     "text": "spring",
+     "start": 4.89,
+     "end": 5.11
+    },
+    {
+     "text": "only",
+     "start": 5.11,
+     "end": 5.35
+    },
+    {
+     "text": "ever",
+     "start": 5.35,
+     "end": 5.63
+    },
+    {
+     "text": "pushes",
+     "start": 5.63,
+     "end": 5.89
+    },
+    {
+     "text": "the",
+     "start": 5.89,
+     "end": 6.15
+    },
+    {
+     "text": "ink",
+     "start": 6.15,
+     "end": 6.29
+    },
+    {
+     "text": "tube",
+     "start": 6.29,
+     "end": 6.51
+    },
+    {
+     "text": "back",
+     "start": 6.51,
+     "end": 6.77
+    },
+    {
+     "text": "in.",
+     "start": 6.77,
+     "end": 7.03
+    }
+   ],
+   "emph": {
+    "spring": "cold"
+   }
+  },
+  {
+   "id": "cam",
+   "text": "Up top, your button presses on a toothed cylinder called the cam.",
+   "start": 7.48,
+   "end": 10.9,
+   "words": [
+    {
+     "text": "Up",
+     "start": 7.48,
+     "end": 7.66
+    },
+    {
+     "text": "top,",
+     "start": 7.66,
+     "end": 7.98
+    },
+    {
+     "text": "your",
+     "start": 8.16,
+     "end": 8.26
+    },
+    {
+     "text": "button",
+     "start": 8.26,
+     "end": 8.48
+    },
+    {
+     "text": "presses",
+     "start": 8.48,
+     "end": 8.84
+    },
+    {
+     "text": "on",
+     "start": 8.84,
+     "end": 9.1
+    },
+    {
+     "text": "a",
+     "start": 9.1,
+     "end": 9.28
+    },
+    {
+     "text": "toothed",
+     "start": 9.28,
+     "end": 9.7
+    },
+    {
+     "text": "cylinder",
+     "start": 9.7,
+     "end": 9.96
+    },
+    {
+     "text": "called",
+     "start": 9.96,
+     "end": 10.26
+    },
+    {
+     "text": "the",
+     "start": 10.26,
+     "end": 10.44
+    },
+    {
+     "text": "cam.",
+     "start": 10.44,
+     "end": 10.72
+    }
+   ],
+   "emph": {
+    "cam": "hot"
+   }
+  },
+  {
+   "id": "teeth",
+   "text": "Every click, angled teeth twist it a little further round.",
+   "start": 11.2,
+   "end": 14.36,
+   "words": [
+    {
+     "text": "Every",
+     "start": 11.2,
+     "end": 11.5
+    },
+    {
+     "text": "click,",
+     "start": 11.5,
+     "end": 11.8
+    },
+    {
+     "text": "angled",
+     "start": 12.18,
+     "end": 12.42
+    },
+    {
+     "text": "teeth",
+     "start": 12.42,
+     "end": 12.78
+    },
+    {
+     "text": "twist",
+     "start": 12.78,
+     "end": 13.08
+    },
+    {
+     "text": "it",
+     "start": 13.08,
+     "end": 13.32
+    },
+    {
+     "text": "a",
+     "start": 13.32,
+     "end": 13.42
+    },
+    {
+     "text": "little",
+     "start": 13.42,
+     "end": 13.56
+    },
+    {
+     "text": "further",
+     "start": 13.56,
+     "end": 13.86
+    },
+    {
+     "text": "round.",
+     "start": 13.86,
+     "end": 14.2
+    }
+   ],
+   "emph": {
+    "angled teeth": "accent"
+   }
+  },
+  {
+   "id": "ledge",
+   "text": "Let go, and it rises onto a short ledge, holding the tip out.",
+   "start": 14.66,
+   "end": 18.29,
+   "words": [
+    {
+     "text": "Let",
+     "start": 14.66,
+     "end": 14.84
+    },
+    {
+     "text": "go,",
+     "start": 14.84,
+     "end": 15.14
+    },
+    {
+     "text": "and",
+     "start": 15.48,
+     "end": 15.64
+    },
+    {
+     "text": "it",
+     "start": 15.64,
+     "end": 15.74
+    },
+    {
+     "text": "rises",
+     "start": 15.74,
+     "end": 16.16
+    },
+    {
+     "text": "onto",
+     "start": 16.16,
+     "end": 16.54
+    },
+    {
+     "text": "a",
+     "start": 16.54,
+     "end": 16.74
+    },
+    {
+     "text": "short",
+     "start": 16.74,
+     "end": 16.98
+    },
+    {
+     "text": "ledge,",
+     "start": 16.98,
+     "end": 17.32
+    },
+    {
+     "text": "holding",
+     "start": 17.5,
+     "end": 17.66
+    },
+    {
+     "text": "the",
+     "start": 17.66,
+     "end": 17.86
+    },
+    {
+     "text": "tip",
+     "start": 17.86,
+     "end": 18.02
+    },
+    {
+     "text": "out.",
+     "start": 18.02,
+     "end": 18.26
+    }
+   ],
+   "emph": {
+    "short ledge": "accent"
+   }
+  },
+  {
+   "id": "slot",
+   "text": "Click again, and the twist lines it up with a long slot.",
+   "start": 18.59,
+   "end": 21.87,
+   "words": [
+    {
+     "text": "Click",
+     "start": 18.59,
+     "end": 18.81
+    },
+    {
+     "text": "again,",
+     "start": 18.81,
+     "end": 19.19
+    },
+    {
+     "text": "and",
+     "start": 19.59,
+     "end": 19.77
+    },
+    {
+     "text": "the",
+     "start": 19.77,
+     "end": 19.87
+    },
+    {
+     "text": "twist",
+     "start": 19.87,
+     "end": 20.15
+    },
+    {
+     "text": "lines",
+     "start": 20.15,
+     "end": 20.55
+    },
+    {
+     "text": "it",
+     "start": 20.55,
+     "end": 20.71
+    },
+    {
+     "text": "up",
+     "start": 20.71,
+     "end": 20.87
+    },
+    {
+     "text": "with",
+     "start": 20.87,
+     "end": 21.03
+    },
+    {
+     "text": "a",
+     "start": 21.03,
+     "end": 21.15
+    },
+    {
+     "text": "long",
+     "start": 21.15,
+     "end": 21.37
+    },
+    {
+     "text": "slot.",
+     "start": 21.37,
+     "end": 21.69
+    }
+   ],
+   "emph": {
+    "long slot": "accent"
+   }
+  },
+  {
+   "id": "home",
+   "text": "The spring shoves it up, and the tip vanishes.",
+   "start": 22.17,
+   "end": 24.52,
+   "words": [
+    {
+     "text": "The",
+     "start": 22.17,
+     "end": 22.29
+    },
+    {
+     "text": "spring",
+     "start": 22.29,
+     "end": 22.59
+    },
+    {
+     "text": "shoves",
+     "start": 22.59,
+     "end": 22.99
+    },
+    {
+     "text": "it",
+     "start": 22.99,
+     "end": 23.15
+    },
+    {
+     "text": "up,",
+     "start": 23.15,
+     "end": 23.35
+    },
+    {
+     "text": "and",
+     "start": 23.51,
+     "end": 23.55
+    },
+    {
+     "text": "the",
+     "start": 23.53,
+     "end": 23.67
+    },
+    {
+     "text": "tip",
+     "start": 23.67,
+     "end": 23.85
+    },
+    {
+     "text": "vanishes.",
+     "start": 23.85,
+     "end": 24.29
+    }
+   ],
+   "emph": {
+    "vanishes": "go"
+   }
+  },
+  {
+   "id": "push",
+   "text": "Push on the tip, and it won't budge. The ledge holds it, not the spring.",
+   "start": 24.82,
+   "end": 29.04,
+   "words": [
+    {
+     "text": "Push",
+     "start": 24.82,
+     "end": 25.0
+    },
+    {
+     "text": "on",
+     "start": 25.0,
+     "end": 25.18
+    },
+    {
+     "text": "the",
+     "start": 25.18,
+     "end": 25.34
+    },
+    {
+     "text": "tip,",
+     "start": 25.34,
+     "end": 25.58
+    },
+    {
+     "text": "and",
+     "start": 25.86,
+     "end": 25.98
+    },
+    {
+     "text": "it",
+     "start": 25.98,
+     "end": 26.08
+    },
+    {
+     "text": "won't",
+     "start": 26.08,
+     "end": 26.36
+    },
+    {
+     "text": "budge.",
+     "start": 26.36,
+     "end": 26.98
+    },
+    {
+     "text": "The",
+     "start": 27.28,
+     "end": 27.38
+    },
+    {
+     "text": "ledge",
+     "start": 27.38,
+     "end": 27.6
+    },
+    {
+     "text": "holds",
+     "start": 27.6,
+     "end": 27.9
+    },
+    {
+     "text": "it,",
+     "start": 27.9,
+     "end": 28.18
+    },
+    {
+     "text": "not",
+     "start": 28.36,
+     "end": 28.46
+    },
+    {
+     "text": "the",
+     "start": 28.46,
+     "end": 28.6
+    },
+    {
+     "text": "spring.",
+     "start": 28.6,
+     "end": 28.86
+    }
+   ],
+   "emph": {
+    "budge": "stop",
+    "ledge": "accent"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So the next time you click,",
+   "start": 29.34,
+   "end": 30.47,
+   "words": [
+    {
+     "text": "So",
+     "start": 29.34,
+     "end": 29.5
+    },
+    {
+     "text": "the",
+     "start": 29.5,
+     "end": 29.62
+    },
+    {
+     "text": "next",
+     "start": 29.62,
+     "end": 29.8
+    },
+    {
+     "text": "time",
+     "start": 29.8,
+     "end": 29.98
+    },
+    {
+     "text": "you",
+     "start": 29.98,
+     "end": 30.12
+    },
+    {
+     "text": "click,",
+     "start": 30.12,
+     "end": 30.36
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

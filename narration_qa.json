@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "script": "Your pen's spring isn't what pushes the tip out. Your thumb is.",
+  "heard": "Your pen's spring isn't what pushes the tip out. Your thumb is.",
+  "match": 1.0
+ },
+ {
+  "id": "spring",
+  "script": "Down by the tip, the spring only ever pushes the ink tube back in.",
+  "heard": "Down by the tip, the spring only ever pushes the ink tube back in.",
+  "match": 1.0
+ },
+ {
+  "id": "cam",
+  "script": "Up top, your button presses on a toothed cylinder called the cam.",
+  "heard": "Up top, your button presses on a toothed cylinder called the cam.",
+  "match": 1.0
+ },
+ {
+  "id": "teeth",
+  "script": "Every click, angled teeth twist it a little further round.",
+  "heard": "Every click, angled teeth twist it a little further round.",
+  "match": 1.0
+ },
+ {
+  "id": "ledge",
+  "script": "Let go, and it rises onto a short ledge, holding the tip out.",
+  "heard": "Let go, and it rises onto a short ledge, holding the tip out.",
+  "match": 1.0
+ },
+ {
+  "id": "slot",
+  "script": "Click again, and the twist lines it up with a long slot.",
+  "heard": "Click again, and the twist lines it up with a long slot.",
+  "match": 1.0
+ },
+ {
+  "id": "home",
+  "script": "The spring shoves it up, and the tip vanishes.",
+  "heard": "The spring shoves it up, and the tip vanishes.",
+  "match": 1.0
+ },
+ {
+  "id": "push",
+  "script": "Push on the tip, and it won't budge. The ledge holds it, not the spring.",
+  "heard": "Push on the tip, and it won't budge. The ledge holds it, not the spring.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So the next time you click,",
+  "heard": "so the next time you click,",
+  "match": 1.0
+ }
+]
