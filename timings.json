@@ -1,10 +1,10 @@
 {
  "episode": "003-tape-measure-hook",
  "fps": 30,
- "frames": 944,
- "duration": 31.466666666666665,
+ "frames": 972,
+ "duration": 32.4,
  "words": 105,
- "wpm": 200.2,
+ "wpm": 194.4,
  "cues": {
   "hook": 0.0,
   "hook.end": 4.05,
@@ -21,112 +21,112 @@
   "hook:moves": 2.96,
   "hook:on#2": 3.18,
   "hook:purpose": 3.42,
-  "part": 4.25,
-  "part.end": 8.11,
-  "part:it's": 4.25,
-  "part:riveted": 4.45,
-  "part:through": 4.93,
-  "part:two": 5.19,
-  "part:long": 5.43,
-  "part:slots": 5.79,
-  "part:so": 6.17,
-  "part:it": 6.51,
-  "part:can": 6.63,
-  "part:slide": 6.77,
-  "part:along": 7.21,
-  "part:the": 7.49,
-  "part:blade": 7.67,
-  "problem": 8.31,
-  "problem.end": 11.74,
-  "problem:but": 8.31,
-  "problem:the": 8.43,
-  "problem:hook": 8.57,
-  "problem:has": 8.71,
-  "problem:thickness": 8.97,
-  "problem:and": 9.75,
-  "problem:you": 9.91,
-  "problem:measure": 10.01,
-  "problem:from": 10.33,
-  "problem:both": 10.59,
-  "problem:of": 10.85,
-  "problem:its": 11.01,
-  "problem:faces": 11.13,
-  "edge": 11.94,
-  "edge.end": 16.98,
-  "edge:hook": 11.94,
-  "edge:it": 12.1,
-  "edge:over": 12.24,
-  "edge:an": 12.42,
-  "edge:edge": 12.6,
-  "edge:and": 13.36,
-  "edge:the": 13.58,
-  "edge:pull": 13.7,
-  "edge:slides": 13.96,
-  "edge:it#2": 14.36,
-  "edge:out": 14.52,
-  "edge:so": 14.94,
-  "edge:its": 15.14,
-  "edge:inside": 15.3,
-  "edge:face": 15.74,
-  "edge:sits": 16.06,
-  "edge:at": 16.3,
-  "edge:zero": 16.52,
-  "wall": 17.18,
-  "wall.end": 21.59,
-  "wall:push": 17.18,
-  "wall:it": 17.34,
-  "wall:against": 17.48,
-  "wall:a": 17.68,
-  "wall:wall": 17.88,
-  "wall:and": 18.38,
-  "wall:it#2": 18.4,
-  "wall:slides": 18.54,
-  "wall:in": 18.82,
-  "wall:so": 19.62,
-  "wall:its": 19.86,
-  "wall:outside": 20.0,
-  "wall:face": 20.44,
-  "wall:sits": 20.76,
-  "wall:at": 20.98,
-  "wall:zero": 21.16,
-  "payoff": 21.79,
-  "payoff.end": 24.55,
-  "payoff:either": 21.79,
-  "payoff:way": 22.01,
-  "payoff:your": 22.67,
-  "payoff:measurement": 22.81,
-  "payoff:starts": 23.21,
-  "payoff:at": 23.65,
-  "payoff:true": 23.85,
-  "payoff:zero": 24.07,
-  "twist": 24.75,
-  "twist.end": 29.56,
-  "twist:it": 24.75,
-  "twist:slides": 24.89,
-  "twist:exactly": 25.21,
-  "twist:its": 25.67,
-  "twist:own": 25.95,
-  "twist:thickness": 26.11,
-  "twist:rivet": 27.33,
-  "twist:it#2": 27.47,
-  "twist:tight": 27.59,
-  "twist:and": 28.15,
-  "twist:one": 28.21,
-  "twist:of": 28.37,
-  "twist:those": 28.49,
-  "twist:readings": 28.65,
-  "twist:is": 28.91,
-  "twist:off": 29.11,
-  "loop": 29.76,
-  "loop.end": 31.46,
-  "loop:so": 29.76,
-  "loop:the": 29.92,
-  "loop:next": 30.06,
-  "loop:time": 30.24,
-  "loop:you": 30.46,
-  "loop:hook": 30.6,
-  "loop:a": 30.76,
-  "loop:board": 30.92
+  "part": 4.38,
+  "part.end": 8.24,
+  "part:it's": 4.38,
+  "part:riveted": 4.58,
+  "part:through": 5.06,
+  "part:two": 5.32,
+  "part:long": 5.56,
+  "part:slots": 5.92,
+  "part:so": 6.3,
+  "part:it": 6.64,
+  "part:can": 6.76,
+  "part:slide": 6.9,
+  "part:along": 7.34,
+  "part:the": 7.62,
+  "part:blade": 7.8,
+  "problem": 8.57,
+  "problem.end": 12.0,
+  "problem:but": 8.57,
+  "problem:the": 8.69,
+  "problem:hook": 8.83,
+  "problem:has": 8.97,
+  "problem:thickness": 9.23,
+  "problem:and": 10.01,
+  "problem:you": 10.17,
+  "problem:measure": 10.27,
+  "problem:from": 10.59,
+  "problem:both": 10.85,
+  "problem:of": 11.11,
+  "problem:its": 11.27,
+  "problem:faces": 11.39,
+  "edge": 12.33,
+  "edge.end": 17.37,
+  "edge:hook": 12.33,
+  "edge:it": 12.49,
+  "edge:over": 12.63,
+  "edge:an": 12.81,
+  "edge:edge": 12.99,
+  "edge:and": 13.75,
+  "edge:the": 13.97,
+  "edge:pull": 14.09,
+  "edge:slides": 14.35,
+  "edge:it#2": 14.75,
+  "edge:out": 14.91,
+  "edge:so": 15.33,
+  "edge:its": 15.53,
+  "edge:inside": 15.69,
+  "edge:face": 16.13,
+  "edge:sits": 16.45,
+  "edge:at": 16.69,
+  "edge:zero": 16.91,
+  "wall": 17.7,
+  "wall.end": 22.11,
+  "wall:push": 17.7,
+  "wall:it": 17.86,
+  "wall:against": 18.0,
+  "wall:a": 18.2,
+  "wall:wall": 18.4,
+  "wall:and": 18.9,
+  "wall:it#2": 18.92,
+  "wall:slides": 19.06,
+  "wall:in": 19.34,
+  "wall:so": 20.14,
+  "wall:its": 20.38,
+  "wall:outside": 20.52,
+  "wall:face": 20.96,
+  "wall:sits": 21.28,
+  "wall:at": 21.5,
+  "wall:zero": 21.68,
+  "payoff": 22.44,
+  "payoff.end": 25.2,
+  "payoff:either": 22.44,
+  "payoff:way": 22.66,
+  "payoff:your": 23.32,
+  "payoff:measurement": 23.46,
+  "payoff:starts": 23.86,
+  "payoff:at": 24.3,
+  "payoff:true": 24.5,
+  "payoff:zero": 24.72,
+  "twist": 25.53,
+  "twist.end": 30.34,
+  "twist:it": 25.53,
+  "twist:slides": 25.67,
+  "twist:exactly": 25.99,
+  "twist:its": 26.45,
+  "twist:own": 26.73,
+  "twist:thickness": 26.89,
+  "twist:rivet": 28.11,
+  "twist:it#2": 28.25,
+  "twist:tight": 28.37,
+  "twist:and": 28.93,
+  "twist:one": 28.99,
+  "twist:of": 29.15,
+  "twist:those": 29.27,
+  "twist:readings": 29.43,
+  "twist:is": 29.69,
+  "twist:off": 29.89,
+  "loop": 30.67,
+  "loop.end": 32.37,
+  "loop:so": 30.67,
+  "loop:the": 30.83,
+  "loop:next": 30.97,
+  "loop:time": 31.15,
+  "loop:you": 31.37,
+  "loop:hook": 31.51,
+  "loop:a": 31.67,
+  "loop:board": 31.83
  },
  "lines": [
   {
@@ -208,73 +208,73 @@
   {
    "id": "part",
    "text": "It's riveted through two long slots, so it can slide along the blade.",
-   "start": 4.25,
-   "end": 8.11,
+   "start": 4.38,
+   "end": 8.24,
    "words": [
     {
      "text": "It's",
-     "start": 4.25,
-     "end": 4.45
+     "start": 4.38,
+     "end": 4.58
     },
     {
      "text": "riveted",
-     "start": 4.45,
-     "end": 4.93
+     "start": 4.58,
+     "end": 5.06
     },
     {
      "text": "through",
-     "start": 4.93,
-     "end": 5.19
+     "start": 5.06,
+     "end": 5.32
     },
     {
      "text": "two",
-     "start": 5.19,
-     "end": 5.43
+     "start": 5.32,
+     "end": 5.56
     },
     {
      "text": "long",
-     "start": 5.43,
-     "end": 5.79
+     "start": 5.56,
+     "end": 5.92
     },
     {
      "text": "slots,",
-     "start": 5.79,
-     "end": 6.17
+     "start": 5.92,
+     "end": 6.3
     },
     {
      "text": "so",
-     "start": 6.17,
-     "end": 6.51
+     "start": 6.3,
+     "end": 6.64
     },
     {
      "text": "it",
-     "start": 6.51,
-     "end": 6.63
+     "start": 6.64,
+     "end": 6.76
     },
     {
      "text": "can",
-     "start": 6.63,
-     "end": 6.77
+     "start": 6.76,
+     "end": 6.9
     },
     {
      "text": "slide",
-     "start": 6.77,
-     "end": 7.21
+     "start": 6.9,
+     "end": 7.34
     },
     {
      "text": "along",
-     "start": 7.21,
-     "end": 7.49
+     "start": 7.34,
+     "end": 7.62
     },
     {
      "text": "the",
-     "start": 7.49,
-     "end": 7.67
+     "start": 7.62,
+     "end": 7.8
     },
     {
      "text": "blade.",
-     "start": 7.67,
-     "end": 7.89
+     "start": 7.8,
+     "end": 8.02
     }
    ],
    "emph": {
@@ -284,73 +284,73 @@
   {
    "id": "problem",
    "text": "But the hook has thickness, and you measure from both of its faces.",
-   "start": 8.31,
-   "end": 11.74,
+   "start": 8.57,
+   "end": 12.0,
    "words": [
     {
      "text": "But",
-     "start": 8.31,
-     "end": 8.43
+     "start": 8.57,
+     "end": 8.69
     },
     {
      "text": "the",
-     "start": 8.43,
-     "end": 8.57
+     "start": 8.69,
+     "end": 8.83
     },
     {
      "text": "hook",
-     "start": 8.57,
-     "end": 8.71
-    },
-    {
-     "text": "has",
-     "start": 8.71,
+     "start": 8.83,
      "end": 8.97
     },
     {
-     "text": "thickness,",
+     "text": "has",
      "start": 8.97,
-     "end": 9.43
+     "end": 9.23
+    },
+    {
+     "text": "thickness,",
+     "start": 9.23,
+     "end": 9.69
     },
     {
      "text": "and",
-     "start": 9.75,
-     "end": 9.91
+     "start": 10.01,
+     "end": 10.17
     },
     {
      "text": "you",
-     "start": 9.91,
-     "end": 10.01
+     "start": 10.17,
+     "end": 10.27
     },
     {
      "text": "measure",
-     "start": 10.01,
-     "end": 10.33
-    },
-    {
-     "text": "from",
-     "start": 10.33,
+     "start": 10.27,
      "end": 10.59
     },
     {
-     "text": "both",
+     "text": "from",
      "start": 10.59,
      "end": 10.85
     },
     {
-     "text": "of",
+     "text": "both",
      "start": 10.85,
-     "end": 11.01
+     "end": 11.11
+    },
+    {
+     "text": "of",
+     "start": 11.11,
+     "end": 11.27
     },
     {
      "text": "its",
-     "start": 11.01,
-     "end": 11.13
+     "start": 11.27,
+     "end": 11.39
     },
     {
      "text": "faces.",
-     "start": 11.13,
-     "end": 11.45
+     "start": 11.39,
+     "end": 11.71
     }
    ],
    "emph": {
@@ -360,98 +360,98 @@
   {
    "id": "edge",
    "text": "Hook it over an edge, and the pull slides it out, so its inside face sits at zero.",
-   "start": 11.94,
-   "end": 16.98,
+   "start": 12.33,
+   "end": 17.37,
    "words": [
     {
      "text": "Hook",
-     "start": 11.94,
-     "end": 12.1
+     "start": 12.33,
+     "end": 12.49
     },
     {
      "text": "it",
-     "start": 12.1,
-     "end": 12.24
+     "start": 12.49,
+     "end": 12.63
     },
     {
      "text": "over",
-     "start": 12.24,
-     "end": 12.42
+     "start": 12.63,
+     "end": 12.81
     },
     {
      "text": "an",
-     "start": 12.42,
-     "end": 12.6
+     "start": 12.81,
+     "end": 12.99
     },
     {
      "text": "edge,",
-     "start": 12.6,
-     "end": 12.88
+     "start": 12.99,
+     "end": 13.27
     },
     {
      "text": "and",
-     "start": 13.36,
-     "end": 13.58
+     "start": 13.75,
+     "end": 13.97
     },
     {
      "text": "the",
-     "start": 13.58,
-     "end": 13.7
+     "start": 13.97,
+     "end": 14.09
     },
     {
      "text": "pull",
-     "start": 13.7,
-     "end": 13.96
+     "start": 14.09,
+     "end": 14.35
     },
     {
      "text": "slides",
-     "start": 13.96,
-     "end": 14.36
+     "start": 14.35,
+     "end": 14.75
     },
     {
      "text": "it",
-     "start": 14.36,
-     "end": 14.52
+     "start": 14.75,
+     "end": 14.91
     },
     {
      "text": "out,",
-     "start": 14.52,
-     "end": 14.78
+     "start": 14.91,
+     "end": 15.17
     },
     {
      "text": "so",
-     "start": 14.94,
-     "end": 15.14
+     "start": 15.33,
+     "end": 15.53
     },
     {
      "text": "its",
-     "start": 15.14,
-     "end": 15.3
+     "start": 15.53,
+     "end": 15.69
     },
     {
      "text": "inside",
-     "start": 15.3,
-     "end": 15.74
+     "start": 15.69,
+     "end": 16.13
     },
     {
      "text": "face",
-     "start": 15.74,
-     "end": 16.06
+     "start": 16.13,
+     "end": 16.45
     },
     {
      "text": "sits",
-     "start": 16.06,
-     "end": 16.3
+     "start": 16.45,
+     "end": 16.69
     },
     {
      "text": "at",
-     "start": 16.3,
-     "end": 16.52
+     "start": 16.69,
+     "end": 16.91
     },
     {
      "text": "zero.",
-     "start": 16.52,
-     "end": 16.72
+     "start": 16.91,
+     "end": 17.11
     }
    ],
    "emph": {
@@ -461,88 +461,88 @@
   {
    "id": "wall",
    "text": "Push it against a wall, and it slides in, so its outside face sits at zero.",
-   "start": 17.18,
-   "end": 21.59,
+   "start": 17.7,
+   "end": 22.11,
    "words": [
     {
      "text": "Push",
-     "start": 17.18,
-     "end": 17.34
+     "start": 17.7,
+     "end": 17.86
     },
     {
      "text": "it",
-     "start": 17.34,
-     "end": 17.48
+     "start": 17.86,
+     "end": 18.0
     },
     {
      "text": "against",
-     "start": 17.48,
-     "end": 17.68
+     "start": 18.0,
+     "end": 18.2
     },
     {
      "text": "a",
-     "start": 17.68,
-     "end": 17.88
+     "start": 18.2,
+     "end": 18.4
     },
     {
      "text": "wall,",
-     "start": 17.88,
-     "end": 18.18
+     "start": 18.4,
+     "end": 18.7
     },
     {
      "text": "and",
-     "start": 18.38,
-     "end": 18.42
+     "start": 18.9,
+     "end": 18.94
     },
     {
      "text": "it",
-     "start": 18.4,
-     "end": 18.54
+     "start": 18.92,
+     "end": 19.06
     },
     {
      "text": "slides",
-     "start": 18.54,
-     "end": 18.82
+     "start": 19.06,
+     "end": 19.34
     },
     {
      "text": "in,",
-     "start": 18.82,
-     "end": 19.22
+     "start": 19.34,
+     "end": 19.74
     },
     {
      "text": "so",
-     "start": 19.62,
-     "end": 19.86
+     "start": 20.14,
+     "end": 20.38
     },
     {
      "text": "its",
-     "start": 19.86,
-     "end": 20.0
+     "start": 20.38,
+     "end": 20.52
     },
     {
      "text": "outside",
-     "start": 20.0,
-     "end": 20.44
+     "start": 20.52,
+     "end": 20.96
     },
     {
      "text": "face",
-     "start": 20.44,
-     "end": 20.76
+     "start": 20.96,
+     "end": 21.28
     },
     {
      "text": "sits",
-     "start": 20.76,
-     "end": 20.98
+     "start": 21.28,
+     "end": 21.5
     },
     {
      "text": "at",
-     "start": 20.98,
-     "end": 21.16
+     "start": 21.5,
+     "end": 21.68
     },
     {
      "text": "zero.",
-     "start": 21.16,
-     "end": 21.34
+     "start": 21.68,
+     "end": 21.86
     }
    ],
    "emph": {
@@ -552,48 +552,48 @@
   {
    "id": "payoff",
    "text": "Either way, your measurement starts at true zero.",
-   "start": 21.79,
-   "end": 24.55,
+   "start": 22.44,
+   "end": 25.2,
    "words": [
     {
      "text": "Either",
-     "start": 21.79,
-     "end": 22.01
+     "start": 22.44,
+     "end": 22.66
     },
     {
      "text": "way,",
-     "start": 22.01,
-     "end": 22.43
+     "start": 22.66,
+     "end": 23.08
     },
     {
      "text": "your",
-     "start": 22.67,
-     "end": 22.81
+     "start": 23.32,
+     "end": 23.46
     },
     {
      "text": "measurement",
-     "start": 22.81,
-     "end": 23.21
+     "start": 23.46,
+     "end": 23.86
     },
     {
      "text": "starts",
-     "start": 23.21,
-     "end": 23.65
+     "start": 23.86,
+     "end": 24.3
     },
     {
      "text": "at",
-     "start": 23.65,
-     "end": 23.85
+     "start": 24.3,
+     "end": 24.5
     },
     {
      "text": "true",
-     "start": 23.85,
-     "end": 24.07
+     "start": 24.5,
+     "end": 24.72
     },
     {
      "text": "zero.",
-     "start": 24.07,
-     "end": 24.27
+     "start": 24.72,
+     "end": 24.92
     }
    ],
    "emph": {
@@ -603,88 +603,88 @@
   {
    "id": "twist",
    "text": "It slides exactly its own thickness. Rivet it tight, and one of those readings is off.",
-   "start": 24.75,
-   "end": 29.56,
+   "start": 25.53,
+   "end": 30.34,
    "words": [
     {
      "text": "It",
-     "start": 24.75,
-     "end": 24.89
-    },
-    {
-     "text": "slides",
-     "start": 24.89,
-     "end": 25.21
-    },
-    {
-     "text": "exactly",
-     "start": 25.21,
+     "start": 25.53,
      "end": 25.67
     },
     {
-     "text": "its",
+     "text": "slides",
      "start": 25.67,
-     "end": 25.95
+     "end": 25.99
+    },
+    {
+     "text": "exactly",
+     "start": 25.99,
+     "end": 26.45
+    },
+    {
+     "text": "its",
+     "start": 26.45,
+     "end": 26.73
     },
     {
      "text": "own",
-     "start": 25.95,
-     "end": 26.11
+     "start": 26.73,
+     "end": 26.89
     },
     {
      "text": "thickness.",
-     "start": 26.11,
-     "end": 26.55
+     "start": 26.89,
+     "end": 27.33
     },
     {
      "text": "Rivet",
-     "start": 27.33,
-     "end": 27.47
+     "start": 28.11,
+     "end": 28.25
     },
     {
      "text": "it",
-     "start": 27.47,
-     "end": 27.59
-    },
-    {
-     "text": "tight,",
-     "start": 27.59,
-     "end": 27.85
-    },
-    {
-     "text": "and",
-     "start": 28.15,
-     "end": 28.21
-    },
-    {
-     "text": "one",
-     "start": 28.21,
+     "start": 28.25,
      "end": 28.37
     },
     {
-     "text": "of",
+     "text": "tight,",
      "start": 28.37,
-     "end": 28.49
+     "end": 28.63
+    },
+    {
+     "text": "and",
+     "start": 28.93,
+     "end": 28.99
+    },
+    {
+     "text": "one",
+     "start": 28.99,
+     "end": 29.15
+    },
+    {
+     "text": "of",
+     "start": 29.15,
+     "end": 29.27
     },
     {
      "text": "those",
-     "start": 28.49,
-     "end": 28.65
+     "start": 29.27,
+     "end": 29.43
     },
     {
      "text": "readings",
-     "start": 28.65,
-     "end": 28.91
+     "start": 29.43,
+     "end": 29.69
     },
     {
      "text": "is",
-     "start": 28.91,
-     "end": 29.11
+     "start": 29.69,
+     "end": 29.89
     },
     {
      "text": "off.",
-     "start": 29.11,
-     "end": 29.37
+     "start": 29.89,
+     "end": 30.15
     }
    ],
    "emph": {
@@ -694,48 +694,48 @@
   {
    "id": "loop",
    "text": "So the next time you hook a board,",
-   "start": 29.76,
-   "end": 31.46,
+   "start": 30.67,
+   "end": 32.37,
    "words": [
     {
      "text": "So",
-     "start": 29.76,
-     "end": 29.92
+     "start": 30.67,
+     "end": 30.83
     },
     {
      "text": "the",
-     "start": 29.92,
-     "end": 30.06
+     "start": 30.83,
+     "end": 30.97
     },
     {
      "text": "next",
-     "start": 30.06,
-     "end": 30.24
+     "start": 30.97,
+     "end": 31.15
     },
     {
      "text": "time",
-     "start": 30.24,
-     "end": 30.46
+     "start": 31.15,
+     "end": 31.37
     },
     {
      "text": "you",
-     "start": 30.46,
-     "end": 30.6
+     "start": 31.37,
+     "end": 31.51
     },
     {
      "text": "hook",
-     "start": 30.6,
-     "end": 30.76
+     "start": 31.51,
+     "end": 31.67
     },
     {
      "text": "a",
-     "start": 30.76,
-     "end": 30.92
+     "start": 31.67,
+     "end": 31.83
     },
     {
      "text": "board,",
-     "start": 30.92,
-     "end": 31.2
+     "start": 31.83,
+     "end": 32.11
     }
    ],
    "emph": null
