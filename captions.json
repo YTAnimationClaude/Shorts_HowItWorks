@@ -83,734 +83,734 @@
    }
   ],
   "start": 2.34,
-  "end": 3.08
+  "end": 2.86
  },
  {
   "line": "part",
   "words": [
    {
     "text": "The",
-    "start": 3.08,
-    "end": 3.22
+    "start": 3.3,
+    "end": 3.44
    },
    {
     "text": "drum",
-    "start": 3.22,
-    "end": 3.46
+    "start": 3.44,
+    "end": 3.68
    },
    {
     "text": "spins",
-    "start": 3.46,
-    "end": 3.88
+    "start": 3.68,
+    "end": 4.1
    }
   ],
-  "start": 3.08,
-  "end": 3.88
+  "start": 3.3,
+  "end": 4.1
  },
  {
   "line": "part",
   "words": [
    {
     "text": "inside",
-    "start": 3.88,
-    "end": 4.32
+    "start": 4.1,
+    "end": 4.54
    },
    {
     "text": "a",
-    "start": 4.32,
-    "end": 4.52
+    "start": 4.54,
+    "end": 4.74
    },
    {
     "text": "tub",
-    "start": 4.52,
-    "end": 4.74,
+    "start": 4.74,
+    "end": 4.96,
     "emph": "cold"
    }
   ],
-  "start": 3.88,
-  "end": 4.74
+  "start": 4.1,
+  "end": 4.96
  },
  {
   "line": "part",
   "words": [
    {
     "text": "that",
-    "start": 4.74,
-    "end": 4.98
+    "start": 4.96,
+    "end": 5.2
    },
    {
     "text": "hangs",
-    "start": 4.98,
-    "end": 5.22
+    "start": 5.2,
+    "end": 5.44
    },
    {
     "text": "on",
-    "start": 5.22,
-    "end": 5.44
+    "start": 5.44,
+    "end": 5.66
    }
   ],
-  "start": 4.74,
-  "end": 5.44
+  "start": 4.96,
+  "end": 5.66
  },
  {
   "line": "part",
   "words": [
    {
     "text": "springs",
-    "start": 5.44,
-    "end": 5.82
+    "start": 5.66,
+    "end": 6.04
    }
   ],
-  "start": 5.44,
-  "end": 6.18
+  "start": 5.66,
+  "end": 6.4
  },
  {
   "line": "part",
   "words": [
    {
     "text": "free",
-    "start": 6.18,
-    "end": 6.36
+    "start": 6.4,
+    "end": 6.58
    },
    {
     "text": "to",
-    "start": 6.36,
-    "end": 6.52
+    "start": 6.58,
+    "end": 6.74
    },
    {
     "text": "swing",
-    "start": 6.52,
-    "end": 6.8
+    "start": 6.74,
+    "end": 7.02
    }
   ],
-  "start": 6.18,
-  "end": 7.24
+  "start": 6.4,
+  "end": 7.22
  },
  {
   "line": "problem",
   "words": [
    {
     "text": "In",
-    "start": 7.24,
-    "end": 7.36
+    "start": 7.68,
+    "end": 7.8
    },
    {
     "text": "a",
-    "start": 7.36,
-    "end": 7.5
+    "start": 7.8,
+    "end": 7.94
    },
    {
     "text": "fast",
-    "start": 7.5,
-    "end": 7.74
+    "start": 7.94,
+    "end": 8.18
    }
   ],
-  "start": 7.24,
-  "end": 7.74
+  "start": 7.68,
+  "end": 8.18
  },
  {
   "line": "problem",
   "words": [
    {
     "text": "spin",
-    "start": 7.74,
-    "end": 8.18
+    "start": 8.18,
+    "end": 8.62
    }
   ],
-  "start": 7.74,
-  "end": 8.46
+  "start": 8.18,
+  "end": 8.9
  },
  {
   "line": "problem",
   "words": [
    {
     "text": "wet",
-    "start": 8.46,
-    "end": 8.68,
+    "start": 8.9,
+    "end": 9.12,
     "emph": "hot"
    },
    {
     "text": "laundry",
-    "start": 8.68,
-    "end": 9.08,
+    "start": 9.12,
+    "end": 9.52,
     "emph": "hot"
    }
   ],
-  "start": 8.46,
-  "end": 9.08
+  "start": 8.9,
+  "end": 9.52
  },
  {
   "line": "problem",
   "words": [
    {
     "text": "bunches",
-    "start": 9.08,
-    "end": 9.48
+    "start": 9.52,
+    "end": 9.92
    },
    {
     "text": "up",
-    "start": 9.48,
-    "end": 9.68
+    "start": 9.92,
+    "end": 10.12
    },
    {
     "text": "on",
-    "start": 9.68,
-    "end": 9.88
+    "start": 10.12,
+    "end": 10.32
    }
   ],
-  "start": 9.08,
-  "end": 9.88
+  "start": 9.52,
+  "end": 10.32
  },
  {
   "line": "problem",
   "words": [
    {
     "text": "one",
-    "start": 9.88,
-    "end": 10.08
+    "start": 10.32,
+    "end": 10.52
    },
    {
     "text": "side",
-    "start": 10.08,
-    "end": 10.32
+    "start": 10.52,
+    "end": 10.76
    },
    {
     "text": "of",
-    "start": 10.32,
-    "end": 10.46
+    "start": 10.76,
+    "end": 10.9
    }
   ],
-  "start": 9.88,
-  "end": 10.46
+  "start": 10.32,
+  "end": 10.9
  },
  {
   "line": "problem",
   "words": [
    {
     "text": "the",
-    "start": 10.46,
-    "end": 10.5
+    "start": 10.9,
+    "end": 10.94
    },
    {
     "text": "drum",
-    "start": 10.5,
-    "end": 10.72
+    "start": 10.94,
+    "end": 11.16
    }
   ],
-  "start": 10.46,
-  "end": 11.13
+  "start": 10.9,
+  "end": 11.36
  },
  {
   "line": "yank",
   "words": [
    {
     "text": "That",
-    "start": 11.13,
-    "end": 11.31
+    "start": 11.79,
+    "end": 11.97
    },
    {
     "text": "lump",
-    "start": 11.31,
-    "end": 11.61
+    "start": 11.97,
+    "end": 12.27
    },
    {
     "text": "whirls",
-    "start": 11.61,
-    "end": 12.07
+    "start": 12.27,
+    "end": 12.73
    }
   ],
-  "start": 11.13,
-  "end": 12.07
+  "start": 11.79,
+  "end": 12.73
  },
  {
   "line": "yank",
   "words": [
    {
     "text": "round",
-    "start": 12.07,
-    "end": 12.35
+    "start": 12.73,
+    "end": 13.01
    },
    {
     "text": "twenty",
-    "start": 12.35,
-    "end": 12.67
+    "start": 13.01,
+    "end": 13.33
    }
   ],
-  "start": 12.07,
-  "end": 12.67
+  "start": 12.73,
+  "end": 13.33
  },
  {
   "line": "yank",
   "words": [
    {
     "text": "times",
-    "start": 12.67,
-    "end": 13.03
+    "start": 13.33,
+    "end": 13.69
    },
    {
     "text": "a",
-    "start": 13.03,
-    "end": 13.17
+    "start": 13.69,
+    "end": 13.83
    },
    {
     "text": "second",
-    "start": 13.17,
-    "end": 13.51
+    "start": 13.83,
+    "end": 14.17
    }
   ],
-  "start": 12.67,
-  "end": 13.93
+  "start": 13.33,
+  "end": 14.59
  },
  {
   "line": "yank",
   "words": [
    {
     "text": "yanking",
-    "start": 13.93,
-    "end": 14.13,
+    "start": 14.59,
+    "end": 14.79,
     "emph": "hot"
    },
    {
     "text": "on",
-    "start": 14.13,
-    "end": 14.35
+    "start": 14.79,
+    "end": 15.01
    },
    {
     "text": "the",
-    "start": 14.35,
-    "end": 14.49
+    "start": 15.01,
+    "end": 15.15
    }
   ],
-  "start": 13.93,
-  "end": 14.49
+  "start": 14.59,
+  "end": 15.15
  },
  {
   "line": "yank",
   "words": [
    {
     "text": "tub",
-    "start": 14.49,
-    "end": 14.69
+    "start": 15.15,
+    "end": 15.35
    }
   ],
-  "start": 14.49,
-  "end": 15.1
+  "start": 15.15,
+  "end": 15.55
  },
  {
   "line": "bolt",
   "words": [
    {
     "text": "But",
-    "start": 15.1,
-    "end": 15.22
+    "start": 15.98,
+    "end": 16.1
    },
    {
     "text": "the",
-    "start": 15.22,
-    "end": 15.36
+    "start": 16.1,
+    "end": 16.24
    },
    {
     "text": "concrete",
-    "start": 15.36,
-    "end": 15.84,
+    "start": 16.24,
+    "end": 16.72,
     "emph": "accent"
    }
   ],
-  "start": 15.1,
-  "end": 15.84
+  "start": 15.98,
+  "end": 16.72
  },
  {
   "line": "bolt",
   "words": [
    {
     "text": "is",
-    "start": 15.84,
-    "end": 16.08
+    "start": 16.72,
+    "end": 16.96
    },
    {
     "text": "bolted",
-    "start": 16.08,
-    "end": 16.38
+    "start": 16.96,
+    "end": 17.26
    },
    {
     "text": "to",
-    "start": 16.38,
-    "end": 16.66
+    "start": 17.26,
+    "end": 17.54
    }
   ],
-  "start": 15.84,
-  "end": 16.66
+  "start": 16.72,
+  "end": 17.54
  },
  {
   "line": "bolt",
   "words": [
    {
     "text": "the",
-    "start": 16.66,
-    "end": 16.8
+    "start": 17.54,
+    "end": 17.68
    },
    {
     "text": "tub",
-    "start": 16.8,
-    "end": 17.1
+    "start": 17.68,
+    "end": 17.98
    }
   ],
-  "start": 16.66,
-  "end": 17.28
+  "start": 17.54,
+  "end": 18.16
  },
  {
   "line": "bolt",
   "words": [
    {
     "text": "so",
-    "start": 17.28,
-    "end": 17.4
+    "start": 18.16,
+    "end": 18.28
    },
    {
     "text": "the",
-    "start": 17.4,
-    "end": 17.56
+    "start": 18.28,
+    "end": 18.44
    },
    {
     "text": "tub",
-    "start": 17.56,
-    "end": 17.78
+    "start": 18.44,
+    "end": 18.66
    }
   ],
-  "start": 17.28,
-  "end": 17.78
+  "start": 18.16,
+  "end": 18.66
  },
  {
   "line": "bolt",
   "words": [
    {
     "text": "is",
-    "start": 17.78,
-    "end": 17.94
+    "start": 18.66,
+    "end": 18.82
    },
    {
     "text": "very",
-    "start": 17.94,
-    "end": 18.26,
+    "start": 18.82,
+    "end": 19.14,
     "emph": "accent"
    },
    {
     "text": "heavy",
-    "start": 18.26,
-    "end": 18.56,
+    "start": 19.14,
+    "end": 19.44,
     "emph": "accent"
    }
   ],
-  "start": 17.78,
-  "end": 18.94
+  "start": 18.66,
+  "end": 19.64
  },
  {
   "line": "mass",
   "words": [
    {
     "text": "The",
-    "start": 18.94,
-    "end": 19.08
+    "start": 20.04,
+    "end": 20.18
    },
    {
     "text": "same",
-    "start": 19.08,
-    "end": 19.38
+    "start": 20.18,
+    "end": 20.48
    },
    {
     "text": "yank",
-    "start": 19.38,
-    "end": 19.72
+    "start": 20.48,
+    "end": 20.82
    }
   ],
-  "start": 18.94,
-  "end": 19.72
+  "start": 20.04,
+  "end": 20.82
  },
  {
   "line": "mass",
   "words": [
    {
     "text": "has",
-    "start": 19.72,
-    "end": 19.9
+    "start": 20.82,
+    "end": 21.0
    },
    {
     "text": "to",
-    "start": 19.9,
-    "end": 20.04
+    "start": 21.0,
+    "end": 21.14
    },
    {
     "text": "move",
-    "start": 20.04,
-    "end": 20.18
+    "start": 21.14,
+    "end": 21.28
    }
   ],
-  "start": 19.72,
-  "end": 20.18
+  "start": 20.82,
+  "end": 21.28
  },
  {
   "line": "mass",
   "words": [
    {
     "text": "all",
-    "start": 20.18,
-    "end": 20.36
+    "start": 21.28,
+    "end": 21.46
    },
    {
     "text": "that",
-    "start": 20.36,
-    "end": 20.52
+    "start": 21.46,
+    "end": 21.62
    },
    {
     "text": "mass",
-    "start": 20.52,
-    "end": 20.84
+    "start": 21.62,
+    "end": 21.94
    }
   ],
-  "start": 20.18,
-  "end": 20.98
+  "start": 21.28,
+  "end": 22.08
  },
  {
   "line": "mass",
   "words": [
    {
     "text": "so",
-    "start": 20.98,
-    "end": 21.16
+    "start": 22.08,
+    "end": 22.26
    },
    {
     "text": "the",
-    "start": 21.16,
-    "end": 21.3
+    "start": 22.26,
+    "end": 22.4
    },
    {
     "text": "tub",
-    "start": 21.3,
-    "end": 21.48
+    "start": 22.4,
+    "end": 22.58
    }
   ],
-  "start": 20.98,
-  "end": 21.48
+  "start": 22.08,
+  "end": 22.58
  },
  {
   "line": "mass",
   "words": [
    {
     "text": "barely",
-    "start": 21.48,
-    "end": 21.82,
+    "start": 22.58,
+    "end": 22.92,
     "emph": "go"
    },
    {
     "text": "shifts",
-    "start": 21.82,
-    "end": 22.16,
+    "start": 22.92,
+    "end": 23.26,
     "emph": "go"
    }
   ],
-  "start": 21.48,
-  "end": 22.61
+  "start": 22.58,
+  "end": 23.46
  },
  {
   "line": "payoff",
   "words": [
    {
     "text": "The",
-    "start": 22.61,
-    "end": 22.75
+    "start": 23.93,
+    "end": 24.07
    },
    {
     "text": "weight",
-    "start": 22.75,
-    "end": 22.95
+    "start": 24.07,
+    "end": 24.27
    },
    {
     "text": "keeps",
-    "start": 22.95,
-    "end": 23.21
+    "start": 24.27,
+    "end": 24.53
    }
   ],
-  "start": 22.61,
-  "end": 23.21
+  "start": 23.93,
+  "end": 24.53
  },
  {
   "line": "payoff",
   "words": [
    {
     "text": "it",
-    "start": 23.21,
-    "end": 23.35
+    "start": 24.53,
+    "end": 24.67
    },
    {
     "text": "steady",
-    "start": 23.35,
-    "end": 23.59,
+    "start": 24.67,
+    "end": 24.91,
     "emph": "go"
    }
   ],
-  "start": 23.21,
-  "end": 24.01
+  "start": 24.53,
+  "end": 25.11
  },
  {
   "line": "twist",
   "words": [
    {
     "text": "Without",
-    "start": 24.01,
-    "end": 24.27
+    "start": 25.55,
+    "end": 25.81
    },
    {
     "text": "it",
-    "start": 24.27,
-    "end": 24.49
+    "start": 25.81,
+    "end": 26.03
    }
   ],
-  "start": 24.01,
-  "end": 24.73
+  "start": 25.55,
+  "end": 26.27
  },
  {
   "line": "twist",
   "words": [
    {
     "text": "the",
-    "start": 24.73,
-    "end": 24.81
+    "start": 26.27,
+    "end": 26.35
    },
    {
     "text": "same",
-    "start": 24.81,
-    "end": 25.09
+    "start": 26.35,
+    "end": 26.63
    },
    {
     "text": "spin",
-    "start": 25.09,
-    "end": 25.49
+    "start": 26.63,
+    "end": 27.03
    }
   ],
-  "start": 24.73,
-  "end": 25.49
+  "start": 26.27,
+  "end": 27.03
  },
  {
   "line": "twist",
   "words": [
    {
     "text": "would",
-    "start": 25.49,
-    "end": 25.67
+    "start": 27.03,
+    "end": 27.21
    },
    {
     "text": "shake",
-    "start": 25.67,
-    "end": 25.93,
+    "start": 27.21,
+    "end": 27.47,
     "emph": "stop"
    },
    {
     "text": "the",
-    "start": 25.93,
-    "end": 26.11
+    "start": 27.47,
+    "end": 27.65
    }
   ],
-  "start": 25.49,
-  "end": 26.11
+  "start": 27.03,
+  "end": 27.65
  },
  {
   "line": "twist",
   "words": [
    {
     "text": "machine",
-    "start": 26.11,
-    "end": 26.39
+    "start": 27.65,
+    "end": 27.93
    },
    {
     "text": "right",
-    "start": 26.39,
-    "end": 26.67
+    "start": 27.93,
+    "end": 28.21
    }
   ],
-  "start": 26.11,
-  "end": 26.67
+  "start": 27.65,
+  "end": 28.21
  },
  {
   "line": "twist",
   "words": [
    {
     "text": "across",
-    "start": 26.67,
-    "end": 26.99
+    "start": 28.21,
+    "end": 28.53
    },
    {
     "text": "the",
-    "start": 26.99,
-    "end": 27.19
+    "start": 28.53,
+    "end": 28.73
    },
    {
     "text": "floor",
-    "start": 27.19,
-    "end": 27.41
+    "start": 28.73,
+    "end": 28.95
    }
   ],
-  "start": 26.67,
-  "end": 27.8
+  "start": 28.21,
+  "end": 29.15
  },
  {
   "line": "loop",
   "words": [
    {
     "text": "So",
-    "start": 27.8,
-    "end": 27.98
+    "start": 29.56,
+    "end": 29.74
    },
    {
     "text": "every",
-    "start": 27.98,
-    "end": 28.24
+    "start": 29.74,
+    "end": 30.0
    },
    {
     "text": "time",
-    "start": 28.24,
-    "end": 28.46
+    "start": 30.0,
+    "end": 30.22
    }
   ],
-  "start": 27.8,
-  "end": 28.46
+  "start": 29.56,
+  "end": 30.22
  },
  {
   "line": "loop",
   "words": [
    {
     "text": "your",
-    "start": 28.46,
-    "end": 28.66
+    "start": 30.22,
+    "end": 30.42
    },
    {
     "text": "washer",
-    "start": 28.66,
-    "end": 29.08
+    "start": 30.42,
+    "end": 30.84
    },
    {
     "text": "hits",
-    "start": 29.08,
-    "end": 29.3
+    "start": 30.84,
+    "end": 31.06
    }
   ],
-  "start": 28.46,
-  "end": 29.3
+  "start": 30.22,
+  "end": 31.06
  },
  {
   "line": "loop",
   "words": [
    {
     "text": "full",
-    "start": 29.3,
-    "end": 29.58
+    "start": 31.06,
+    "end": 31.34
    },
    {
     "text": "spin",
-    "start": 29.58,
-    "end": 29.94
+    "start": 31.34,
+    "end": 31.7
    }
   ],
-  "start": 29.3,
-  "end": 30.19
+  "start": 31.06,
+  "end": 31.95
  }
 ]
