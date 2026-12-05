@@ -1,0 +1,794 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "text": "elevator",
+    "start": 0.18,
+    "end": 0.62
+   }
+  ],
+  "start": 0.0,
+  "end": 0.62
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "hangs",
+    "start": 0.62,
+    "end": 1.0
+   },
+   {
+    "text": "on",
+    "start": 1.0,
+    "end": 1.24
+   },
+   {
+    "text": "steel",
+    "start": 1.24,
+    "end": 1.52
+   }
+  ],
+  "start": 0.62,
+  "end": 1.52
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "cables",
+    "start": 1.52,
+    "end": 2.02
+   }
+  ],
+  "start": 1.52,
+  "end": 2.4
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "But",
+    "start": 2.4,
+    "end": 2.5
+   },
+   {
+    "text": "cables",
+    "start": 2.5,
+    "end": 2.86
+   }
+  ],
+  "start": 2.4,
+  "end": 2.86
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "aren't",
+    "start": 2.86,
+    "end": 3.24
+   },
+   {
+    "text": "what",
+    "start": 3.24,
+    "end": 3.4
+   },
+   {
+    "text": "save",
+    "start": 3.4,
+    "end": 3.68,
+    "emph": "accent"
+   }
+  ],
+  "start": 2.86,
+  "end": 3.68
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "you",
+    "start": 3.68,
+    "end": 3.92
+   }
+  ],
+  "start": 3.68,
+  "end": 4.22
+ },
+ {
+  "line": "gov",
+  "words": [
+   {
+    "text": "Up",
+    "start": 4.22,
+    "end": 4.4
+   },
+   {
+    "text": "top",
+    "start": 4.4,
+    "end": 4.68
+   },
+   {
+    "text": "spins",
+    "start": 4.68,
+    "end": 5.02
+   }
+  ],
+  "start": 4.22,
+  "end": 5.02
+ },
+ {
+  "line": "gov",
+  "words": [
+   {
+    "text": "a",
+    "start": 5.02,
+    "end": 5.2
+   },
+   {
+    "text": "wheel",
+    "start": 5.2,
+    "end": 5.36
+   },
+   {
+    "text": "called",
+    "start": 5.36,
+    "end": 5.64
+   }
+  ],
+  "start": 5.02,
+  "end": 5.64
+ },
+ {
+  "line": "gov",
+  "words": [
+   {
+    "text": "the",
+    "start": 5.64,
+    "end": 5.82
+   },
+   {
+    "text": "governor",
+    "start": 5.82,
+    "end": 6.16,
+    "emph": "accent"
+   }
+  ],
+  "start": 5.64,
+  "end": 6.5
+ },
+ {
+  "line": "gov",
+  "words": [
+   {
+    "text": "turned",
+    "start": 6.5,
+    "end": 6.74
+   },
+   {
+    "text": "by",
+    "start": 6.74,
+    "end": 6.94
+   },
+   {
+    "text": "a",
+    "start": 6.94,
+    "end": 7.08
+   }
+  ],
+  "start": 6.5,
+  "end": 7.08
+ },
+ {
+  "line": "gov",
+  "words": [
+   {
+    "text": "thin",
+    "start": 7.08,
+    "end": 7.28
+   },
+   {
+    "text": "rope",
+    "start": 7.28,
+    "end": 7.54
+   },
+   {
+    "text": "tied",
+    "start": 7.54,
+    "end": 7.8
+   }
+  ],
+  "start": 7.08,
+  "end": 7.8
+ },
+ {
+  "line": "gov",
+  "words": [
+   {
+    "text": "to",
+    "start": 7.8,
+    "end": 8.0
+   },
+   {
+    "text": "your",
+    "start": 8.0,
+    "end": 8.1
+   },
+   {
+    "text": "car",
+    "start": 8.1,
+    "end": 8.4
+   }
+  ],
+  "start": 7.8,
+  "end": 8.6
+ },
+ {
+  "line": "fly",
+  "words": [
+   {
+    "text": "Spin",
+    "start": 9.147,
+    "end": 9.427
+   },
+   {
+    "text": "it",
+    "start": 9.427,
+    "end": 9.567
+   },
+   {
+    "text": "faster",
+    "start": 9.567,
+    "end": 10.027
+   }
+  ],
+  "start": 9.147,
+  "end": 10.387
+ },
+ {
+  "line": "fly",
+  "words": [
+   {
+    "text": "and",
+    "start": 10.387,
+    "end": 10.527
+   },
+   {
+    "text": "two",
+    "start": 10.527,
+    "end": 10.747
+   }
+  ],
+  "start": 10.387,
+  "end": 10.747
+ },
+ {
+  "line": "fly",
+  "words": [
+   {
+    "text": "flyweights",
+    "start": 10.747,
+    "end": 11.287,
+    "emph": "hot"
+   },
+   {
+    "text": "swing",
+    "start": 11.287,
+    "end": 11.747
+   }
+  ],
+  "start": 10.747,
+  "end": 11.747
+ },
+ {
+  "line": "fly",
+  "words": [
+   {
+    "text": "outward",
+    "start": 11.747,
+    "end": 12.107
+   },
+   {
+    "text": "against",
+    "start": 12.107,
+    "end": 12.407
+   }
+  ],
+  "start": 11.747,
+  "end": 12.407
+ },
+ {
+  "line": "fly",
+  "words": [
+   {
+    "text": "a",
+    "start": 12.407,
+    "end": 12.587
+   },
+   {
+    "text": "spring",
+    "start": 12.587,
+    "end": 12.867
+   }
+  ],
+  "start": 12.407,
+  "end": 13.277
+ },
+ {
+  "line": "trip",
+  "words": [
+   {
+    "text": "Too",
+    "start": 13.277,
+    "end": 13.457
+   },
+   {
+    "text": "fast",
+    "start": 13.457,
+    "end": 13.877
+   }
+  ],
+  "start": 13.277,
+  "end": 14.097
+ },
+ {
+  "line": "trip",
+  "words": [
+   {
+    "text": "and",
+    "start": 14.097,
+    "end": 14.137
+   },
+   {
+    "text": "they",
+    "start": 14.137,
+    "end": 14.257
+   },
+   {
+    "text": "trip",
+    "start": 14.257,
+    "end": 14.457
+   }
+  ],
+  "start": 14.097,
+  "end": 14.457
+ },
+ {
+  "line": "trip",
+  "words": [
+   {
+    "text": "a",
+    "start": 14.457,
+    "end": 14.637
+   },
+   {
+    "text": "jaw",
+    "start": 14.637,
+    "end": 14.917
+   },
+   {
+    "text": "that",
+    "start": 14.917,
+    "end": 15.157
+   }
+  ],
+  "start": 14.457,
+  "end": 15.157
+ },
+ {
+  "line": "trip",
+  "words": [
+   {
+    "text": "clamps",
+    "start": 15.157,
+    "end": 15.477
+   },
+   {
+    "text": "the",
+    "start": 15.477,
+    "end": 15.617
+   },
+   {
+    "text": "rope",
+    "start": 15.617,
+    "end": 15.817
+   }
+  ],
+  "start": 15.157,
+  "end": 15.817
+ },
+ {
+  "line": "trip",
+  "words": [
+   {
+    "text": "dead",
+    "start": 15.817,
+    "end": 16.037
+   },
+   {
+    "text": "still",
+    "start": 16.037,
+    "end": 16.357,
+    "emph": "stop"
+   }
+  ],
+  "start": 15.817,
+  "end": 16.767
+ },
+ {
+  "line": "wedge",
+  "words": [
+   {
+    "text": "Your",
+    "start": 16.767,
+    "end": 16.907
+   },
+   {
+    "text": "car",
+    "start": 16.907,
+    "end": 17.147
+   },
+   {
+    "text": "keeps",
+    "start": 17.147,
+    "end": 17.407
+   }
+  ],
+  "start": 16.767,
+  "end": 17.407
+ },
+ {
+  "line": "wedge",
+  "words": [
+   {
+    "text": "falling",
+    "start": 17.407,
+    "end": 17.827
+   }
+  ],
+  "start": 17.407,
+  "end": 18.127
+ },
+ {
+  "line": "wedge",
+  "words": [
+   {
+    "text": "so",
+    "start": 18.127,
+    "end": 18.327
+   },
+   {
+    "text": "the",
+    "start": 18.327,
+    "end": 18.467
+   },
+   {
+    "text": "stopped",
+    "start": 18.467,
+    "end": 18.787
+   }
+  ],
+  "start": 18.127,
+  "end": 18.787
+ },
+ {
+  "line": "wedge",
+  "words": [
+   {
+    "text": "rope",
+    "start": 18.787,
+    "end": 19.107
+   },
+   {
+    "text": "yanks",
+    "start": 19.107,
+    "end": 19.467
+   },
+   {
+    "text": "two",
+    "start": 19.467,
+    "end": 19.787
+   }
+  ],
+  "start": 18.787,
+  "end": 19.787
+ },
+ {
+  "line": "wedge",
+  "words": [
+   {
+    "text": "steel",
+    "start": 19.787,
+    "end": 20.107
+   },
+   {
+    "text": "wedges",
+    "start": 20.107,
+    "end": 20.487,
+    "emph": "cold"
+   },
+   {
+    "text": "up",
+    "start": 20.487,
+    "end": 20.647
+   }
+  ],
+  "start": 19.787,
+  "end": 20.647
+ },
+ {
+  "line": "wedge",
+  "words": [
+   {
+    "text": "against",
+    "start": 20.647,
+    "end": 20.887
+   },
+   {
+    "text": "the",
+    "start": 20.887,
+    "end": 21.087
+   }
+  ],
+  "start": 20.647,
+  "end": 21.087
+ },
+ {
+  "line": "wedge",
+  "words": [
+   {
+    "text": "guide",
+    "start": 21.087,
+    "end": 21.287
+   },
+   {
+    "text": "rails",
+    "start": 21.287,
+    "end": 21.607
+   }
+  ],
+  "start": 21.087,
+  "end": 21.807
+ },
+ {
+  "line": "stop",
+  "words": [
+   {
+    "text": "Friction",
+    "start": 22.463,
+    "end": 22.863
+   },
+   {
+    "text": "drags",
+    "start": 22.863,
+    "end": 23.323
+   }
+  ],
+  "start": 22.463,
+  "end": 23.323
+ },
+ {
+  "line": "stop",
+  "words": [
+   {
+    "text": "the",
+    "start": 23.323,
+    "end": 23.443
+   },
+   {
+    "text": "wedges",
+    "start": 23.443,
+    "end": 23.763
+   }
+  ],
+  "start": 23.323,
+  "end": 23.763
+ },
+ {
+  "line": "stop",
+  "words": [
+   {
+    "text": "tighter",
+    "start": 23.763,
+    "end": 24.063
+   }
+  ],
+  "start": 23.763,
+  "end": 24.383
+ },
+ {
+  "line": "stop",
+  "words": [
+   {
+    "text": "and",
+    "start": 24.383,
+    "end": 24.463
+   },
+   {
+    "text": "the",
+    "start": 24.463,
+    "end": 24.563
+   },
+   {
+    "text": "car",
+    "start": 24.563,
+    "end": 24.763
+   }
+  ],
+  "start": 24.383,
+  "end": 24.763
+ },
+ {
+  "line": "stop",
+  "words": [
+   {
+    "text": "stops",
+    "start": 24.763,
+    "end": 25.083,
+    "emph": "go"
+   }
+  ],
+  "start": 24.763,
+  "end": 25.513
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "The",
+    "start": 25.513,
+    "end": 25.673
+   },
+   {
+    "text": "rope",
+    "start": 25.673,
+    "end": 25.893
+   },
+   {
+    "text": "that",
+    "start": 25.893,
+    "end": 26.113
+   }
+  ],
+  "start": 25.513,
+  "end": 26.113
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "saves",
+    "start": 26.113,
+    "end": 26.473
+   },
+   {
+    "text": "you",
+    "start": 26.473,
+    "end": 26.753
+   },
+   {
+    "text": "is",
+    "start": 26.753,
+    "end": 26.913
+   }
+  ],
+  "start": 26.113,
+  "end": 26.913
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "the",
+    "start": 26.913,
+    "end": 27.053
+   },
+   {
+    "text": "thin",
+    "start": 27.053,
+    "end": 27.273,
+    "emph": "accent"
+   },
+   {
+    "text": "one",
+    "start": 27.273,
+    "end": 27.533,
+    "emph": "accent"
+   }
+  ],
+  "start": 26.913,
+  "end": 27.733
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "holding",
+    "start": 27.733,
+    "end": 28.013
+   },
+   {
+    "text": "nothing",
+    "start": 28.013,
+    "end": 28.273
+   }
+  ],
+  "start": 27.733,
+  "end": 28.273
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "up",
+    "start": 28.273,
+    "end": 28.593
+   }
+  ],
+  "start": 28.273,
+  "end": 28.843
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 28.843,
+    "end": 29.003
+   },
+   {
+    "text": "the",
+    "start": 29.003,
+    "end": 29.103
+   },
+   {
+    "text": "next",
+    "start": 29.103,
+    "end": 29.303
+   }
+  ],
+  "start": 28.843,
+  "end": 29.303
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "time",
+    "start": 29.303,
+    "end": 29.503
+   },
+   {
+    "text": "you",
+    "start": 29.503,
+    "end": 29.643
+   },
+   {
+    "text": "step",
+    "start": 29.643,
+    "end": 29.843
+   }
+  ],
+  "start": 29.303,
+  "end": 29.843
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "inside",
+    "start": 29.843,
+    "end": 30.223
+   }
+  ],
+  "start": 29.843,
+  "end": 30.473
+ }
+]

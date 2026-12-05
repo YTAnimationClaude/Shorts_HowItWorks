@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hook",
+  "script": "Your elevator hangs on steel cables. But cables aren't what save you.",
+  "heard": "Your elevator hangs on steel cables. But cables aren't what save you.",
+  "match": 1.0
+ },
+ {
+  "id": "gov",
+  "script": "Up top spins a wheel called the governor, turned by a thin rope tied to your car.",
+  "heard": "Up top spins a wheel called the governor, turned by a thin rope tied to your car.",
+  "match": 1.0
+ },
+ {
+  "id": "fly",
+  "script": "Spin it faster, and two flyweights swing outward against a spring.",
+  "heard": "Spin it faster, and two flyweights swing outward against a spring.",
+  "match": 1.0
+ },
+ {
+  "id": "trip",
+  "script": "Too fast, and they trip a jaw that clamps the rope dead still.",
+  "heard": "Too fast, and they trip a jaw that clamps the rope dead still.",
+  "match": 1.0
+ },
+ {
+  "id": "wedge",
+  "script": "Your car keeps falling, so the stopped rope yanks two steel wedges up against the guide rails.",
+  "heard": "Your car keeps falling, so the stopped rope yanks two steel wedges up against the guide rails.",
+  "match": 1.0
+ },
+ {
+  "id": "stop",
+  "script": "Friction drags the wedges tighter, and the car stops.",
+  "heard": "Friction drags the wedges tighter, and the car stops.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "The rope that saves you is the thin one, holding nothing up.",
+  "heard": "The rope that saves you is the thin one, holding nothing up.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So the next time you step inside,",
+  "heard": "So the next time you step inside,",
+  "match": 1.0
+ }
+]

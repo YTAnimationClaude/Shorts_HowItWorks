@@ -1,0 +1,702 @@
+{
+ "episode": "002-elevator-safety-governor",
+ "fps": 30,
+ "frames": 916,
+ "duration": 30.533333333333335,
+ "words": 98,
+ "wpm": 192.6,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 4.02,
+  "hook:your": 0.0,
+  "hook:elevator": 0.18,
+  "hook:hangs": 0.62,
+  "hook:on": 1.0,
+  "hook:steel": 1.24,
+  "hook:cables": 1.52,
+  "hook:but": 2.4,
+  "hook:cables#2": 2.5,
+  "hook:aren't": 2.86,
+  "hook:what": 3.24,
+  "hook:save": 3.4,
+  "hook:you": 3.68,
+  "gov": 4.22,
+  "gov.end": 8.947,
+  "gov:up": 4.22,
+  "gov:top": 4.4,
+  "gov:spins": 4.68,
+  "gov:a": 5.02,
+  "gov:wheel": 5.2,
+  "gov:called": 5.36,
+  "gov:the": 5.64,
+  "gov:governor": 5.82,
+  "gov:turned": 6.5,
+  "gov:by": 6.74,
+  "gov:a#2": 6.94,
+  "gov:thin": 7.08,
+  "gov:rope": 7.28,
+  "gov:tied": 7.54,
+  "gov:to": 7.8,
+  "gov:your": 8.0,
+  "gov:car": 8.1,
+  "fly": 9.147,
+  "fly.end": 13.077,
+  "fly:spin": 9.147,
+  "fly:it": 9.427,
+  "fly:faster": 9.567,
+  "fly:and": 10.387,
+  "fly:two": 10.527,
+  "fly:flyweights": 10.747,
+  "fly:swing": 11.287,
+  "fly:outward": 11.747,
+  "fly:against": 12.107,
+  "fly:a": 12.407,
+  "fly:spring": 12.587,
+  "trip": 13.277,
+  "trip.end": 16.567,
+  "trip:too": 13.277,
+  "trip:fast": 13.457,
+  "trip:and": 14.097,
+  "trip:they": 14.137,
+  "trip:trip": 14.257,
+  "trip:a": 14.457,
+  "trip:jaw": 14.637,
+  "trip:that": 14.917,
+  "trip:clamps": 15.157,
+  "trip:the": 15.477,
+  "trip:rope": 15.617,
+  "trip:dead": 15.817,
+  "trip:still": 16.037,
+  "wedge": 16.767,
+  "wedge.end": 22.263,
+  "wedge:your": 16.767,
+  "wedge:car": 16.907,
+  "wedge:keeps": 17.147,
+  "wedge:falling": 17.407,
+  "wedge:so": 18.127,
+  "wedge:the": 18.327,
+  "wedge:stopped": 18.467,
+  "wedge:rope": 18.787,
+  "wedge:yanks": 19.107,
+  "wedge:two": 19.467,
+  "wedge:steel": 19.787,
+  "wedge:wedges": 20.107,
+  "wedge:up": 20.487,
+  "wedge:against": 20.647,
+  "wedge:the#2": 20.887,
+  "wedge:guide": 21.087,
+  "wedge:rails": 21.287,
+  "stop": 22.463,
+  "stop.end": 25.313,
+  "stop:friction": 22.463,
+  "stop:drags": 22.863,
+  "stop:the": 23.323,
+  "stop:wedges": 23.443,
+  "stop:tighter": 23.763,
+  "stop:and": 24.383,
+  "stop:the#2": 24.463,
+  "stop:car": 24.563,
+  "stop:stops": 24.763,
+  "twist": 25.513,
+  "twist.end": 28.643,
+  "twist:the": 25.513,
+  "twist:rope": 25.673,
+  "twist:that": 25.893,
+  "twist:saves": 26.113,
+  "twist:you": 26.473,
+  "twist:is": 26.753,
+  "twist:the#2": 26.913,
+  "twist:thin": 27.053,
+  "twist:one": 27.273,
+  "twist:holding": 27.733,
+  "twist:nothing": 28.013,
+  "twist:up": 28.273,
+  "loop": 28.843,
+  "loop.end": 30.503,
+  "loop:so": 28.843,
+  "loop:the": 29.003,
+  "loop:next": 29.103,
+  "loop:time": 29.303,
+  "loop:you": 29.503,
+  "loop:step": 29.643,
+  "loop:inside": 29.843
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your elevator hangs on steel cables. But cables aren't what save you.",
+   "start": 0.0,
+   "end": 4.02,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "text": "elevator",
+     "start": 0.18,
+     "end": 0.62
+    },
+    {
+     "text": "hangs",
+     "start": 0.62,
+     "end": 1.0
+    },
+    {
+     "text": "on",
+     "start": 1.0,
+     "end": 1.24
+    },
+    {
+     "text": "steel",
+     "start": 1.24,
+     "end": 1.52
+    },
+    {
+     "text": "cables.",
+     "start": 1.52,
+     "end": 2.02
+    },
+    {
+     "text": "But",
+     "start": 2.4,
+     "end": 2.5
+    },
+    {
+     "text": "cables",
+     "start": 2.5,
+     "end": 2.86
+    },
+    {
+     "text": "aren't",
+     "start": 2.86,
+     "end": 3.24
+    },
+    {
+     "text": "what",
+     "start": 3.24,
+     "end": 3.4
+    },
+    {
+     "text": "save",
+     "start": 3.4,
+     "end": 3.68
+    },
+    {
+     "text": "you.",
+     "start": 3.68,
+     "end": 3.92
+    }
+   ],
+   "emph": {
+    "save": "accent"
+   }
+  },
+  {
+   "id": "gov",
+   "text": "Up top spins a wheel called the governor, turned by a thin rope tied to your car.",
+   "start": 4.22,
+   "end": 8.947,
+   "words": [
+    {
+     "text": "Up",
+     "start": 4.22,
+     "end": 4.4
+    },
+    {
+     "text": "top",
+     "start": 4.4,
+     "end": 4.68
+    },
+    {
+     "text": "spins",
+     "start": 4.68,
+     "end": 5.02
+    },
+    {
+     "text": "a",
+     "start": 5.02,
+     "end": 5.2
+    },
+    {
+     "text": "wheel",
+     "start": 5.2,
+     "end": 5.36
+    },
+    {
+     "text": "called",
+     "start": 5.36,
+     "end": 5.64
+    },
+    {
+     "text": "the",
+     "start": 5.64,
+     "end": 5.82
+    },
+    {
+     "text": "governor,",
+     "start": 5.82,
+     "end": 6.16
+    },
+    {
+     "text": "turned",
+     "start": 6.5,
+     "end": 6.74
+    },
+    {
+     "text": "by",
+     "start": 6.74,
+     "end": 6.94
+    },
+    {
+     "text": "a",
+     "start": 6.94,
+     "end": 7.08
+    },
+    {
+     "text": "thin",
+     "start": 7.08,
+     "end": 7.28
+    },
+    {
+     "text": "rope",
+     "start": 7.28,
+     "end": 7.54
+    },
+    {
+     "text": "tied",
+     "start": 7.54,
+     "end": 7.8
+    },
+    {
+     "text": "to",
+     "start": 7.8,
+     "end": 8.0
+    },
+    {
+     "text": "your",
+     "start": 8.0,
+     "end": 8.1
+    },
+    {
+     "text": "car.",
+     "start": 8.1,
+     "end": 8.4
+    }
+   ],
+   "emph": {
+    "governor": "accent"
+   }
+  },
+  {
+   "id": "fly",
+   "text": "Spin it faster, and two flyweights swing outward against a spring.",
+   "start": 9.147,
+   "end": 13.077,
+   "words": [
+    {
+     "text": "Spin",
+     "start": 9.147,
+     "end": 9.427
+    },
+    {
+     "text": "it",
+     "start": 9.427,
+     "end": 9.567
+    },
+    {
+     "text": "faster,",
+     "start": 9.567,
+     "end": 10.027
+    },
+    {
+     "text": "and",
+     "start": 10.387,
+     "end": 10.527
+    },
+    {
+     "text": "two",
+     "start": 10.527,
+     "end": 10.747
+    },
+    {
+     "text": "flyweights",
+     "start": 10.747,
+     "end": 11.287
+    },
+    {
+     "text": "swing",
+     "start": 11.287,
+     "end": 11.747
+    },
+    {
+     "text": "outward",
+     "start": 11.747,
+     "end": 12.107
+    },
+    {
+     "text": "against",
+     "start": 12.107,
+     "end": 12.407
+    },
+    {
+     "text": "a",
+     "start": 12.407,
+     "end": 12.587
+    },
+    {
+     "text": "spring.",
+     "start": 12.587,
+     "end": 12.867
+    }
+   ],
+   "emph": {
+    "flyweights": "hot"
+   }
+  },
+  {
+   "id": "trip",
+   "text": "Too fast, and they trip a jaw that clamps the rope dead still.",
+   "start": 13.277,
+   "end": 16.567,
+   "words": [
+    {
+     "text": "Too",
+     "start": 13.277,
+     "end": 13.457
+    },
+    {
+     "text": "fast,",
+     "start": 13.457,
+     "end": 13.877
+    },
+    {
+     "text": "and",
+     "start": 14.097,
+     "end": 14.137
+    },
+    {
+     "text": "they",
+     "start": 14.137,
+     "end": 14.257
+    },
+    {
+     "text": "trip",
+     "start": 14.257,
+     "end": 14.457
+    },
+    {
+     "text": "a",
+     "start": 14.457,
+     "end": 14.637
+    },
+    {
+     "text": "jaw",
+     "start": 14.637,
+     "end": 14.917
+    },
+    {
+     "text": "that",
+     "start": 14.917,
+     "end": 15.157
+    },
+    {
+     "text": "clamps",
+     "start": 15.157,
+     "end": 15.477
+    },
+    {
+     "text": "the",
+     "start": 15.477,
+     "end": 15.617
+    },
+    {
+     "text": "rope",
+     "start": 15.617,
+     "end": 15.817
+    },
+    {
+     "text": "dead",
+     "start": 15.817,
+     "end": 16.037
+    },
+    {
+     "text": "still.",
+     "start": 16.037,
+     "end": 16.357
+    }
+   ],
+   "emph": {
+    "still": "stop"
+   }
+  },
+  {
+   "id": "wedge",
+   "text": "Your car keeps falling, so the stopped rope yanks two steel wedges up against the guide rails.",
+   "start": 16.767,
+   "end": 22.263,
+   "words": [
+    {
+     "text": "Your",
+     "start": 16.767,
+     "end": 16.907
+    },
+    {
+     "text": "car",
+     "start": 16.907,
+     "end": 17.147
+    },
+    {
+     "text": "keeps",
+     "start": 17.147,
+     "end": 17.407
+    },
+    {
+     "text": "falling,",
+     "start": 17.407,
+     "end": 17.827
+    },
+    {
+     "text": "so",
+     "start": 18.127,
+     "end": 18.327
+    },
+    {
+     "text": "the",
+     "start": 18.327,
+     "end": 18.467
+    },
+    {
+     "text": "stopped",
+     "start": 18.467,
+     "end": 18.787
+    },
+    {
+     "text": "rope",
+     "start": 18.787,
+     "end": 19.107
+    },
+    {
+     "text": "yanks",
+     "start": 19.107,
+     "end": 19.467
+    },
+    {
+     "text": "two",
+     "start": 19.467,
+     "end": 19.787
+    },
+    {
+     "text": "steel",
+     "start": 19.787,
+     "end": 20.107
+    },
+    {
+     "text": "wedges",
+     "start": 20.107,
+     "end": 20.487
+    },
+    {
+     "text": "up",
+     "start": 20.487,
+     "end": 20.647
+    },
+    {
+     "text": "against",
+     "start": 20.647,
+     "end": 20.887
+    },
+    {
+     "text": "the",
+     "start": 20.887,
+     "end": 21.087
+    },
+    {
+     "text": "guide",
+     "start": 21.087,
+     "end": 21.287
+    },
+    {
+     "text": "rails.",
+     "start": 21.287,
+     "end": 21.607
+    }
+   ],
+   "emph": {
+    "wedges": "cold"
+   }
+  },
+  {
+   "id": "stop",
+   "text": "Friction drags the wedges tighter, and the car stops.",
+   "start": 22.463,
+   "end": 25.313,
+   "words": [
+    {
+     "text": "Friction",
+     "start": 22.463,
+     "end": 22.863
+    },
+    {
+     "text": "drags",
+     "start": 22.863,
+     "end": 23.323
+    },
+    {
+     "text": "the",
+     "start": 23.323,
+     "end": 23.443
+    },
+    {
+     "text": "wedges",
+     "start": 23.443,
+     "end": 23.763
+    },
+    {
+     "text": "tighter,",
+     "start": 23.763,
+     "end": 24.063
+    },
+    {
+     "text": "and",
+     "start": 24.383,
+     "end": 24.463
+    },
+    {
+     "text": "the",
+     "start": 24.463,
+     "end": 24.563
+    },
+    {
+     "text": "car",
+     "start": 24.563,
+     "end": 24.763
+    },
+    {
+     "text": "stops.",
+     "start": 24.763,
+     "end": 25.083
+    }
+   ],
+   "emph": {
+    "stops": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "The rope that saves you is the thin one, holding nothing up.",
+   "start": 25.513,
+   "end": 28.643,
+   "words": [
+    {
+     "text": "The",
+     "start": 25.513,
+     "end": 25.673
+    },
+    {
+     "text": "rope",
+     "start": 25.673,
+     "end": 25.893
+    },
+    {
+     "text": "that",
+     "start": 25.893,
+     "end": 26.113
+    },
+    {
+     "text": "saves",
+     "start": 26.113,
+     "end": 26.473
+    },
+    {
+     "text": "you",
+     "start": 26.473,
+     "end": 26.753
+    },
+    {
+     "text": "is",
+     "start": 26.753,
+     "end": 26.913
+    },
+    {
+     "text": "the",
+     "start": 26.913,
+     "end": 27.053
+    },
+    {
+     "text": "thin",
+     "start": 27.053,
+     "end": 27.273
+    },
+    {
+     "text": "one,",
+     "start": 27.273,
+     "end": 27.533
+    },
+    {
+     "text": "holding",
+     "start": 27.733,
+     "end": 28.013
+    },
+    {
+     "text": "nothing",
+     "start": 28.013,
+     "end": 28.273
+    },
+    {
+     "text": "up.",
+     "start": 28.273,
+     "end": 28.593
+    }
+   ],
+   "emph": {
+    "thin one": "accent"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So the next time you step inside,",
+   "start": 28.843,
+   "end": 30.503,
+   "words": [
+    {
+     "text": "So",
+     "start": 28.843,
+     "end": 29.003
+    },
+    {
+     "text": "the",
+     "start": 29.003,
+     "end": 29.103
+    },
+    {
+     "text": "next",
+     "start": 29.103,
+     "end": 29.303
+    },
+    {
+     "text": "time",
+     "start": 29.303,
+     "end": 29.503
+    },
+    {
+     "text": "you",
+     "start": 29.503,
+     "end": 29.643
+    },
+    {
+     "text": "step",
+     "start": 29.643,
+     "end": 29.843
+    },
+    {
+     "text": "inside,",
+     "start": 29.843,
+     "end": 30.223
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
