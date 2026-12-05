@@ -37,7 +37,7 @@ export default {
     // ------------------------------------------------------------------ timeline (all from narration cues)
     const T = {
       spring: cue('spring') - 0.06, cam: cue('cam') - 0.08, teeth: cue('teeth') - 0.06, ledge: cue('ledge') - 0.06,
-      hold: cue('ledge:holding') - 0.1, twist2: cue('slot:the') - 0.12, home: cue('home') - 0.08, push: cue('push') - 0.1,
+      hold: cue('ledge:tip') - 0.12, twist2: cue('slot:the') - 0.12, home: cue('home') - 0.08, push: cue('push') - 0.1,
       ledge2: cue('push:ledge') - 0.28, loop: cue('loop') - 0.08, end: duration,
     };
     // the clicks: press (tp -> tb), twist (r0 -> r1, still pressed), release (rel, for dur seconds)
@@ -214,7 +214,7 @@ export default {
       // the close-up orbits the barrel, so the whole barrel is glass here (its ribs stay solid)
       const glass = new THREE.Mesh(new THREE.LatheGeometry([...prof, prof[0]].map(([r, y]) => new THREE.Vector2(r, y)), 128), mat.ghost(C.ghost, 0.03, 0.4));
       noShadow(glass); camSet.add(glass);
-      CM.ribMat = mat.plastic(RIB, 0.5);
+      CM.ribMat = mat.plastic(RIB, 0.5, { transparent: true });   // always flagged transparent: the flag is compiled into the shader
       ribsGeo.forEach((g) => camSet.add(P.mesh(g, CM.ribMat)));
       CM.camMat = camMat(); CM.cam = makeCam(CM.camMat); camSet.add(CM.cam);
       CM.plMat = plMat(); CM.plunger = makePlunger(CM.plMat, false); camSet.add(CM.plunger);
@@ -296,8 +296,8 @@ export default {
       ...whipOut(T.home, { center: [0, 0.3, 0], width: 2.75, az: 64, el: 10 }, 40),
       ...whipIn(T.home, { center: [0, 0.0, 0], width: 4.25, az: 16, el: 9 }, -45),
       [T.push + 0.3, { center: [0, 0.0, 0], width: 4.1, az: 8, el: 8 }, 'linear'],
-      [T.push + 0.85, { center: [0, -1.15, 0], width: 1.6, az: -10, el: 6 }, 'inOut'],
-      ...whipOut(T.ledge2, { center: [0, -1.15, 0], width: 1.55, az: -4, el: 6 }, 40),
+      [T.push + 0.85, { center: [0, -1.4, 0], width: 1.8, az: -10, el: 6 }, 'inOut'],
+      ...whipOut(T.ledge2, { center: [0, -1.4, 0], width: 1.75, az: -4, el: 6 }, 40),
       ...whipIn(T.ledge2, { center: [0, 0.15, 0], width: 2.6, az: 28, el: 9 }, -45),
       ...whipOut(T.loop, { center: [0, 0.15, 0], width: 2.5, az: 36, el: 9 }, 40, 0.16),
       ...whipIn(T.loop, { center: [0, 0.1, 0], width: 4.4, az: -8, el: 8 }, -45),
@@ -364,7 +364,7 @@ export default {
         const pa = window01(t, cue('push:tip') - 0.05, T.ledge2 + 0.1, 0.2, 0.1);
         const jab = 0.05 * (pulse(t, cue('push:tip') + 0.3, 0.3) + pulse(t, cue('push:budge') + 0.25, 0.3));
         const tipY = refTop - REF_LEN;
-        PN.push.setFromTo([0, tipY - 0.48 + jab, 0], [0, tipY - 0.02 + jab * 0.2, 0], 1);
+        PN.push.setFromTo([0, tipY - 0.4 + jab, 0], [0, tipY - 0.02 + jab * 0.2, 0], 1);
         PN.pushMat.opacity = pa; PN.push.visible = pa > 0.01;
         // ring at the tip: yellow "the tip", green "out", red "won't budge"
         let rc = ACC, ra = 0, red = false;
@@ -380,7 +380,7 @@ export default {
         stage.aimKey([0, 0.2, 0], 2.2, [3.2, 7.5, 7]);
         CM.cam.position.y = m.y; CM.cam.rotation.y = m.c * QUARTER;
         // while the cam is introduced the ribs in front of it turn to glass for a moment
-        setOpacity(CM.ribMat, 1 - 0.68 * window01(t, T.cam + 0.25, T.teeth + 0.15, 0.4, 0.45));
+        { const o = 1 - 0.68 * window01(t, T.cam + 0.25, T.teeth + 0.15, 0.4, 0.45); CM.ribMat.opacity = o; CM.ribMat.depthWrite = o > 0.9; }
         CM.plunger.position.y = pY;
         CM.ref.position.y = m.y - CORE_DROP;
         CM.camMat.emissiveIntensity = 0.18 + 0.7 * pulse(t, cue('cam:toothed') + 0.15, 0.5) + 0.9 * pulse(t, cue('cam:cam') + 0.12, 0.5);
