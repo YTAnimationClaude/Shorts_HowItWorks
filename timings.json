@@ -1,0 +1,721 @@
+{
+ "episode": "003-gas-hob-thermocouple-valve",
+ "fps": 30,
+ "frames": 916,
+ "duration": 30.533333333333335,
+ "words": 101,
+ "wpm": 198.5,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.93,
+  "hook:your": 0.0,
+  "hook:stove": 0.16,
+  "hook:makes": 0.46,
+  "hook:you": 0.68,
+  "hook:hold": 0.88,
+  "hook:the": 1.04,
+  "hook:knob": 1.18,
+  "hook:down": 1.4,
+  "hook:it's": 2.34,
+  "hook:waiting": 2.48,
+  "hook:for": 2.74,
+  "hook:proof": 3.04,
+  "hook:of": 3.28,
+  "hook:fire": 3.46,
+  "valve": 4.13,
+  "valve.end": 7.76,
+  "valve:behind": 4.13,
+  "valve:the": 4.43,
+  "valve:knob": 4.59,
+  "valve:sits": 4.85,
+  "valve:a": 5.11,
+  "valve:gas": 5.29,
+  "valve:valve": 5.51,
+  "valve:pushed": 6.27,
+  "valve:shut": 6.47,
+  "valve:by": 6.87,
+  "valve:a#2": 7.11,
+  "valve:spring": 7.23,
+  "push": 7.96,
+  "push.end": 11.85,
+  "push:pressing": 7.96,
+  "push:the": 8.32,
+  "push:knob": 8.4,
+  "push:shoves": 8.68,
+  "push:the#2": 9.1,
+  "push:valve": 9.26,
+  "push:open": 9.5,
+  "push:and": 10.34,
+  "push:gas": 10.56,
+  "push:flows": 10.82,
+  "push:to": 11.12,
+  "push:the#3": 11.34,
+  "push:burner": 11.44,
+  "thermo": 12.05,
+  "thermo.end": 15.94,
+  "thermo:in": 12.05,
+  "thermo:the": 12.19,
+  "thermo:flame": 12.31,
+  "thermo:sits": 12.57,
+  "thermo:a": 12.85,
+  "thermo:thermocouple": 13.03,
+  "thermo:two": 14.25,
+  "thermo:different": 14.45,
+  "thermo:metals": 14.77,
+  "thermo:joined": 15.11,
+  "thermo:at": 15.41,
+  "thermo:the#2": 15.57,
+  "thermo:tip": 15.69,
+  "amp": 16.14,
+  "amp.end": 19.4,
+  "amp:heat": 16.14,
+  "amp:makes": 16.34,
+  "amp:it": 16.58,
+  "amp:produce": 16.76,
+  "amp:a": 17.02,
+  "amp:tiny": 17.24,
+  "amp:current": 17.5,
+  "amp:that": 17.88,
+  "amp:powers": 18.14,
+  "amp:an": 18.46,
+  "amp:electromagnet": 18.64,
+  "hold": 19.6,
+  "hold.end": 23.43,
+  "hold:the": 19.6,
+  "hold:magnet": 19.72,
+  "hold:holds": 20.04,
+  "hold:the#2": 20.38,
+  "hold:valve": 20.56,
+  "hold:open": 20.84,
+  "hold:by": 21.12,
+  "hold:itself": 21.34,
+  "hold:now": 22.48,
+  "hold:you": 22.56,
+  "hold:can": 22.72,
+  "hold:let": 22.86,
+  "hold:go": 23.02,
+  "twist": 23.63,
+  "twist.end": 29.05,
+  "twist:if": 23.63,
+  "twist:the": 23.77,
+  "twist:flame": 23.93,
+  "twist:blows": 24.21,
+  "twist:out": 24.45,
+  "twist:the#2": 25.05,
+  "twist:tip": 25.11,
+  "twist:cools": 25.31,
+  "twist:and": 25.81,
+  "twist:the#3": 25.91,
+  "twist:magnet": 26.01,
+  "twist:lets": 26.27,
+  "twist:go": 26.51,
+  "twist:the#4": 27.37,
+  "twist:spring": 27.49,
+  "twist:snaps": 27.77,
+  "twist:the#5": 28.19,
+  "twist:gas": 28.39,
+  "twist:off": 28.61,
+  "loop": 29.25,
+  "loop.end": 30.51,
+  "loop:so": 29.25,
+  "loop:every": 29.41,
+  "loop:time": 29.69,
+  "loop:you": 29.93,
+  "loop:light": 30.09,
+  "loop:it": 30.29
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your stove makes you hold the knob down. It's waiting for proof of fire.",
+   "start": 0.0,
+   "end": 3.93,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "text": "stove",
+     "start": 0.16,
+     "end": 0.46
+    },
+    {
+     "text": "makes",
+     "start": 0.46,
+     "end": 0.68
+    },
+    {
+     "text": "you",
+     "start": 0.68,
+     "end": 0.88
+    },
+    {
+     "text": "hold",
+     "start": 0.88,
+     "end": 1.04
+    },
+    {
+     "text": "the",
+     "start": 1.04,
+     "end": 1.18
+    },
+    {
+     "text": "knob",
+     "start": 1.18,
+     "end": 1.4
+    },
+    {
+     "text": "down.",
+     "start": 1.4,
+     "end": 1.76
+    },
+    {
+     "text": "It's",
+     "start": 2.34,
+     "end": 2.48
+    },
+    {
+     "text": "waiting",
+     "start": 2.48,
+     "end": 2.74
+    },
+    {
+     "text": "for",
+     "start": 2.74,
+     "end": 3.04
+    },
+    {
+     "text": "proof",
+     "start": 3.04,
+     "end": 3.28
+    },
+    {
+     "text": "of",
+     "start": 3.28,
+     "end": 3.46
+    },
+    {
+     "text": "fire.",
+     "start": 3.46,
+     "end": 3.72
+    }
+   ],
+   "emph": {
+    "fire": "accent"
+   }
+  },
+  {
+   "id": "valve",
+   "text": "Behind the knob sits a gas valve, pushed shut by a spring.",
+   "start": 4.13,
+   "end": 7.76,
+   "words": [
+    {
+     "text": "Behind",
+     "start": 4.13,
+     "end": 4.43
+    },
+    {
+     "text": "the",
+     "start": 4.43,
+     "end": 4.59
+    },
+    {
+     "text": "knob",
+     "start": 4.59,
+     "end": 4.85
+    },
+    {
+     "text": "sits",
+     "start": 4.85,
+     "end": 5.11
+    },
+    {
+     "text": "a",
+     "start": 5.11,
+     "end": 5.29
+    },
+    {
+     "text": "gas",
+     "start": 5.29,
+     "end": 5.51
+    },
+    {
+     "text": "valve,",
+     "start": 5.51,
+     "end": 5.99
+    },
+    {
+     "text": "pushed",
+     "start": 6.27,
+     "end": 6.47
+    },
+    {
+     "text": "shut",
+     "start": 6.47,
+     "end": 6.87
+    },
+    {
+     "text": "by",
+     "start": 6.87,
+     "end": 7.11
+    },
+    {
+     "text": "a",
+     "start": 7.11,
+     "end": 7.23
+    },
+    {
+     "text": "spring.",
+     "start": 7.23,
+     "end": 7.53
+    }
+   ],
+   "emph": {
+    "gas valve": "cold",
+    "spring": "accent"
+   }
+  },
+  {
+   "id": "push",
+   "text": "Pressing the knob shoves the valve open, and gas flows to the burner.",
+   "start": 7.96,
+   "end": 11.85,
+   "words": [
+    {
+     "text": "Pressing",
+     "start": 7.96,
+     "end": 8.32
+    },
+    {
+     "text": "the",
+     "start": 8.32,
+     "end": 8.4
+    },
+    {
+     "text": "knob",
+     "start": 8.4,
+     "end": 8.68
+    },
+    {
+     "text": "shoves",
+     "start": 8.68,
+     "end": 9.1
+    },
+    {
+     "text": "the",
+     "start": 9.1,
+     "end": 9.26
+    },
+    {
+     "text": "valve",
+     "start": 9.26,
+     "end": 9.5
+    },
+    {
+     "text": "open,",
+     "start": 9.5,
+     "end": 9.92
+    },
+    {
+     "text": "and",
+     "start": 10.34,
+     "end": 10.56
+    },
+    {
+     "text": "gas",
+     "start": 10.56,
+     "end": 10.82
+    },
+    {
+     "text": "flows",
+     "start": 10.82,
+     "end": 11.12
+    },
+    {
+     "text": "to",
+     "start": 11.12,
+     "end": 11.34
+    },
+    {
+     "text": "the",
+     "start": 11.34,
+     "end": 11.44
+    },
+    {
+     "text": "burner.",
+     "start": 11.44,
+     "end": 11.66
+    }
+   ],
+   "emph": {
+    "open": "go"
+   }
+  },
+  {
+   "id": "thermo",
+   "text": "In the flame sits a thermocouple: two different metals joined at the tip.",
+   "start": 12.05,
+   "end": 15.94,
+   "words": [
+    {
+     "text": "In",
+     "start": 12.05,
+     "end": 12.19
+    },
+    {
+     "text": "the",
+     "start": 12.19,
+     "end": 12.31
+    },
+    {
+     "text": "flame",
+     "start": 12.31,
+     "end": 12.57
+    },
+    {
+     "text": "sits",
+     "start": 12.57,
+     "end": 12.85
+    },
+    {
+     "text": "a",
+     "start": 12.85,
+     "end": 13.03
+    },
+    {
+     "text": "thermocouple:",
+     "start": 13.03,
+     "end": 13.69
+    },
+    {
+     "text": "two",
+     "start": 14.25,
+     "end": 14.45
+    },
+    {
+     "text": "different",
+     "start": 14.45,
+     "end": 14.77
+    },
+    {
+     "text": "metals",
+     "start": 14.77,
+     "end": 15.11
+    },
+    {
+     "text": "joined",
+     "start": 15.11,
+     "end": 15.41
+    },
+    {
+     "text": "at",
+     "start": 15.41,
+     "end": 15.57
+    },
+    {
+     "text": "the",
+     "start": 15.57,
+     "end": 15.69
+    },
+    {
+     "text": "tip.",
+     "start": 15.69,
+     "end": 15.83
+    }
+   ],
+   "emph": {
+    "thermocouple": "hot"
+   }
+  },
+  {
+   "id": "amp",
+   "text": "Heat makes it produce a tiny current that powers an electromagnet.",
+   "start": 16.14,
+   "end": 19.4,
+   "words": [
+    {
+     "text": "Heat",
+     "start": 16.14,
+     "end": 16.34
+    },
+    {
+     "text": "makes",
+     "start": 16.34,
+     "end": 16.58
+    },
+    {
+     "text": "it",
+     "start": 16.58,
+     "end": 16.76
+    },
+    {
+     "text": "produce",
+     "start": 16.76,
+     "end": 17.02
+    },
+    {
+     "text": "a",
+     "start": 17.02,
+     "end": 17.24
+    },
+    {
+     "text": "tiny",
+     "start": 17.24,
+     "end": 17.5
+    },
+    {
+     "text": "current",
+     "start": 17.5,
+     "end": 17.88
+    },
+    {
+     "text": "that",
+     "start": 17.88,
+     "end": 18.14
+    },
+    {
+     "text": "powers",
+     "start": 18.14,
+     "end": 18.46
+    },
+    {
+     "text": "an",
+     "start": 18.46,
+     "end": 18.64
+    },
+    {
+     "text": "electromagnet.",
+     "start": 18.64,
+     "end": 19.32
+    }
+   ],
+   "emph": {
+    "electromagnet": "accent"
+   }
+  },
+  {
+   "id": "hold",
+   "text": "The magnet holds the valve open by itself. Now you can let go.",
+   "start": 19.6,
+   "end": 23.43,
+   "words": [
+    {
+     "text": "The",
+     "start": 19.6,
+     "end": 19.72
+    },
+    {
+     "text": "magnet",
+     "start": 19.72,
+     "end": 20.04
+    },
+    {
+     "text": "holds",
+     "start": 20.04,
+     "end": 20.38
+    },
+    {
+     "text": "the",
+     "start": 20.38,
+     "end": 20.56
+    },
+    {
+     "text": "valve",
+     "start": 20.56,
+     "end": 20.84
+    },
+    {
+     "text": "open",
+     "start": 20.84,
+     "end": 21.12
+    },
+    {
+     "text": "by",
+     "start": 21.12,
+     "end": 21.34
+    },
+    {
+     "text": "itself.",
+     "start": 21.34,
+     "end": 21.72
+    },
+    {
+     "text": "Now",
+     "start": 22.48,
+     "end": 22.56
+    },
+    {
+     "text": "you",
+     "start": 22.56,
+     "end": 22.72
+    },
+    {
+     "text": "can",
+     "start": 22.72,
+     "end": 22.86
+    },
+    {
+     "text": "let",
+     "start": 22.86,
+     "end": 23.02
+    },
+    {
+     "text": "go.",
+     "start": 23.02,
+     "end": 23.24
+    }
+   ],
+   "emph": {
+    "let go": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "If the flame blows out, the tip cools and the magnet lets go. The spring snaps the gas off.",
+   "start": 23.63,
+   "end": 29.05,
+   "words": [
+    {
+     "text": "If",
+     "start": 23.63,
+     "end": 23.77
+    },
+    {
+     "text": "the",
+     "start": 23.77,
+     "end": 23.93
+    },
+    {
+     "text": "flame",
+     "start": 23.93,
+     "end": 24.21
+    },
+    {
+     "text": "blows",
+     "start": 24.21,
+     "end": 24.45
+    },
+    {
+     "text": "out,",
+     "start": 24.45,
+     "end": 24.83
+    },
+    {
+     "text": "the",
+     "start": 25.05,
+     "end": 25.11
+    },
+    {
+     "text": "tip",
+     "start": 25.11,
+     "end": 25.31
+    },
+    {
+     "text": "cools",
+     "start": 25.31,
+     "end": 25.81
+    },
+    {
+     "text": "and",
+     "start": 25.81,
+     "end": 25.91
+    },
+    {
+     "text": "the",
+     "start": 25.91,
+     "end": 26.01
+    },
+    {
+     "text": "magnet",
+     "start": 26.01,
+     "end": 26.27
+    },
+    {
+     "text": "lets",
+     "start": 26.27,
+     "end": 26.51
+    },
+    {
+     "text": "go.",
+     "start": 26.51,
+     "end": 26.85
+    },
+    {
+     "text": "The",
+     "start": 27.37,
+     "end": 27.49
+    },
+    {
+     "text": "spring",
+     "start": 27.49,
+     "end": 27.77
+    },
+    {
+     "text": "snaps",
+     "start": 27.77,
+     "end": 28.19
+    },
+    {
+     "text": "the",
+     "start": 28.19,
+     "end": 28.39
+    },
+    {
+     "text": "gas",
+     "start": 28.39,
+     "end": 28.61
+    },
+    {
+     "text": "off.",
+     "start": 28.61,
+     "end": 28.91
+    }
+   ],
+   "emph": {
+    "off": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So every time you light it,",
+   "start": 29.25,
+   "end": 30.51,
+   "words": [
+    {
+     "text": "So",
+     "start": 29.25,
+     "end": 29.41
+    },
+    {
+     "text": "every",
+     "start": 29.41,
+     "end": 29.69
+    },
+    {
+     "text": "time",
+     "start": 29.69,
+     "end": 29.93
+    },
+    {
+     "text": "you",
+     "start": 29.93,
+     "end": 30.09
+    },
+    {
+     "text": "light",
+     "start": 30.09,
+     "end": 30.29
+    },
+    {
+     "text": "it,",
+     "start": 30.29,
+     "end": 30.43
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

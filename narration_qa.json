@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hook",
+  "script": "Your stove makes you hold the knob down. It's waiting for proof of fire.",
+  "heard": "Your stove makes you hold the knob down. It's waiting for proof of fire.",
+  "match": 1.0
+ },
+ {
+  "id": "valve",
+  "script": "Behind the knob sits a gas valve, pushed shut by a spring.",
+  "heard": "Behind the knob sits a gas valve, pushed shut by a spring.",
+  "match": 1.0
+ },
+ {
+  "id": "push",
+  "script": "Pressing the knob shoves the valve open, and gas flows to the burner.",
+  "heard": "Pressing the knob shoves the valve open, and gas flows to the burner.",
+  "match": 1.0
+ },
+ {
+  "id": "thermo",
+  "script": "In the flame sits a thermocouple: two different metals joined at the tip.",
+  "heard": "In the flame sits a thermocouple. Two different metals joined at the tip.",
+  "match": 1.0
+ },
+ {
+  "id": "amp",
+  "script": "Heat makes it produce a tiny current that powers an electromagnet.",
+  "heard": "Heat makes it produce a tiny current that powers an electromagnet.",
+  "match": 1.0
+ },
+ {
+  "id": "hold",
+  "script": "The magnet holds the valve open by itself. Now you can let go.",
+  "heard": "The magnet holds the valve open by itself. Now you can let go.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "If the flame blows out, the tip cools and the magnet lets go. The spring snaps the gas off.",
+  "heard": "If the flame blows out, the tip cools and the magnet lets go. The spring snaps the gas off.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So every time you light it,",
+  "heard": "so every time you light it,",
+  "match": 1.0
+ }
+]
