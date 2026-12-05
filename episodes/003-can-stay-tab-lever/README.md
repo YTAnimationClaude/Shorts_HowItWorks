@@ -52,6 +52,6 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-05): no reviewer,
 - The old ring-pull is drawn on the same lid shape as the stay-on tab.
 
 ## QA record
-- Automated checks: (filled in after the final build)
+- Automated checks: ALL AUTOMATED CHECKS PASSED (final, ElevenLabs Brian, one take): 31.17 s, 100 words, 192.5 wpm, -14.0 LUFS / -2.2 dBTP, speech in mix 100%, loop 0.26, 41/41 captions in sync
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: contact sheet before the paid take
+- Frames looked at: half-second stills while building, the draft contact sheet before the paid take, and a one-per-second sheet of the final plus the thumbnail
