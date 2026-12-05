@@ -1,0 +1,12 @@
+TITLE
+What holds your pen's tip out?
+
+DESCRIPTION
+A click pen's spring never pushes the tip out. Your thumb does, and a small rotating cam steps round each click, either resting on a short ledge that holds the tip out or sliding up a long slot so the spring can push it back in.
+
+Sources: Wikipedia, "Ballpoint pen" (retractable pens: the push-button cam mechanism) — https://en.wikipedia.org/wiki/Ballpoint_pen; Explain that Stuff, "Ballpoint pens" (how a retractable pen's ratchet and spring work) — https://www.explainthatstuff.com/ballpointpens.html
+
+#howitworks #engineering #pen
+
+PINNED COMMENT
+Sources: Wikipedia "Ballpoint pen"; Explain that Stuff, "Ballpoint pens". Simplified: the cam's moves are shown in slow motion and its parts drawn larger; real pens differ in how many lugs and teeth they use, and some put the ledges in a separate sleeve instead of the barrel itself.
