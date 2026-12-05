@@ -55,6 +55,7 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-05): no reviewer,
 - Two blocks (top and underneath) stand for the counterweights; layouts vary (some machines put a ring around the door).
 
 ## QA record
-- Automated checks: …
+- Automated checks: ALL AUTOMATED CHECKS PASSED on the final build (ElevenLabs Brian, one take: 31.97 s, 103 words, 193 wpm, -14.0 LUFS, -2.4 dBTP, 40/40 caption cards in sync, recogniser match 98.1%)
+- Voice: the one take came out at 205 wpm with 0.2 s pauses (above the 175–195 window); it was re-timed without a new generation by cutting the same audio at the line boundaries and joining it with 0.42 s pauses (`gap` in `script.json`). Both the original assembly (`voice_raw_take.wav`) and the re-timed files are on branch `voice/004-washing-machine-concrete-block`.
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: …
+- Frames looked at: stills every second through the whole timeline while building (before and after the re-time), the draft contact sheets before the paid take, a final contact sheet and the thumbnail after it
