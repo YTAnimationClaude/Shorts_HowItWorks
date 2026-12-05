@@ -1,0 +1,19 @@
+{
+  "id": "004-fire-sprinkler-glass-bulb",
+  "title": "Sprinklers don't work like in movies",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",   "text": "In movies, smoke sets off every sprinkler at once. Real ones react to heat.", "emph": { "heat": "hot" } },
+    { "id": "bulb",   "text": "Each head is plugged by a small glass bulb, jammed against a metal cap.", "emph": { "glass bulb": "accent", "cap": "accent" } },
+    { "id": "water",  "text": "Behind the cap, the pipe is full of water, pushing to get out.", "emph": { "water": "cold" } },
+    { "id": "liquid", "text": "The bulb holds a liquid that expands as it warms.", "emph": { "liquid": "hot" } },
+    { "id": "heat",   "text": "A fire's heat rises to the ceiling. The liquid swells, and pressure builds.", "emph": { "pressure": "hot" } },
+    { "id": "burst",  "text": "Then the glass bursts, and the water shoves the cap out.", "emph": { "bursts": "accent" } },
+    { "id": "spray",  "text": "It hits the deflector and sprays the fire below.", "emph": { "deflector": "accent" } },
+    { "id": "twist",  "text": "Each head has its own bulb, so only heads over the fire open.", "emph": { "only": "go" } },
+    { "id": "loop",   "text": "So a whole ceiling pouring at once only happens", "gap_after": 0.0 }
+  ]
+}
