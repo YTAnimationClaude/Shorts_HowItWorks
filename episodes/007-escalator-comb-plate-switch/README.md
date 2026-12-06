@@ -58,3 +58,10 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-06): no reviewer,
 - The coin and the soft shoe stand for "everything" and for a soft object caught at the comb.
 
 ## QA record
+- Automated checks (final build, 2026-12-06, ElevenLabs "Brian", one take, every line heard word-for-word): 32.20 s,
+  199 wpm (107 words), -14.1 LUFS / -2.4 dBTP, 45/45 captions in sync, loop, motion, captions safe, speech in mix
+  98.6 %: ALL AUTOMATED CHECKS PASSED.
+- Fact review: none (owner's automatic flow, 2026-12-05)
+- Frames looked at: stills every 0.5 s while building (one fix round: the side views were framed too wide and low, the
+  stop bar was thin); a draft contact sheet before the paid take; the final contact sheet of payoff, twist and loop;
+  the thumbnail (the teeth in the cleats with the hook card, no reveal).
