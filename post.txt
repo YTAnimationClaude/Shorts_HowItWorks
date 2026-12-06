@@ -1,0 +1,12 @@
+TITLE
+Your smoke alarm can't see its own light
+
+DESCRIPTION
+An optical smoke alarm hides its light sensor off to the side of its own beam, inside a dark maze. Only particles in the air, like smoke, scatter that light onto the sensor and set it off.
+
+Sources: Wikipedia, "Smoke detector" (optical / photoelectric detectors: an infrared LED, a light sensor set at an angle to the beam, light scattered by smoke particles, nuisance alarms from steam) — https://en.wikipedia.org/wiki/Smoke_detector; U.S. Fire Administration / NFPA guidance on smoke alarms: photoelectric alarms aim a light source into a sensing chamber away from the sensor; smoke reflects light onto the sensor and triggers the alarm — https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+
+#howitworks #engineering #smokealarm
+
+PINNED COMMENT
+Sources: Wikipedia "Smoke detector"; U.S. Fire Administration and NFPA smoke alarm guidance. Simplified: the chamber is drawn far larger than life (a real one is about 2 to 3 cm across); the infrared beam is invisible in reality and drawn in orange here; real alarms pulse the LED every few seconds rather than shining it all the time; and this is the optical (photoelectric) type — ionization alarms work differently.
