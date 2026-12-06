@@ -276,7 +276,7 @@ export default {
     const onLink = (s) => () => { const w = linkToWorld(add(C0, mul(eCD, s)), PS); return V3(w[0], w[1], 0.03); };
     const onHandle = (q, z = 0.08) => () => { const w = handleToWorld(q, PS); return V3(w[0], w[1], z); };
     overlay.label({ text: 'Link', color: C.cold, anchor: onLink(0.62), at: [300, 560], from: tLinkW, to: T.problem - 0.1 });
-    overlay.label({ text: 'Screw', anchor: [D[0] + 0.75, D[1] + 0.06, 0.06], at: [760, 520], from: tScrew, to: T.swing - 0.25 });
+    overlay.label({ text: 'Screw', anchor: [D[0] + 0.75, D[1] + 0.06, 0.06], at: [700, 395], from: tScrew, to: T.swing - 0.25 });
     overlay.label({ text: 'Stop', anchor: onHandle(STOP_H, 0.1), at: [300, 1060], from: tStop, to: T.twist - 0.25 });
     overlay.label({ text: 'Release lever', color: C.hot, anchor: onHandle(add(TAIL_H, [-0.35, 0.06]), 0.03), at: [560, 1110], from: tLever, to: T.loop - 0.2 });
 
@@ -284,7 +284,7 @@ export default {
     const WIDE0 = { center: [0.5, -0.35, 0], width: 5.5, az: -16, el: 18 };
     const PART_A = { center: [1.05, 0.12, 0], width: 3.0, az: 30, el: 16 };
     const JAW_A = { center: [-1.25, -0.15, 0], width: 2.9, az: -26, el: 10 };
-    const PRESS_A = { center: [1.4, 0.2, 0], width: 2.6, az: 20, el: 10 };
+    const PRESS_A = { center: [1.35, -0.35, 0], width: 3.0, az: 20, el: 10 };
     const SWING_A = { center: [0.5, -0.4, 0], width: 5.1, az: -14, el: 12 };
     const PAY_A = { center: [-0.3, -0.3, 0], width: 4.5, az: 22, el: 10 };
     const TWIST_A = { center: [0.75, -0.6, 0], width: 5.0, az: -30, el: 3 };
@@ -301,11 +301,11 @@ export default {
       [T.press - 0.2, { center: [-1.2, -0.12, 0], width: 2.75, az: -12, el: 8 }, 'linear'],
       ...whipOut(T.press, { center: [-1.2, -0.12, 0], width: 2.7, az: -10, el: 8 }, 40),
       ...whipIn(T.press, PRESS_A, -45),
-      [tScrew + 0.1, { center: [1.6, 0.22, 0], width: 2.35, az: 13, el: 9 }, 'inOut'],
-      [tFront - 0.3, { center: [1.55, 0.2, 0], width: 2.4, az: 11, el: 9 }, 'linear'],
-      [tFront + 0.5, { center: [0.35, -0.2, 0], width: 2.6, az: 8, el: 9 }, 'inOut'],
-      [T.swing - 0.2, { center: [0.3, -0.25, 0], width: 2.8, az: 4, el: 9 }, 'linear'],
-      ...whipOut(T.swing, { center: [0.3, -0.25, 0], width: 2.75, az: 2, el: 9 }, -40),
+      [tScrew + 0.1, { center: [1.55, -0.3, 0], width: 2.85, az: 13, el: 9 }, 'inOut'],
+      [tFront - 0.3, { center: [1.5, -0.3, 0], width: 2.85, az: 11, el: 9 }, 'linear'],
+      [tFront + 0.5, { center: [0.4, -0.45, 0], width: 2.9, az: 8, el: 9 }, 'inOut'],
+      [T.swing - 0.2, { center: [0.35, -0.5, 0], width: 3.0, az: 4, el: 9 }, 'linear'],
+      ...whipOut(T.swing, { center: [0.35, -0.5, 0], width: 2.95, az: 2, el: 9 }, -40),
       ...whipIn(T.swing, SWING_A, 45),
       [tLine[0], { center: [0.45, -0.32, 0], width: 4.6, az: -9, el: 10 }, 'inOut'],
       [tSnap - 0.25, { center: [0.42, -0.3, 0], width: 4.4, az: -7, el: 9 }, 'linear'],
@@ -361,7 +361,7 @@ export default {
         + 0.5 * pulse(t, tLinkS + 0.1, 0.4) + 0.6 * pulse(t, cue('twist:link') + 0.05, 0.4);
       M.lever.emissiveIntensity = 0.12 + 0.9 * window01(t, tLever, tSpring[1] + 0.3, 0.15, 0.4);
       M.screw.emissiveIntensity = 0.8 * window01(t, tScrew, tScrew + 1.2, 0.12, 0.4) + 0.5 * pulse(t, tBack + 0.3, 0.4);
-      M.stop.emissiveIntensity = 0.9 * window01(t, tStop, T.payoff, 0.12, 0.3) + 0.9 * window01(t, tHarder - 0.1, T.twist - 0.1, 0.12, 0.3);
+      M.stop.emissiveIntensity = 0.9 * window01(t, tStop, T.payoff, 0.12, 0.3) + 0.5 * window01(t, tHarder - 0.1, T.twist - 0.1, 0.12, 0.3);
       M.stop.emissive.copy(t >= T.payoff ? col(C.go) : col(C.accent));
       M.pinC.emissiveIntensity = 0.8 * window01(t, tFront, tFront + 1.6, 0.12, 0.4);
 
@@ -384,7 +384,7 @@ export default {
       setRing(ringC, ps.C, 0.11, cA, ACC, 1 + 0.9 * pulse(t, tSnap + 0.08, 0.35) + 0.7 * pulse(t, tHair + 0.25, 0.4));
       const sp = handleToWorld(STOP_H, ps);
       const sA = Math.max(window01(t, tStop, T.payoff, 0.12, 0.2), t >= T.payoff && t < T.twist ? window01(t, tHarder - 0.15, T.twist, 0.12, 0.1) : 0);
-      setRing(ringStop, sp, 0.11, sA, t >= T.payoff ? GREEN : ACC, 1 + 0.7 * pulse(t, tStop + 0.15, 0.4) + 0.7 * pulse(t, tHarder + 0.1, 0.4));
+      setRing(ringStop, sp, 0.11, sA, t >= T.payoff ? GREEN : ACC, 1 + 0.7 * pulse(t, tStop + 0.15, 0.4) + 0.35 * pulse(t, tHarder + 0.1, 0.4));
 
       // grip marks: green while the jaws hold the bolt
       const gA = Math.max(window01(t, tKeep, T.part + 0.2, 0.12, 0.01), window01(t, tGrip[1] - 0.05, tPry[0] + 0.05, 0.1, 0.1),
@@ -393,7 +393,7 @@ export default {
 
       // squeeze arrows (yellow): hands closing the handles
       const sqA = Math.max(t < T.part ? 1 - ramp(t, tLetGo, tLetGo + 0.3) : 0,
-        t >= T.swing && t < T.payoff ? window01(t, tSqueeze[0] - 0.15, tSnap + 0.35, 0.15, 0.25) : 0,
+        t >= T.swing && t < T.payoff ? window01(t, tSqueeze[0] - 0.15, tSnap + 0.2, 0.15, 0.15) : 0,
         t >= T.loop ? ramp(t, T.loop + 0.6, T.end - 0.15) : 0);
       const topP = [2.35, 0.52], botP = handleToWorld([2.35, -0.42], ps);
       sqTop.setFromTo([topP[0], topP[1] + 0.62, 0.1], [topP[0], topP[1] + 0.06, 0.1], sqA); sqTop.m.opacity = sqA; sqTop.m.color.copy(ACC);
@@ -414,7 +414,7 @@ export default {
         const at = linkToWorld(add(C0, mul(eCD, 0.55)), ps);
         const from = add(at, mul(sw, -0.5)), to = add(at, mul(sw, -0.08));
         lockArrow.setFromTo([from[0], from[1], 0.16], [to[0], to[1], 0.16], kA);
-        lockArrow.m.color.copy(GREEN).multiplyScalar(1 + 0.5 * pulse(t, tHarder + 0.1, 0.4));
+        lockArrow.m.color.copy(GREEN).multiplyScalar(0.85 + 0.25 * pulse(t, tHarder + 0.1, 0.4));
       }
       lockArrow.m.opacity = kA; lockArrow.visible = kA > 0.01;
     }
