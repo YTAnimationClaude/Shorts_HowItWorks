@@ -1,0 +1,12 @@
+TITLE
+Why drilling a safe can backfire
+
+DESCRIPTION
+Many safes hide a sheet of glass behind the lock. Drill through the lock and the glass breaks, the cables tied to it let go, and spring-loaded relockers shoot into the boltwork, so the door stays shut even with the lock gone.
+
+Sources: Wikipedia, "Safe" (relocking devices): a glass plate mounted behind the lock holds spring-loaded relockers by wires or cables; when an attack breaks the glass, the relockers fire and block the boltwork — https://en.wikipedia.org/wiki/Safe; UL 687, Standard for Burglary-Resistant Safes, and EN 1143-1 (secure storage units): rated safes must have a relocking device, independent of the lock, that operates when the lock is attacked and keeps the boltwork locked
+
+#howitworks #engineering #safes
+
+PINNED COMMENT
+Sources: Wikipedia "Safe" (relocking devices); UL 687 and EN 1143-1 (burglary-resistant safes). Simplified: real doors have more bolts and their own boltwork; relockers come in many designs and places (some fire into the bolts or the frame, some are set off by heat or a punched spindle); tempered glass breaks into small pieces, drawn here as larger shards. Once fired, relockers stay set until a safe technician opens the door.
