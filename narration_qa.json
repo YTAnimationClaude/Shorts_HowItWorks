@@ -1,0 +1,62 @@
+[
+ {
+  "id": "hook",
+  "script": "You can't open this door at cruising height, however hard you pull.",
+  "heard": "You can't open this door at cruising height, however hard you pull.",
+  "match": 1.0
+ },
+ {
+  "id": "part",
+  "script": "It's a plug door, sealing its opening from inside, like a cork.",
+  "heard": "It's a plug door, sealing its opening from inside, like a cork.",
+  "match": 1.0
+ },
+ {
+  "id": "stops",
+  "script": "Steel stops on its edges rest on matching stops on the frame.",
+  "heard": "Steel stops on its edges rest on matching stops on the frame.",
+  "match": 1.0
+ },
+ {
+  "id": "climb",
+  "script": "As you climb, the cabin stays pressurized while outside air thins.",
+  "heard": "As you climb, the cabin stays pressurized while outside air thins.",
+  "match": 1.0
+ },
+ {
+  "id": "push",
+  "script": "That air pushes the door outward, jamming its stops into the frame.",
+  "heard": "That air pushes the door outward, jamming its stops into the frame.",
+  "match": 1.0
+ },
+ {
+  "id": "tons",
+  "script": "At cruise, that's several tons, the weight of a few cars.",
+  "heard": "At cruise, that's several tons, the weight of a few cars.",
+  "match": 1.0
+ },
+ {
+  "id": "open",
+  "script": "To open, it must first move inward, off its stops, then swing out.",
+  "heard": "To open, it must first move inward, off its stops, then swing out.",
+  "match": 1.0
+ },
+ {
+  "id": "payoff",
+  "script": "No arm can pull against that.",
+  "heard": "No arm can pull against that.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "On the ground, pressures match, and one person opens it.",
+  "heard": "On the ground, pressures match, and one person opens it.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So if you're sitting by the exit,",
+  "heard": "so if you're sitting by the exit.",
+  "match": 1.0
+ }
+]

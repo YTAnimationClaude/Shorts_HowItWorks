@@ -1,0 +1,781 @@
+{
+ "episode": "006-plane-door-plug",
+ "fps": 30,
+ "frames": 1046,
+ "duration": 34.86666666666667,
+ "words": 106,
+ "wpm": 182.4,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.37,
+  "hook:you": 0.0,
+  "hook:can't": 0.14,
+  "hook:open": 0.54,
+  "hook:this": 0.76,
+  "hook:door": 1.0,
+  "hook:at": 1.2,
+  "hook:cruising": 1.36,
+  "hook:height": 1.64,
+  "hook:however": 2.2,
+  "hook:hard": 2.44,
+  "hook:you#2": 2.76,
+  "hook:pull": 2.98,
+  "part": 3.57,
+  "part.end": 7.869,
+  "part:it's": 3.57,
+  "part:a": 3.77,
+  "part:plug": 3.87,
+  "part:door": 4.07,
+  "part:sealing": 4.77,
+  "part:its": 5.15,
+  "part:opening": 5.41,
+  "part:from": 5.73,
+  "part:inside": 5.95,
+  "part:like": 6.73,
+  "part:a#2": 6.91,
+  "part:cork": 7.05,
+  "stops": 8.069,
+  "stops.end": 11.349,
+  "stops:steel": 8.069,
+  "stops:stops": 8.389,
+  "stops:on": 8.749,
+  "stops:its": 8.949,
+  "stops:edges": 9.069,
+  "stops:rest": 9.349,
+  "stops:on#2": 9.629,
+  "stops:matching": 9.869,
+  "stops:stops#2": 10.189,
+  "stops:on#3": 10.589,
+  "stops:the": 10.809,
+  "stops:frame": 10.909,
+  "climb": 11.549,
+  "climb.end": 15.959,
+  "climb:as": 11.549,
+  "climb:you": 11.709,
+  "climb:climb": 11.869,
+  "climb:the": 12.789,
+  "climb:cabin": 12.949,
+  "climb:stays": 13.249,
+  "climb:pressurized": 13.629,
+  "climb:while": 14.349,
+  "climb:outside": 14.689,
+  "climb:air": 15.189,
+  "climb:thins": 15.409,
+  "push": 16.159,
+  "push.end": 20.229,
+  "push:that": 16.159,
+  "push:air": 16.319,
+  "push:pushes": 16.579,
+  "push:the": 16.959,
+  "push:door": 17.199,
+  "push:outward": 17.399,
+  "push:jamming": 18.599,
+  "push:its": 18.819,
+  "push:stops": 18.979,
+  "push:into": 19.339,
+  "push:the#2": 19.599,
+  "push:frame": 19.759,
+  "tons": 20.429,
+  "tons.end": 23.459,
+  "tons:at": 20.429,
+  "tons:cruise": 20.569,
+  "tons:that's": 21.189,
+  "tons:several": 21.349,
+  "tons:tons": 21.629,
+  "tons:the": 22.189,
+  "tons:weight": 22.269,
+  "tons:of": 22.449,
+  "tons:a": 22.589,
+  "tons:few": 22.689,
+  "tons:cars": 22.829,
+  "open": 23.659,
+  "open.end": 28.15,
+  "open:to": 23.659,
+  "open:open": 23.819,
+  "open:it": 24.339,
+  "open:must": 24.379,
+  "open:first": 24.539,
+  "open:move": 24.859,
+  "open:inward": 25.119,
+  "open:off": 26.039,
+  "open:its": 26.119,
+  "open:stops": 26.299,
+  "open:then": 26.959,
+  "open:swing": 26.979,
+  "open:out": 27.259,
+  "payoff": 28.35,
+  "payoff.end": 29.81,
+  "payoff:no": 28.35,
+  "payoff:arm": 28.57,
+  "payoff:can": 28.79,
+  "payoff:pull": 28.99,
+  "payoff:against": 29.19,
+  "payoff:that": 29.43,
+  "twist": 30.01,
+  "twist.end": 33.019,
+  "twist:on": 30.01,
+  "twist:the": 30.19,
+  "twist:ground": 30.33,
+  "twist:pressures": 30.93,
+  "twist:match": 31.13,
+  "twist:and": 31.69,
+  "twist:one": 31.79,
+  "twist:person": 31.99,
+  "twist:opens": 32.25,
+  "twist:it": 32.55,
+  "loop": 33.219,
+  "loop.end": 34.839,
+  "loop:so": 33.219,
+  "loop:if": 33.399,
+  "loop:you're": 33.519,
+  "loop:sitting": 33.679,
+  "loop:by": 33.979,
+  "loop:the": 34.279,
+  "loop:exit": 34.419
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "You can't open this door at cruising height, however hard you pull.",
+   "start": 0.0,
+   "end": 3.37,
+   "words": [
+    {
+     "text": "You",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "text": "can't",
+     "start": 0.14,
+     "end": 0.54
+    },
+    {
+     "text": "open",
+     "start": 0.54,
+     "end": 0.76
+    },
+    {
+     "text": "this",
+     "start": 0.76,
+     "end": 1.0
+    },
+    {
+     "text": "door",
+     "start": 1.0,
+     "end": 1.2
+    },
+    {
+     "text": "at",
+     "start": 1.2,
+     "end": 1.36
+    },
+    {
+     "text": "cruising",
+     "start": 1.36,
+     "end": 1.64
+    },
+    {
+     "text": "height,",
+     "start": 1.64,
+     "end": 2.0
+    },
+    {
+     "text": "however",
+     "start": 2.2,
+     "end": 2.44
+    },
+    {
+     "text": "hard",
+     "start": 2.44,
+     "end": 2.76
+    },
+    {
+     "text": "you",
+     "start": 2.76,
+     "end": 2.98
+    },
+    {
+     "text": "pull.",
+     "start": 2.98,
+     "end": 3.18
+    }
+   ],
+   "emph": {
+    "pull": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "It's a plug door, sealing its opening from inside, like a cork.",
+   "start": 3.57,
+   "end": 7.869,
+   "words": [
+    {
+     "text": "It's",
+     "start": 3.57,
+     "end": 3.77
+    },
+    {
+     "text": "a",
+     "start": 3.77,
+     "end": 3.87
+    },
+    {
+     "text": "plug",
+     "start": 3.87,
+     "end": 4.07
+    },
+    {
+     "text": "door,",
+     "start": 4.07,
+     "end": 4.43
+    },
+    {
+     "text": "sealing",
+     "start": 4.77,
+     "end": 5.15
+    },
+    {
+     "text": "its",
+     "start": 5.15,
+     "end": 5.41
+    },
+    {
+     "text": "opening",
+     "start": 5.41,
+     "end": 5.73
+    },
+    {
+     "text": "from",
+     "start": 5.73,
+     "end": 5.95
+    },
+    {
+     "text": "inside,",
+     "start": 5.95,
+     "end": 6.37
+    },
+    {
+     "text": "like",
+     "start": 6.73,
+     "end": 6.91
+    },
+    {
+     "text": "a",
+     "start": 6.91,
+     "end": 7.05
+    },
+    {
+     "text": "cork.",
+     "start": 7.05,
+     "end": 7.33
+    }
+   ],
+   "emph": {
+    "plug door": "accent"
+   }
+  },
+  {
+   "id": "stops",
+   "text": "Steel stops on its edges rest on matching stops on the frame.",
+   "start": 8.069,
+   "end": 11.349,
+   "words": [
+    {
+     "text": "Steel",
+     "start": 8.069,
+     "end": 8.389
+    },
+    {
+     "text": "stops",
+     "start": 8.389,
+     "end": 8.749
+    },
+    {
+     "text": "on",
+     "start": 8.749,
+     "end": 8.949
+    },
+    {
+     "text": "its",
+     "start": 8.949,
+     "end": 9.069
+    },
+    {
+     "text": "edges",
+     "start": 9.069,
+     "end": 9.349
+    },
+    {
+     "text": "rest",
+     "start": 9.349,
+     "end": 9.629
+    },
+    {
+     "text": "on",
+     "start": 9.629,
+     "end": 9.869
+    },
+    {
+     "text": "matching",
+     "start": 9.869,
+     "end": 10.189
+    },
+    {
+     "text": "stops",
+     "start": 10.189,
+     "end": 10.589
+    },
+    {
+     "text": "on",
+     "start": 10.589,
+     "end": 10.809
+    },
+    {
+     "text": "the",
+     "start": 10.809,
+     "end": 10.909
+    },
+    {
+     "text": "frame.",
+     "start": 10.909,
+     "end": 11.149
+    }
+   ],
+   "emph": {
+    "steel stops": "cold",
+    "matching stops": "hot"
+   }
+  },
+  {
+   "id": "climb",
+   "text": "As you climb, the cabin stays pressurized while outside air thins.",
+   "start": 11.549,
+   "end": 15.959,
+   "words": [
+    {
+     "text": "As",
+     "start": 11.549,
+     "end": 11.709
+    },
+    {
+     "text": "you",
+     "start": 11.709,
+     "end": 11.869
+    },
+    {
+     "text": "climb,",
+     "start": 11.869,
+     "end": 12.229
+    },
+    {
+     "text": "the",
+     "start": 12.789,
+     "end": 12.949
+    },
+    {
+     "text": "cabin",
+     "start": 12.949,
+     "end": 13.249
+    },
+    {
+     "text": "stays",
+     "start": 13.249,
+     "end": 13.629
+    },
+    {
+     "text": "pressurized",
+     "start": 13.629,
+     "end": 14.349
+    },
+    {
+     "text": "while",
+     "start": 14.349,
+     "end": 14.689
+    },
+    {
+     "text": "outside",
+     "start": 14.689,
+     "end": 15.189
+    },
+    {
+     "text": "air",
+     "start": 15.189,
+     "end": 15.409
+    },
+    {
+     "text": "thins.",
+     "start": 15.409,
+     "end": 15.769
+    }
+   ],
+   "emph": {
+    "pressurized": "air",
+    "thins": "accent"
+   }
+  },
+  {
+   "id": "push",
+   "text": "That air pushes the door outward, jamming its stops into the frame.",
+   "start": 16.159,
+   "end": 20.229,
+   "words": [
+    {
+     "text": "That",
+     "start": 16.159,
+     "end": 16.319
+    },
+    {
+     "text": "air",
+     "start": 16.319,
+     "end": 16.579
+    },
+    {
+     "text": "pushes",
+     "start": 16.579,
+     "end": 16.959
+    },
+    {
+     "text": "the",
+     "start": 16.959,
+     "end": 17.199
+    },
+    {
+     "text": "door",
+     "start": 17.199,
+     "end": 17.399
+    },
+    {
+     "text": "outward,",
+     "start": 17.399,
+     "end": 17.879
+    },
+    {
+     "text": "jamming",
+     "start": 18.599,
+     "end": 18.819
+    },
+    {
+     "text": "its",
+     "start": 18.819,
+     "end": 18.979
+    },
+    {
+     "text": "stops",
+     "start": 18.979,
+     "end": 19.339
+    },
+    {
+     "text": "into",
+     "start": 19.339,
+     "end": 19.599
+    },
+    {
+     "text": "the",
+     "start": 19.599,
+     "end": 19.759
+    },
+    {
+     "text": "frame.",
+     "start": 19.759,
+     "end": 20.019
+    }
+   ],
+   "emph": {
+    "outward": "air",
+    "jamming": "stop"
+   }
+  },
+  {
+   "id": "tons",
+   "text": "At cruise, that's several tons, the weight of a few cars.",
+   "start": 20.429,
+   "end": 23.459,
+   "words": [
+    {
+     "text": "At",
+     "start": 20.429,
+     "end": 20.569
+    },
+    {
+     "text": "cruise,",
+     "start": 20.569,
+     "end": 20.929
+    },
+    {
+     "text": "that's",
+     "start": 21.189,
+     "end": 21.349
+    },
+    {
+     "text": "several",
+     "start": 21.349,
+     "end": 21.629
+    },
+    {
+     "text": "tons,",
+     "start": 21.629,
+     "end": 21.949
+    },
+    {
+     "text": "the",
+     "start": 22.189,
+     "end": 22.269
+    },
+    {
+     "text": "weight",
+     "start": 22.269,
+     "end": 22.449
+    },
+    {
+     "text": "of",
+     "start": 22.449,
+     "end": 22.589
+    },
+    {
+     "text": "a",
+     "start": 22.589,
+     "end": 22.689
+    },
+    {
+     "text": "few",
+     "start": 22.689,
+     "end": 22.829
+    },
+    {
+     "text": "cars.",
+     "start": 22.829,
+     "end": 23.189
+    }
+   ],
+   "emph": {
+    "several tons": "accent"
+   }
+  },
+  {
+   "id": "open",
+   "text": "To open, it must first move inward, off its stops, then swing out.",
+   "start": 23.659,
+   "end": 28.15,
+   "words": [
+    {
+     "text": "To",
+     "start": 23.659,
+     "end": 23.819
+    },
+    {
+     "text": "open,",
+     "start": 23.819,
+     "end": 24.179
+    },
+    {
+     "text": "it",
+     "start": 24.339,
+     "end": 24.379
+    },
+    {
+     "text": "must",
+     "start": 24.379,
+     "end": 24.539
+    },
+    {
+     "text": "first",
+     "start": 24.539,
+     "end": 24.859
+    },
+    {
+     "text": "move",
+     "start": 24.859,
+     "end": 25.119
+    },
+    {
+     "text": "inward,",
+     "start": 25.119,
+     "end": 25.559
+    },
+    {
+     "text": "off",
+     "start": 26.039,
+     "end": 26.119
+    },
+    {
+     "text": "its",
+     "start": 26.119,
+     "end": 26.299
+    },
+    {
+     "text": "stops,",
+     "start": 26.299,
+     "end": 26.679
+    },
+    {
+     "text": "then",
+     "start": 26.959,
+     "end": 26.999
+    },
+    {
+     "text": "swing",
+     "start": 26.979,
+     "end": 27.259
+    },
+    {
+     "text": "out.",
+     "start": 27.259,
+     "end": 27.539
+    }
+   ],
+   "emph": {
+    "inward": "accent",
+    "swing out": "go"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "No arm can pull against that.",
+   "start": 28.35,
+   "end": 29.81,
+   "words": [
+    {
+     "text": "No",
+     "start": 28.35,
+     "end": 28.57
+    },
+    {
+     "text": "arm",
+     "start": 28.57,
+     "end": 28.79
+    },
+    {
+     "text": "can",
+     "start": 28.79,
+     "end": 28.99
+    },
+    {
+     "text": "pull",
+     "start": 28.99,
+     "end": 29.19
+    },
+    {
+     "text": "against",
+     "start": 29.19,
+     "end": 29.43
+    },
+    {
+     "text": "that.",
+     "start": 29.43,
+     "end": 29.71
+    }
+   ],
+   "emph": {
+    "no arm": "stop"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "On the ground, pressures match, and one person opens it.",
+   "start": 30.01,
+   "end": 33.019,
+   "words": [
+    {
+     "text": "On",
+     "start": 30.01,
+     "end": 30.19
+    },
+    {
+     "text": "the",
+     "start": 30.19,
+     "end": 30.33
+    },
+    {
+     "text": "ground,",
+     "start": 30.33,
+     "end": 30.67
+    },
+    {
+     "text": "pressures",
+     "start": 30.93,
+     "end": 31.13
+    },
+    {
+     "text": "match,",
+     "start": 31.13,
+     "end": 31.53
+    },
+    {
+     "text": "and",
+     "start": 31.69,
+     "end": 31.79
+    },
+    {
+     "text": "one",
+     "start": 31.79,
+     "end": 31.99
+    },
+    {
+     "text": "person",
+     "start": 31.99,
+     "end": 32.25
+    },
+    {
+     "text": "opens",
+     "start": 32.25,
+     "end": 32.55
+    },
+    {
+     "text": "it.",
+     "start": 32.55,
+     "end": 32.75
+    }
+   ],
+   "emph": {
+    "pressures match": "go",
+    "opens": "go"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So if you're sitting by the exit,",
+   "start": 33.219,
+   "end": 34.839,
+   "words": [
+    {
+     "text": "So",
+     "start": 33.219,
+     "end": 33.399
+    },
+    {
+     "text": "if",
+     "start": 33.399,
+     "end": 33.519
+    },
+    {
+     "text": "you're",
+     "start": 33.519,
+     "end": 33.679
+    },
+    {
+     "text": "sitting",
+     "start": 33.679,
+     "end": 33.979
+    },
+    {
+     "text": "by",
+     "start": 33.979,
+     "end": 34.279
+    },
+    {
+     "text": "the",
+     "start": 34.279,
+     "end": 34.419
+    },
+    {
+     "text": "exit,",
+     "start": 34.419,
+     "end": 34.699
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
