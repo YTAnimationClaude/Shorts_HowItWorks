@@ -60,6 +60,13 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-06): no reviewer,
   insulation to an outlet manifold.
 
 ## QA record
-- Automated checks: …
-- Fact review: none (owner's automatic flow)
-- Frames looked at: …
+- Automated checks (final build, 2026-12-06, ElevenLabs "Brian", one take): 34.10 s, 188 wpm (107 words), -14.1 LUFS /
+  -2.3 dBTP, 45/45 captions in sync, loop, captions safe, motion, format all PASS. **speech_in_mix FAIL at 96.7 %
+  (needs 97 %)**: the recogniser hears "sodium chloride" for "sodium chlorate" in the take itself (the voice track alone
+  scores the same 96.7 %; small.en and medium.en both hear "chloride"), and runs "flash lights" together. Moving the flash
+  whooshes off the words did not change it, so it is not the mix. Kept per `ideas/AUTOMATION.md` step 5 (one take, never a
+  second); flagged on the Idea Board card for the owner.
+- Fact review: none (owner's automatic flow, 2026-12-05)
+- Frames looked at: stills while building (one fix round: core scaling, framing of the twist, stray pin, mask size);
+  draft contact sheets before the paid take; final contact sheet of the pin/striker/flash stretch; thumbnail (the
+  canister lit with the hook card, no reveal).
