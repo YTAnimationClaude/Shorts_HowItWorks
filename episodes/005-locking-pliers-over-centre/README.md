@@ -60,6 +60,6 @@ hair past it, as on the real tool.
   firmer it holds; the grip force itself is set as the link passes straight.
 
 ## QA record
-- Automated checks: …
+- Automated checks: ALL AUTOMATED CHECKS PASSED (final, ElevenLabs Brian, one take): 30.70 s, 100 words, 195.4 wpm, -14.0 LUFS / -2.4 dBTP, speech in mix 99%, loop 0.70, 37/37 captions in sync
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: …
+- Frames looked at: half-second stills while building, the four draft contact sheets (one fix round: press close-up lifted clear of the captions, screw label moved off the screw, snap flare and green pulse toned down), and a one-per-second sheet of the final plus the thumbnail
