@@ -1,0 +1,62 @@
+[
+ {
+  "id": "hook",
+  "script": "That metal comb at the top of the escalator is watching your shoes.",
+  "heard": "That metal comb at the top of the escalator is watching your shoes.",
+  "match": 1.0
+ },
+ {
+  "id": "part",
+  "script": "Every step has grooves, called cleats, and the comb's teeth sit inside them.",
+  "heard": "Every step has grooves, called cleats, and the comb's teeth sit inside them.",
+  "match": 1.0
+ },
+ {
+  "id": "sweep",
+  "script": "As the step slides under, the teeth guide everything onto the floor.",
+  "heard": "As the step slides under, the teeth guide everything onto the floor.",
+  "match": 1.0
+ },
+ {
+  "id": "problem",
+  "script": "But a soft rubber shoe can still get wedged in between.",
+  "heard": "But a soft rubber shoe can still get wedged in between.",
+  "match": 1.0
+ },
+ {
+  "id": "float",
+  "script": "So the comb plate isn't bolted solid. It can move.",
+  "heard": "So the comb plate isn't bolted solid. It can move.",
+  "match": 1.0
+ },
+ {
+  "id": "shove",
+  "script": "If something jams, the moving step shoves the whole plate back or up.",
+  "heard": "If something jams, the moving step shoves the whole plate back or up.",
+  "match": 1.0
+ },
+ {
+  "id": "switch",
+  "script": "That nudge trips a safety switch hidden underneath.",
+  "heard": "That nudge trips a safety switch hidden underneath.",
+  "match": 1.0
+ },
+ {
+  "id": "payoff",
+  "script": "Power cuts, and the brake stops the staircase.",
+  "heard": "Power cuts, and the brake stops the staircase.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "Bolt that comb down solid, and the step would just keep pulling.",
+  "heard": "Bolt that comb down solid, and the step would just keep pulling.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So the next time you step off,",
+  "heard": "So the next time you step off,",
+  "match": 1.0
+ }
+]
