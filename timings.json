@@ -1,0 +1,739 @@
+{
+ "episode": "005-elevator-landing-door-lock",
+ "fps": 30,
+ "frames": 983,
+ "duration": 32.766666666666666,
+ "words": 104,
+ "wpm": 190.4,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.64,
+  "hook:the": 0.0,
+  "hook:doors": 0.12,
+  "hook:on": 0.34,
+  "hook:every": 0.56,
+  "hook:floor": 0.9,
+  "hook:of": 1.18,
+  "hook:your": 1.36,
+  "hook:building": 1.46,
+  "hook:have": 1.78,
+  "hook:no": 2.0,
+  "hook:motor": 2.2,
+  "latch": 2.84,
+  "latch.end": 8.207,
+  "latch:each": 2.84,
+  "latch:one": 3.06,
+  "latch:is": 3.28,
+  "latch:a": 3.42,
+  "latch:landing": 3.54,
+  "latch:door": 3.8,
+  "latch:held": 4.62,
+  "latch:shut": 4.88,
+  "latch:on": 5.24,
+  "latch:the": 5.42,
+  "latch:shaft": 5.54,
+  "latch:side": 5.82,
+  "latch:by": 6.16,
+  "latch:a#2": 6.38,
+  "latch:steel": 6.52,
+  "latch:hook": 6.78,
+  "latch:latch": 7.0,
+  "motor": 8.407,
+  "motor.end": 12.517,
+  "motor:nothing": 8.407,
+  "motor:on": 8.707,
+  "motor:that": 8.927,
+  "motor:floor": 9.107,
+  "motor:can": 9.367,
+  "motor:lift": 9.567,
+  "motor:the": 9.767,
+  "motor:hook": 9.947,
+  "motor:the#2": 10.787,
+  "motor:door": 10.887,
+  "motor:motor": 11.087,
+  "motor:rides": 11.387,
+  "motor:on#2": 11.727,
+  "motor:your": 11.927,
+  "motor:car": 12.087,
+  "vane": 12.717,
+  "vane.end": 17.717,
+  "vane:as": 12.717,
+  "vane:your": 12.857,
+  "vane:car": 13.017,
+  "vane:stops": 13.297,
+  "vane:level": 13.597,
+  "vane:a": 14.337,
+  "vane:blade": 14.417,
+  "vane:on": 14.757,
+  "vane:its": 14.957,
+  "vane:door": 15.117,
+  "vane:slides": 15.357,
+  "vane:between": 15.717,
+  "vane:two": 16.097,
+  "vane:rollers": 16.397,
+  "vane:on#2": 16.817,
+  "vane:the": 16.957,
+  "vane:landing": 17.077,
+  "vane:door#2": 17.297,
+  "lift": 17.917,
+  "lift.end": 23.403,
+  "lift:the": 17.917,
+  "lift:car": 18.017,
+  "lift:door": 18.277,
+  "lift:starts": 18.477,
+  "lift:to": 18.737,
+  "lift:open": 18.977,
+  "lift:its": 19.797,
+  "lift:blade": 19.917,
+  "lift:shoves": 20.237,
+  "lift:a": 20.617,
+  "lift:roller": 20.777,
+  "lift:and": 21.417,
+  "lift:the#2": 21.637,
+  "lift:roller#2": 21.737,
+  "lift:lifts": 22.017,
+  "lift:the#3": 22.297,
+  "lift:hook": 22.517,
+  "open": 23.603,
+  "open.end": 26.035,
+  "open:now": 23.603,
+  "open:both": 23.783,
+  "open:doors": 24.083,
+  "open:slide": 24.423,
+  "open:open": 24.783,
+  "open:together": 25.103,
+  "twist": 26.235,
+  "twist.end": 30.905,
+  "twist:stopped": 26.235,
+  "twist:between": 26.655,
+  "twist:floors": 26.915,
+  "twist:the": 27.835,
+  "twist:blade": 27.915,
+  "twist:meets": 28.175,
+  "twist:no": 28.455,
+  "twist:rollers": 28.695,
+  "twist:so": 29.335,
+  "twist:every": 29.615,
+  "twist:hook": 29.855,
+  "twist:stays": 30.075,
+  "twist:locked": 30.375,
+  "loop": 31.105,
+  "loop.end": 32.765,
+  "loop:so": 31.105,
+  "loop:while": 31.305,
+  "loop:you": 31.525,
+  "loop:wait": 31.705,
+  "loop:on": 31.905,
+  "loop:your": 32.065,
+  "loop:floor": 32.185
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The doors on every floor of your building have no motor.",
+   "start": 0.0,
+   "end": 2.64,
+   "words": [
+    {
+     "text": "The",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "text": "doors",
+     "start": 0.12,
+     "end": 0.34
+    },
+    {
+     "text": "on",
+     "start": 0.34,
+     "end": 0.56
+    },
+    {
+     "text": "every",
+     "start": 0.56,
+     "end": 0.9
+    },
+    {
+     "text": "floor",
+     "start": 0.9,
+     "end": 1.18
+    },
+    {
+     "text": "of",
+     "start": 1.18,
+     "end": 1.36
+    },
+    {
+     "text": "your",
+     "start": 1.36,
+     "end": 1.46
+    },
+    {
+     "text": "building",
+     "start": 1.46,
+     "end": 1.78
+    },
+    {
+     "text": "have",
+     "start": 1.78,
+     "end": 2.0
+    },
+    {
+     "text": "no",
+     "start": 2.0,
+     "end": 2.2
+    },
+    {
+     "text": "motor.",
+     "start": 2.2,
+     "end": 2.46
+    }
+   ],
+   "emph": {
+    "no motor": "accent"
+   }
+  },
+  {
+   "id": "latch",
+   "text": "Each one is a landing door, held shut on the shaft side by a steel hook latch.",
+   "start": 2.84,
+   "end": 8.207,
+   "words": [
+    {
+     "text": "Each",
+     "start": 2.84,
+     "end": 3.06
+    },
+    {
+     "text": "one",
+     "start": 3.06,
+     "end": 3.28
+    },
+    {
+     "text": "is",
+     "start": 3.28,
+     "end": 3.42
+    },
+    {
+     "text": "a",
+     "start": 3.42,
+     "end": 3.54
+    },
+    {
+     "text": "landing",
+     "start": 3.54,
+     "end": 3.8
+    },
+    {
+     "text": "door,",
+     "start": 3.8,
+     "end": 4.18
+    },
+    {
+     "text": "held",
+     "start": 4.62,
+     "end": 4.88
+    },
+    {
+     "text": "shut",
+     "start": 4.88,
+     "end": 5.24
+    },
+    {
+     "text": "on",
+     "start": 5.24,
+     "end": 5.42
+    },
+    {
+     "text": "the",
+     "start": 5.42,
+     "end": 5.54
+    },
+    {
+     "text": "shaft",
+     "start": 5.54,
+     "end": 5.82
+    },
+    {
+     "text": "side",
+     "start": 5.82,
+     "end": 6.16
+    },
+    {
+     "text": "by",
+     "start": 6.16,
+     "end": 6.38
+    },
+    {
+     "text": "a",
+     "start": 6.38,
+     "end": 6.52
+    },
+    {
+     "text": "steel",
+     "start": 6.52,
+     "end": 6.78
+    },
+    {
+     "text": "hook",
+     "start": 6.78,
+     "end": 7.0
+    },
+    {
+     "text": "latch.",
+     "start": 7.0,
+     "end": 7.34
+    }
+   ],
+   "emph": {
+    "hook latch": "hot"
+   }
+  },
+  {
+   "id": "motor",
+   "text": "Nothing on that floor can lift the hook. The door motor rides on your car.",
+   "start": 8.407,
+   "end": 12.517,
+   "words": [
+    {
+     "text": "Nothing",
+     "start": 8.407,
+     "end": 8.707
+    },
+    {
+     "text": "on",
+     "start": 8.707,
+     "end": 8.927
+    },
+    {
+     "text": "that",
+     "start": 8.927,
+     "end": 9.107
+    },
+    {
+     "text": "floor",
+     "start": 9.107,
+     "end": 9.367
+    },
+    {
+     "text": "can",
+     "start": 9.367,
+     "end": 9.567
+    },
+    {
+     "text": "lift",
+     "start": 9.567,
+     "end": 9.767
+    },
+    {
+     "text": "the",
+     "start": 9.767,
+     "end": 9.947
+    },
+    {
+     "text": "hook.",
+     "start": 9.947,
+     "end": 10.127
+    },
+    {
+     "text": "The",
+     "start": 10.787,
+     "end": 10.887
+    },
+    {
+     "text": "door",
+     "start": 10.887,
+     "end": 11.087
+    },
+    {
+     "text": "motor",
+     "start": 11.087,
+     "end": 11.387
+    },
+    {
+     "text": "rides",
+     "start": 11.387,
+     "end": 11.727
+    },
+    {
+     "text": "on",
+     "start": 11.727,
+     "end": 11.927
+    },
+    {
+     "text": "your",
+     "start": 11.927,
+     "end": 12.087
+    },
+    {
+     "text": "car.",
+     "start": 12.087,
+     "end": 12.367
+    }
+   ],
+   "emph": {
+    "door motor": "accent"
+   }
+  },
+  {
+   "id": "vane",
+   "text": "As your car stops level, a blade on its door slides between two rollers on the landing door.",
+   "start": 12.717,
+   "end": 17.717,
+   "words": [
+    {
+     "text": "As",
+     "start": 12.717,
+     "end": 12.857
+    },
+    {
+     "text": "your",
+     "start": 12.857,
+     "end": 13.017
+    },
+    {
+     "text": "car",
+     "start": 13.017,
+     "end": 13.297
+    },
+    {
+     "text": "stops",
+     "start": 13.297,
+     "end": 13.597
+    },
+    {
+     "text": "level,",
+     "start": 13.597,
+     "end": 13.977
+    },
+    {
+     "text": "a",
+     "start": 14.337,
+     "end": 14.417
+    },
+    {
+     "text": "blade",
+     "start": 14.417,
+     "end": 14.757
+    },
+    {
+     "text": "on",
+     "start": 14.757,
+     "end": 14.957
+    },
+    {
+     "text": "its",
+     "start": 14.957,
+     "end": 15.117
+    },
+    {
+     "text": "door",
+     "start": 15.117,
+     "end": 15.357
+    },
+    {
+     "text": "slides",
+     "start": 15.357,
+     "end": 15.717
+    },
+    {
+     "text": "between",
+     "start": 15.717,
+     "end": 16.097
+    },
+    {
+     "text": "two",
+     "start": 16.097,
+     "end": 16.397
+    },
+    {
+     "text": "rollers",
+     "start": 16.397,
+     "end": 16.817
+    },
+    {
+     "text": "on",
+     "start": 16.817,
+     "end": 16.957
+    },
+    {
+     "text": "the",
+     "start": 16.957,
+     "end": 17.077
+    },
+    {
+     "text": "landing",
+     "start": 17.077,
+     "end": 17.297
+    },
+    {
+     "text": "door.",
+     "start": 17.297,
+     "end": 17.597
+    }
+   ],
+   "emph": {
+    "blade": "cold",
+    "rollers": "accent"
+   }
+  },
+  {
+   "id": "lift",
+   "text": "The car door starts to open. Its blade shoves a roller, and the roller lifts the hook.",
+   "start": 17.917,
+   "end": 23.403,
+   "words": [
+    {
+     "text": "The",
+     "start": 17.917,
+     "end": 18.017
+    },
+    {
+     "text": "car",
+     "start": 18.017,
+     "end": 18.277
+    },
+    {
+     "text": "door",
+     "start": 18.277,
+     "end": 18.477
+    },
+    {
+     "text": "starts",
+     "start": 18.477,
+     "end": 18.737
+    },
+    {
+     "text": "to",
+     "start": 18.737,
+     "end": 18.977
+    },
+    {
+     "text": "open.",
+     "start": 18.977,
+     "end": 19.297
+    },
+    {
+     "text": "Its",
+     "start": 19.797,
+     "end": 19.917
+    },
+    {
+     "text": "blade",
+     "start": 19.917,
+     "end": 20.237
+    },
+    {
+     "text": "shoves",
+     "start": 20.237,
+     "end": 20.617
+    },
+    {
+     "text": "a",
+     "start": 20.617,
+     "end": 20.777
+    },
+    {
+     "text": "roller,",
+     "start": 20.777,
+     "end": 21.097
+    },
+    {
+     "text": "and",
+     "start": 21.417,
+     "end": 21.637
+    },
+    {
+     "text": "the",
+     "start": 21.637,
+     "end": 21.737
+    },
+    {
+     "text": "roller",
+     "start": 21.737,
+     "end": 22.017
+    },
+    {
+     "text": "lifts",
+     "start": 22.017,
+     "end": 22.297
+    },
+    {
+     "text": "the",
+     "start": 22.297,
+     "end": 22.517
+    },
+    {
+     "text": "hook.",
+     "start": 22.517,
+     "end": 22.737
+    }
+   ],
+   "emph": {
+    "lifts": "go"
+   }
+  },
+  {
+   "id": "open",
+   "text": "Now both doors slide open together.",
+   "start": 23.603,
+   "end": 26.035,
+   "words": [
+    {
+     "text": "Now",
+     "start": 23.603,
+     "end": 23.783
+    },
+    {
+     "text": "both",
+     "start": 23.783,
+     "end": 24.083
+    },
+    {
+     "text": "doors",
+     "start": 24.083,
+     "end": 24.423
+    },
+    {
+     "text": "slide",
+     "start": 24.423,
+     "end": 24.783
+    },
+    {
+     "text": "open",
+     "start": 24.783,
+     "end": 25.103
+    },
+    {
+     "text": "together.",
+     "start": 25.103,
+     "end": 25.463
+    }
+   ],
+   "emph": {
+    "together": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Stopped between floors, the blade meets no rollers, so every hook stays locked.",
+   "start": 26.235,
+   "end": 30.905,
+   "words": [
+    {
+     "text": "Stopped",
+     "start": 26.235,
+     "end": 26.655
+    },
+    {
+     "text": "between",
+     "start": 26.655,
+     "end": 26.915
+    },
+    {
+     "text": "floors,",
+     "start": 26.915,
+     "end": 27.415
+    },
+    {
+     "text": "the",
+     "start": 27.835,
+     "end": 27.915
+    },
+    {
+     "text": "blade",
+     "start": 27.915,
+     "end": 28.175
+    },
+    {
+     "text": "meets",
+     "start": 28.175,
+     "end": 28.455
+    },
+    {
+     "text": "no",
+     "start": 28.455,
+     "end": 28.695
+    },
+    {
+     "text": "rollers,",
+     "start": 28.695,
+     "end": 29.175
+    },
+    {
+     "text": "so",
+     "start": 29.335,
+     "end": 29.615
+    },
+    {
+     "text": "every",
+     "start": 29.615,
+     "end": 29.855
+    },
+    {
+     "text": "hook",
+     "start": 29.855,
+     "end": 30.075
+    },
+    {
+     "text": "stays",
+     "start": 30.075,
+     "end": 30.375
+    },
+    {
+     "text": "locked.",
+     "start": 30.375,
+     "end": 30.735
+    }
+   ],
+   "emph": {
+    "locked": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So while you wait on your floor,",
+   "start": 31.105,
+   "end": 32.765,
+   "words": [
+    {
+     "text": "So",
+     "start": 31.105,
+     "end": 31.305
+    },
+    {
+     "text": "while",
+     "start": 31.305,
+     "end": 31.525
+    },
+    {
+     "text": "you",
+     "start": 31.525,
+     "end": 31.705
+    },
+    {
+     "text": "wait",
+     "start": 31.705,
+     "end": 31.905
+    },
+    {
+     "text": "on",
+     "start": 31.905,
+     "end": 32.065
+    },
+    {
+     "text": "your",
+     "start": 32.065,
+     "end": 32.185
+    },
+    {
+     "text": "floor,",
+     "start": 32.185,
+     "end": 32.505
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

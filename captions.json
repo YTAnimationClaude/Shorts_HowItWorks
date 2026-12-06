@@ -1,0 +1,820 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "doors",
+    "start": 0.12,
+    "end": 0.34
+   },
+   {
+    "text": "on",
+    "start": 0.34,
+    "end": 0.56
+   }
+  ],
+  "start": 0.0,
+  "end": 0.56
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "every",
+    "start": 0.56,
+    "end": 0.9
+   },
+   {
+    "text": "floor",
+    "start": 0.9,
+    "end": 1.18
+   },
+   {
+    "text": "of",
+    "start": 1.18,
+    "end": 1.36
+   }
+  ],
+  "start": 0.56,
+  "end": 1.36
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "your",
+    "start": 1.36,
+    "end": 1.46
+   },
+   {
+    "text": "building",
+    "start": 1.46,
+    "end": 1.78
+   }
+  ],
+  "start": 1.36,
+  "end": 1.78
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "have",
+    "start": 1.78,
+    "end": 2.0
+   },
+   {
+    "text": "no",
+    "start": 2.0,
+    "end": 2.2,
+    "emph": "accent"
+   },
+   {
+    "text": "motor",
+    "start": 2.2,
+    "end": 2.46,
+    "emph": "accent"
+   }
+  ],
+  "start": 1.78,
+  "end": 2.84
+ },
+ {
+  "line": "latch",
+  "words": [
+   {
+    "text": "Each",
+    "start": 2.84,
+    "end": 3.06
+   },
+   {
+    "text": "one",
+    "start": 3.06,
+    "end": 3.28
+   },
+   {
+    "text": "is",
+    "start": 3.28,
+    "end": 3.42
+   }
+  ],
+  "start": 2.84,
+  "end": 3.42
+ },
+ {
+  "line": "latch",
+  "words": [
+   {
+    "text": "a",
+    "start": 3.42,
+    "end": 3.54
+   },
+   {
+    "text": "landing",
+    "start": 3.54,
+    "end": 3.8
+   },
+   {
+    "text": "door",
+    "start": 3.8,
+    "end": 4.18
+   }
+  ],
+  "start": 3.42,
+  "end": 4.62
+ },
+ {
+  "line": "latch",
+  "words": [
+   {
+    "text": "held",
+    "start": 4.62,
+    "end": 4.88
+   },
+   {
+    "text": "shut",
+    "start": 4.88,
+    "end": 5.24
+   },
+   {
+    "text": "on",
+    "start": 5.24,
+    "end": 5.42
+   }
+  ],
+  "start": 4.62,
+  "end": 5.42
+ },
+ {
+  "line": "latch",
+  "words": [
+   {
+    "text": "the",
+    "start": 5.42,
+    "end": 5.54
+   },
+   {
+    "text": "shaft",
+    "start": 5.54,
+    "end": 5.82
+   },
+   {
+    "text": "side",
+    "start": 5.82,
+    "end": 6.16
+   }
+  ],
+  "start": 5.42,
+  "end": 6.16
+ },
+ {
+  "line": "latch",
+  "words": [
+   {
+    "text": "by",
+    "start": 6.16,
+    "end": 6.38
+   },
+   {
+    "text": "a",
+    "start": 6.38,
+    "end": 6.52
+   },
+   {
+    "text": "steel",
+    "start": 6.52,
+    "end": 6.78
+   }
+  ],
+  "start": 6.16,
+  "end": 6.78
+ },
+ {
+  "line": "latch",
+  "words": [
+   {
+    "text": "hook",
+    "start": 6.78,
+    "end": 7.0,
+    "emph": "hot"
+   },
+   {
+    "text": "latch",
+    "start": 7.0,
+    "end": 7.34,
+    "emph": "hot"
+   }
+  ],
+  "start": 6.78,
+  "end": 7.54
+ },
+ {
+  "line": "motor",
+  "words": [
+   {
+    "text": "Nothing",
+    "start": 8.407,
+    "end": 8.707
+   },
+   {
+    "text": "on",
+    "start": 8.707,
+    "end": 8.927
+   },
+   {
+    "text": "that",
+    "start": 8.927,
+    "end": 9.107
+   }
+  ],
+  "start": 8.407,
+  "end": 9.107
+ },
+ {
+  "line": "motor",
+  "words": [
+   {
+    "text": "floor",
+    "start": 9.107,
+    "end": 9.367
+   },
+   {
+    "text": "can",
+    "start": 9.367,
+    "end": 9.567
+   },
+   {
+    "text": "lift",
+    "start": 9.567,
+    "end": 9.767
+   }
+  ],
+  "start": 9.107,
+  "end": 9.767
+ },
+ {
+  "line": "motor",
+  "words": [
+   {
+    "text": "the",
+    "start": 9.767,
+    "end": 9.947
+   },
+   {
+    "text": "hook",
+    "start": 9.947,
+    "end": 10.127
+   }
+  ],
+  "start": 9.767,
+  "end": 10.327
+ },
+ {
+  "line": "motor",
+  "words": [
+   {
+    "text": "The",
+    "start": 10.787,
+    "end": 10.887
+   },
+   {
+    "text": "door",
+    "start": 10.887,
+    "end": 11.087,
+    "emph": "accent"
+   },
+   {
+    "text": "motor",
+    "start": 11.087,
+    "end": 11.387,
+    "emph": "accent"
+   }
+  ],
+  "start": 10.787,
+  "end": 11.387
+ },
+ {
+  "line": "motor",
+  "words": [
+   {
+    "text": "rides",
+    "start": 11.387,
+    "end": 11.727
+   },
+   {
+    "text": "on",
+    "start": 11.727,
+    "end": 11.927
+   },
+   {
+    "text": "your",
+    "start": 11.927,
+    "end": 12.087
+   }
+  ],
+  "start": 11.387,
+  "end": 12.087
+ },
+ {
+  "line": "motor",
+  "words": [
+   {
+    "text": "car",
+    "start": 12.087,
+    "end": 12.367
+   }
+  ],
+  "start": 12.087,
+  "end": 12.717
+ },
+ {
+  "line": "vane",
+  "words": [
+   {
+    "text": "As",
+    "start": 12.717,
+    "end": 12.857
+   },
+   {
+    "text": "your",
+    "start": 12.857,
+    "end": 13.017
+   },
+   {
+    "text": "car",
+    "start": 13.017,
+    "end": 13.297
+   }
+  ],
+  "start": 12.717,
+  "end": 13.297
+ },
+ {
+  "line": "vane",
+  "words": [
+   {
+    "text": "stops",
+    "start": 13.297,
+    "end": 13.597
+   },
+   {
+    "text": "level",
+    "start": 13.597,
+    "end": 13.977
+   }
+  ],
+  "start": 13.297,
+  "end": 14.337
+ },
+ {
+  "line": "vane",
+  "words": [
+   {
+    "text": "a",
+    "start": 14.337,
+    "end": 14.417
+   },
+   {
+    "text": "blade",
+    "start": 14.417,
+    "end": 14.757,
+    "emph": "cold"
+   },
+   {
+    "text": "on",
+    "start": 14.757,
+    "end": 14.957
+   }
+  ],
+  "start": 14.337,
+  "end": 14.957
+ },
+ {
+  "line": "vane",
+  "words": [
+   {
+    "text": "its",
+    "start": 14.957,
+    "end": 15.117
+   },
+   {
+    "text": "door",
+    "start": 15.117,
+    "end": 15.357
+   },
+   {
+    "text": "slides",
+    "start": 15.357,
+    "end": 15.717
+   }
+  ],
+  "start": 14.957,
+  "end": 15.717
+ },
+ {
+  "line": "vane",
+  "words": [
+   {
+    "text": "between",
+    "start": 15.717,
+    "end": 16.097
+   },
+   {
+    "text": "two",
+    "start": 16.097,
+    "end": 16.397
+   }
+  ],
+  "start": 15.717,
+  "end": 16.397
+ },
+ {
+  "line": "vane",
+  "words": [
+   {
+    "text": "rollers",
+    "start": 16.397,
+    "end": 16.817,
+    "emph": "accent"
+   },
+   {
+    "text": "on",
+    "start": 16.817,
+    "end": 16.957
+   },
+   {
+    "text": "the",
+    "start": 16.957,
+    "end": 17.077
+   }
+  ],
+  "start": 16.397,
+  "end": 17.077
+ },
+ {
+  "line": "vane",
+  "words": [
+   {
+    "text": "landing",
+    "start": 17.077,
+    "end": 17.297
+   },
+   {
+    "text": "door",
+    "start": 17.297,
+    "end": 17.597
+   }
+  ],
+  "start": 17.077,
+  "end": 17.917
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "The",
+    "start": 17.917,
+    "end": 18.017
+   },
+   {
+    "text": "car",
+    "start": 18.017,
+    "end": 18.277
+   },
+   {
+    "text": "door",
+    "start": 18.277,
+    "end": 18.477
+   }
+  ],
+  "start": 17.917,
+  "end": 18.477
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "starts",
+    "start": 18.477,
+    "end": 18.737
+   },
+   {
+    "text": "to",
+    "start": 18.737,
+    "end": 18.977
+   },
+   {
+    "text": "open",
+    "start": 18.977,
+    "end": 19.297
+   }
+  ],
+  "start": 18.477,
+  "end": 19.497
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "Its",
+    "start": 19.797,
+    "end": 19.917
+   },
+   {
+    "text": "blade",
+    "start": 19.917,
+    "end": 20.237
+   },
+   {
+    "text": "shoves",
+    "start": 20.237,
+    "end": 20.617
+   }
+  ],
+  "start": 19.797,
+  "end": 20.617
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "a",
+    "start": 20.617,
+    "end": 20.777
+   },
+   {
+    "text": "roller",
+    "start": 20.777,
+    "end": 21.097
+   }
+  ],
+  "start": 20.617,
+  "end": 21.417
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "and",
+    "start": 21.417,
+    "end": 21.637
+   },
+   {
+    "text": "the",
+    "start": 21.637,
+    "end": 21.737
+   },
+   {
+    "text": "roller",
+    "start": 21.737,
+    "end": 22.017
+   }
+  ],
+  "start": 21.417,
+  "end": 22.017
+ },
+ {
+  "line": "lift",
+  "words": [
+   {
+    "text": "lifts",
+    "start": 22.017,
+    "end": 22.297,
+    "emph": "go"
+   },
+   {
+    "text": "the",
+    "start": 22.297,
+    "end": 22.517
+   },
+   {
+    "text": "hook",
+    "start": 22.517,
+    "end": 22.737
+   }
+  ],
+  "start": 22.017,
+  "end": 22.937
+ },
+ {
+  "line": "open",
+  "words": [
+   {
+    "text": "Now",
+    "start": 23.603,
+    "end": 23.783
+   },
+   {
+    "text": "both",
+    "start": 23.783,
+    "end": 24.083
+   },
+   {
+    "text": "doors",
+    "start": 24.083,
+    "end": 24.423
+   }
+  ],
+  "start": 23.603,
+  "end": 24.423
+ },
+ {
+  "line": "open",
+  "words": [
+   {
+    "text": "slide",
+    "start": 24.423,
+    "end": 24.783
+   },
+   {
+    "text": "open",
+    "start": 24.783,
+    "end": 25.103
+   }
+  ],
+  "start": 24.423,
+  "end": 25.103
+ },
+ {
+  "line": "open",
+  "words": [
+   {
+    "text": "together",
+    "start": 25.103,
+    "end": 25.463,
+    "emph": "go"
+   }
+  ],
+  "start": 25.103,
+  "end": 25.663
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Stopped",
+    "start": 26.235,
+    "end": 26.655
+   },
+   {
+    "text": "between",
+    "start": 26.655,
+    "end": 26.915
+   }
+  ],
+  "start": 26.235,
+  "end": 26.915
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "floors",
+    "start": 26.915,
+    "end": 27.415
+   }
+  ],
+  "start": 26.915,
+  "end": 27.835
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "the",
+    "start": 27.835,
+    "end": 27.915
+   },
+   {
+    "text": "blade",
+    "start": 27.915,
+    "end": 28.175
+   },
+   {
+    "text": "meets",
+    "start": 28.175,
+    "end": 28.455
+   }
+  ],
+  "start": 27.835,
+  "end": 28.455
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "no",
+    "start": 28.455,
+    "end": 28.695
+   },
+   {
+    "text": "rollers",
+    "start": 28.695,
+    "end": 29.175
+   }
+  ],
+  "start": 28.455,
+  "end": 29.335
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "so",
+    "start": 29.335,
+    "end": 29.615
+   },
+   {
+    "text": "every",
+    "start": 29.615,
+    "end": 29.855
+   },
+   {
+    "text": "hook",
+    "start": 29.855,
+    "end": 30.075
+   }
+  ],
+  "start": 29.335,
+  "end": 30.075
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "stays",
+    "start": 30.075,
+    "end": 30.375
+   },
+   {
+    "text": "locked",
+    "start": 30.375,
+    "end": 30.735,
+    "emph": "stop"
+   }
+  ],
+  "start": 30.075,
+  "end": 31.105
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 31.105,
+    "end": 31.305
+   },
+   {
+    "text": "while",
+    "start": 31.305,
+    "end": 31.525
+   },
+   {
+    "text": "you",
+    "start": 31.525,
+    "end": 31.705
+   }
+  ],
+  "start": 31.105,
+  "end": 31.705
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "wait",
+    "start": 31.705,
+    "end": 31.905
+   },
+   {
+    "text": "on",
+    "start": 31.905,
+    "end": 32.065
+   },
+   {
+    "text": "your",
+    "start": 32.065,
+    "end": 32.185
+   }
+  ],
+  "start": 31.705,
+  "end": 32.185
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "floor",
+    "start": 32.185,
+    "end": 32.505
+   }
+  ],
+  "start": 32.185,
+  "end": 32.755
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hook",
+  "script": "The doors on every floor of your building have no motor.",
+  "heard": "The doors on every floor of your building have no motor.",
+  "match": 1.0
+ },
+ {
+  "id": "latch",
+  "script": "Each one is a landing door, held shut on the shaft side by a steel hook latch.",
+  "heard": "Each one is a landing door, held shut on the shaft side by a steel hook latch.",
+  "match": 1.0
+ },
+ {
+  "id": "motor",
+  "script": "Nothing on that floor can lift the hook. The door motor rides on your car.",
+  "heard": "Nothing on that floor can lift the hook. The door motor rides on your car.",
+  "match": 1.0
+ },
+ {
+  "id": "vane",
+  "script": "As your car stops level, a blade on its door slides between two rollers on the landing door.",
+  "heard": "As your car stops level, a blade on its door slides between two rollers on the landing door.",
+  "match": 1.0
+ },
+ {
+  "id": "lift",
+  "script": "The car door starts to open. Its blade shoves a roller, and the roller lifts the hook.",
+  "heard": "The car door starts to open. Its blade shoves a roller, and the roller lifts the hook.",
+  "match": 1.0
+ },
+ {
+  "id": "open",
+  "script": "Now both doors slide open together.",
+  "heard": "Now both doors slide open together.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "Stopped between floors, the blade meets no rollers, so every hook stays locked.",
+  "heard": "Stopped between floors, the blade meets no rollers, so every hook stays locked.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So while you wait on your floor,",
+  "heard": "so while you wait on your floor,",
+  "match": 1.0
+ }
+]
