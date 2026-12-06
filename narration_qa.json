@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "script": "Your mouse doesn't click once. It clicks twice.",
+  "heard": "Your mouse doesn't click once. It clicks twice.",
+  "match": 1.0
+ },
+ {
+  "id": "switch",
+  "script": "Under each button sits a tiny switch, and inside it, a thin leaf of springy metal.",
+  "heard": "Under each button sits a tiny switch, and inside it, a thin leaf of springy metal.",
+  "match": 1.0
+ },
+ {
+  "id": "curve",
+  "script": "A curved strip in its middle is squeezed tight, holding the leaf up against the top contact.",
+  "heard": "A curved strip in its middle is squeezed tight, holding the leaf up against the top contact.",
+  "match": 1.0
+ },
+ {
+  "id": "press",
+  "script": "Press the button, and the plunger bends the leaf down, slowly building tension.",
+  "heard": "Press the button, and the plunger bends the leaf down, slowly building tension.",
+  "match": 1.0
+ },
+ {
+  "id": "snap",
+  "script": "Then it passes its tipping point, and the whole leaf snaps down.",
+  "heard": "Then it passes its tipping point, and the whole leaf snaps down.",
+  "match": 1.0
+ },
+ {
+  "id": "click",
+  "script": "Click. The circuit closes.",
+  "heard": "Click. The circuit closes.",
+  "match": 1.0
+ },
+ {
+  "id": "release",
+  "script": "Let go, and it flips back up with a second, softer snap.",
+  "heard": "Let go, and it flips back up with a second, softer snap.",
+  "match": 1.0
+ },
+ {
+  "id": "slow",
+  "script": "Press as slowly as you like. It still jumps in a flash.",
+  "heard": "Press as slowly as you like. It still jumps in a flash.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So every time you press that button,",
+  "heard": "so every time you press that button,",
+  "match": 1.0
+ }
+]

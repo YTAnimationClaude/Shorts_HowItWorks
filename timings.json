@@ -1,0 +1,736 @@
+{
+ "episode": "005-mouse-click-snap-leaf",
+ "fps": 30,
+ "frames": 1038,
+ "duration": 34.6,
+ "words": 101,
+ "wpm": 175.1,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.62,
+  "hook:your": 0.0,
+  "hook:mouse": 0.14,
+  "hook:doesn't": 0.34,
+  "hook:click": 0.74,
+  "hook:once": 0.9,
+  "hook:it": 1.7,
+  "hook:clicks": 1.74,
+  "hook:twice": 2.0,
+  "switch": 3.08,
+  "switch.end": 7.79,
+  "switch:under": 3.08,
+  "switch:each": 3.32,
+  "switch:button": 3.56,
+  "switch:sits": 3.92,
+  "switch:a": 4.18,
+  "switch:tiny": 4.38,
+  "switch:switch": 4.62,
+  "switch:and": 5.36,
+  "switch:inside": 5.46,
+  "switch:it": 5.92,
+  "switch:a#2": 6.16,
+  "switch:thin": 6.28,
+  "switch:leaf": 6.5,
+  "switch:of": 6.78,
+  "switch:springy": 6.98,
+  "switch:metal": 7.42,
+  "curve": 8.25,
+  "curve.end": 12.96,
+  "curve:a": 8.25,
+  "curve:curved": 8.41,
+  "curve:strip": 8.67,
+  "curve:in": 8.97,
+  "curve:its": 9.13,
+  "curve:middle": 9.25,
+  "curve:is": 9.53,
+  "curve:squeezed": 9.71,
+  "curve:tight": 10.01,
+  "curve:holding": 10.83,
+  "curve:the": 11.05,
+  "curve:leaf": 11.25,
+  "curve:up": 11.45,
+  "curve:against": 11.69,
+  "curve:the#2": 11.95,
+  "curve:top": 12.17,
+  "curve:contact": 12.37,
+  "press": 13.42,
+  "press.end": 17.89,
+  "press:press": 13.42,
+  "press:the": 13.62,
+  "press:button": 13.82,
+  "press:and": 14.44,
+  "press:the#2": 14.6,
+  "press:plunger": 14.7,
+  "press:bends": 15.1,
+  "press:the#3": 15.38,
+  "press:leaf": 15.58,
+  "press:down": 15.78,
+  "press:slowly": 16.6,
+  "press:building": 16.86,
+  "press:tension": 17.28,
+  "snap": 18.35,
+  "snap.end": 22.04,
+  "snap:then": 18.35,
+  "snap:it": 18.51,
+  "snap:passes": 18.63,
+  "snap:its": 19.01,
+  "snap:tipping": 19.31,
+  "snap:point": 19.59,
+  "snap:and": 20.39,
+  "snap:the": 20.55,
+  "snap:whole": 20.67,
+  "snap:leaf": 20.89,
+  "snap:snaps": 21.13,
+  "snap:down": 21.49,
+  "click": 22.5,
+  "click.end": 24.54,
+  "click:click": 22.5,
+  "click:the": 23.26,
+  "click:circuit": 23.46,
+  "click:closes": 23.72,
+  "release": 25.0,
+  "release.end": 28.84,
+  "release:let": 25.0,
+  "release:go": 25.16,
+  "release:and": 26.12,
+  "release:it": 26.28,
+  "release:flips": 26.4,
+  "release:back": 26.64,
+  "release:up": 26.98,
+  "release:with": 27.22,
+  "release:a": 27.36,
+  "release:second": 27.52,
+  "release:softer": 27.94,
+  "release:snap": 28.4,
+  "slow": 29.3,
+  "slow.end": 32.36,
+  "slow:press": 29.3,
+  "slow:as": 29.52,
+  "slow:slowly": 29.72,
+  "slow:as#2": 30.0,
+  "slow:you": 30.24,
+  "slow:like": 30.36,
+  "slow:it": 30.98,
+  "slow:still": 31.08,
+  "slow:jumps": 31.28,
+  "slow:in": 31.58,
+  "slow:a": 31.76,
+  "slow:flash": 31.86,
+  "loop": 32.82,
+  "loop.end": 34.58,
+  "loop:so": 32.82,
+  "loop:every": 32.98,
+  "loop:time": 33.24,
+  "loop:you": 33.48,
+  "loop:press": 33.66,
+  "loop:that": 33.86,
+  "loop:button": 34.1
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your mouse doesn't click once. It clicks twice.",
+   "start": 0.0,
+   "end": 2.62,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "text": "mouse",
+     "start": 0.14,
+     "end": 0.34
+    },
+    {
+     "text": "doesn't",
+     "start": 0.34,
+     "end": 0.74
+    },
+    {
+     "text": "click",
+     "start": 0.74,
+     "end": 0.9
+    },
+    {
+     "text": "once.",
+     "start": 0.9,
+     "end": 1.26
+    },
+    {
+     "text": "It",
+     "start": 1.7,
+     "end": 1.74
+    },
+    {
+     "text": "clicks",
+     "start": 1.74,
+     "end": 2.0
+    },
+    {
+     "text": "twice.",
+     "start": 2.0,
+     "end": 2.34
+    }
+   ],
+   "emph": {
+    "twice": "accent"
+   }
+  },
+  {
+   "id": "switch",
+   "text": "Under each button sits a tiny switch, and inside it, a thin leaf of springy metal.",
+   "start": 3.08,
+   "end": 7.79,
+   "words": [
+    {
+     "text": "Under",
+     "start": 3.08,
+     "end": 3.32
+    },
+    {
+     "text": "each",
+     "start": 3.32,
+     "end": 3.56
+    },
+    {
+     "text": "button",
+     "start": 3.56,
+     "end": 3.92
+    },
+    {
+     "text": "sits",
+     "start": 3.92,
+     "end": 4.18
+    },
+    {
+     "text": "a",
+     "start": 4.18,
+     "end": 4.38
+    },
+    {
+     "text": "tiny",
+     "start": 4.38,
+     "end": 4.62
+    },
+    {
+     "text": "switch,",
+     "start": 4.62,
+     "end": 5.02
+    },
+    {
+     "text": "and",
+     "start": 5.36,
+     "end": 5.46
+    },
+    {
+     "text": "inside",
+     "start": 5.46,
+     "end": 5.92
+    },
+    {
+     "text": "it,",
+     "start": 5.92,
+     "end": 6.16
+    },
+    {
+     "text": "a",
+     "start": 6.16,
+     "end": 6.28
+    },
+    {
+     "text": "thin",
+     "start": 6.28,
+     "end": 6.5
+    },
+    {
+     "text": "leaf",
+     "start": 6.5,
+     "end": 6.78
+    },
+    {
+     "text": "of",
+     "start": 6.78,
+     "end": 6.98
+    },
+    {
+     "text": "springy",
+     "start": 6.98,
+     "end": 7.42
+    },
+    {
+     "text": "metal.",
+     "start": 7.42,
+     "end": 7.62
+    }
+   ],
+   "emph": {
+    "switch": "accent",
+    "leaf": "cold"
+   }
+  },
+  {
+   "id": "curve",
+   "text": "A curved strip in its middle is squeezed tight, holding the leaf up against the top contact.",
+   "start": 8.25,
+   "end": 12.96,
+   "words": [
+    {
+     "text": "A",
+     "start": 8.25,
+     "end": 8.41
+    },
+    {
+     "text": "curved",
+     "start": 8.41,
+     "end": 8.67
+    },
+    {
+     "text": "strip",
+     "start": 8.67,
+     "end": 8.97
+    },
+    {
+     "text": "in",
+     "start": 8.97,
+     "end": 9.13
+    },
+    {
+     "text": "its",
+     "start": 9.13,
+     "end": 9.25
+    },
+    {
+     "text": "middle",
+     "start": 9.25,
+     "end": 9.53
+    },
+    {
+     "text": "is",
+     "start": 9.53,
+     "end": 9.71
+    },
+    {
+     "text": "squeezed",
+     "start": 9.71,
+     "end": 10.01
+    },
+    {
+     "text": "tight,",
+     "start": 10.01,
+     "end": 10.41
+    },
+    {
+     "text": "holding",
+     "start": 10.83,
+     "end": 11.05
+    },
+    {
+     "text": "the",
+     "start": 11.05,
+     "end": 11.25
+    },
+    {
+     "text": "leaf",
+     "start": 11.25,
+     "end": 11.45
+    },
+    {
+     "text": "up",
+     "start": 11.45,
+     "end": 11.69
+    },
+    {
+     "text": "against",
+     "start": 11.69,
+     "end": 11.95
+    },
+    {
+     "text": "the",
+     "start": 11.95,
+     "end": 12.17
+    },
+    {
+     "text": "top",
+     "start": 12.17,
+     "end": 12.37
+    },
+    {
+     "text": "contact.",
+     "start": 12.37,
+     "end": 12.81
+    }
+   ],
+   "emph": {
+    "curved strip": "air",
+    "top contact": "accent"
+   }
+  },
+  {
+   "id": "press",
+   "text": "Press the button, and the plunger bends the leaf down, slowly building tension.",
+   "start": 13.42,
+   "end": 17.89,
+   "words": [
+    {
+     "text": "Press",
+     "start": 13.42,
+     "end": 13.62
+    },
+    {
+     "text": "the",
+     "start": 13.62,
+     "end": 13.82
+    },
+    {
+     "text": "button,",
+     "start": 13.82,
+     "end": 14.1
+    },
+    {
+     "text": "and",
+     "start": 14.44,
+     "end": 14.6
+    },
+    {
+     "text": "the",
+     "start": 14.6,
+     "end": 14.7
+    },
+    {
+     "text": "plunger",
+     "start": 14.7,
+     "end": 15.1
+    },
+    {
+     "text": "bends",
+     "start": 15.1,
+     "end": 15.38
+    },
+    {
+     "text": "the",
+     "start": 15.38,
+     "end": 15.58
+    },
+    {
+     "text": "leaf",
+     "start": 15.58,
+     "end": 15.78
+    },
+    {
+     "text": "down,",
+     "start": 15.78,
+     "end": 16.14
+    },
+    {
+     "text": "slowly",
+     "start": 16.6,
+     "end": 16.86
+    },
+    {
+     "text": "building",
+     "start": 16.86,
+     "end": 17.28
+    },
+    {
+     "text": "tension.",
+     "start": 17.28,
+     "end": 17.58
+    }
+   ],
+   "emph": {
+    "plunger": "hot"
+   }
+  },
+  {
+   "id": "snap",
+   "text": "Then it passes its tipping point, and the whole leaf snaps down.",
+   "start": 18.35,
+   "end": 22.04,
+   "words": [
+    {
+     "text": "Then",
+     "start": 18.35,
+     "end": 18.51
+    },
+    {
+     "text": "it",
+     "start": 18.51,
+     "end": 18.63
+    },
+    {
+     "text": "passes",
+     "start": 18.63,
+     "end": 19.01
+    },
+    {
+     "text": "its",
+     "start": 19.01,
+     "end": 19.31
+    },
+    {
+     "text": "tipping",
+     "start": 19.31,
+     "end": 19.59
+    },
+    {
+     "text": "point,",
+     "start": 19.59,
+     "end": 19.99
+    },
+    {
+     "text": "and",
+     "start": 20.39,
+     "end": 20.55
+    },
+    {
+     "text": "the",
+     "start": 20.55,
+     "end": 20.67
+    },
+    {
+     "text": "whole",
+     "start": 20.67,
+     "end": 20.89
+    },
+    {
+     "text": "leaf",
+     "start": 20.89,
+     "end": 21.13
+    },
+    {
+     "text": "snaps",
+     "start": 21.13,
+     "end": 21.49
+    },
+    {
+     "text": "down.",
+     "start": 21.49,
+     "end": 21.85
+    }
+   ],
+   "emph": {
+    "tipping point": "accent",
+    "snaps": "accent"
+   }
+  },
+  {
+   "id": "click",
+   "text": "Click. The circuit closes.",
+   "start": 22.5,
+   "end": 24.54,
+   "words": [
+    {
+     "text": "Click.",
+     "start": 22.5,
+     "end": 22.74
+    },
+    {
+     "text": "The",
+     "start": 23.26,
+     "end": 23.46
+    },
+    {
+     "text": "circuit",
+     "start": 23.46,
+     "end": 23.72
+    },
+    {
+     "text": "closes.",
+     "start": 23.72,
+     "end": 24.12
+    }
+   ],
+   "emph": {
+    "closes": "go"
+   }
+  },
+  {
+   "id": "release",
+   "text": "Let go, and it flips back up with a second, softer snap.",
+   "start": 25.0,
+   "end": 28.84,
+   "words": [
+    {
+     "text": "Let",
+     "start": 25.0,
+     "end": 25.16
+    },
+    {
+     "text": "go,",
+     "start": 25.16,
+     "end": 25.48
+    },
+    {
+     "text": "and",
+     "start": 26.12,
+     "end": 26.28
+    },
+    {
+     "text": "it",
+     "start": 26.28,
+     "end": 26.4
+    },
+    {
+     "text": "flips",
+     "start": 26.4,
+     "end": 26.64
+    },
+    {
+     "text": "back",
+     "start": 26.64,
+     "end": 26.98
+    },
+    {
+     "text": "up",
+     "start": 26.98,
+     "end": 27.22
+    },
+    {
+     "text": "with",
+     "start": 27.22,
+     "end": 27.36
+    },
+    {
+     "text": "a",
+     "start": 27.36,
+     "end": 27.52
+    },
+    {
+     "text": "second,",
+     "start": 27.52,
+     "end": 27.86
+    },
+    {
+     "text": "softer",
+     "start": 27.94,
+     "end": 28.4
+    },
+    {
+     "text": "snap.",
+     "start": 28.4,
+     "end": 28.72
+    }
+   ],
+   "emph": {
+    "second": "accent"
+   }
+  },
+  {
+   "id": "slow",
+   "text": "Press as slowly as you like. It still jumps in a flash.",
+   "start": 29.3,
+   "end": 32.36,
+   "words": [
+    {
+     "text": "Press",
+     "start": 29.3,
+     "end": 29.52
+    },
+    {
+     "text": "as",
+     "start": 29.52,
+     "end": 29.72
+    },
+    {
+     "text": "slowly",
+     "start": 29.72,
+     "end": 30.0
+    },
+    {
+     "text": "as",
+     "start": 30.0,
+     "end": 30.24
+    },
+    {
+     "text": "you",
+     "start": 30.24,
+     "end": 30.36
+    },
+    {
+     "text": "like.",
+     "start": 30.36,
+     "end": 30.62
+    },
+    {
+     "text": "It",
+     "start": 30.98,
+     "end": 31.08
+    },
+    {
+     "text": "still",
+     "start": 31.08,
+     "end": 31.28
+    },
+    {
+     "text": "jumps",
+     "start": 31.28,
+     "end": 31.58
+    },
+    {
+     "text": "in",
+     "start": 31.58,
+     "end": 31.76
+    },
+    {
+     "text": "a",
+     "start": 31.76,
+     "end": 31.86
+    },
+    {
+     "text": "flash.",
+     "start": 31.86,
+     "end": 32.14
+    }
+   ],
+   "emph": {
+    "flash": "accent"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So every time you press that button,",
+   "start": 32.82,
+   "end": 34.58,
+   "words": [
+    {
+     "text": "So",
+     "start": 32.82,
+     "end": 32.98
+    },
+    {
+     "text": "every",
+     "start": 32.98,
+     "end": 33.24
+    },
+    {
+     "text": "time",
+     "start": 33.24,
+     "end": 33.48
+    },
+    {
+     "text": "you",
+     "start": 33.48,
+     "end": 33.66
+    },
+    {
+     "text": "press",
+     "start": 33.66,
+     "end": 33.86
+    },
+    {
+     "text": "that",
+     "start": 33.86,
+     "end": 34.1
+    },
+    {
+     "text": "button,",
+     "start": 34.1,
+     "end": 34.36
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
