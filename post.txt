@@ -1,0 +1,12 @@
+TITLE
+Why your mouse clicks twice
+
+DESCRIPTION
+Under each mouse button is a snap-action microswitch. Its curved, squeezed metal strip lets the contact leaf snap over a tipping point, down when you press and back up, a little higher, when you let go: two clicks every time.
+
+Sources: Wikipedia, "Miniature snap-action switch" (the over-centre spring mechanism, differential travel) — https://en.wikipedia.org/wiki/Miniature_snap-action_switch; Omron, "Basic Switches: Technical Explanation" (operating and release positions, snap action, contact construction) — https://components.omron.com/us-en/products/switches/basic-switches
+
+#howitworks #engineering #mouse
+
+PINNED COMMENT
+Sources: Wikipedia "Miniature snap-action switch"; Omron, "Basic Switches: Technical Explanation". Simplified: the switch is drawn far larger and its snap slowed down (a real one flips in a few thousandths of a second); leaf shapes differ between makers, but the squeezed curved strip and the tipping point are the same idea.
