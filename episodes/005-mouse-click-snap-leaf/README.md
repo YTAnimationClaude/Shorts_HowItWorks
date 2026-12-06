@@ -61,4 +61,7 @@ geometry, and the clicks in the sound track come from the same scan.
 - Contact bounce (the few-millisecond chatter the mouse's chip filters out) is not shown.
 
 ## QA record
-- (filled after the final build)
+- Automated checks: ALL AUTOMATED CHECKS PASSED (final, Brian): 34.60 s, 175.1 wpm, -14.0 LUFS / -2.1 dBTP, 42/42 captions in sync, loop diff 0.21
+- Voice: one ElevenLabs take (Brian, 537 characters), every line heard word-for-word; take on branch `voice/005-mouse-click-snap-leaf`
+- Fact review: none (owner's automatic flow, 2026-12-05)
+- Frames looked at: stills every 0.5 s while building, the draft contact sheet before the paid take, the final contact sheets and the thumbnail
