@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "script": "Your shower doesn't flinch when someone flushes. Something inside is fighting back.",
+  "heard": "Your shower doesn't flinch when someone flushes. Something inside is fighting back.",
+  "match": 1.0
+ },
+ {
+  "id": "part",
+  "script": "Behind the dial, hot and cold water meet at a sliding sleeve called the shuttle.",
+  "heard": "Behind the dial, hot and cold water meet at a sliding sleeve called the shuttle.",
+  "match": 1.0
+ },
+ {
+  "id": "problem",
+  "script": "A flush steals cold water, so the mix starts getting hotter.",
+  "heard": "A flush steals cold water, so the mix starts getting hotter.",
+  "match": 1.0
+ },
+ {
+  "id": "wax",
+  "script": "But that mix flows straight over a sealed capsule packed with wax.",
+  "heard": "But that mix flows straight over a sealed capsule packed with wax.",
+  "match": 1.0
+ },
+ {
+  "id": "expand",
+  "script": "As the water warms, the wax expands and pushes out a piston.",
+  "heard": "As the water warms, the wax expands and pushes out a piston.",
+  "match": 1.0
+ },
+ {
+  "id": "shove",
+  "script": "That shoves the shuttle over: the hot gap narrows, the cold gap widens.",
+  "heard": "That shoves the shuttle over. The hot gap narrows, the cold gap widens.",
+  "match": 1.0
+ },
+ {
+  "id": "payoff",
+  "script": "The water cools right back to your setting.",
+  "heard": "The water cools right back to your setting.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "And if the cold fails completely, the wax pushes the hot side shut.",
+  "heard": "And if the cold fails completely, the wax pushes the hot side shut.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So while you're rinsing off,",
+  "heard": "So while you're rinsing off,",
+  "match": 1.0
+ }
+]

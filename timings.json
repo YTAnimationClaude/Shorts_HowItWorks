@@ -1,0 +1,738 @@
+{
+ "episode": "005-thermostatic-shower-wax",
+ "fps": 30,
+ "frames": 941,
+ "duration": 31.366666666666667,
+ "words": 101,
+ "wpm": 193.2,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 4.3,
+  "hook:your": 0.0,
+  "hook:shower": 0.14,
+  "hook:doesn't": 0.44,
+  "hook:flinch": 0.86,
+  "hook:when": 1.14,
+  "hook:someone": 1.32,
+  "hook:flushes": 1.64,
+  "hook:something": 2.62,
+  "hook:inside": 2.92,
+  "hook:is": 3.38,
+  "hook:fighting": 3.6,
+  "hook:back": 3.84,
+  "part": 4.5,
+  "part.end": 8.79,
+  "part:behind": 4.5,
+  "part:the": 4.8,
+  "part:dial": 4.98,
+  "part:hot": 5.6,
+  "part:and": 5.74,
+  "part:cold": 5.94,
+  "part:water": 6.22,
+  "part:meet": 6.56,
+  "part:at": 6.82,
+  "part:a": 7.02,
+  "part:sliding": 7.18,
+  "part:sleeve": 7.46,
+  "part:called": 7.9,
+  "part:the#2": 8.2,
+  "part:shuttle": 8.4,
+  "problem": 8.99,
+  "problem.end": 12.3,
+  "problem:a": 8.99,
+  "problem:flush": 9.13,
+  "problem:steals": 9.45,
+  "problem:cold": 9.87,
+  "problem:water": 10.15,
+  "problem:so": 10.71,
+  "problem:the": 10.95,
+  "problem:mix": 11.09,
+  "problem:starts": 11.29,
+  "problem:getting": 11.55,
+  "problem:hotter": 11.85,
+  "wax": 12.5,
+  "wax.end": 15.88,
+  "wax:but": 12.5,
+  "wax:that": 12.6,
+  "wax:mix": 12.8,
+  "wax:flows": 13.06,
+  "wax:straight": 13.34,
+  "wax:over": 13.68,
+  "wax:a": 13.96,
+  "wax:sealed": 14.1,
+  "wax:capsule": 14.36,
+  "wax:packed": 14.86,
+  "wax:with": 15.14,
+  "wax:wax": 15.34,
+  "expand": 16.08,
+  "expand.end": 19.2,
+  "expand:as": 16.08,
+  "expand:the": 16.22,
+  "expand:water": 16.36,
+  "expand:warms": 16.6,
+  "expand:the#2": 17.16,
+  "expand:wax": 17.22,
+  "expand:expands": 17.48,
+  "expand:and": 17.96,
+  "expand:pushes": 18.22,
+  "expand:out": 18.44,
+  "expand:a": 18.68,
+  "expand:piston": 18.78,
+  "shove": 19.4,
+  "shove.end": 23.75,
+  "shove:that": 19.4,
+  "shove:shoves": 19.54,
+  "shove:the": 19.94,
+  "shove:shuttle": 20.08,
+  "shove:over": 20.32,
+  "shove:the#2": 21.34,
+  "shove:hot": 21.4,
+  "shove:gap": 21.62,
+  "shove:narrows": 21.86,
+  "shove:the#3": 22.46,
+  "shove:cold": 22.56,
+  "shove:gap#2": 22.8,
+  "shove:widens": 23.08,
+  "payoff": 23.95,
+  "payoff.end": 26.04,
+  "payoff:the": 23.95,
+  "payoff:water": 24.09,
+  "payoff:cools": 24.31,
+  "payoff:right": 24.81,
+  "payoff:back": 24.99,
+  "payoff:to": 25.29,
+  "payoff:your": 25.47,
+  "payoff:setting": 25.53,
+  "twist": 26.24,
+  "twist.end": 29.86,
+  "twist:and": 26.24,
+  "twist:if": 26.38,
+  "twist:the": 26.5,
+  "twist:cold": 26.66,
+  "twist:fails": 26.94,
+  "twist:completely": 27.24,
+  "twist:the#2": 28.06,
+  "twist:wax": 28.1,
+  "twist:pushes": 28.4,
+  "twist:the#3": 28.76,
+  "twist:hot": 28.98,
+  "twist:side": 29.12,
+  "twist:shut": 29.42,
+  "loop": 30.06,
+  "loop.end": 31.35,
+  "loop:so": 30.06,
+  "loop:while": 30.22,
+  "loop:you're": 30.42,
+  "loop:rinsing": 30.62,
+  "loop:off": 30.96
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your shower doesn't flinch when someone flushes. Something inside is fighting back.",
+   "start": 0.0,
+   "end": 4.3,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "text": "shower",
+     "start": 0.14,
+     "end": 0.44
+    },
+    {
+     "text": "doesn't",
+     "start": 0.44,
+     "end": 0.86
+    },
+    {
+     "text": "flinch",
+     "start": 0.86,
+     "end": 1.14
+    },
+    {
+     "text": "when",
+     "start": 1.14,
+     "end": 1.32
+    },
+    {
+     "text": "someone",
+     "start": 1.32,
+     "end": 1.64
+    },
+    {
+     "text": "flushes.",
+     "start": 1.64,
+     "end": 2.02
+    },
+    {
+     "text": "Something",
+     "start": 2.62,
+     "end": 2.92
+    },
+    {
+     "text": "inside",
+     "start": 2.92,
+     "end": 3.38
+    },
+    {
+     "text": "is",
+     "start": 3.38,
+     "end": 3.6
+    },
+    {
+     "text": "fighting",
+     "start": 3.6,
+     "end": 3.84
+    },
+    {
+     "text": "back.",
+     "start": 3.84,
+     "end": 4.18
+    }
+   ],
+   "emph": {
+    "fighting back": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Behind the dial, hot and cold water meet at a sliding sleeve called the shuttle.",
+   "start": 4.5,
+   "end": 8.79,
+   "words": [
+    {
+     "text": "Behind",
+     "start": 4.5,
+     "end": 4.8
+    },
+    {
+     "text": "the",
+     "start": 4.8,
+     "end": 4.98
+    },
+    {
+     "text": "dial,",
+     "start": 4.98,
+     "end": 5.3
+    },
+    {
+     "text": "hot",
+     "start": 5.6,
+     "end": 5.74
+    },
+    {
+     "text": "and",
+     "start": 5.74,
+     "end": 5.94
+    },
+    {
+     "text": "cold",
+     "start": 5.94,
+     "end": 6.22
+    },
+    {
+     "text": "water",
+     "start": 6.22,
+     "end": 6.56
+    },
+    {
+     "text": "meet",
+     "start": 6.56,
+     "end": 6.82
+    },
+    {
+     "text": "at",
+     "start": 6.82,
+     "end": 7.02
+    },
+    {
+     "text": "a",
+     "start": 7.02,
+     "end": 7.18
+    },
+    {
+     "text": "sliding",
+     "start": 7.18,
+     "end": 7.46
+    },
+    {
+     "text": "sleeve",
+     "start": 7.46,
+     "end": 7.9
+    },
+    {
+     "text": "called",
+     "start": 7.9,
+     "end": 8.2
+    },
+    {
+     "text": "the",
+     "start": 8.2,
+     "end": 8.4
+    },
+    {
+     "text": "shuttle.",
+     "start": 8.4,
+     "end": 8.6
+    }
+   ],
+   "emph": {
+    "hot": "hot",
+    "cold": "cold",
+    "shuttle": "accent"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "A flush steals cold water, so the mix starts getting hotter.",
+   "start": 8.99,
+   "end": 12.3,
+   "words": [
+    {
+     "text": "A",
+     "start": 8.99,
+     "end": 9.13
+    },
+    {
+     "text": "flush",
+     "start": 9.13,
+     "end": 9.45
+    },
+    {
+     "text": "steals",
+     "start": 9.45,
+     "end": 9.87
+    },
+    {
+     "text": "cold",
+     "start": 9.87,
+     "end": 10.15
+    },
+    {
+     "text": "water,",
+     "start": 10.15,
+     "end": 10.53
+    },
+    {
+     "text": "so",
+     "start": 10.71,
+     "end": 10.95
+    },
+    {
+     "text": "the",
+     "start": 10.95,
+     "end": 11.09
+    },
+    {
+     "text": "mix",
+     "start": 11.09,
+     "end": 11.29
+    },
+    {
+     "text": "starts",
+     "start": 11.29,
+     "end": 11.55
+    },
+    {
+     "text": "getting",
+     "start": 11.55,
+     "end": 11.85
+    },
+    {
+     "text": "hotter.",
+     "start": 11.85,
+     "end": 12.13
+    }
+   ],
+   "emph": {
+    "hotter": "hot"
+   }
+  },
+  {
+   "id": "wax",
+   "text": "But that mix flows straight over a sealed capsule packed with wax.",
+   "start": 12.5,
+   "end": 15.88,
+   "words": [
+    {
+     "text": "But",
+     "start": 12.5,
+     "end": 12.6
+    },
+    {
+     "text": "that",
+     "start": 12.6,
+     "end": 12.8
+    },
+    {
+     "text": "mix",
+     "start": 12.8,
+     "end": 13.06
+    },
+    {
+     "text": "flows",
+     "start": 13.06,
+     "end": 13.34
+    },
+    {
+     "text": "straight",
+     "start": 13.34,
+     "end": 13.68
+    },
+    {
+     "text": "over",
+     "start": 13.68,
+     "end": 13.96
+    },
+    {
+     "text": "a",
+     "start": 13.96,
+     "end": 14.1
+    },
+    {
+     "text": "sealed",
+     "start": 14.1,
+     "end": 14.36
+    },
+    {
+     "text": "capsule",
+     "start": 14.36,
+     "end": 14.86
+    },
+    {
+     "text": "packed",
+     "start": 14.86,
+     "end": 15.14
+    },
+    {
+     "text": "with",
+     "start": 15.14,
+     "end": 15.34
+    },
+    {
+     "text": "wax.",
+     "start": 15.34,
+     "end": 15.58
+    }
+   ],
+   "emph": {
+    "capsule": "accent",
+    "wax": "accent"
+   }
+  },
+  {
+   "id": "expand",
+   "text": "As the water warms, the wax expands and pushes out a piston.",
+   "start": 16.08,
+   "end": 19.2,
+   "words": [
+    {
+     "text": "As",
+     "start": 16.08,
+     "end": 16.22
+    },
+    {
+     "text": "the",
+     "start": 16.22,
+     "end": 16.36
+    },
+    {
+     "text": "water",
+     "start": 16.36,
+     "end": 16.6
+    },
+    {
+     "text": "warms,",
+     "start": 16.6,
+     "end": 17.04
+    },
+    {
+     "text": "the",
+     "start": 17.16,
+     "end": 17.22
+    },
+    {
+     "text": "wax",
+     "start": 17.22,
+     "end": 17.48
+    },
+    {
+     "text": "expands",
+     "start": 17.48,
+     "end": 17.96
+    },
+    {
+     "text": "and",
+     "start": 17.96,
+     "end": 18.22
+    },
+    {
+     "text": "pushes",
+     "start": 18.22,
+     "end": 18.44
+    },
+    {
+     "text": "out",
+     "start": 18.44,
+     "end": 18.68
+    },
+    {
+     "text": "a",
+     "start": 18.68,
+     "end": 18.78
+    },
+    {
+     "text": "piston.",
+     "start": 18.78,
+     "end": 18.96
+    }
+   ],
+   "emph": {
+    "expands": "accent",
+    "piston": "accent"
+   }
+  },
+  {
+   "id": "shove",
+   "text": "That shoves the shuttle over: the hot gap narrows, the cold gap widens.",
+   "start": 19.4,
+   "end": 23.75,
+   "words": [
+    {
+     "text": "That",
+     "start": 19.4,
+     "end": 19.54
+    },
+    {
+     "text": "shoves",
+     "start": 19.54,
+     "end": 19.94
+    },
+    {
+     "text": "the",
+     "start": 19.94,
+     "end": 20.08
+    },
+    {
+     "text": "shuttle",
+     "start": 20.08,
+     "end": 20.32
+    },
+    {
+     "text": "over:",
+     "start": 20.32,
+     "end": 20.64
+    },
+    {
+     "text": "the",
+     "start": 21.34,
+     "end": 21.4
+    },
+    {
+     "text": "hot",
+     "start": 21.4,
+     "end": 21.62
+    },
+    {
+     "text": "gap",
+     "start": 21.62,
+     "end": 21.86
+    },
+    {
+     "text": "narrows,",
+     "start": 21.86,
+     "end": 22.4
+    },
+    {
+     "text": "the",
+     "start": 22.46,
+     "end": 22.56
+    },
+    {
+     "text": "cold",
+     "start": 22.56,
+     "end": 22.8
+    },
+    {
+     "text": "gap",
+     "start": 22.8,
+     "end": 23.08
+    },
+    {
+     "text": "widens.",
+     "start": 23.08,
+     "end": 23.58
+    }
+   ],
+   "emph": {
+    "narrows": "hot",
+    "widens": "cold"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "The water cools right back to your setting.",
+   "start": 23.95,
+   "end": 26.04,
+   "words": [
+    {
+     "text": "The",
+     "start": 23.95,
+     "end": 24.09
+    },
+    {
+     "text": "water",
+     "start": 24.09,
+     "end": 24.31
+    },
+    {
+     "text": "cools",
+     "start": 24.31,
+     "end": 24.81
+    },
+    {
+     "text": "right",
+     "start": 24.81,
+     "end": 24.99
+    },
+    {
+     "text": "back",
+     "start": 24.99,
+     "end": 25.29
+    },
+    {
+     "text": "to",
+     "start": 25.29,
+     "end": 25.47
+    },
+    {
+     "text": "your",
+     "start": 25.47,
+     "end": 25.53
+    },
+    {
+     "text": "setting.",
+     "start": 25.53,
+     "end": 25.83
+    }
+   ],
+   "emph": {
+    "setting": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "And if the cold fails completely, the wax pushes the hot side shut.",
+   "start": 26.24,
+   "end": 29.86,
+   "words": [
+    {
+     "text": "And",
+     "start": 26.24,
+     "end": 26.38
+    },
+    {
+     "text": "if",
+     "start": 26.38,
+     "end": 26.5
+    },
+    {
+     "text": "the",
+     "start": 26.5,
+     "end": 26.66
+    },
+    {
+     "text": "cold",
+     "start": 26.66,
+     "end": 26.94
+    },
+    {
+     "text": "fails",
+     "start": 26.94,
+     "end": 27.24
+    },
+    {
+     "text": "completely,",
+     "start": 27.24,
+     "end": 27.74
+    },
+    {
+     "text": "the",
+     "start": 28.06,
+     "end": 28.1
+    },
+    {
+     "text": "wax",
+     "start": 28.1,
+     "end": 28.4
+    },
+    {
+     "text": "pushes",
+     "start": 28.4,
+     "end": 28.76
+    },
+    {
+     "text": "the",
+     "start": 28.76,
+     "end": 28.98
+    },
+    {
+     "text": "hot",
+     "start": 28.98,
+     "end": 29.12
+    },
+    {
+     "text": "side",
+     "start": 29.12,
+     "end": 29.42
+    },
+    {
+     "text": "shut.",
+     "start": 29.42,
+     "end": 29.74
+    }
+   ],
+   "emph": {
+    "shut": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So while you're rinsing off,",
+   "start": 30.06,
+   "end": 31.35,
+   "words": [
+    {
+     "text": "So",
+     "start": 30.06,
+     "end": 30.22
+    },
+    {
+     "text": "while",
+     "start": 30.22,
+     "end": 30.42
+    },
+    {
+     "text": "you're",
+     "start": 30.42,
+     "end": 30.62
+    },
+    {
+     "text": "rinsing",
+     "start": 30.62,
+     "end": 30.96
+    },
+    {
+     "text": "off,",
+     "start": 30.96,
+     "end": 31.18
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
