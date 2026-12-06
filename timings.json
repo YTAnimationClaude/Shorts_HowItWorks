@@ -1,0 +1,788 @@
+{
+ "episode": "005-oxygen-mask-pull-pin",
+ "fps": 30,
+ "frames": 1023,
+ "duration": 34.1,
+ "words": 107,
+ "wpm": 188.3,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.72,
+  "hook:nothing": 0.0,
+  "hook:flows": 0.34,
+  "hook:from": 0.66,
+  "hook:the": 0.92,
+  "hook:mask": 1.06,
+  "hook:until": 1.46,
+  "hook:you": 1.74,
+  "hook:pull": 1.92,
+  "hook:it": 2.08,
+  "hook:toward": 2.24,
+  "hook:you#2": 2.4,
+  "part": 2.92,
+  "part.end": 7.56,
+  "part:above": 2.92,
+  "part:you": 3.26,
+  "part:its": 3.64,
+  "part:hose": 3.7,
+  "part:runs": 3.96,
+  "part:to": 4.22,
+  "part:a": 4.46,
+  "part:steel": 4.54,
+  "part:canister": 4.78,
+  "part:a#2": 5.84,
+  "part:chemical": 5.96,
+  "part:oxygen": 6.34,
+  "part:generator": 6.84,
+  "problem": 7.76,
+  "problem.end": 10.96,
+  "problem:there's": 7.76,
+  "problem:no": 7.96,
+  "problem:tank": 8.14,
+  "problem:of": 8.4,
+  "problem:gas": 8.58,
+  "problem:just": 9.1,
+  "problem:a": 9.24,
+  "problem:solid": 9.44,
+  "problem:block": 9.76,
+  "problem:waiting": 10.12,
+  "problem:to": 10.38,
+  "problem:be": 10.58,
+  "problem:lit": 10.7,
+  "striker": 11.16,
+  "striker.end": 14.68,
+  "striker:at": 11.16,
+  "striker:one": 11.3,
+  "striker:end": 11.5,
+  "striker:a": 12.14,
+  "striker:springloaded": 12.18,
+  "striker:striker": 12.78,
+  "striker:is": 13.2,
+  "striker:held": 13.5,
+  "striker:back": 13.68,
+  "striker:by": 13.92,
+  "striker:a#2": 14.14,
+  "striker:pin": 14.28,
+  "tug": 14.88,
+  "tug.end": 17.915,
+  "tug:your": 14.88,
+  "tug:tug": 15.06,
+  "tug:pulls": 15.3,
+  "tug:a": 15.6,
+  "tug:lanyard": 15.78,
+  "tug:that": 16.28,
+  "tug:yanks": 16.44,
+  "tug:the": 16.76,
+  "tug:pin": 16.96,
+  "tug:out": 17.12,
+  "snap": 18.035,
+  "snap.end": 21.725,
+  "snap:snap": 18.035,
+  "snap:the": 19.135,
+  "snap:striker": 19.275,
+  "snap:hits": 19.575,
+  "snap:a": 19.855,
+  "snap:cap": 20.095,
+  "snap:whose": 20.415,
+  "snap:flash": 20.535,
+  "snap:lights": 20.875,
+  "snap:the#2": 21.155,
+  "snap:block": 21.355,
+  "front": 21.925,
+  "front.end": 25.635,
+  "front:a": 21.925,
+  "front:hot": 22.045,
+  "front:front": 22.265,
+  "front:creeps": 22.545,
+  "front:along": 22.845,
+  "front:the": 23.085,
+  "front:block": 23.245,
+  "front:breaking": 23.865,
+  "front:down": 24.185,
+  "front:sodium": 24.525,
+  "front:chlorate": 24.945,
+  "payoff": 25.835,
+  "payoff.end": 27.755,
+  "payoff:pure": 25.835,
+  "payoff:oxygen": 26.095,
+  "payoff:streams": 26.555,
+  "payoff:to": 26.975,
+  "payoff:your": 27.215,
+  "payoff:mask": 27.315,
+  "twist": 27.955,
+  "twist.end": 32.015,
+  "twist:the": 27.955,
+  "twist:bag": 28.055,
+  "twist:may": 28.295,
+  "twist:never": 28.475,
+  "twist:inflate": 28.755,
+  "twist:but": 29.715,
+  "twist:oxygen": 29.875,
+  "twist:flows": 30.295,
+  "twist:for": 30.695,
+  "twist:twelve": 30.955,
+  "twist:minutes": 31.255,
+  "twist:or": 31.515,
+  "twist:more": 31.695,
+  "loop": 32.215,
+  "loop.end": 34.085,
+  "loop:so": 32.215,
+  "loop:when": 32.395,
+  "loop:the": 32.535,
+  "loop:masks": 32.675,
+  "loop:drop": 32.995,
+  "loop:above": 33.335,
+  "loop:you": 33.635
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Nothing flows from the mask until you pull it toward you.",
+   "start": 0.0,
+   "end": 2.72,
+   "words": [
+    {
+     "text": "Nothing",
+     "start": 0.0,
+     "end": 0.34
+    },
+    {
+     "text": "flows",
+     "start": 0.34,
+     "end": 0.66
+    },
+    {
+     "text": "from",
+     "start": 0.66,
+     "end": 0.92
+    },
+    {
+     "text": "the",
+     "start": 0.92,
+     "end": 1.06
+    },
+    {
+     "text": "mask",
+     "start": 1.06,
+     "end": 1.46
+    },
+    {
+     "text": "until",
+     "start": 1.46,
+     "end": 1.74
+    },
+    {
+     "text": "you",
+     "start": 1.74,
+     "end": 1.92
+    },
+    {
+     "text": "pull",
+     "start": 1.92,
+     "end": 2.08
+    },
+    {
+     "text": "it",
+     "start": 2.08,
+     "end": 2.24
+    },
+    {
+     "text": "toward",
+     "start": 2.24,
+     "end": 2.4
+    },
+    {
+     "text": "you.",
+     "start": 2.4,
+     "end": 2.64
+    }
+   ],
+   "emph": {
+    "pull": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Above you, its hose runs to a steel canister: a chemical oxygen generator.",
+   "start": 2.92,
+   "end": 7.56,
+   "words": [
+    {
+     "text": "Above",
+     "start": 2.92,
+     "end": 3.26
+    },
+    {
+     "text": "you,",
+     "start": 3.26,
+     "end": 3.5
+    },
+    {
+     "text": "its",
+     "start": 3.64,
+     "end": 3.7
+    },
+    {
+     "text": "hose",
+     "start": 3.7,
+     "end": 3.96
+    },
+    {
+     "text": "runs",
+     "start": 3.96,
+     "end": 4.22
+    },
+    {
+     "text": "to",
+     "start": 4.22,
+     "end": 4.46
+    },
+    {
+     "text": "a",
+     "start": 4.46,
+     "end": 4.54
+    },
+    {
+     "text": "steel",
+     "start": 4.54,
+     "end": 4.78
+    },
+    {
+     "text": "canister:",
+     "start": 4.78,
+     "end": 5.34
+    },
+    {
+     "text": "a",
+     "start": 5.84,
+     "end": 5.96
+    },
+    {
+     "text": "chemical",
+     "start": 5.96,
+     "end": 6.34
+    },
+    {
+     "text": "oxygen",
+     "start": 6.34,
+     "end": 6.84
+    },
+    {
+     "text": "generator.",
+     "start": 6.84,
+     "end": 7.34
+    }
+   ],
+   "emph": {
+    "oxygen generator": "accent"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "There's no tank of gas, just a solid block waiting to be lit.",
+   "start": 7.76,
+   "end": 10.96,
+   "words": [
+    {
+     "text": "There's",
+     "start": 7.76,
+     "end": 7.96
+    },
+    {
+     "text": "no",
+     "start": 7.96,
+     "end": 8.14
+    },
+    {
+     "text": "tank",
+     "start": 8.14,
+     "end": 8.4
+    },
+    {
+     "text": "of",
+     "start": 8.4,
+     "end": 8.58
+    },
+    {
+     "text": "gas,",
+     "start": 8.58,
+     "end": 8.9
+    },
+    {
+     "text": "just",
+     "start": 9.1,
+     "end": 9.24
+    },
+    {
+     "text": "a",
+     "start": 9.24,
+     "end": 9.44
+    },
+    {
+     "text": "solid",
+     "start": 9.44,
+     "end": 9.76
+    },
+    {
+     "text": "block",
+     "start": 9.76,
+     "end": 10.12
+    },
+    {
+     "text": "waiting",
+     "start": 10.12,
+     "end": 10.38
+    },
+    {
+     "text": "to",
+     "start": 10.38,
+     "end": 10.58
+    },
+    {
+     "text": "be",
+     "start": 10.58,
+     "end": 10.7
+    },
+    {
+     "text": "lit.",
+     "start": 10.7,
+     "end": 10.88
+    }
+   ],
+   "emph": {
+    "no tank": "stop",
+    "solid block": "accent"
+   }
+  },
+  {
+   "id": "striker",
+   "text": "At one end, a spring-loaded striker is held back by a pin.",
+   "start": 11.16,
+   "end": 14.68,
+   "words": [
+    {
+     "text": "At",
+     "start": 11.16,
+     "end": 11.3
+    },
+    {
+     "text": "one",
+     "start": 11.3,
+     "end": 11.5
+    },
+    {
+     "text": "end,",
+     "start": 11.5,
+     "end": 11.86
+    },
+    {
+     "text": "a",
+     "start": 12.14,
+     "end": 12.18
+    },
+    {
+     "text": "spring-loaded",
+     "start": 12.18,
+     "end": 12.78
+    },
+    {
+     "text": "striker",
+     "start": 12.78,
+     "end": 13.2
+    },
+    {
+     "text": "is",
+     "start": 13.2,
+     "end": 13.5
+    },
+    {
+     "text": "held",
+     "start": 13.5,
+     "end": 13.68
+    },
+    {
+     "text": "back",
+     "start": 13.68,
+     "end": 13.92
+    },
+    {
+     "text": "by",
+     "start": 13.92,
+     "end": 14.14
+    },
+    {
+     "text": "a",
+     "start": 14.14,
+     "end": 14.28
+    },
+    {
+     "text": "pin.",
+     "start": 14.28,
+     "end": 14.48
+    }
+   ],
+   "emph": {
+    "striker": "cold",
+    "pin": "accent"
+   }
+  },
+  {
+   "id": "tug",
+   "text": "Your tug pulls a lanyard that yanks the pin out.",
+   "start": 14.88,
+   "end": 17.915,
+   "words": [
+    {
+     "text": "Your",
+     "start": 14.88,
+     "end": 15.06
+    },
+    {
+     "text": "tug",
+     "start": 15.06,
+     "end": 15.3
+    },
+    {
+     "text": "pulls",
+     "start": 15.3,
+     "end": 15.6
+    },
+    {
+     "text": "a",
+     "start": 15.6,
+     "end": 15.78
+    },
+    {
+     "text": "lanyard",
+     "start": 15.78,
+     "end": 16.28
+    },
+    {
+     "text": "that",
+     "start": 16.28,
+     "end": 16.44
+    },
+    {
+     "text": "yanks",
+     "start": 16.44,
+     "end": 16.76
+    },
+    {
+     "text": "the",
+     "start": 16.76,
+     "end": 16.96
+    },
+    {
+     "text": "pin",
+     "start": 16.96,
+     "end": 17.12
+    },
+    {
+     "text": "out.",
+     "start": 17.12,
+     "end": 17.36
+    }
+   ],
+   "emph": {
+    "lanyard": "accent",
+    "out": "go"
+   }
+  },
+  {
+   "id": "snap",
+   "text": "Snap. The striker hits a cap, whose flash lights the block.",
+   "start": 18.035,
+   "end": 21.725,
+   "words": [
+    {
+     "text": "Snap.",
+     "start": 18.035,
+     "end": 18.435
+    },
+    {
+     "text": "The",
+     "start": 19.135,
+     "end": 19.275
+    },
+    {
+     "text": "striker",
+     "start": 19.275,
+     "end": 19.575
+    },
+    {
+     "text": "hits",
+     "start": 19.575,
+     "end": 19.855
+    },
+    {
+     "text": "a",
+     "start": 19.855,
+     "end": 20.095
+    },
+    {
+     "text": "cap,",
+     "start": 20.095,
+     "end": 20.295
+    },
+    {
+     "text": "whose",
+     "start": 20.415,
+     "end": 20.535
+    },
+    {
+     "text": "flash",
+     "start": 20.535,
+     "end": 20.875
+    },
+    {
+     "text": "lights",
+     "start": 20.875,
+     "end": 21.155
+    },
+    {
+     "text": "the",
+     "start": 21.155,
+     "end": 21.355
+    },
+    {
+     "text": "block.",
+     "start": 21.355,
+     "end": 21.575
+    }
+   ],
+   "emph": {
+    "striker": "cold",
+    "cap": "accent",
+    "flash": "hot"
+   }
+  },
+  {
+   "id": "front",
+   "text": "A hot front creeps along the block, breaking down sodium chlorate.",
+   "start": 21.925,
+   "end": 25.635,
+   "words": [
+    {
+     "text": "A",
+     "start": 21.925,
+     "end": 22.045
+    },
+    {
+     "text": "hot",
+     "start": 22.045,
+     "end": 22.265
+    },
+    {
+     "text": "front",
+     "start": 22.265,
+     "end": 22.545
+    },
+    {
+     "text": "creeps",
+     "start": 22.545,
+     "end": 22.845
+    },
+    {
+     "text": "along",
+     "start": 22.845,
+     "end": 23.085
+    },
+    {
+     "text": "the",
+     "start": 23.085,
+     "end": 23.245
+    },
+    {
+     "text": "block,",
+     "start": 23.245,
+     "end": 23.545
+    },
+    {
+     "text": "breaking",
+     "start": 23.865,
+     "end": 24.185
+    },
+    {
+     "text": "down",
+     "start": 24.185,
+     "end": 24.525
+    },
+    {
+     "text": "sodium",
+     "start": 24.525,
+     "end": 24.945
+    },
+    {
+     "text": "chlorate.",
+     "start": 24.945,
+     "end": 25.635
+    }
+   ],
+   "emph": {
+    "hot front": "hot",
+    "sodium chlorate": "accent"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Pure oxygen streams to your mask.",
+   "start": 25.835,
+   "end": 27.755,
+   "words": [
+    {
+     "text": "Pure",
+     "start": 25.835,
+     "end": 26.095
+    },
+    {
+     "text": "oxygen",
+     "start": 26.095,
+     "end": 26.555
+    },
+    {
+     "text": "streams",
+     "start": 26.555,
+     "end": 26.975
+    },
+    {
+     "text": "to",
+     "start": 26.975,
+     "end": 27.215
+    },
+    {
+     "text": "your",
+     "start": 27.215,
+     "end": 27.315
+    },
+    {
+     "text": "mask.",
+     "start": 27.315,
+     "end": 27.595
+    }
+   ],
+   "emph": {
+    "oxygen": "air"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "The bag may never inflate, but oxygen flows for twelve minutes or more.",
+   "start": 27.955,
+   "end": 32.015,
+   "words": [
+    {
+     "text": "The",
+     "start": 27.955,
+     "end": 28.055
+    },
+    {
+     "text": "bag",
+     "start": 28.055,
+     "end": 28.295
+    },
+    {
+     "text": "may",
+     "start": 28.295,
+     "end": 28.475
+    },
+    {
+     "text": "never",
+     "start": 28.475,
+     "end": 28.755
+    },
+    {
+     "text": "inflate,",
+     "start": 28.755,
+     "end": 29.275
+    },
+    {
+     "text": "but",
+     "start": 29.715,
+     "end": 29.875
+    },
+    {
+     "text": "oxygen",
+     "start": 29.875,
+     "end": 30.295
+    },
+    {
+     "text": "flows",
+     "start": 30.295,
+     "end": 30.695
+    },
+    {
+     "text": "for",
+     "start": 30.695,
+     "end": 30.955
+    },
+    {
+     "text": "twelve",
+     "start": 30.955,
+     "end": 31.255
+    },
+    {
+     "text": "minutes",
+     "start": 31.255,
+     "end": 31.515
+    },
+    {
+     "text": "or",
+     "start": 31.515,
+     "end": 31.695
+    },
+    {
+     "text": "more.",
+     "start": 31.695,
+     "end": 31.895
+    }
+   ],
+   "emph": {
+    "oxygen flows": "go"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So when the masks drop above you,",
+   "start": 32.215,
+   "end": 34.085,
+   "words": [
+    {
+     "text": "So",
+     "start": 32.215,
+     "end": 32.395
+    },
+    {
+     "text": "when",
+     "start": 32.395,
+     "end": 32.535
+    },
+    {
+     "text": "the",
+     "start": 32.535,
+     "end": 32.675
+    },
+    {
+     "text": "masks",
+     "start": 32.675,
+     "end": 32.995
+    },
+    {
+     "text": "drop",
+     "start": 32.995,
+     "end": 33.335
+    },
+    {
+     "text": "above",
+     "start": 33.335,
+     "end": 33.635
+    },
+    {
+     "text": "you,",
+     "start": 33.635,
+     "end": 33.915
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

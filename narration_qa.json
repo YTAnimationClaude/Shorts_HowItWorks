@@ -1,0 +1,62 @@
+[
+ {
+  "id": "hook",
+  "script": "Nothing flows from the mask until you pull it toward you.",
+  "heard": "Nothing flows from the mask until you pull it toward you.",
+  "match": 1.0
+ },
+ {
+  "id": "part",
+  "script": "Above you, its hose runs to a steel canister: a chemical oxygen generator.",
+  "heard": "Above you, its hose runs to a steel canister, a chemical oxygen generator.",
+  "match": 1.0
+ },
+ {
+  "id": "problem",
+  "script": "There's no tank of gas, just a solid block waiting to be lit.",
+  "heard": "There's no tank of gas, just a solid block waiting to be lit.",
+  "match": 1.0
+ },
+ {
+  "id": "striker",
+  "script": "At one end, a spring-loaded striker is held back by a pin.",
+  "heard": "At one end, a spring-loaded striker is held back by a pin.",
+  "match": 1.0
+ },
+ {
+  "id": "tug",
+  "script": "Your tug pulls a lanyard that yanks the pin out.",
+  "heard": "Your tug pulls a lanyard that yanks the pin out.",
+  "match": 1.0
+ },
+ {
+  "id": "snap",
+  "script": "Snap. The striker hits a cap, whose flash lights the block.",
+  "heard": "Snap. The striker hits a cap, whose flash lights the block.",
+  "match": 1.0
+ },
+ {
+  "id": "front",
+  "script": "A hot front creeps along the block, breaking down sodium chlorate.",
+  "heard": "A hot front creeps along the block, breaking down sodium chloride.",
+  "match": 0.909
+ },
+ {
+  "id": "payoff",
+  "script": "Pure oxygen streams to your mask.",
+  "heard": "Pure oxygen streams to your mask.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "The bag may never inflate, but oxygen flows for twelve minutes or more.",
+  "heard": "The bag may never inflate, but oxygen flows for twelve minutes or more.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So when the masks drop above you,",
+  "heard": "So when the masks drop above you,",
+  "match": 1.0
+ }
+]
