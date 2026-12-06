@@ -1,0 +1,83 @@
+{
+  "id": "006-plane-door-plug",
+  "title": "Why no one can open a plane door",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "You can't open this door at cruising height, however hard you pull.",
+      "emph": {
+        "pull": "accent"
+      }
+    },
+    {
+      "id": "part",
+      "text": "It's a plug door, sealing its opening from inside, like a cork.",
+      "emph": {
+        "plug door": "accent"
+      }
+    },
+    {
+      "id": "stops",
+      "text": "Steel stops on its edges rest on matching stops on the frame.",
+      "emph": {
+        "steel stops": "cold",
+        "matching stops": "hot"
+      }
+    },
+    {
+      "id": "climb",
+      "text": "As you climb, the cabin stays pressurized while outside air thins.",
+      "emph": {
+        "pressurized": "air",
+        "thins": "accent"
+      }
+    },
+    {
+      "id": "push",
+      "text": "That air pushes the door outward, jamming its stops into the frame.",
+      "emph": {
+        "outward": "air",
+        "jamming": "stop"
+      }
+    },
+    {
+      "id": "tons",
+      "text": "At cruise, that's several tons, the weight of a few cars.",
+      "emph": {
+        "several tons": "accent"
+      }
+    },
+    {
+      "id": "open",
+      "text": "To open, it must first move inward, off its stops, then swing out.",
+      "emph": {
+        "inward": "accent",
+        "swing out": "go"
+      }
+    },
+    {
+      "id": "payoff",
+      "text": "No arm can pull against that.",
+      "emph": {
+        "no arm": "stop"
+      }
+    },
+    {
+      "id": "twist",
+      "text": "On the ground, pressures match, and one person opens it.",
+      "emph": {
+        "pressures match": "go",
+        "opens": "go"
+      }
+    },
+    {
+      "id": "loop",
+      "text": "So if you're sitting by the exit,",
+      "gap_after": 0.0
+    }
+  ]
+}
