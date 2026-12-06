@@ -1,0 +1,55 @@
+{
+  "id": "008-safe-glass-relocker",
+  "title": "Why drilling a safe can backfire",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "The most fragile part of this safe is a sheet of glass. On purpose.",
+      "emph": { "fragile": "accent", "glass": "cold" }
+    },
+    {
+      "id": "part",
+      "text": "It sits right behind the lock, inside the door.",
+      "emph": { "lock": "accent" }
+    },
+    {
+      "id": "problem",
+      "text": "Normally, once the lock is beaten, the handle can slide the main bolts back.",
+      "emph": { "beaten": "accent", "bolts back": "go" }
+    },
+    {
+      "id": "wires",
+      "text": "So steel cables tie the glass to spring-loaded bolts, called relockers.",
+      "emph": { "cables": "accent", "relockers": "hot" }
+    },
+    {
+      "id": "drill",
+      "text": "A drill bit bores through the lock and cracks the glass.",
+      "emph": { "cracks": "accent" }
+    },
+    {
+      "id": "fire",
+      "text": "The cables let go, and the springs fire the relockers home.",
+      "emph": { "let go": "accent", "relockers": "hot" }
+    },
+    {
+      "id": "payoff",
+      "text": "Now the main bolts are pinned in place.",
+      "emph": { "pinned": "stop" }
+    },
+    {
+      "id": "twist",
+      "text": "Even with the lock drilled out, the handle won't budge. The door stays shut.",
+      "emph": { "won't budge": "stop", "stays shut": "stop" }
+    },
+    {
+      "id": "loop",
+      "text": "So next time you see a safe, remember:",
+      "gap_after": 0.0
+    }
+  ]
+}
