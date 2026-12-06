@@ -1,0 +1,729 @@
+{
+ "episode": "005-locking-pliers-over-centre",
+ "fps": 30,
+ "frames": 921,
+ "duration": 30.7,
+ "words": 100,
+ "wpm": 195.4,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.5,
+  "hook:you": 0.0,
+  "hook:let": 0.12,
+  "hook:go": 0.28,
+  "hook:of": 0.52,
+  "hook:these": 0.64,
+  "hook:pliers": 0.76,
+  "hook:and": 1.52,
+  "hook:they": 1.58,
+  "hook:keep": 1.74,
+  "hook:squeezing": 1.92,
+  "part": 2.7,
+  "part.end": 6.4,
+  "part:inside": 2.7,
+  "part:the": 3.1,
+  "part:top": 3.32,
+  "part:handle": 3.54,
+  "part:is": 3.92,
+  "part:one": 4.1,
+  "part:short": 4.36,
+  "part:steel": 4.62,
+  "part:bar": 4.92,
+  "part:called": 5.64,
+  "part:the#2": 5.88,
+  "part:link": 6.06,
+  "problem": 6.6,
+  "problem.end": 10.52,
+  "problem:grip": 6.6,
+  "problem:a": 6.78,
+  "problem:bolt": 6.94,
+  "problem:and": 7.68,
+  "problem:it": 7.9,
+  "problem:pushes": 8.02,
+  "problem:back": 8.24,
+  "problem:trying": 9.18,
+  "problem:to": 9.24,
+  "problem:pry": 9.4,
+  "problem:the": 9.64,
+  "problem:jaws": 9.78,
+  "problem:open": 10.04,
+  "press": 10.72,
+  "press.end": 15.788,
+  "press:the": 10.72,
+  "press:link's": 10.88,
+  "press:back": 11.22,
+  "press:end": 11.42,
+  "press:pushes": 11.7,
+  "press:on": 11.96,
+  "press:a": 12.22,
+  "press:screw": 12.38,
+  "press:its": 13.3,
+  "press:front": 13.44,
+  "press:end#2": 13.7,
+  "press:rides": 13.94,
+  "press:on#2": 14.24,
+  "press:the#2": 14.42,
+  "press:lower": 14.56,
+  "press:handle": 14.7,
+  "swing": 15.988,
+  "swing.end": 19.698,
+  "swing:squeeze": 15.988,
+  "swing:and": 17.028,
+  "swing:the": 17.088,
+  "swing:link": 17.228,
+  "swing:and#2": 17.408,
+  "swing:the#2": 17.648,
+  "swing:handle": 17.788,
+  "swing:swing": 18.088,
+  "swing:into": 18.448,
+  "swing:one": 18.668,
+  "swing:straight": 18.908,
+  "swing:line": 19.208,
+  "snap": 19.898,
+  "snap.end": 23.049,
+  "snap:then": 19.898,
+  "snap:they": 20.038,
+  "snap:snap": 20.178,
+  "snap:one": 20.518,
+  "snap:hair": 20.778,
+  "snap:past": 21.018,
+  "snap:straight": 21.258,
+  "snap:onto": 21.778,
+  "snap:a": 21.978,
+  "snap:stop": 22.198,
+  "payoff": 23.249,
+  "payoff.end": 25.489,
+  "payoff:now": 23.249,
+  "payoff:the": 23.469,
+  "payoff:bolt's": 23.629,
+  "payoff:push": 23.969,
+  "payoff:only": 24.229,
+  "payoff:locks": 24.509,
+  "payoff:it": 24.849,
+  "payoff:harder": 25.029,
+  "twist": 25.689,
+  "twist.end": 28.959,
+  "twist:to": 25.689,
+  "twist:let": 25.829,
+  "twist:go": 25.969,
+  "twist:a": 26.449,
+  "twist:small": 26.549,
+  "twist:lever": 26.829,
+  "twist:nudges": 27.109,
+  "twist:the": 27.569,
+  "twist:link": 27.729,
+  "twist:back": 27.929,
+  "twist:over": 28.209,
+  "twist:the#2": 28.409,
+  "twist:line": 28.549,
+  "loop": 29.159,
+  "loop.end": 30.689,
+  "loop:and": 29.159,
+  "loop:until": 29.279,
+  "loop:you": 29.579,
+  "loop:pull": 29.779,
+  "loop:that": 29.979,
+  "loop:lever": 30.179
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "You let go of these pliers, and they keep squeezing.",
+   "start": 0.0,
+   "end": 2.5,
+   "words": [
+    {
+     "text": "You",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "text": "let",
+     "start": 0.12,
+     "end": 0.28
+    },
+    {
+     "text": "go",
+     "start": 0.28,
+     "end": 0.52
+    },
+    {
+     "text": "of",
+     "start": 0.52,
+     "end": 0.64
+    },
+    {
+     "text": "these",
+     "start": 0.64,
+     "end": 0.76
+    },
+    {
+     "text": "pliers,",
+     "start": 0.76,
+     "end": 1.24
+    },
+    {
+     "text": "and",
+     "start": 1.52,
+     "end": 1.58
+    },
+    {
+     "text": "they",
+     "start": 1.58,
+     "end": 1.74
+    },
+    {
+     "text": "keep",
+     "start": 1.74,
+     "end": 1.92
+    },
+    {
+     "text": "squeezing.",
+     "start": 1.92,
+     "end": 2.24
+    }
+   ],
+   "emph": {
+    "keep squeezing": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Inside the top handle is one short steel bar, called the link.",
+   "start": 2.7,
+   "end": 6.4,
+   "words": [
+    {
+     "text": "Inside",
+     "start": 2.7,
+     "end": 3.1
+    },
+    {
+     "text": "the",
+     "start": 3.1,
+     "end": 3.32
+    },
+    {
+     "text": "top",
+     "start": 3.32,
+     "end": 3.54
+    },
+    {
+     "text": "handle",
+     "start": 3.54,
+     "end": 3.92
+    },
+    {
+     "text": "is",
+     "start": 3.92,
+     "end": 4.1
+    },
+    {
+     "text": "one",
+     "start": 4.1,
+     "end": 4.36
+    },
+    {
+     "text": "short",
+     "start": 4.36,
+     "end": 4.62
+    },
+    {
+     "text": "steel",
+     "start": 4.62,
+     "end": 4.92
+    },
+    {
+     "text": "bar,",
+     "start": 4.92,
+     "end": 5.3
+    },
+    {
+     "text": "called",
+     "start": 5.64,
+     "end": 5.88
+    },
+    {
+     "text": "the",
+     "start": 5.88,
+     "end": 6.06
+    },
+    {
+     "text": "link.",
+     "start": 6.06,
+     "end": 6.24
+    }
+   ],
+   "emph": {
+    "link": "cold"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "Grip a bolt, and it pushes back, trying to pry the jaws open.",
+   "start": 6.6,
+   "end": 10.52,
+   "words": [
+    {
+     "text": "Grip",
+     "start": 6.6,
+     "end": 6.78
+    },
+    {
+     "text": "a",
+     "start": 6.78,
+     "end": 6.94
+    },
+    {
+     "text": "bolt,",
+     "start": 6.94,
+     "end": 7.18
+    },
+    {
+     "text": "and",
+     "start": 7.68,
+     "end": 7.9
+    },
+    {
+     "text": "it",
+     "start": 7.9,
+     "end": 8.02
+    },
+    {
+     "text": "pushes",
+     "start": 8.02,
+     "end": 8.24
+    },
+    {
+     "text": "back,",
+     "start": 8.24,
+     "end": 8.66
+    },
+    {
+     "text": "trying",
+     "start": 9.18,
+     "end": 9.24
+    },
+    {
+     "text": "to",
+     "start": 9.24,
+     "end": 9.4
+    },
+    {
+     "text": "pry",
+     "start": 9.4,
+     "end": 9.64
+    },
+    {
+     "text": "the",
+     "start": 9.64,
+     "end": 9.78
+    },
+    {
+     "text": "jaws",
+     "start": 9.78,
+     "end": 10.04
+    },
+    {
+     "text": "open.",
+     "start": 10.04,
+     "end": 10.34
+    }
+   ],
+   "emph": {
+    "pushes back": "stop"
+   }
+  },
+  {
+   "id": "press",
+   "text": "The link's back end pushes on a screw. Its front end rides on the lower handle.",
+   "start": 10.72,
+   "end": 15.788,
+   "words": [
+    {
+     "text": "The",
+     "start": 10.72,
+     "end": 10.88
+    },
+    {
+     "text": "link's",
+     "start": 10.88,
+     "end": 11.22
+    },
+    {
+     "text": "back",
+     "start": 11.22,
+     "end": 11.42
+    },
+    {
+     "text": "end",
+     "start": 11.42,
+     "end": 11.7
+    },
+    {
+     "text": "pushes",
+     "start": 11.7,
+     "end": 11.96
+    },
+    {
+     "text": "on",
+     "start": 11.96,
+     "end": 12.22
+    },
+    {
+     "text": "a",
+     "start": 12.22,
+     "end": 12.38
+    },
+    {
+     "text": "screw.",
+     "start": 12.38,
+     "end": 12.66
+    },
+    {
+     "text": "Its",
+     "start": 13.3,
+     "end": 13.44
+    },
+    {
+     "text": "front",
+     "start": 13.44,
+     "end": 13.7
+    },
+    {
+     "text": "end",
+     "start": 13.7,
+     "end": 13.94
+    },
+    {
+     "text": "rides",
+     "start": 13.94,
+     "end": 14.24
+    },
+    {
+     "text": "on",
+     "start": 14.24,
+     "end": 14.42
+    },
+    {
+     "text": "the",
+     "start": 14.42,
+     "end": 14.56
+    },
+    {
+     "text": "lower",
+     "start": 14.56,
+     "end": 14.7
+    },
+    {
+     "text": "handle.",
+     "start": 14.7,
+     "end": 15.08
+    }
+   ],
+   "emph": {
+    "screw": "accent",
+    "front end": "accent"
+   }
+  },
+  {
+   "id": "swing",
+   "text": "Squeeze, and the link and the handle swing into one straight line.",
+   "start": 15.988,
+   "end": 19.698,
+   "words": [
+    {
+     "text": "Squeeze,",
+     "start": 15.988,
+     "end": 16.748
+    },
+    {
+     "text": "and",
+     "start": 17.028,
+     "end": 17.088
+    },
+    {
+     "text": "the",
+     "start": 17.088,
+     "end": 17.228
+    },
+    {
+     "text": "link",
+     "start": 17.228,
+     "end": 17.408
+    },
+    {
+     "text": "and",
+     "start": 17.408,
+     "end": 17.648
+    },
+    {
+     "text": "the",
+     "start": 17.648,
+     "end": 17.788
+    },
+    {
+     "text": "handle",
+     "start": 17.788,
+     "end": 18.088
+    },
+    {
+     "text": "swing",
+     "start": 18.088,
+     "end": 18.448
+    },
+    {
+     "text": "into",
+     "start": 18.448,
+     "end": 18.668
+    },
+    {
+     "text": "one",
+     "start": 18.668,
+     "end": 18.908
+    },
+    {
+     "text": "straight",
+     "start": 18.908,
+     "end": 19.208
+    },
+    {
+     "text": "line.",
+     "start": 19.208,
+     "end": 19.508
+    }
+   ],
+   "emph": {
+    "straight line": "accent"
+   }
+  },
+  {
+   "id": "snap",
+   "text": "Then they snap one hair past straight, onto a stop.",
+   "start": 19.898,
+   "end": 23.049,
+   "words": [
+    {
+     "text": "Then",
+     "start": 19.898,
+     "end": 20.038
+    },
+    {
+     "text": "they",
+     "start": 20.038,
+     "end": 20.178
+    },
+    {
+     "text": "snap",
+     "start": 20.178,
+     "end": 20.518
+    },
+    {
+     "text": "one",
+     "start": 20.518,
+     "end": 20.778
+    },
+    {
+     "text": "hair",
+     "start": 20.778,
+     "end": 21.018
+    },
+    {
+     "text": "past",
+     "start": 21.018,
+     "end": 21.258
+    },
+    {
+     "text": "straight,",
+     "start": 21.258,
+     "end": 21.718
+    },
+    {
+     "text": "onto",
+     "start": 21.778,
+     "end": 21.978
+    },
+    {
+     "text": "a",
+     "start": 21.978,
+     "end": 22.198
+    },
+    {
+     "text": "stop.",
+     "start": 22.198,
+     "end": 22.438
+    }
+   ],
+   "emph": {
+    "past straight": "accent",
+    "stop": "accent"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Now the bolt's push only locks it harder.",
+   "start": 23.249,
+   "end": 25.489,
+   "words": [
+    {
+     "text": "Now",
+     "start": 23.249,
+     "end": 23.469
+    },
+    {
+     "text": "the",
+     "start": 23.469,
+     "end": 23.629
+    },
+    {
+     "text": "bolt's",
+     "start": 23.629,
+     "end": 23.969
+    },
+    {
+     "text": "push",
+     "start": 23.969,
+     "end": 24.229
+    },
+    {
+     "text": "only",
+     "start": 24.229,
+     "end": 24.509
+    },
+    {
+     "text": "locks",
+     "start": 24.509,
+     "end": 24.849
+    },
+    {
+     "text": "it",
+     "start": 24.849,
+     "end": 25.029
+    },
+    {
+     "text": "harder.",
+     "start": 25.029,
+     "end": 25.269
+    }
+   ],
+   "emph": {
+    "locks it harder": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "To let go, a small lever nudges the link back over the line.",
+   "start": 25.689,
+   "end": 28.959,
+   "words": [
+    {
+     "text": "To",
+     "start": 25.689,
+     "end": 25.829
+    },
+    {
+     "text": "let",
+     "start": 25.829,
+     "end": 25.969
+    },
+    {
+     "text": "go,",
+     "start": 25.969,
+     "end": 26.309
+    },
+    {
+     "text": "a",
+     "start": 26.449,
+     "end": 26.549
+    },
+    {
+     "text": "small",
+     "start": 26.549,
+     "end": 26.829
+    },
+    {
+     "text": "lever",
+     "start": 26.829,
+     "end": 27.109
+    },
+    {
+     "text": "nudges",
+     "start": 27.109,
+     "end": 27.569
+    },
+    {
+     "text": "the",
+     "start": 27.569,
+     "end": 27.729
+    },
+    {
+     "text": "link",
+     "start": 27.729,
+     "end": 27.929
+    },
+    {
+     "text": "back",
+     "start": 27.929,
+     "end": 28.209
+    },
+    {
+     "text": "over",
+     "start": 28.209,
+     "end": 28.409
+    },
+    {
+     "text": "the",
+     "start": 28.409,
+     "end": 28.549
+    },
+    {
+     "text": "line.",
+     "start": 28.549,
+     "end": 28.809
+    }
+   ],
+   "emph": {
+    "lever": "hot"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "And until you pull that lever,",
+   "start": 29.159,
+   "end": 30.689,
+   "words": [
+    {
+     "text": "And",
+     "start": 29.159,
+     "end": 29.279
+    },
+    {
+     "text": "until",
+     "start": 29.279,
+     "end": 29.579
+    },
+    {
+     "text": "you",
+     "start": 29.579,
+     "end": 29.779
+    },
+    {
+     "text": "pull",
+     "start": 29.779,
+     "end": 29.979
+    },
+    {
+     "text": "that",
+     "start": 29.979,
+     "end": 30.179
+    },
+    {
+     "text": "lever,",
+     "start": 30.179,
+     "end": 30.419
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

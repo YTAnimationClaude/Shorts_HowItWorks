@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "script": "You let go of these pliers, and they keep squeezing.",
+  "heard": "You let go of these pliers, and they keep squeezing.",
+  "match": 1.0
+ },
+ {
+  "id": "part",
+  "script": "Inside the top handle is one short steel bar, called the link.",
+  "heard": "Inside the top handle is one short steel bar, called the link.",
+  "match": 1.0
+ },
+ {
+  "id": "problem",
+  "script": "Grip a bolt, and it pushes back, trying to pry the jaws open.",
+  "heard": "Grip a bolt, and it pushes back, trying to pry the jaws open.",
+  "match": 1.0
+ },
+ {
+  "id": "press",
+  "script": "The link's back end pushes on a screw. Its front end rides on the lower handle.",
+  "heard": "The link's back end pushes on a screw. Its front end rides on the lower handle.",
+  "match": 1.0
+ },
+ {
+  "id": "swing",
+  "script": "Squeeze, and the link and the handle swing into one straight line.",
+  "heard": "Squeeze, and the link and the handle swing into one straight line.",
+  "match": 1.0
+ },
+ {
+  "id": "snap",
+  "script": "Then they snap one hair past straight, onto a stop.",
+  "heard": "Then they snap one hair past straight, onto a stop.",
+  "match": 1.0
+ },
+ {
+  "id": "payoff",
+  "script": "Now the bolt's push only locks it harder.",
+  "heard": "Now the bolt's push only locks it harder.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "To let go, a small lever nudges the link back over the line.",
+  "heard": "To let go, a small lever nudges the link back over the line.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "And until you pull that lever,",
+  "heard": "and until you pull that lever,",
+  "match": 1.0
+ }
+]
