@@ -1,0 +1,12 @@
+TITLE
+Why no one can open a plane door
+
+DESCRIPTION
+An airliner's door is a plug door: cabin pressure pushes it outward onto stops in its frame with several tons of force, and it can only open by first moving inward, so it cannot be opened at cruise.
+
+Sources: Wikipedia, "Plug door" (a door sealed by the cabin pressure pressing it into its frame; airliner doors must first move inward, so they cannot be opened while the cabin is pressurized) — https://en.wikipedia.org/wiki/Plug_door; FAA, Aviation Maintenance Technician Handbook — Airframe (FAA-H-8083-31), chapter 16 "Cabin Environmental Control Systems": cabin pressurization and the pressure differential the fuselage and its doors carry at cruise
+
+#howitworks #engineering #aviation
+
+PINNED COMMENT
+Sources: Wikipedia "Plug door"; FAA Aviation Maintenance Technician Handbook (Airframe), chapter 16. Simplified: the door and its stops are drawn with fewer parts; real doors differ by type (some lift, some move inward and turn) but all must come off their stops before swinging out. 'Several tons' is the cabin pressure difference at cruise (about 8 psi) times the area of a passenger door. Doors also have locks; the pressure alone already makes them impossible to open.
