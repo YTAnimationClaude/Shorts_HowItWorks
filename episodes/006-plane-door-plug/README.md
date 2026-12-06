@@ -57,6 +57,10 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-06): no reviewer,
 - The cars are a ghosted picture of that weight, not a physical part.
 
 ## QA record
-- Automated checks: …
+- Automated checks (final build, 2026-12-06, ElevenLabs "Brian", one take, every line heard word-for-word): 34.87 s,
+  182 wpm (106 words), -14.0 LUFS / -2.1 dBTP, 45/45 captions in sync, loop, motion, captions safe, speech in mix 100 %:
+  ALL AUTOMATED CHECKS PASSED.
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: …
+- Frames looked at: stills every 0.5 s while building (one fix round: the pull arrow pointed at the camera, the stops
+  close-up was off-centre, the ghost door was too faint); draft contact sheets before the paid take; final contact
+  sheet of the stops/section stretch; thumbnail (the door with the hook card, no reveal).
