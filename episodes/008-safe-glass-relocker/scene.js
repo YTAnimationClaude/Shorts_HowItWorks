@@ -327,7 +327,7 @@ export default {
     const B_IN = { center: [0.15, 0.25, -0.05], width: 2.4, az: 196, el: 10 };
     const A_DRL = { center: [-0.05, 0.2, 0.05], width: 1.7, az: -58, el: 12 };
     const B_TOP = { center: [0.45, 0.85, -0.05], width: 1.15, az: 200, el: 8 };
-    const B_PAY = { center: [0.1, 0.05, -0.05], width: 2.4, az: 192, el: 8 };
+    const B_PAY = { center: [0.2, 0.0, -0.05], width: 2.95, az: 192, el: 8 };
     const A_TW = { center: [0.3, -0.05, 0.0], width: 2.9, az: 10, el: 8 };
     const shots = [
       [0, A_OPEN],
@@ -349,8 +349,8 @@ export default {
       ...whipIn(T.fire, B_TOP, 45),
       [tHome, { ...B_TOP, az: 194, width: 1.1 }, 'inOut'],
       [T.payoff + 0.5, B_PAY, 'inOut'],
-      [T.twist - 0.2, { ...B_PAY, az: 186, width: 2.3 }, 'linear'],
-      ...whipOut(T.twist, { ...B_PAY, az: 186, width: 2.3 }, 40),
+      [T.twist - 0.2, { ...B_PAY, az: 186, width: 2.9 }, 'linear'],
+      ...whipOut(T.twist, { ...B_PAY, az: 186, width: 2.9 }, 40),
       ...whipIn(T.twist, A_TW, -45),
       [tShut, { ...A_TW, az: 18, width: 2.75 }, 'inOut'],
       [T.loop - 0.16, { ...A_TW, az: 20, width: 2.75 }, 'linear'],
