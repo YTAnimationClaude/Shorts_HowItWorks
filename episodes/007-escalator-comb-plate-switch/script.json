@@ -1,0 +1,60 @@
+{
+  "id": "007-escalator-comb-plate-switch",
+  "title": "Why escalators have teeth",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "That metal comb at the top of the escalator is watching your shoes.",
+      "emph": { "watching": "accent" }
+    },
+    {
+      "id": "part",
+      "text": "Every step has grooves, called cleats, and the comb's teeth sit inside them.",
+      "emph": { "cleats": "hot", "teeth": "cold" }
+    },
+    {
+      "id": "sweep",
+      "text": "As the step slides under, the teeth guide everything onto the floor.",
+      "emph": { "onto the floor": "go" }
+    },
+    {
+      "id": "problem",
+      "text": "But a soft rubber shoe can still get wedged in between.",
+      "emph": { "wedged": "stop" }
+    },
+    {
+      "id": "float",
+      "text": "So the comb plate isn't bolted solid. It can move.",
+      "emph": { "comb plate": "cold", "move": "accent" }
+    },
+    {
+      "id": "shove",
+      "text": "If something jams, the moving step shoves the whole plate back or up.",
+      "emph": { "jams": "stop", "back or up": "accent" }
+    },
+    {
+      "id": "switch",
+      "text": "That nudge trips a safety switch hidden underneath.",
+      "emph": { "safety switch": "air" }
+    },
+    {
+      "id": "payoff",
+      "text": "Power cuts, and the brake stops the staircase.",
+      "emph": { "stops": "stop" }
+    },
+    {
+      "id": "twist",
+      "text": "Bolt that comb down solid, and the step would just keep pulling.",
+      "emph": { "keep pulling": "stop" }
+    },
+    {
+      "id": "loop",
+      "text": "So the next time you step off,",
+      "gap_after": 0.0
+    }
+  ]
+}
