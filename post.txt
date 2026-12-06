@@ -1,0 +1,12 @@
+TITLE
+Why elevator doors won't open on air
+
+DESCRIPTION
+The doors on each floor have no motor. They stay hooked shut until the car arrives: a blade on the car's door slides between two rollers on the landing door, and when the car door opens, the blade swings the hook free and drags both doors open together.
+
+Sources: Wikipedia, "Elevator" (doors: the car door operator opens the hoistway door through a coupling; hoistway door interlocks) — https://en.wikipedia.org/wiki/Elevator; ASME A17.1 / EN 81-20 safety code: every hoistway (landing) door is held by an interlock that keeps it locked unless the car is at that landing, and the car cannot run unless the door is locked — https://www.asme.org/codes-standards/find-codes-standards/a17-1-csa-b44-safety-code-elevators-escalators
+
+#howitworks #engineering #elevator
+
+PINNED COMMENT
+Sources: Wikipedia "Elevator" (doors and door operator); the ASME A17.1 / EN 81-20 elevator safety codes (hoistway door interlocks). Simplified: one single-panel door is shown (most have two or more panels), the interlock's electrical contact that stops the car while a door is unlocked is left out, the unlocking is shown in slow motion (it takes a fraction of a second), and many newer cars use a blade that expands to grip the rollers instead of a fixed one.
