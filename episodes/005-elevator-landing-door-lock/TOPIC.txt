@@ -1,0 +1,1 @@
+Elevator landing doors have no motor: the car's door blade unhooks them only where the car stands

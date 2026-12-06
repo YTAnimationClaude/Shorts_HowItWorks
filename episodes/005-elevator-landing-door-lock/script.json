@@ -1,0 +1,18 @@
+{
+  "id": "005-elevator-landing-door-lock",
+  "title": "Why elevator doors won't open on air",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",   "text": "The doors on every floor of your building have no motor.", "emph": { "no motor": "accent" } },
+    { "id": "latch",  "text": "Each one is a landing door, held shut on the shaft side by a steel hook latch.", "emph": { "hook latch": "hot" } },
+    { "id": "motor",  "text": "Nothing on that floor can lift the hook. The door motor rides on your car.", "emph": { "door motor": "accent" } },
+    { "id": "vane",   "text": "As your car stops level, a blade on its door slides between two rollers on the landing door.", "emph": { "blade": "cold", "rollers": "accent" } },
+    { "id": "lift",   "text": "The car door starts to open. Its blade shoves a roller, and the roller lifts the hook.", "emph": { "lifts": "go" } },
+    { "id": "open",   "text": "Now both doors slide open together.", "emph": { "together": "go" } },
+    { "id": "twist",  "text": "Stopped between floors, the blade meets no rollers, so every hook stays locked.", "emph": { "locked": "stop" } },
+    { "id": "loop",   "text": "So while you wait on your floor,", "gap_after": 0.0 }
+  ]
+}
