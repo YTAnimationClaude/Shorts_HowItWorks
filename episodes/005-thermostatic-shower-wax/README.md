@@ -60,7 +60,9 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-06): no reviewer,
   that as a weaker cold flow.
 
 ## QA record
-- Automated checks: pending
+- Automated checks (final build, 2026-12-06, ElevenLabs "Brian", one take): ALL AUTOMATED CHECKS PASSED — 31.37 s,
+  193.2 wpm (101 words), -14.1 LUFS / -2.2 dBTP, 43/43 captions in sync, speech recogniser 100%, loop difference 0.74.
 - Fact review: none (owner's automatic flow, 2026-12-06)
 - Frames looked at: stills every few seconds during the scene build (one fix round: wider capsule shots, gap
-  markers, flow that slows with the supply)
+  markers, flow that slows with the supply); draft contact sheet before the paid take; final contact sheets;
+  thumbnail (hook moment, no reveal).
