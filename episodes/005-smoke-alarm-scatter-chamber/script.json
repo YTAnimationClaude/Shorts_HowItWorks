@@ -1,0 +1,20 @@
+{
+  "id": "005-smoke-alarm-scatter-chamber",
+  "title": "Your smoke alarm can't see its own light",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "Your smoke alarm has a light sensor that never sees its own light.", "emph": { "sensor": "cold" } },
+    { "id": "chamber", "text": "Inside is a small dark chamber, walled by a black plastic maze.", "emph": { "maze": "accent" } },
+    { "id": "maze",    "text": "The maze lets smoke in, but keeps room light out." },
+    { "id": "led",     "text": "An infrared LED fires a beam straight across the chamber.", "say": "An infrared L E D fires a beam straight across the chamber.", "emph": { "infrared LED": "hot", "beam": "hot" } },
+    { "id": "sensor",  "text": "The sensor sits off to the side, so the beam misses it.", "emph": { "sensor": "cold" } },
+    { "id": "smoke",   "text": "When smoke drifts in, each particle scatters a little light sideways.", "emph": { "scatters": "accent" } },
+    { "id": "hits",    "text": "Some of it lands on the sensor.", "emph": { "sensor": "cold" } },
+    { "id": "payoff",  "text": "Now the sensor sees its own light, and the alarm sounds.", "emph": { "alarm": "accent" } },
+    { "id": "twist",   "text": "Shower steam scatters light the same way, so it can fool the alarm.", "emph": { "steam": "accent" } },
+    { "id": "loop",    "text": "So until smoke gets in,", "gap_after": 0.0 }
+  ]
+}
