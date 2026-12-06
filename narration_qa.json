@@ -1,0 +1,62 @@
+[
+ {
+  "id": "hook",
+  "script": "Your smoke alarm has a light sensor that never sees its own light.",
+  "heard": "Your smoke alarm has a light sensor that never sees its own light.",
+  "match": 1.0
+ },
+ {
+  "id": "chamber",
+  "script": "Inside is a small dark chamber, walled by a black plastic maze.",
+  "heard": "Inside is a small dark chamber, walled by a black plastic maze.",
+  "match": 1.0
+ },
+ {
+  "id": "maze",
+  "script": "The maze lets smoke in, but keeps room light out.",
+  "heard": "The maze lets smoke in, but keeps room light out.",
+  "match": 1.0
+ },
+ {
+  "id": "led",
+  "script": "An infrared LED fires a beam straight across the chamber.",
+  "heard": "An infrared LED fires a beam straight across the chamber.",
+  "match": 1.0
+ },
+ {
+  "id": "sensor",
+  "script": "The sensor sits off to the side, so the beam misses it.",
+  "heard": "The sensor sits off to the side, so the beam misses it.",
+  "match": 1.0
+ },
+ {
+  "id": "smoke",
+  "script": "When smoke drifts in, each particle scatters a little light sideways.",
+  "heard": "When smoke drifts in, each particle scatters a little light sideways.",
+  "match": 1.0
+ },
+ {
+  "id": "hits",
+  "script": "Some of it lands on the sensor.",
+  "heard": "Some of it lands on the sensor.",
+  "match": 1.0
+ },
+ {
+  "id": "payoff",
+  "script": "Now the sensor sees its own light, and the alarm sounds.",
+  "heard": "Now the sensor sees its own light, and the alarm sounds.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "Shower steam scatters light the same way, so it can fool the alarm.",
+  "heard": "Shower steam scatters light the same way, so it can fool the alarm.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So until smoke gets in,",
+  "heard": "So until smoke gets in,",
+  "match": 1.0
+ }
+]

@@ -1,0 +1,763 @@
+{
+ "episode": "005-smoke-alarm-scatter-chamber",
+ "fps": 30,
+ "frames": 1014,
+ "duration": 33.8,
+ "words": 104,
+ "wpm": 184.6,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.23,
+  "hook:your": 0.0,
+  "hook:smoke": 0.16,
+  "hook:alarm": 0.5,
+  "hook:has": 0.84,
+  "hook:a": 1.06,
+  "hook:light": 1.2,
+  "hook:sensor": 1.38,
+  "hook:that": 1.74,
+  "hook:never": 1.98,
+  "hook:sees": 2.26,
+  "hook:its": 2.54,
+  "hook:own": 2.72,
+  "hook:light#2": 2.9,
+  "chamber": 3.43,
+  "chamber.end": 7.62,
+  "chamber:inside": 3.43,
+  "chamber:is": 3.83,
+  "chamber:a": 4.03,
+  "chamber:small": 4.17,
+  "chamber:dark": 4.45,
+  "chamber:chamber": 4.71,
+  "chamber:walled": 5.53,
+  "chamber:by": 6.01,
+  "chamber:a#2": 6.13,
+  "chamber:black": 6.27,
+  "chamber:plastic": 6.53,
+  "chamber:maze": 7.01,
+  "maze": 7.82,
+  "maze.end": 11.01,
+  "maze:the": 7.82,
+  "maze:maze": 7.96,
+  "maze:lets": 8.26,
+  "maze:smoke": 8.5,
+  "maze:in": 8.94,
+  "maze:but": 9.6,
+  "maze:keeps": 9.84,
+  "maze:room": 10.1,
+  "maze:light": 10.36,
+  "maze:out": 10.6,
+  "led": 11.21,
+  "led.end": 15.09,
+  "led:an": 11.21,
+  "led:infrared": 11.39,
+  "led:led": 11.93,
+  "led:fires": 12.71,
+  "led:a": 13.29,
+  "led:beam": 13.53,
+  "led:straight": 13.73,
+  "led:across": 14.09,
+  "led:the": 14.41,
+  "led:chamber": 14.61,
+  "sensor": 15.29,
+  "sensor.end": 18.1,
+  "sensor:the": 15.29,
+  "sensor:sensor": 15.41,
+  "sensor:sits": 15.79,
+  "sensor:off": 16.15,
+  "sensor:to": 16.37,
+  "sensor:the#2": 16.53,
+  "sensor:side": 16.65,
+  "sensor:so": 17.15,
+  "sensor:the#3": 17.21,
+  "sensor:beam": 17.35,
+  "sensor:misses": 17.53,
+  "sensor:it": 17.81,
+  "smoke": 18.3,
+  "smoke.end": 22.652,
+  "smoke:when": 18.3,
+  "smoke:smoke": 18.44,
+  "smoke:drifts": 18.74,
+  "smoke:in": 19.08,
+  "smoke:each": 19.86,
+  "smoke:particle": 20.02,
+  "smoke:scatters": 20.46,
+  "smoke:a": 20.9,
+  "smoke:little": 21.08,
+  "smoke:light": 21.24,
+  "smoke:sideways": 21.52,
+  "hits": 22.852,
+  "hits.end": 24.342,
+  "hits:some": 22.852,
+  "hits:of": 23.072,
+  "hits:it": 23.212,
+  "hits:lands": 23.292,
+  "hits:on": 23.552,
+  "hits:the": 23.752,
+  "hits:sensor": 23.872,
+  "payoff": 24.542,
+  "payoff.end": 28.164,
+  "payoff:now": 24.542,
+  "payoff:the": 24.722,
+  "payoff:sensor": 24.882,
+  "payoff:sees": 25.142,
+  "payoff:its": 25.402,
+  "payoff:own": 25.582,
+  "payoff:light": 25.762,
+  "payoff:and": 26.342,
+  "payoff:the#2": 26.502,
+  "payoff:alarm": 26.602,
+  "payoff:sounds": 26.882,
+  "twist": 28.364,
+  "twist.end": 32.154,
+  "twist:shower": 28.364,
+  "twist:steam": 28.764,
+  "twist:scatters": 29.084,
+  "twist:light": 29.564,
+  "twist:the": 29.784,
+  "twist:same": 29.964,
+  "twist:way": 30.164,
+  "twist:so": 30.724,
+  "twist:it": 30.964,
+  "twist:can": 31.104,
+  "twist:fool": 31.244,
+  "twist:the#2": 31.504,
+  "twist:alarm": 31.684,
+  "loop": 32.354,
+  "loop.end": 33.774,
+  "loop:so": 32.354,
+  "loop:until": 32.534,
+  "loop:smoke": 32.754,
+  "loop:gets": 33.094,
+  "loop:in": 33.314
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your smoke alarm has a light sensor that never sees its own light.",
+   "start": 0.0,
+   "end": 3.23,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "text": "smoke",
+     "start": 0.16,
+     "end": 0.5
+    },
+    {
+     "text": "alarm",
+     "start": 0.5,
+     "end": 0.84
+    },
+    {
+     "text": "has",
+     "start": 0.84,
+     "end": 1.06
+    },
+    {
+     "text": "a",
+     "start": 1.06,
+     "end": 1.2
+    },
+    {
+     "text": "light",
+     "start": 1.2,
+     "end": 1.38
+    },
+    {
+     "text": "sensor",
+     "start": 1.38,
+     "end": 1.74
+    },
+    {
+     "text": "that",
+     "start": 1.74,
+     "end": 1.98
+    },
+    {
+     "text": "never",
+     "start": 1.98,
+     "end": 2.26
+    },
+    {
+     "text": "sees",
+     "start": 2.26,
+     "end": 2.54
+    },
+    {
+     "text": "its",
+     "start": 2.54,
+     "end": 2.72
+    },
+    {
+     "text": "own",
+     "start": 2.72,
+     "end": 2.9
+    },
+    {
+     "text": "light.",
+     "start": 2.9,
+     "end": 3.12
+    }
+   ],
+   "emph": {
+    "sensor": "cold"
+   }
+  },
+  {
+   "id": "chamber",
+   "text": "Inside is a small dark chamber, walled by a black plastic maze.",
+   "start": 3.43,
+   "end": 7.62,
+   "words": [
+    {
+     "text": "Inside",
+     "start": 3.43,
+     "end": 3.83
+    },
+    {
+     "text": "is",
+     "start": 3.83,
+     "end": 4.03
+    },
+    {
+     "text": "a",
+     "start": 4.03,
+     "end": 4.17
+    },
+    {
+     "text": "small",
+     "start": 4.17,
+     "end": 4.45
+    },
+    {
+     "text": "dark",
+     "start": 4.45,
+     "end": 4.71
+    },
+    {
+     "text": "chamber,",
+     "start": 4.71,
+     "end": 5.15
+    },
+    {
+     "text": "walled",
+     "start": 5.53,
+     "end": 6.01
+    },
+    {
+     "text": "by",
+     "start": 6.01,
+     "end": 6.13
+    },
+    {
+     "text": "a",
+     "start": 6.13,
+     "end": 6.27
+    },
+    {
+     "text": "black",
+     "start": 6.27,
+     "end": 6.53
+    },
+    {
+     "text": "plastic",
+     "start": 6.53,
+     "end": 7.01
+    },
+    {
+     "text": "maze.",
+     "start": 7.01,
+     "end": 7.35
+    }
+   ],
+   "emph": {
+    "maze": "accent"
+   }
+  },
+  {
+   "id": "maze",
+   "text": "The maze lets smoke in, but keeps room light out.",
+   "start": 7.82,
+   "end": 11.01,
+   "words": [
+    {
+     "text": "The",
+     "start": 7.82,
+     "end": 7.96
+    },
+    {
+     "text": "maze",
+     "start": 7.96,
+     "end": 8.26
+    },
+    {
+     "text": "lets",
+     "start": 8.26,
+     "end": 8.5
+    },
+    {
+     "text": "smoke",
+     "start": 8.5,
+     "end": 8.94
+    },
+    {
+     "text": "in,",
+     "start": 8.94,
+     "end": 9.38
+    },
+    {
+     "text": "but",
+     "start": 9.6,
+     "end": 9.84
+    },
+    {
+     "text": "keeps",
+     "start": 9.84,
+     "end": 10.1
+    },
+    {
+     "text": "room",
+     "start": 10.1,
+     "end": 10.36
+    },
+    {
+     "text": "light",
+     "start": 10.36,
+     "end": 10.6
+    },
+    {
+     "text": "out.",
+     "start": 10.6,
+     "end": 10.9
+    }
+   ],
+   "emph": null
+  },
+  {
+   "id": "led",
+   "text": "An infrared LED fires a beam straight across the chamber.",
+   "start": 11.21,
+   "end": 15.09,
+   "words": [
+    {
+     "text": "An",
+     "start": 11.21,
+     "end": 11.39
+    },
+    {
+     "text": "infrared",
+     "start": 11.39,
+     "end": 11.93
+    },
+    {
+     "text": "LED",
+     "start": 11.93,
+     "end": 12.71
+    },
+    {
+     "text": "fires",
+     "start": 12.71,
+     "end": 13.29
+    },
+    {
+     "text": "a",
+     "start": 13.29,
+     "end": 13.53
+    },
+    {
+     "text": "beam",
+     "start": 13.53,
+     "end": 13.73
+    },
+    {
+     "text": "straight",
+     "start": 13.73,
+     "end": 14.09
+    },
+    {
+     "text": "across",
+     "start": 14.09,
+     "end": 14.41
+    },
+    {
+     "text": "the",
+     "start": 14.41,
+     "end": 14.61
+    },
+    {
+     "text": "chamber.",
+     "start": 14.61,
+     "end": 14.83
+    }
+   ],
+   "emph": {
+    "infrared LED": "hot",
+    "beam": "hot"
+   }
+  },
+  {
+   "id": "sensor",
+   "text": "The sensor sits off to the side, so the beam misses it.",
+   "start": 15.29,
+   "end": 18.1,
+   "words": [
+    {
+     "text": "The",
+     "start": 15.29,
+     "end": 15.41
+    },
+    {
+     "text": "sensor",
+     "start": 15.41,
+     "end": 15.79
+    },
+    {
+     "text": "sits",
+     "start": 15.79,
+     "end": 16.15
+    },
+    {
+     "text": "off",
+     "start": 16.15,
+     "end": 16.37
+    },
+    {
+     "text": "to",
+     "start": 16.37,
+     "end": 16.53
+    },
+    {
+     "text": "the",
+     "start": 16.53,
+     "end": 16.65
+    },
+    {
+     "text": "side,",
+     "start": 16.65,
+     "end": 16.97
+    },
+    {
+     "text": "so",
+     "start": 17.15,
+     "end": 17.21
+    },
+    {
+     "text": "the",
+     "start": 17.21,
+     "end": 17.35
+    },
+    {
+     "text": "beam",
+     "start": 17.35,
+     "end": 17.53
+    },
+    {
+     "text": "misses",
+     "start": 17.53,
+     "end": 17.81
+    },
+    {
+     "text": "it.",
+     "start": 17.81,
+     "end": 18.05
+    }
+   ],
+   "emph": {
+    "sensor": "cold"
+   }
+  },
+  {
+   "id": "smoke",
+   "text": "When smoke drifts in, each particle scatters a little light sideways.",
+   "start": 18.3,
+   "end": 22.652,
+   "words": [
+    {
+     "text": "When",
+     "start": 18.3,
+     "end": 18.44
+    },
+    {
+     "text": "smoke",
+     "start": 18.44,
+     "end": 18.74
+    },
+    {
+     "text": "drifts",
+     "start": 18.74,
+     "end": 19.08
+    },
+    {
+     "text": "in,",
+     "start": 19.08,
+     "end": 19.42
+    },
+    {
+     "text": "each",
+     "start": 19.86,
+     "end": 20.02
+    },
+    {
+     "text": "particle",
+     "start": 20.02,
+     "end": 20.46
+    },
+    {
+     "text": "scatters",
+     "start": 20.46,
+     "end": 20.9
+    },
+    {
+     "text": "a",
+     "start": 20.9,
+     "end": 21.08
+    },
+    {
+     "text": "little",
+     "start": 21.08,
+     "end": 21.24
+    },
+    {
+     "text": "light",
+     "start": 21.24,
+     "end": 21.52
+    },
+    {
+     "text": "sideways.",
+     "start": 21.52,
+     "end": 22.0
+    }
+   ],
+   "emph": {
+    "scatters": "accent"
+   }
+  },
+  {
+   "id": "hits",
+   "text": "Some of it lands on the sensor.",
+   "start": 22.852,
+   "end": 24.342,
+   "words": [
+    {
+     "text": "Some",
+     "start": 22.852,
+     "end": 23.072
+    },
+    {
+     "text": "of",
+     "start": 23.072,
+     "end": 23.212
+    },
+    {
+     "text": "it",
+     "start": 23.212,
+     "end": 23.292
+    },
+    {
+     "text": "lands",
+     "start": 23.292,
+     "end": 23.552
+    },
+    {
+     "text": "on",
+     "start": 23.552,
+     "end": 23.752
+    },
+    {
+     "text": "the",
+     "start": 23.752,
+     "end": 23.872
+    },
+    {
+     "text": "sensor.",
+     "start": 23.872,
+     "end": 24.112
+    }
+   ],
+   "emph": {
+    "sensor": "cold"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Now the sensor sees its own light, and the alarm sounds.",
+   "start": 24.542,
+   "end": 28.164,
+   "words": [
+    {
+     "text": "Now",
+     "start": 24.542,
+     "end": 24.722
+    },
+    {
+     "text": "the",
+     "start": 24.722,
+     "end": 24.882
+    },
+    {
+     "text": "sensor",
+     "start": 24.882,
+     "end": 25.142
+    },
+    {
+     "text": "sees",
+     "start": 25.142,
+     "end": 25.402
+    },
+    {
+     "text": "its",
+     "start": 25.402,
+     "end": 25.582
+    },
+    {
+     "text": "own",
+     "start": 25.582,
+     "end": 25.762
+    },
+    {
+     "text": "light,",
+     "start": 25.762,
+     "end": 26.042
+    },
+    {
+     "text": "and",
+     "start": 26.342,
+     "end": 26.502
+    },
+    {
+     "text": "the",
+     "start": 26.502,
+     "end": 26.602
+    },
+    {
+     "text": "alarm",
+     "start": 26.602,
+     "end": 26.882
+    },
+    {
+     "text": "sounds.",
+     "start": 26.882,
+     "end": 27.362
+    }
+   ],
+   "emph": {
+    "alarm": "accent"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Shower steam scatters light the same way, so it can fool the alarm.",
+   "start": 28.364,
+   "end": 32.154,
+   "words": [
+    {
+     "text": "Shower",
+     "start": 28.364,
+     "end": 28.764
+    },
+    {
+     "text": "steam",
+     "start": 28.764,
+     "end": 29.084
+    },
+    {
+     "text": "scatters",
+     "start": 29.084,
+     "end": 29.564
+    },
+    {
+     "text": "light",
+     "start": 29.564,
+     "end": 29.784
+    },
+    {
+     "text": "the",
+     "start": 29.784,
+     "end": 29.964
+    },
+    {
+     "text": "same",
+     "start": 29.964,
+     "end": 30.164
+    },
+    {
+     "text": "way,",
+     "start": 30.164,
+     "end": 30.524
+    },
+    {
+     "text": "so",
+     "start": 30.724,
+     "end": 30.964
+    },
+    {
+     "text": "it",
+     "start": 30.964,
+     "end": 31.104
+    },
+    {
+     "text": "can",
+     "start": 31.104,
+     "end": 31.244
+    },
+    {
+     "text": "fool",
+     "start": 31.244,
+     "end": 31.504
+    },
+    {
+     "text": "the",
+     "start": 31.504,
+     "end": 31.684
+    },
+    {
+     "text": "alarm.",
+     "start": 31.684,
+     "end": 31.984
+    }
+   ],
+   "emph": {
+    "steam": "accent"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So until smoke gets in,",
+   "start": 32.354,
+   "end": 33.774,
+   "words": [
+    {
+     "text": "So",
+     "start": 32.354,
+     "end": 32.534
+    },
+    {
+     "text": "until",
+     "start": 32.534,
+     "end": 32.754
+    },
+    {
+     "text": "smoke",
+     "start": 32.754,
+     "end": 33.094
+    },
+    {
+     "text": "gets",
+     "start": 33.094,
+     "end": 33.314
+    },
+    {
+     "text": "in,",
+     "start": 33.314,
+     "end": 33.594
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

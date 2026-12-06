@@ -1,0 +1,847 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "smoke",
+    "start": 0.16,
+    "end": 0.5
+   },
+   {
+    "text": "alarm",
+    "start": 0.5,
+    "end": 0.84
+   }
+  ],
+  "start": 0.0,
+  "end": 0.84
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "has",
+    "start": 0.84,
+    "end": 1.06
+   },
+   {
+    "text": "a",
+    "start": 1.06,
+    "end": 1.2
+   },
+   {
+    "text": "light",
+    "start": 1.2,
+    "end": 1.38
+   }
+  ],
+  "start": 0.84,
+  "end": 1.38
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "sensor",
+    "start": 1.38,
+    "end": 1.74,
+    "emph": "cold"
+   },
+   {
+    "text": "that",
+    "start": 1.74,
+    "end": 1.98
+   }
+  ],
+  "start": 1.38,
+  "end": 1.98
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "never",
+    "start": 1.98,
+    "end": 2.26
+   },
+   {
+    "text": "sees",
+    "start": 2.26,
+    "end": 2.54
+   },
+   {
+    "text": "its",
+    "start": 2.54,
+    "end": 2.72
+   }
+  ],
+  "start": 1.98,
+  "end": 2.72
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "own",
+    "start": 2.72,
+    "end": 2.9
+   },
+   {
+    "text": "light",
+    "start": 2.9,
+    "end": 3.12
+   }
+  ],
+  "start": 2.72,
+  "end": 3.43
+ },
+ {
+  "line": "chamber",
+  "words": [
+   {
+    "text": "Inside",
+    "start": 3.43,
+    "end": 3.83
+   },
+   {
+    "text": "is",
+    "start": 3.83,
+    "end": 4.03
+   },
+   {
+    "text": "a",
+    "start": 4.03,
+    "end": 4.17
+   }
+  ],
+  "start": 3.43,
+  "end": 4.17
+ },
+ {
+  "line": "chamber",
+  "words": [
+   {
+    "text": "small",
+    "start": 4.17,
+    "end": 4.45
+   },
+   {
+    "text": "dark",
+    "start": 4.45,
+    "end": 4.71
+   }
+  ],
+  "start": 4.17,
+  "end": 4.71
+ },
+ {
+  "line": "chamber",
+  "words": [
+   {
+    "text": "chamber",
+    "start": 4.71,
+    "end": 5.15
+   }
+  ],
+  "start": 4.71,
+  "end": 5.53
+ },
+ {
+  "line": "chamber",
+  "words": [
+   {
+    "text": "walled",
+    "start": 5.53,
+    "end": 6.01
+   },
+   {
+    "text": "by",
+    "start": 6.01,
+    "end": 6.13
+   },
+   {
+    "text": "a",
+    "start": 6.13,
+    "end": 6.27
+   }
+  ],
+  "start": 5.53,
+  "end": 6.27
+ },
+ {
+  "line": "chamber",
+  "words": [
+   {
+    "text": "black",
+    "start": 6.27,
+    "end": 6.53
+   },
+   {
+    "text": "plastic",
+    "start": 6.53,
+    "end": 7.01
+   }
+  ],
+  "start": 6.27,
+  "end": 7.01
+ },
+ {
+  "line": "chamber",
+  "words": [
+   {
+    "text": "maze",
+    "start": 7.01,
+    "end": 7.35,
+    "emph": "accent"
+   }
+  ],
+  "start": 7.01,
+  "end": 7.55
+ },
+ {
+  "line": "maze",
+  "words": [
+   {
+    "text": "The",
+    "start": 7.82,
+    "end": 7.96
+   },
+   {
+    "text": "maze",
+    "start": 7.96,
+    "end": 8.26
+   },
+   {
+    "text": "lets",
+    "start": 8.26,
+    "end": 8.5
+   }
+  ],
+  "start": 7.82,
+  "end": 8.5
+ },
+ {
+  "line": "maze",
+  "words": [
+   {
+    "text": "smoke",
+    "start": 8.5,
+    "end": 8.94
+   },
+   {
+    "text": "in",
+    "start": 8.94,
+    "end": 9.38
+   }
+  ],
+  "start": 8.5,
+  "end": 9.6
+ },
+ {
+  "line": "maze",
+  "words": [
+   {
+    "text": "but",
+    "start": 9.6,
+    "end": 9.84
+   },
+   {
+    "text": "keeps",
+    "start": 9.84,
+    "end": 10.1
+   },
+   {
+    "text": "room",
+    "start": 10.1,
+    "end": 10.36
+   }
+  ],
+  "start": 9.6,
+  "end": 10.36
+ },
+ {
+  "line": "maze",
+  "words": [
+   {
+    "text": "light",
+    "start": 10.36,
+    "end": 10.6
+   },
+   {
+    "text": "out",
+    "start": 10.6,
+    "end": 10.9
+   }
+  ],
+  "start": 10.36,
+  "end": 11.21
+ },
+ {
+  "line": "led",
+  "words": [
+   {
+    "text": "An",
+    "start": 11.21,
+    "end": 11.39
+   },
+   {
+    "text": "infrared",
+    "start": 11.39,
+    "end": 11.93,
+    "emph": "hot"
+   },
+   {
+    "text": "LED",
+    "start": 11.93,
+    "end": 12.71,
+    "emph": "hot"
+   }
+  ],
+  "start": 11.21,
+  "end": 12.71
+ },
+ {
+  "line": "led",
+  "words": [
+   {
+    "text": "fires",
+    "start": 12.71,
+    "end": 13.29
+   },
+   {
+    "text": "a",
+    "start": 13.29,
+    "end": 13.53
+   },
+   {
+    "text": "beam",
+    "start": 13.53,
+    "end": 13.73,
+    "emph": "hot"
+   }
+  ],
+  "start": 12.71,
+  "end": 13.73
+ },
+ {
+  "line": "led",
+  "words": [
+   {
+    "text": "straight",
+    "start": 13.73,
+    "end": 14.09
+   },
+   {
+    "text": "across",
+    "start": 14.09,
+    "end": 14.41
+   }
+  ],
+  "start": 13.73,
+  "end": 14.41
+ },
+ {
+  "line": "led",
+  "words": [
+   {
+    "text": "the",
+    "start": 14.41,
+    "end": 14.61
+   },
+   {
+    "text": "chamber",
+    "start": 14.61,
+    "end": 14.83
+   }
+  ],
+  "start": 14.41,
+  "end": 15.03
+ },
+ {
+  "line": "sensor",
+  "words": [
+   {
+    "text": "The",
+    "start": 15.29,
+    "end": 15.41
+   },
+   {
+    "text": "sensor",
+    "start": 15.41,
+    "end": 15.79,
+    "emph": "cold"
+   },
+   {
+    "text": "sits",
+    "start": 15.79,
+    "end": 16.15
+   }
+  ],
+  "start": 15.29,
+  "end": 16.15
+ },
+ {
+  "line": "sensor",
+  "words": [
+   {
+    "text": "off",
+    "start": 16.15,
+    "end": 16.37
+   },
+   {
+    "text": "to",
+    "start": 16.37,
+    "end": 16.53
+   },
+   {
+    "text": "the",
+    "start": 16.53,
+    "end": 16.65
+   }
+  ],
+  "start": 16.15,
+  "end": 16.65
+ },
+ {
+  "line": "sensor",
+  "words": [
+   {
+    "text": "side",
+    "start": 16.65,
+    "end": 16.97
+   }
+  ],
+  "start": 16.65,
+  "end": 17.15
+ },
+ {
+  "line": "sensor",
+  "words": [
+   {
+    "text": "so",
+    "start": 17.15,
+    "end": 17.21
+   },
+   {
+    "text": "the",
+    "start": 17.21,
+    "end": 17.35
+   },
+   {
+    "text": "beam",
+    "start": 17.35,
+    "end": 17.53
+   }
+  ],
+  "start": 17.15,
+  "end": 17.53
+ },
+ {
+  "line": "sensor",
+  "words": [
+   {
+    "text": "misses",
+    "start": 17.53,
+    "end": 17.81
+   },
+   {
+    "text": "it",
+    "start": 17.81,
+    "end": 18.05
+   }
+  ],
+  "start": 17.53,
+  "end": 18.3
+ },
+ {
+  "line": "smoke",
+  "words": [
+   {
+    "text": "When",
+    "start": 18.3,
+    "end": 18.44
+   },
+   {
+    "text": "smoke",
+    "start": 18.44,
+    "end": 18.74
+   }
+  ],
+  "start": 18.3,
+  "end": 18.74
+ },
+ {
+  "line": "smoke",
+  "words": [
+   {
+    "text": "drifts",
+    "start": 18.74,
+    "end": 19.08
+   },
+   {
+    "text": "in",
+    "start": 19.08,
+    "end": 19.42
+   }
+  ],
+  "start": 18.74,
+  "end": 19.86
+ },
+ {
+  "line": "smoke",
+  "words": [
+   {
+    "text": "each",
+    "start": 19.86,
+    "end": 20.02
+   },
+   {
+    "text": "particle",
+    "start": 20.02,
+    "end": 20.46
+   }
+  ],
+  "start": 19.86,
+  "end": 20.46
+ },
+ {
+  "line": "smoke",
+  "words": [
+   {
+    "text": "scatters",
+    "start": 20.46,
+    "end": 20.9,
+    "emph": "accent"
+   },
+   {
+    "text": "a",
+    "start": 20.9,
+    "end": 21.08
+   }
+  ],
+  "start": 20.46,
+  "end": 21.08
+ },
+ {
+  "line": "smoke",
+  "words": [
+   {
+    "text": "little",
+    "start": 21.08,
+    "end": 21.24
+   },
+   {
+    "text": "light",
+    "start": 21.24,
+    "end": 21.52
+   }
+  ],
+  "start": 21.08,
+  "end": 21.52
+ },
+ {
+  "line": "smoke",
+  "words": [
+   {
+    "text": "sideways",
+    "start": 21.52,
+    "end": 22.0
+   }
+  ],
+  "start": 21.52,
+  "end": 22.2
+ },
+ {
+  "line": "hits",
+  "words": [
+   {
+    "text": "Some",
+    "start": 22.852,
+    "end": 23.072
+   },
+   {
+    "text": "of",
+    "start": 23.072,
+    "end": 23.212
+   },
+   {
+    "text": "it",
+    "start": 23.212,
+    "end": 23.292
+   }
+  ],
+  "start": 22.852,
+  "end": 23.292
+ },
+ {
+  "line": "hits",
+  "words": [
+   {
+    "text": "lands",
+    "start": 23.292,
+    "end": 23.552
+   },
+   {
+    "text": "on",
+    "start": 23.552,
+    "end": 23.752
+   },
+   {
+    "text": "the",
+    "start": 23.752,
+    "end": 23.872
+   }
+  ],
+  "start": 23.292,
+  "end": 23.872
+ },
+ {
+  "line": "hits",
+  "words": [
+   {
+    "text": "sensor",
+    "start": 23.872,
+    "end": 24.112,
+    "emph": "cold"
+   }
+  ],
+  "start": 23.872,
+  "end": 24.542
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Now",
+    "start": 24.542,
+    "end": 24.722
+   },
+   {
+    "text": "the",
+    "start": 24.722,
+    "end": 24.882
+   },
+   {
+    "text": "sensor",
+    "start": 24.882,
+    "end": 25.142
+   }
+  ],
+  "start": 24.542,
+  "end": 25.142
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "sees",
+    "start": 25.142,
+    "end": 25.402
+   },
+   {
+    "text": "its",
+    "start": 25.402,
+    "end": 25.582
+   },
+   {
+    "text": "own",
+    "start": 25.582,
+    "end": 25.762
+   }
+  ],
+  "start": 25.142,
+  "end": 25.762
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "light",
+    "start": 25.762,
+    "end": 26.042
+   }
+  ],
+  "start": 25.762,
+  "end": 26.342
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "and",
+    "start": 26.342,
+    "end": 26.502
+   },
+   {
+    "text": "the",
+    "start": 26.502,
+    "end": 26.602
+   },
+   {
+    "text": "alarm",
+    "start": 26.602,
+    "end": 26.882,
+    "emph": "accent"
+   }
+  ],
+  "start": 26.342,
+  "end": 26.882
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "sounds",
+    "start": 26.882,
+    "end": 27.362
+   }
+  ],
+  "start": 26.882,
+  "end": 27.562
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Shower",
+    "start": 28.364,
+    "end": 28.764
+   },
+   {
+    "text": "steam",
+    "start": 28.764,
+    "end": 29.084,
+    "emph": "accent"
+   }
+  ],
+  "start": 28.364,
+  "end": 29.084
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "scatters",
+    "start": 29.084,
+    "end": 29.564
+   },
+   {
+    "text": "light",
+    "start": 29.564,
+    "end": 29.784
+   }
+  ],
+  "start": 29.084,
+  "end": 29.784
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "the",
+    "start": 29.784,
+    "end": 29.964
+   },
+   {
+    "text": "same",
+    "start": 29.964,
+    "end": 30.164
+   },
+   {
+    "text": "way",
+    "start": 30.164,
+    "end": 30.524
+   }
+  ],
+  "start": 29.784,
+  "end": 30.724
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "so",
+    "start": 30.724,
+    "end": 30.964
+   },
+   {
+    "text": "it",
+    "start": 30.964,
+    "end": 31.104
+   },
+   {
+    "text": "can",
+    "start": 31.104,
+    "end": 31.244
+   }
+  ],
+  "start": 30.724,
+  "end": 31.244
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "fool",
+    "start": 31.244,
+    "end": 31.504
+   },
+   {
+    "text": "the",
+    "start": 31.504,
+    "end": 31.684
+   },
+   {
+    "text": "alarm",
+    "start": 31.684,
+    "end": 31.984
+   }
+  ],
+  "start": 31.244,
+  "end": 32.354
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 32.354,
+    "end": 32.534
+   },
+   {
+    "text": "until",
+    "start": 32.534,
+    "end": 32.754
+   },
+   {
+    "text": "smoke",
+    "start": 32.754,
+    "end": 33.094
+   }
+  ],
+  "start": 32.354,
+  "end": 33.094
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "gets",
+    "start": 33.094,
+    "end": 33.314
+   },
+   {
+    "text": "in",
+    "start": 33.314,
+    "end": 33.594
+   }
+  ],
+  "start": 33.094,
+  "end": 33.844
+ }
+]
