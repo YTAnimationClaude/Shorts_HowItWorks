@@ -1,0 +1,12 @@
+TITLE
+Why escalators have teeth
+
+DESCRIPTION
+The comb at the top of an escalator is not bolted down: if something jams between its teeth and the step, the plate moves, trips a safety switch, and the escalator stops.
+
+Sources: ASME A17.1 / CSA B44, Safety Code for Elevators and Escalators, section 6.1 (escalators): comb plates and step cleats mesh, and a comb-step impact device must stop the escalator when the comb plate is pushed horizontally or vertically by an object caught at the comb; EN 115-1, Safety of escalators and moving walks: comb teeth mesh with the step grooves, and a safety device must stop the escalator when a foreign body is trapped at the comb intersection and moves the comb plate — https://en.wikipedia.org/wiki/Escalator
+
+#howitworks #engineering #escalator
+
+PINNED COMMENT
+Sources: ASME A17.1 / CSA B44 (escalator section, comb-step impact device); EN 115-1 (safety of escalators). Simplified: the plate's movement is exaggerated so it can be seen (real plates move a few millimeters before the switch opens), one switch and one spring are drawn where real escalators have a switch on each side, and there are fewer, wider cleats than on a real step. The switch opens the safety circuit, which cuts the motor and sets the brake.
