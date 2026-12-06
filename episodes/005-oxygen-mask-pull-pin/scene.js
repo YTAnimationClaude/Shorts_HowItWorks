@@ -543,8 +543,7 @@ export default {
     SND(tHit + 0.02, 'clunk', -12, { pitch: 1.4 });
     [0.05, 0.11, 0.19, 0.28].forEach((d, i) => SND(tHit + d, 'tick', -14 - i, { pitch: 2.0 + 0.3 * i, pan: (i % 2 ? 0.35 : -0.35) }));
     SND(tCap + 0.1, 'pop', -13, { pitch: 1.2 });
-    SND(tFlash + 0.05, 'whoosh', -10, { dur: 0.6, reverse: true });
-    SND(tLights + 0.15, 'whoosh', -14, { dur: 0.9 });
+    SND(cue('snap.end') + 0.05, 'whoosh', -15, { dur: 0.6 });               // the core catching, after the line
     cutWhoosh(T.front);
     SND(tCreeps + 0.1, 'whoosh', -17, { dur: 2.2 });
     SND(tBreak + 0.2, 'tick', -13, { pitch: 1.0 });
