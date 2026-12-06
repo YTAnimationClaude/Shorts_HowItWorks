@@ -55,6 +55,9 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-06): no reviewer,
   car door itself outside the landing zone.
 
 ## QA record
-- Automated checks: …
+- Automated checks (final build, 2026-12-06, ElevenLabs "Brian", one take): ALL AUTOMATED CHECKS PASSED — 32.77 s,
+  190.4 wpm (104 words), -14.0 LUFS / -1.7 dBTP, 40/40 captions in sync, speech recogniser 99.0%; every line heard
+  word-for-word in the take.
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: …
+- Frames looked at: stills while building the scene (one fix round on framing and the blade's glow); draft contact
+  sheets before the paid take; final contact sheet; thumbnail (the locked hook, no reveal).

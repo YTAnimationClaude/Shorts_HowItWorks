@@ -1,0 +1,13 @@
+{
+  "approved": true,
+  "publish_at": "2026-12-08 18:00",
+  "youtube": {
+    "title": "Why elevator doors won't open on air",
+    "description": "The doors on each floor have no motor. They stay hooked shut until the car arrives: a blade on the car's door slides between two rollers on the landing door, and when the car door opens, the blade swings the hook free and drags both doors open together.\n\n#howitworks #engineering #elevator",
+    "tags": [],
+    "category_id": "28",
+    "made_for_kids": false,
+    "synthetic_media": false,
+    "thumbnail": "thumbnail.jpg"
+  }
+}
