@@ -1,0 +1,11 @@
+{
+  "title": "Why these pliers grip with no hands",
+  "description": "Locking pliers keep their grip after you let go because a short link inside swings one hair past straight. Past that point the bolt's push only drives it further onto a stop, until the release lever nudges it back.",
+  "hashtags": ["#howitworks", "#engineering", "#tools"],
+  "sources": [
+    "Wikipedia, \"Locking pliers\" (the over-centre action: an adjusting screw in one handle, a link to the other handle, a release lever) — https://en.wikipedia.org/wiki/Locking_pliers",
+    "Sclater & Chironis, \"Mechanisms and Mechanical Devices Sourcebook\" (McGraw-Hill), toggle linkages: a link pushed just past its straight, dead-centre position locks against a stop — https://www.accessengineeringlibrary.com/content/book/9780071704427"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Locking pliers\"; Sclater & Chironis, \"Mechanisms and Mechanical Devices Sourcebook\" (toggle linkages). Simplified: the handles are drawn as plain steel channels without grips, the parts are coloured to tell them apart, the jaws' tiny spring of the bolt and the steel is not shown, and the release lever's shape varies between makers.",
+  "thumbnail": { "cue": "problem:back", "offset": 0.3 }
+}

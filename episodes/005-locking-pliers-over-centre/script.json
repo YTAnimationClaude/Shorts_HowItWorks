@@ -1,0 +1,19 @@
+{
+  "id": "005-locking-pliers-over-centre",
+  "title": "Why these pliers grip with no hands",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "You let go of these pliers, and they keep squeezing.", "emph": { "keep squeezing": "accent" } },
+    { "id": "part",    "text": "Inside the top handle is one short steel bar, called the link.", "emph": { "link": "cold" } },
+    { "id": "problem", "text": "Grip a bolt, and it pushes back, trying to pry the jaws open.", "emph": { "pushes back": "stop" } },
+    { "id": "press",   "text": "The link's back end pushes on a screw. Its front end rides on the lower handle.", "emph": { "screw": "accent", "front end": "accent" } },
+    { "id": "swing",   "text": "Squeeze, and the link and the handle swing into one straight line.", "emph": { "straight line": "accent" } },
+    { "id": "snap",    "text": "Then they snap one hair past straight, onto a stop.", "emph": { "past straight": "accent", "stop": "accent" } },
+    { "id": "payoff",  "text": "Now the bolt's push only locks it harder.", "emph": { "locks it harder": "go" } },
+    { "id": "twist",   "text": "To let go, a small lever nudges the link back over the line.", "emph": { "lever": "hot" } },
+    { "id": "loop",    "text": "And until you pull that lever,", "gap_after": 0.0 }
+  ]
+}
