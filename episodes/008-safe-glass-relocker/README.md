@@ -55,4 +55,11 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-06): no reviewer,
 - "Pinned in place": once fired, relockers stay set until a safe technician opens the door.
 
 ## QA record
-- (filled in after the final build)
+- Automated checks (final build, 2026-12-06, ElevenLabs "Brian", one take, every line heard word-for-word): 32.60 s,
+  184 wpm (100 words), -14.1 LUFS / -2.3 dBTP, 40/40 captions in sync, loop, motion, captions safe, speech in mix
+  100 %: ALL AUTOMATED CHECKS PASSED.
+- Fact review: none (owner's automatic flow, 2026-12-05)
+- Frames looked at: stills every few seconds while building (one fix round: the relocker housings' back plates hid the
+  relockers from inside, the MAIN BOLTS label covered the green arrow, the payoff shot was too tight); the draft contact
+  sheets before the paid take; the final contact sheet of payoff, twist and loop; the thumbnail (the drill going in, hook
+  card on, no reveal).
