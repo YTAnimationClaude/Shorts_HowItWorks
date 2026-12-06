@@ -374,7 +374,7 @@ export default {
         pullMat.opacity = Math.min(1, pullOn);
         const strainLen = 0.5 + 0.06 * Math.sin(t * 9);
         { const h = HANDLE.clone(); h.z += door.position.z - 0.0;
-          pullArrow.setFromTo(h, h.clone().add(V3(0.42 * strainLen, 0.0, 0.62 * strainLen)), 1); pullArrow.visible = pullOn > 0.01; }
+          pullArrow.setFromTo(h, h.clone().add(V3(0.9 * strainLen, 0.04, 0.42 * strainLen)), 1); pullArrow.visible = pullOn > 0.01; }
         const br = blocked ? ramp(t, t < T.part ? tPull : tPullP, (t < T.part ? tPull : tPullP) + 0.15) * (t < T.part ? 1 - ramp(t, T.part - 0.3, T.part) : 1 - ramp(t, T.twist - 0.3, T.twist)) : 0;
         blockRing.o.visible = br > 0.01; blockRing.m.opacity = 0.95 * br; blockRing.m.color.copy(RED);
 
