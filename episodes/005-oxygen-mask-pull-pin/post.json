@@ -1,0 +1,11 @@
+{
+  "title": "Why you must pull the oxygen mask",
+  "description": "An airliner's drop-down oxygen mask gives nothing until you pull it. The tug pulls a pin that fires a chemical oxygen generator, a block of sodium chlorate that releases oxygen as it burns.",
+  "hashtags": ["#howitworks", "#engineering", "#aviation"],
+  "sources": [
+    "Wikipedia, \"Chemical oxygen generator\" (sodium chlorate candle, iron fuel, percussion-cap firing, aircraft passenger oxygen) — https://en.wikipedia.org/wiki/Chemical_oxygen_generator",
+    "FAA, Aviation Maintenance Technician Handbook — Airframe, Volume 2, chapter 16 \"Cabin Environmental Control Systems\": chemical (solid) oxygen generators for passengers, fired when a mask is pulled down, cannot be shut off once started"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Chemical oxygen generator\"; FAA Aviation Maintenance Technician Handbook (Airframe), chapter 16. Simplified: the firing head is drawn much larger than life and with fewer parts; the hot front creeps in seconds here, while a real generator burns for about 12 to 22 minutes; on many aircraft one generator feeds two to four masks, and pulling any one of them starts it. The canister gets very hot and may smell of burning; that is normal.",
+  "thumbnail": { "cue": "part:canister", "offset": 0.3 }
+}

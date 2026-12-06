@@ -1,0 +1,20 @@
+{
+  "id": "005-oxygen-mask-pull-pin",
+  "title": "Why you must pull the oxygen mask",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "Nothing flows from the mask until you pull it toward you.", "emph": { "pull": "accent" } },
+    { "id": "part",    "text": "Above you, its hose runs to a steel canister: a chemical oxygen generator.", "emph": { "oxygen generator": "accent" } },
+    { "id": "problem", "text": "There's no tank of gas, just a solid block waiting to be lit.", "emph": { "no tank": "stop", "solid block": "accent" } },
+    { "id": "striker", "text": "At one end, a spring-loaded striker is held back by a pin.", "emph": { "striker": "cold", "pin": "accent" } },
+    { "id": "tug",     "text": "Your tug pulls a lanyard that yanks the pin out.", "emph": { "lanyard": "accent", "out": "go" }, "gap_after": 0.12 },
+    { "id": "snap",    "text": "Snap. The striker hits a cap, whose flash lights the block.", "emph": { "striker": "cold", "cap": "accent", "flash": "hot" } },
+    { "id": "front",   "text": "A hot front creeps along the block, breaking down sodium chlorate.", "emph": { "hot front": "hot", "sodium chlorate": "accent" } },
+    { "id": "payoff",  "text": "Pure oxygen streams to your mask.", "emph": { "oxygen": "air" } },
+    { "id": "twist",   "text": "The bag may never inflate, but oxygen flows for twelve minutes or more.", "emph": { "oxygen flows": "go" } },
+    { "id": "loop",    "text": "So when the masks drop above you,", "gap_after": 0.0 }
+  ]
+}
