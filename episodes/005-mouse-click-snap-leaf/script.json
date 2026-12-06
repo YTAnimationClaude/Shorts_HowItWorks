@@ -1,0 +1,19 @@
+{
+  "id": "005-mouse-click-snap-leaf",
+  "title": "Why your mouse clicks twice",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.46,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "Your mouse doesn't click once. It clicks twice.", "emph": { "twice": "accent" } },
+    { "id": "switch",  "text": "Under each button sits a tiny switch, and inside it, a thin leaf of springy metal.", "emph": { "switch": "accent", "leaf": "cold" } },
+    { "id": "curve",   "text": "A curved strip in its middle is squeezed tight, holding the leaf up against the top contact.", "emph": { "curved strip": "air", "top contact": "accent" } },
+    { "id": "press",   "text": "Press the button, and the plunger bends the leaf down, slowly building tension.", "emph": { "plunger": "hot" } },
+    { "id": "snap",    "text": "Then it passes its tipping point, and the whole leaf snaps down.", "emph": { "tipping point": "accent", "snaps": "accent" } },
+    { "id": "click",   "text": "Click. The circuit closes.", "emph": { "closes": "go" } },
+    { "id": "release", "text": "Let go, and it flips back up with a second, softer snap.", "emph": { "second": "accent" } },
+    { "id": "slow",    "text": "Press as slowly as you like. It still jumps in a flash.", "emph": { "flash": "accent" } },
+    { "id": "loop",    "text": "So every time you press that button,", "gap_after": 0.0 }
+  ]
+}
