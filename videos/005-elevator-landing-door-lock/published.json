@@ -1,7 +1,7 @@
 {
   "youtube": {
-    "attempts": 2,
+    "attempts": 3,
     "last_error": "POST https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet%2Cstatus -> HTTP 400: b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\\n    \"errors\": [\\n      {\\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\\n        \"domain\": \"youtube.video\",\\n        \"reason\": \"uploadLimitExceeded\"\\n      }\\n    ]\\n  }\\n}\\n'",
-    "last_attempt": "2026-12-06T10:39:52Z"
+    "last_attempt": "2026-12-06T10:41:00Z"
   }
 }
