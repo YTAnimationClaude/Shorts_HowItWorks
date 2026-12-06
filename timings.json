@@ -1,0 +1,732 @@
+{
+ "episode": "008-safe-glass-relocker",
+ "fps": 30,
+ "frames": 978,
+ "duration": 32.6,
+ "words": 100,
+ "wpm": 184.0,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.97,
+  "hook:the": 0.0,
+  "hook:most": 0.1,
+  "hook:fragile": 0.26,
+  "hook:part": 0.68,
+  "hook:of": 0.98,
+  "hook:this": 1.12,
+  "hook:safe": 1.22,
+  "hook:is": 1.52,
+  "hook:a": 1.78,
+  "hook:sheet": 1.94,
+  "hook:of#2": 2.12,
+  "hook:glass": 2.24,
+  "hook:on": 3.24,
+  "hook:purpose": 3.38,
+  "part": 4.17,
+  "part.end": 6.64,
+  "part:it": 4.17,
+  "part:sits": 4.29,
+  "part:right": 4.51,
+  "part:behind": 4.85,
+  "part:the": 5.19,
+  "part:lock": 5.33,
+  "part:inside": 5.77,
+  "part:the#2": 6.11,
+  "part:door": 6.33,
+  "problem": 6.84,
+  "problem.end": 11.371,
+  "problem:normally": 6.84,
+  "problem:once": 7.18,
+  "problem:the": 7.44,
+  "problem:lock": 7.62,
+  "problem:is": 7.82,
+  "problem:beaten": 8.02,
+  "problem:the#2": 8.76,
+  "problem:handle": 8.86,
+  "problem:can": 9.16,
+  "problem:slide": 9.38,
+  "problem:the#3": 9.76,
+  "problem:main": 9.92,
+  "problem:bolts": 10.14,
+  "problem:back": 10.38,
+  "wires": 11.571,
+  "wires.end": 15.921,
+  "wires:so": 11.571,
+  "wires:steel": 11.771,
+  "wires:cables": 12.111,
+  "wires:tie": 12.571,
+  "wires:the": 12.831,
+  "wires:glass": 12.991,
+  "wires:to": 13.291,
+  "wires:springloaded": 13.551,
+  "wires:bolts": 14.051,
+  "wires:called": 14.851,
+  "wires:relockers": 15.131,
+  "drill": 16.121,
+  "drill.end": 19.181,
+  "drill:a": 16.121,
+  "drill:drill": 16.261,
+  "drill:bit": 16.581,
+  "drill:bores": 16.881,
+  "drill:through": 17.281,
+  "drill:the": 17.581,
+  "drill:lock": 17.741,
+  "drill:and": 18.021,
+  "drill:cracks": 18.221,
+  "drill:the#2": 18.501,
+  "drill:glass": 18.701,
+  "fire": 19.381,
+  "fire.end": 23.574,
+  "fire:the": 19.381,
+  "fire:cables": 19.521,
+  "fire:let": 19.801,
+  "fire:go": 20.041,
+  "fire:and": 20.801,
+  "fire:the#2": 20.921,
+  "fire:springs": 21.041,
+  "fire:fire": 21.381,
+  "fire:the#3": 21.821,
+  "fire:relockers": 22.001,
+  "fire:home": 22.541,
+  "payoff": 23.774,
+  "payoff.end": 25.594,
+  "payoff:now": 23.774,
+  "payoff:the": 23.934,
+  "payoff:main": 24.054,
+  "payoff:bolts": 24.294,
+  "payoff:are": 24.614,
+  "payoff:pinned": 24.774,
+  "payoff:in": 24.974,
+  "payoff:place": 25.134,
+  "twist": 25.794,
+  "twist.end": 30.232,
+  "twist:even": 25.794,
+  "twist:with": 26.014,
+  "twist:the": 26.174,
+  "twist:lock": 26.294,
+  "twist:drilled": 26.534,
+  "twist:out": 26.754,
+  "twist:the#2": 27.254,
+  "twist:handle": 27.294,
+  "twist:won't": 27.514,
+  "twist:budge": 27.854,
+  "twist:the#3": 28.654,
+  "twist:door": 28.774,
+  "twist:stays": 28.954,
+  "twist:shut": 29.254,
+  "loop": 30.432,
+  "loop.end": 32.582,
+  "loop:so": 30.432,
+  "loop:next": 30.572,
+  "loop:time": 30.772,
+  "loop:you": 31.032,
+  "loop:see": 31.192,
+  "loop:a": 31.372,
+  "loop:safe": 31.512,
+  "loop:remember": 32.252
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The most fragile part of this safe is a sheet of glass. On purpose.",
+   "start": 0.0,
+   "end": 3.97,
+   "words": [
+    {
+     "text": "The",
+     "start": 0.0,
+     "end": 0.1
+    },
+    {
+     "text": "most",
+     "start": 0.1,
+     "end": 0.26
+    },
+    {
+     "text": "fragile",
+     "start": 0.26,
+     "end": 0.68
+    },
+    {
+     "text": "part",
+     "start": 0.68,
+     "end": 0.98
+    },
+    {
+     "text": "of",
+     "start": 0.98,
+     "end": 1.12
+    },
+    {
+     "text": "this",
+     "start": 1.12,
+     "end": 1.22
+    },
+    {
+     "text": "safe",
+     "start": 1.22,
+     "end": 1.52
+    },
+    {
+     "text": "is",
+     "start": 1.52,
+     "end": 1.78
+    },
+    {
+     "text": "a",
+     "start": 1.78,
+     "end": 1.94
+    },
+    {
+     "text": "sheet",
+     "start": 1.94,
+     "end": 2.12
+    },
+    {
+     "text": "of",
+     "start": 2.12,
+     "end": 2.24
+    },
+    {
+     "text": "glass.",
+     "start": 2.24,
+     "end": 2.64
+    },
+    {
+     "text": "On",
+     "start": 3.24,
+     "end": 3.38
+    },
+    {
+     "text": "purpose.",
+     "start": 3.38,
+     "end": 3.64
+    }
+   ],
+   "emph": {
+    "fragile": "accent",
+    "glass": "cold"
+   }
+  },
+  {
+   "id": "part",
+   "text": "It sits right behind the lock, inside the door.",
+   "start": 4.17,
+   "end": 6.64,
+   "words": [
+    {
+     "text": "It",
+     "start": 4.17,
+     "end": 4.29
+    },
+    {
+     "text": "sits",
+     "start": 4.29,
+     "end": 4.51
+    },
+    {
+     "text": "right",
+     "start": 4.51,
+     "end": 4.85
+    },
+    {
+     "text": "behind",
+     "start": 4.85,
+     "end": 5.19
+    },
+    {
+     "text": "the",
+     "start": 5.19,
+     "end": 5.33
+    },
+    {
+     "text": "lock,",
+     "start": 5.33,
+     "end": 5.63
+    },
+    {
+     "text": "inside",
+     "start": 5.77,
+     "end": 6.11
+    },
+    {
+     "text": "the",
+     "start": 6.11,
+     "end": 6.33
+    },
+    {
+     "text": "door.",
+     "start": 6.33,
+     "end": 6.49
+    }
+   ],
+   "emph": {
+    "lock": "accent"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "Normally, once the lock is beaten, the handle can slide the main bolts back.",
+   "start": 6.84,
+   "end": 11.371,
+   "words": [
+    {
+     "text": "Normally,",
+     "start": 6.84,
+     "end": 7.16
+    },
+    {
+     "text": "once",
+     "start": 7.18,
+     "end": 7.44
+    },
+    {
+     "text": "the",
+     "start": 7.44,
+     "end": 7.62
+    },
+    {
+     "text": "lock",
+     "start": 7.62,
+     "end": 7.82
+    },
+    {
+     "text": "is",
+     "start": 7.82,
+     "end": 8.02
+    },
+    {
+     "text": "beaten,",
+     "start": 8.02,
+     "end": 8.28
+    },
+    {
+     "text": "the",
+     "start": 8.76,
+     "end": 8.86
+    },
+    {
+     "text": "handle",
+     "start": 8.86,
+     "end": 9.16
+    },
+    {
+     "text": "can",
+     "start": 9.16,
+     "end": 9.38
+    },
+    {
+     "text": "slide",
+     "start": 9.38,
+     "end": 9.76
+    },
+    {
+     "text": "the",
+     "start": 9.76,
+     "end": 9.92
+    },
+    {
+     "text": "main",
+     "start": 9.92,
+     "end": 10.14
+    },
+    {
+     "text": "bolts",
+     "start": 10.14,
+     "end": 10.38
+    },
+    {
+     "text": "back.",
+     "start": 10.38,
+     "end": 10.74
+    }
+   ],
+   "emph": {
+    "beaten": "accent",
+    "bolts back": "go"
+   }
+  },
+  {
+   "id": "wires",
+   "text": "So steel cables tie the glass to spring-loaded bolts, called relockers.",
+   "start": 11.571,
+   "end": 15.921,
+   "words": [
+    {
+     "text": "So",
+     "start": 11.571,
+     "end": 11.771
+    },
+    {
+     "text": "steel",
+     "start": 11.771,
+     "end": 12.111
+    },
+    {
+     "text": "cables",
+     "start": 12.111,
+     "end": 12.571
+    },
+    {
+     "text": "tie",
+     "start": 12.571,
+     "end": 12.831
+    },
+    {
+     "text": "the",
+     "start": 12.831,
+     "end": 12.991
+    },
+    {
+     "text": "glass",
+     "start": 12.991,
+     "end": 13.291
+    },
+    {
+     "text": "to",
+     "start": 13.291,
+     "end": 13.551
+    },
+    {
+     "text": "spring-loaded",
+     "start": 13.551,
+     "end": 14.051
+    },
+    {
+     "text": "bolts,",
+     "start": 14.051,
+     "end": 14.571
+    },
+    {
+     "text": "called",
+     "start": 14.851,
+     "end": 15.131
+    },
+    {
+     "text": "relockers.",
+     "start": 15.131,
+     "end": 15.791
+    }
+   ],
+   "emph": {
+    "cables": "accent",
+    "relockers": "hot"
+   }
+  },
+  {
+   "id": "drill",
+   "text": "A drill bit bores through the lock and cracks the glass.",
+   "start": 16.121,
+   "end": 19.181,
+   "words": [
+    {
+     "text": "A",
+     "start": 16.121,
+     "end": 16.261
+    },
+    {
+     "text": "drill",
+     "start": 16.261,
+     "end": 16.581
+    },
+    {
+     "text": "bit",
+     "start": 16.581,
+     "end": 16.881
+    },
+    {
+     "text": "bores",
+     "start": 16.881,
+     "end": 17.281
+    },
+    {
+     "text": "through",
+     "start": 17.281,
+     "end": 17.581
+    },
+    {
+     "text": "the",
+     "start": 17.581,
+     "end": 17.741
+    },
+    {
+     "text": "lock",
+     "start": 17.741,
+     "end": 18.021
+    },
+    {
+     "text": "and",
+     "start": 18.021,
+     "end": 18.221
+    },
+    {
+     "text": "cracks",
+     "start": 18.221,
+     "end": 18.501
+    },
+    {
+     "text": "the",
+     "start": 18.501,
+     "end": 18.701
+    },
+    {
+     "text": "glass.",
+     "start": 18.701,
+     "end": 18.961
+    }
+   ],
+   "emph": {
+    "cracks": "accent"
+   }
+  },
+  {
+   "id": "fire",
+   "text": "The cables let go, and the springs fire the relockers home.",
+   "start": 19.381,
+   "end": 23.574,
+   "words": [
+    {
+     "text": "The",
+     "start": 19.381,
+     "end": 19.521
+    },
+    {
+     "text": "cables",
+     "start": 19.521,
+     "end": 19.801
+    },
+    {
+     "text": "let",
+     "start": 19.801,
+     "end": 20.041
+    },
+    {
+     "text": "go,",
+     "start": 20.041,
+     "end": 20.381
+    },
+    {
+     "text": "and",
+     "start": 20.801,
+     "end": 20.921
+    },
+    {
+     "text": "the",
+     "start": 20.921,
+     "end": 21.041
+    },
+    {
+     "text": "springs",
+     "start": 21.041,
+     "end": 21.381
+    },
+    {
+     "text": "fire",
+     "start": 21.381,
+     "end": 21.821
+    },
+    {
+     "text": "the",
+     "start": 21.821,
+     "end": 22.001
+    },
+    {
+     "text": "relockers",
+     "start": 22.001,
+     "end": 22.541
+    },
+    {
+     "text": "home.",
+     "start": 22.541,
+     "end": 22.821
+    }
+   ],
+   "emph": {
+    "let go": "accent",
+    "relockers": "hot"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Now the main bolts are pinned in place.",
+   "start": 23.774,
+   "end": 25.594,
+   "words": [
+    {
+     "text": "Now",
+     "start": 23.774,
+     "end": 23.934
+    },
+    {
+     "text": "the",
+     "start": 23.934,
+     "end": 24.054
+    },
+    {
+     "text": "main",
+     "start": 24.054,
+     "end": 24.294
+    },
+    {
+     "text": "bolts",
+     "start": 24.294,
+     "end": 24.614
+    },
+    {
+     "text": "are",
+     "start": 24.614,
+     "end": 24.774
+    },
+    {
+     "text": "pinned",
+     "start": 24.774,
+     "end": 24.974
+    },
+    {
+     "text": "in",
+     "start": 24.974,
+     "end": 25.134
+    },
+    {
+     "text": "place.",
+     "start": 25.134,
+     "end": 25.374
+    }
+   ],
+   "emph": {
+    "pinned": "stop"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Even with the lock drilled out, the handle won't budge. The door stays shut.",
+   "start": 25.794,
+   "end": 30.232,
+   "words": [
+    {
+     "text": "Even",
+     "start": 25.794,
+     "end": 26.014
+    },
+    {
+     "text": "with",
+     "start": 26.014,
+     "end": 26.174
+    },
+    {
+     "text": "the",
+     "start": 26.174,
+     "end": 26.294
+    },
+    {
+     "text": "lock",
+     "start": 26.294,
+     "end": 26.534
+    },
+    {
+     "text": "drilled",
+     "start": 26.534,
+     "end": 26.754
+    },
+    {
+     "text": "out,",
+     "start": 26.754,
+     "end": 27.034
+    },
+    {
+     "text": "the",
+     "start": 27.254,
+     "end": 27.294
+    },
+    {
+     "text": "handle",
+     "start": 27.294,
+     "end": 27.514
+    },
+    {
+     "text": "won't",
+     "start": 27.514,
+     "end": 27.854
+    },
+    {
+     "text": "budge.",
+     "start": 27.854,
+     "end": 28.314
+    },
+    {
+     "text": "The",
+     "start": 28.654,
+     "end": 28.774
+    },
+    {
+     "text": "door",
+     "start": 28.774,
+     "end": 28.954
+    },
+    {
+     "text": "stays",
+     "start": 28.954,
+     "end": 29.254
+    },
+    {
+     "text": "shut.",
+     "start": 29.254,
+     "end": 29.594
+    }
+   ],
+   "emph": {
+    "won't budge": "stop",
+    "stays shut": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So next time you see a safe, remember:",
+   "start": 30.432,
+   "end": 32.582,
+   "words": [
+    {
+     "text": "So",
+     "start": 30.432,
+     "end": 30.572
+    },
+    {
+     "text": "next",
+     "start": 30.572,
+     "end": 30.772
+    },
+    {
+     "text": "time",
+     "start": 30.772,
+     "end": 31.032
+    },
+    {
+     "text": "you",
+     "start": 31.032,
+     "end": 31.192
+    },
+    {
+     "text": "see",
+     "start": 31.192,
+     "end": 31.372
+    },
+    {
+     "text": "a",
+     "start": 31.372,
+     "end": 31.512
+    },
+    {
+     "text": "safe,",
+     "start": 31.512,
+     "end": 31.772
+    },
+    {
+     "text": "remember:",
+     "start": 32.252,
+     "end": 32.312
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

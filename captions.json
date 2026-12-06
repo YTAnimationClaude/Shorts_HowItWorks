@@ -1,0 +1,806 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.1
+   },
+   {
+    "text": "most",
+    "start": 0.1,
+    "end": 0.26
+   },
+   {
+    "text": "fragile",
+    "start": 0.26,
+    "end": 0.68,
+    "emph": "accent"
+   }
+  ],
+  "start": 0.0,
+  "end": 0.68
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "part",
+    "start": 0.68,
+    "end": 0.98
+   },
+   {
+    "text": "of",
+    "start": 0.98,
+    "end": 1.12
+   },
+   {
+    "text": "this",
+    "start": 1.12,
+    "end": 1.22
+   }
+  ],
+  "start": 0.68,
+  "end": 1.22
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "safe",
+    "start": 1.22,
+    "end": 1.52
+   },
+   {
+    "text": "is",
+    "start": 1.52,
+    "end": 1.78
+   },
+   {
+    "text": "a",
+    "start": 1.78,
+    "end": 1.94
+   }
+  ],
+  "start": 1.22,
+  "end": 1.94
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "sheet",
+    "start": 1.94,
+    "end": 2.12
+   },
+   {
+    "text": "of",
+    "start": 2.12,
+    "end": 2.24
+   },
+   {
+    "text": "glass",
+    "start": 2.24,
+    "end": 2.64,
+    "emph": "cold"
+   }
+  ],
+  "start": 1.94,
+  "end": 2.84
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "On",
+    "start": 3.24,
+    "end": 3.38
+   },
+   {
+    "text": "purpose",
+    "start": 3.38,
+    "end": 3.64
+   }
+  ],
+  "start": 3.24,
+  "end": 3.84
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "It",
+    "start": 4.17,
+    "end": 4.29
+   },
+   {
+    "text": "sits",
+    "start": 4.29,
+    "end": 4.51
+   },
+   {
+    "text": "right",
+    "start": 4.51,
+    "end": 4.85
+   }
+  ],
+  "start": 4.17,
+  "end": 4.85
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "behind",
+    "start": 4.85,
+    "end": 5.19
+   },
+   {
+    "text": "the",
+    "start": 5.19,
+    "end": 5.33
+   },
+   {
+    "text": "lock",
+    "start": 5.33,
+    "end": 5.63,
+    "emph": "accent"
+   }
+  ],
+  "start": 4.85,
+  "end": 5.77
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "inside",
+    "start": 5.77,
+    "end": 6.11
+   },
+   {
+    "text": "the",
+    "start": 6.11,
+    "end": 6.33
+   },
+   {
+    "text": "door",
+    "start": 6.33,
+    "end": 6.49
+   }
+  ],
+  "start": 5.77,
+  "end": 6.84
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "Normally",
+    "start": 6.84,
+    "end": 7.16
+   }
+  ],
+  "start": 6.84,
+  "end": 7.18
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "once",
+    "start": 7.18,
+    "end": 7.44
+   },
+   {
+    "text": "the",
+    "start": 7.44,
+    "end": 7.62
+   },
+   {
+    "text": "lock",
+    "start": 7.62,
+    "end": 7.82
+   }
+  ],
+  "start": 7.18,
+  "end": 7.82
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "is",
+    "start": 7.82,
+    "end": 8.02
+   },
+   {
+    "text": "beaten",
+    "start": 8.02,
+    "end": 8.28,
+    "emph": "accent"
+   }
+  ],
+  "start": 7.82,
+  "end": 8.48
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "the",
+    "start": 8.76,
+    "end": 8.86
+   },
+   {
+    "text": "handle",
+    "start": 8.86,
+    "end": 9.16
+   },
+   {
+    "text": "can",
+    "start": 9.16,
+    "end": 9.38
+   }
+  ],
+  "start": 8.76,
+  "end": 9.38
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "slide",
+    "start": 9.38,
+    "end": 9.76
+   },
+   {
+    "text": "the",
+    "start": 9.76,
+    "end": 9.92
+   },
+   {
+    "text": "main",
+    "start": 9.92,
+    "end": 10.14
+   }
+  ],
+  "start": 9.38,
+  "end": 10.14
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "bolts",
+    "start": 10.14,
+    "end": 10.38,
+    "emph": "go"
+   },
+   {
+    "text": "back",
+    "start": 10.38,
+    "end": 10.74,
+    "emph": "go"
+   }
+  ],
+  "start": 10.14,
+  "end": 10.94
+ },
+ {
+  "line": "wires",
+  "words": [
+   {
+    "text": "So",
+    "start": 11.571,
+    "end": 11.771
+   },
+   {
+    "text": "steel",
+    "start": 11.771,
+    "end": 12.111
+   },
+   {
+    "text": "cables",
+    "start": 12.111,
+    "end": 12.571,
+    "emph": "accent"
+   }
+  ],
+  "start": 11.571,
+  "end": 12.571
+ },
+ {
+  "line": "wires",
+  "words": [
+   {
+    "text": "tie",
+    "start": 12.571,
+    "end": 12.831
+   },
+   {
+    "text": "the",
+    "start": 12.831,
+    "end": 12.991
+   },
+   {
+    "text": "glass",
+    "start": 12.991,
+    "end": 13.291
+   }
+  ],
+  "start": 12.571,
+  "end": 13.291
+ },
+ {
+  "line": "wires",
+  "words": [
+   {
+    "text": "to",
+    "start": 13.291,
+    "end": 13.551
+   },
+   {
+    "text": "spring-loaded",
+    "start": 13.551,
+    "end": 14.051
+   }
+  ],
+  "start": 13.291,
+  "end": 14.051
+ },
+ {
+  "line": "wires",
+  "words": [
+   {
+    "text": "bolts",
+    "start": 14.051,
+    "end": 14.571
+   }
+  ],
+  "start": 14.051,
+  "end": 14.851
+ },
+ {
+  "line": "wires",
+  "words": [
+   {
+    "text": "called",
+    "start": 14.851,
+    "end": 15.131
+   },
+   {
+    "text": "relockers",
+    "start": 15.131,
+    "end": 15.791,
+    "emph": "hot"
+   }
+  ],
+  "start": 14.851,
+  "end": 16.121
+ },
+ {
+  "line": "drill",
+  "words": [
+   {
+    "text": "A",
+    "start": 16.121,
+    "end": 16.261
+   },
+   {
+    "text": "drill",
+    "start": 16.261,
+    "end": 16.581
+   },
+   {
+    "text": "bit",
+    "start": 16.581,
+    "end": 16.881
+   }
+  ],
+  "start": 16.121,
+  "end": 16.881
+ },
+ {
+  "line": "drill",
+  "words": [
+   {
+    "text": "bores",
+    "start": 16.881,
+    "end": 17.281
+   },
+   {
+    "text": "through",
+    "start": 17.281,
+    "end": 17.581
+   }
+  ],
+  "start": 16.881,
+  "end": 17.581
+ },
+ {
+  "line": "drill",
+  "words": [
+   {
+    "text": "the",
+    "start": 17.581,
+    "end": 17.741
+   },
+   {
+    "text": "lock",
+    "start": 17.741,
+    "end": 18.021
+   },
+   {
+    "text": "and",
+    "start": 18.021,
+    "end": 18.221
+   }
+  ],
+  "start": 17.581,
+  "end": 18.221
+ },
+ {
+  "line": "drill",
+  "words": [
+   {
+    "text": "cracks",
+    "start": 18.221,
+    "end": 18.501,
+    "emph": "accent"
+   },
+   {
+    "text": "the",
+    "start": 18.501,
+    "end": 18.701
+   },
+   {
+    "text": "glass",
+    "start": 18.701,
+    "end": 18.961
+   }
+  ],
+  "start": 18.221,
+  "end": 19.381
+ },
+ {
+  "line": "fire",
+  "words": [
+   {
+    "text": "The",
+    "start": 19.381,
+    "end": 19.521
+   },
+   {
+    "text": "cables",
+    "start": 19.521,
+    "end": 19.801
+   }
+  ],
+  "start": 19.381,
+  "end": 19.801
+ },
+ {
+  "line": "fire",
+  "words": [
+   {
+    "text": "let",
+    "start": 19.801,
+    "end": 20.041,
+    "emph": "accent"
+   },
+   {
+    "text": "go",
+    "start": 20.041,
+    "end": 20.381,
+    "emph": "accent"
+   }
+  ],
+  "start": 19.801,
+  "end": 20.801
+ },
+ {
+  "line": "fire",
+  "words": [
+   {
+    "text": "and",
+    "start": 20.801,
+    "end": 20.921
+   },
+   {
+    "text": "the",
+    "start": 20.921,
+    "end": 21.041
+   },
+   {
+    "text": "springs",
+    "start": 21.041,
+    "end": 21.381
+   }
+  ],
+  "start": 20.801,
+  "end": 21.381
+ },
+ {
+  "line": "fire",
+  "words": [
+   {
+    "text": "fire",
+    "start": 21.381,
+    "end": 21.821
+   },
+   {
+    "text": "the",
+    "start": 21.821,
+    "end": 22.001
+   }
+  ],
+  "start": 21.381,
+  "end": 22.001
+ },
+ {
+  "line": "fire",
+  "words": [
+   {
+    "text": "relockers",
+    "start": 22.001,
+    "end": 22.541,
+    "emph": "hot"
+   },
+   {
+    "text": "home",
+    "start": 22.541,
+    "end": 22.821
+   }
+  ],
+  "start": 22.001,
+  "end": 23.021
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Now",
+    "start": 23.774,
+    "end": 23.934
+   },
+   {
+    "text": "the",
+    "start": 23.934,
+    "end": 24.054
+   },
+   {
+    "text": "main",
+    "start": 24.054,
+    "end": 24.294
+   }
+  ],
+  "start": 23.774,
+  "end": 24.294
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "bolts",
+    "start": 24.294,
+    "end": 24.614
+   },
+   {
+    "text": "are",
+    "start": 24.614,
+    "end": 24.774
+   },
+   {
+    "text": "pinned",
+    "start": 24.774,
+    "end": 24.974,
+    "emph": "stop"
+   }
+  ],
+  "start": 24.294,
+  "end": 24.974
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "in",
+    "start": 24.974,
+    "end": 25.134
+   },
+   {
+    "text": "place",
+    "start": 25.134,
+    "end": 25.374
+   }
+  ],
+  "start": 24.974,
+  "end": 25.794
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Even",
+    "start": 25.794,
+    "end": 26.014
+   },
+   {
+    "text": "with",
+    "start": 26.014,
+    "end": 26.174
+   },
+   {
+    "text": "the",
+    "start": 26.174,
+    "end": 26.294
+   }
+  ],
+  "start": 25.794,
+  "end": 26.294
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "lock",
+    "start": 26.294,
+    "end": 26.534
+   },
+   {
+    "text": "drilled",
+    "start": 26.534,
+    "end": 26.754
+   },
+   {
+    "text": "out",
+    "start": 26.754,
+    "end": 27.034
+   }
+  ],
+  "start": 26.294,
+  "end": 27.254
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "the",
+    "start": 27.254,
+    "end": 27.294
+   },
+   {
+    "text": "handle",
+    "start": 27.294,
+    "end": 27.514
+   }
+  ],
+  "start": 27.254,
+  "end": 27.514
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "won't",
+    "start": 27.514,
+    "end": 27.854,
+    "emph": "stop"
+   },
+   {
+    "text": "budge",
+    "start": 27.854,
+    "end": 28.314,
+    "emph": "stop"
+   }
+  ],
+  "start": 27.514,
+  "end": 28.654
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "The",
+    "start": 28.654,
+    "end": 28.774
+   },
+   {
+    "text": "door",
+    "start": 28.774,
+    "end": 28.954
+   }
+  ],
+  "start": 28.654,
+  "end": 28.954
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "stays",
+    "start": 28.954,
+    "end": 29.254,
+    "emph": "stop"
+   },
+   {
+    "text": "shut",
+    "start": 29.254,
+    "end": 29.594,
+    "emph": "stop"
+   }
+  ],
+  "start": 28.954,
+  "end": 29.794
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 30.432,
+    "end": 30.572
+   },
+   {
+    "text": "next",
+    "start": 30.572,
+    "end": 30.772
+   },
+   {
+    "text": "time",
+    "start": 30.772,
+    "end": 31.032
+   }
+  ],
+  "start": 30.432,
+  "end": 31.032
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you",
+    "start": 31.032,
+    "end": 31.192
+   },
+   {
+    "text": "see",
+    "start": 31.192,
+    "end": 31.372
+   },
+   {
+    "text": "a",
+    "start": 31.372,
+    "end": 31.512
+   }
+  ],
+  "start": 31.032,
+  "end": 31.512
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "safe",
+    "start": 31.512,
+    "end": 31.772
+   }
+  ],
+  "start": 31.512,
+  "end": 31.972
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "remember",
+    "start": 32.252,
+    "end": 32.312
+   }
+  ],
+  "start": 32.252,
+  "end": 32.562
+ }
+]
