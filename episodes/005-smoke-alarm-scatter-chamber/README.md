@@ -57,7 +57,10 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-06): no reviewer,
 - The alarm decides when the scattered light passes a threshold; that threshold is not drawn.
 
 ## QA record
-- Automated checks: (filled after the final build)
+- Automated checks (final build, 2026-12-06, ElevenLabs "Brian", one take): ALL AUTOMATED CHECKS PASSED — 33.80 s,
+  185 wpm (104 words), -14.0 LUFS / -2.5 dBTP, 44/44 captions in sync, speech recogniser 100%, every line heard
+  word-for-word.
 - Fact review: none (owner's automatic flow, 2026-12-05)
 - Frames looked at: stills every 0.5–2 s while building (one fix round: a visible sensor block and LED, particles kept
-  inside the maze, a wider shot for the room light and the air).
+  inside the maze, a wider shot for the room light and the air); draft contact sheets before the paid take; final
+  contact sheet of the opening; thumbnail (the beam passing the sensor's view, no reveal).

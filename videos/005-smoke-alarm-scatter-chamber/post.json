@@ -1,0 +1,13 @@
+{
+  "approved": true,
+  "publish_at": "2026-12-08 10:00",
+  "youtube": {
+    "title": "Your smoke alarm can't see its own light",
+    "description": "An optical smoke alarm hides its light sensor off to the side of its own beam, inside a dark maze. Only particles in the air, like smoke, scatter that light onto the sensor and set it off.\n\n#howitworks #engineering #smokealarm",
+    "tags": [],
+    "category_id": "28",
+    "made_for_kids": false,
+    "synthetic_media": false,
+    "thumbnail": "thumbnail.jpg"
+  }
+}
