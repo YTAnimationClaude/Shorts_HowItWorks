@@ -1,0 +1,11 @@
+{
+  "title": "Why your shower won't scald you",
+  "description": "A thermostatic shower mixer hides a capsule of wax in the mixed water. When the water gets hotter the wax expands and slides a shuttle that lets in less hot and more cold, so the temperature stays put.",
+  "hashtags": ["#howitworks", "#engineering", "#bathroom"],
+  "sources": [
+    "Wikipedia, \"Thermostatic mixing valve\" (wax-element thermostat sliding a piston between hot and cold ports; fail-safe shut-off of the hot supply) — https://en.wikipedia.org/wiki/Thermostatic_mixing_valve",
+    "Wikipedia, \"Thermostat\" (wax pellet thermostats: wax in a sealed cylinder expands on heating and pushes a plunger) — https://en.wikipedia.org/wiki/Thermostat"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Thermostatic mixing valve\" and \"Thermostat\" (wax pellet element). Simplified: the cartridge is drawn far larger than life and the wax reacts in a second here; in a real element the wax squeezes a rubber diaphragm and plug that push the piston, rather than flowing into the neck; the piston rests on the spindle the dial turns, so it is the capsule and shuttle that move; when the cold fails, the hot is shut to a trickle at most, as safety standards require.",
+  "thumbnail": { "cue": "hook:flushes", "offset": 0.2 }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "005-thermostatic-shower-wax",
+  "title": "Why your shower won't scald you",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "Your shower doesn't flinch when someone flushes. Something inside is fighting back.", "emph": { "fighting back": "accent" } },
+    { "id": "part",    "text": "Behind the dial, hot and cold water meet at a sliding sleeve called the shuttle.", "emph": { "hot": "hot", "cold": "cold", "shuttle": "accent" } },
+    { "id": "problem", "text": "A flush steals cold water, so the mix starts getting hotter.", "emph": { "hotter": "hot" } },
+    { "id": "wax",     "text": "But that mix flows straight over a sealed capsule packed with wax.", "emph": { "capsule": "accent", "wax": "accent" } },
+    { "id": "expand",  "text": "As the water warms, the wax expands and pushes out a piston.", "emph": { "expands": "accent", "piston": "accent" } },
+    { "id": "shove",   "text": "That shoves the shuttle over: the hot gap narrows, the cold gap widens.", "emph": { "narrows": "hot", "widens": "cold" } },
+    { "id": "payoff",  "text": "The water cools right back to your setting.", "emph": { "setting": "go" } },
+    { "id": "twist",   "text": "And if the cold fails completely, the wax pushes the hot side shut.", "emph": { "shut": "stop" } },
+    { "id": "loop",    "text": "So while you're rinsing off,", "gap_after": 0.0 }
+  ]
+}
