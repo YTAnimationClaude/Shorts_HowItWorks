@@ -1,10 +1,10 @@
 {
  "episode": "010-pressure-cooker-lid-lock",
  "fps": 30,
- "frames": 871,
- "duration": 29.033333333333335,
+ "frames": 919,
+ "duration": 30.633333333333333,
  "words": 99,
- "wpm": 204.6,
+ "wpm": 193.9,
  "cues": {
   "hook": 0.0,
   "hook.end": 3.34,
@@ -13,116 +13,116 @@
   "hook:you": 0.66,
   "hook:twist": 0.84,
   "hook:a": 1.4,
-  "hook:pressure": 1.46,
+  "hook:pressure": 1.48,
   "hook:cooker": 1.7,
   "hook:won't": 2.02,
   "hook:open": 2.32,
   "hook:while": 2.58,
   "hook:it's": 2.78,
   "hook:cooking": 2.96,
-  "part": 3.54,
-  "part.end": 6.71,
-  "part:the": 3.54,
-  "part:lid": 3.66,
-  "part:twists": 3.86,
-  "part:on": 4.2,
-  "part:and": 4.7,
-  "part:its": 4.72,
-  "part:tabs": 4.86,
-  "part:slide": 5.24,
-  "part:under": 5.58,
-  "part:tabs#2": 5.78,
-  "part:on#2": 6.1,
-  "part:the#2": 6.26,
-  "part:pot": 6.36,
-  "problem": 6.91,
-  "problem.end": 9.852,
-  "problem:open": 6.91,
-  "problem:it": 7.15,
-  "problem:now": 7.29,
-  "problem:and": 7.71,
-  "problem:the": 7.73,
-  "problem:steam": 7.81,
-  "problem:inside": 8.09,
-  "problem:would": 8.51,
-  "problem:blast": 8.71,
-  "problem:out": 8.97,
-  "pin": 10.052,
-  "pin.end": 14.072,
-  "pin:so": 10.052,
-  "pin:the": 10.232,
-  "pin:lid": 10.392,
-  "pin:hides": 10.592,
-  "pin:a": 10.912,
-  "pin:tiny": 11.092,
-  "pin:pin": 11.352,
-  "pin:sitting": 12.172,
-  "pin:loose": 12.532,
-  "pin:in": 12.812,
-  "pin:a#2": 13.052,
-  "pin:hole": 13.132,
-  "pin:near": 13.312,
-  "pin:the#2": 13.512,
-  "pin:rim": 13.672,
-  "rise": 14.272,
-  "rise.end": 17.122,
-  "rise:as": 14.272,
-  "rise:pressure": 14.432,
-  "rise:builds": 14.732,
-  "rise:the": 15.372,
-  "rise:steam": 15.392,
-  "rise:pushes": 15.672,
-  "rise:that": 16.072,
-  "rise:pin": 16.352,
-  "rise:straight": 16.572,
-  "rise:up": 16.872,
-  "lock": 17.322,
-  "lock.end": 20.952,
-  "lock:it": 17.322,
-  "lock:rises": 17.442,
-  "lock:into": 17.842,
-  "lock:a": 18.162,
-  "lock:notch": 18.322,
-  "lock:in": 18.562,
-  "lock:the": 18.762,
-  "lock:pot's": 18.862,
-  "lock:handle": 19.222,
-  "lock:so": 19.642,
-  "lock:the#2": 19.882,
-  "lock:lid": 20.022,
-  "lock:can't": 20.202,
-  "lock:turn": 20.542,
-  "payoff": 21.152,
-  "payoff.end": 22.972,
-  "payoff:the": 21.152,
-  "payoff:steam": 21.272,
-  "payoff:locks": 21.572,
-  "payoff:the#2": 21.932,
-  "payoff:lid": 22.172,
-  "payoff:itself": 22.332,
-  "twist": 23.172,
-  "twist.end": 27.072,
-  "twist:let": 23.172,
-  "twist:the": 23.312,
-  "twist:steam": 23.452,
-  "twist:out": 23.692,
-  "twist:and": 24.352,
-  "twist:the#2": 24.372,
-  "twist:pin": 24.492,
-  "twist:drops": 24.692,
-  "twist:now": 25.752,
-  "twist:the#3": 25.912,
-  "twist:lid": 26.072,
-  "twist:turns": 26.232,
-  "twist:free": 26.532,
-  "loop": 27.272,
-  "loop.end": 29.002,
-  "loop:but": 27.272,
-  "loop:until": 27.392,
-  "loop:that": 27.692,
-  "loop:little": 27.912,
-  "loop:pin": 28.152,
-  "loop:drops": 28.412
+  "part": 3.74,
+  "part.end": 6.91,
+  "part:the": 3.74,
+  "part:lid": 3.86,
+  "part:twists": 4.06,
+  "part:on": 4.38,
+  "part:and": 4.9,
+  "part:its": 4.92,
+  "part:tabs": 5.06,
+  "part:slide": 5.44,
+  "part:under": 5.78,
+  "part:tabs#2": 5.98,
+  "part:on#2": 6.3,
+  "part:the#2": 6.46,
+  "part:pot": 6.56,
+  "problem": 7.31,
+  "problem.end": 10.252,
+  "problem:open": 7.31,
+  "problem:it": 7.55,
+  "problem:now": 7.69,
+  "problem:and": 8.11,
+  "problem:the": 8.13,
+  "problem:steam": 8.23,
+  "problem:inside": 8.49,
+  "problem:would": 8.89,
+  "problem:blast": 9.11,
+  "problem:out": 9.37,
+  "pin": 10.652,
+  "pin.end": 14.672,
+  "pin:so": 10.652,
+  "pin:the": 10.832,
+  "pin:lid": 10.992,
+  "pin:hides": 11.192,
+  "pin:a": 11.512,
+  "pin:tiny": 11.712,
+  "pin:pin": 11.952,
+  "pin:sitting": 12.772,
+  "pin:loose": 13.132,
+  "pin:in": 13.412,
+  "pin:a#2": 13.652,
+  "pin:hole": 13.732,
+  "pin:near": 13.912,
+  "pin:the#2": 14.112,
+  "pin:rim": 14.272,
+  "rise": 15.072,
+  "rise.end": 17.922,
+  "rise:as": 15.072,
+  "rise:pressure": 15.232,
+  "rise:builds": 15.552,
+  "rise:the": 16.172,
+  "rise:steam": 16.192,
+  "rise:pushes": 16.472,
+  "rise:that": 16.872,
+  "rise:pin": 17.152,
+  "rise:straight": 17.372,
+  "rise:up": 17.672,
+  "lock": 18.322,
+  "lock.end": 21.952,
+  "lock:it": 18.322,
+  "lock:rises": 18.442,
+  "lock:into": 18.842,
+  "lock:a": 19.162,
+  "lock:notch": 19.322,
+  "lock:in": 19.562,
+  "lock:the": 19.762,
+  "lock:pot's": 19.862,
+  "lock:handle": 20.222,
+  "lock:so": 20.642,
+  "lock:the#2": 20.882,
+  "lock:lid": 21.022,
+  "lock:can't": 21.202,
+  "lock:turn": 21.542,
+  "payoff": 22.352,
+  "payoff.end": 24.172,
+  "payoff:the": 22.352,
+  "payoff:steam": 22.472,
+  "payoff:locks": 22.772,
+  "payoff:the#2": 23.132,
+  "payoff:lid": 23.372,
+  "payoff:itself": 23.532,
+  "twist": 24.572,
+  "twist.end": 28.472,
+  "twist:let": 24.572,
+  "twist:the": 24.712,
+  "twist:steam": 24.852,
+  "twist:out": 25.072,
+  "twist:and": 25.752,
+  "twist:the#2": 25.772,
+  "twist:pin": 25.892,
+  "twist:drops": 26.092,
+  "twist:now": 27.152,
+  "twist:the#3": 27.312,
+  "twist:lid": 27.472,
+  "twist:turns": 27.632,
+  "twist:free": 27.932,
+  "loop": 28.872,
+  "loop.end": 30.602,
+  "loop:but": 28.872,
+  "loop:until": 28.992,
+  "loop:that": 29.292,
+  "loop:little": 29.512,
+  "loop:pin": 29.752,
+  "loop:drops": 30.012
  },
  "lines": [
   {
@@ -154,11 +154,11 @@
     {
      "text": "a",
      "start": 1.4,
-     "end": 1.46
+     "end": 1.48
     },
     {
      "text": "pressure",
-     "start": 1.46,
+     "start": 1.48,
      "end": 1.7
     },
     {
@@ -189,7 +189,7 @@
     {
      "text": "cooking.",
      "start": 2.96,
-     "end": 3.16
+     "end": 3.18
     }
    ],
    "emph": {
@@ -199,73 +199,73 @@
   {
    "id": "part",
    "text": "The lid twists on, and its tabs slide under tabs on the pot.",
-   "start": 3.54,
-   "end": 6.71,
+   "start": 3.74,
+   "end": 6.91,
    "words": [
     {
      "text": "The",
-     "start": 3.54,
-     "end": 3.66
-    },
-    {
-     "text": "lid",
-     "start": 3.66,
+     "start": 3.74,
      "end": 3.86
     },
     {
-     "text": "twists",
+     "text": "lid",
      "start": 3.86,
-     "end": 4.2
+     "end": 4.06
+    },
+    {
+     "text": "twists",
+     "start": 4.06,
+     "end": 4.38
     },
     {
      "text": "on,",
-     "start": 4.2,
-     "end": 4.56
+     "start": 4.38,
+     "end": 4.76
     },
     {
      "text": "and",
-     "start": 4.7,
-     "end": 4.74
+     "start": 4.9,
+     "end": 4.94
     },
     {
      "text": "its",
-     "start": 4.72,
-     "end": 4.86
+     "start": 4.92,
+     "end": 5.06
     },
     {
      "text": "tabs",
-     "start": 4.86,
-     "end": 5.24
+     "start": 5.06,
+     "end": 5.44
     },
     {
      "text": "slide",
-     "start": 5.24,
-     "end": 5.58
-    },
-    {
-     "text": "under",
-     "start": 5.58,
+     "start": 5.44,
      "end": 5.78
     },
     {
-     "text": "tabs",
+     "text": "under",
      "start": 5.78,
-     "end": 6.1
+     "end": 5.98
+    },
+    {
+     "text": "tabs",
+     "start": 5.98,
+     "end": 6.3
     },
     {
      "text": "on",
-     "start": 6.1,
-     "end": 6.26
+     "start": 6.3,
+     "end": 6.46
     },
     {
      "text": "the",
-     "start": 6.26,
-     "end": 6.36
+     "start": 6.46,
+     "end": 6.56
     },
     {
      "text": "pot.",
-     "start": 6.36,
-     "end": 6.58
+     "start": 6.56,
+     "end": 6.78
     }
    ],
    "emph": {
@@ -275,58 +275,58 @@
   {
    "id": "problem",
    "text": "Open it now, and the steam inside would blast out.",
-   "start": 6.91,
-   "end": 9.852,
+   "start": 7.31,
+   "end": 10.252,
    "words": [
     {
      "text": "Open",
-     "start": 6.91,
-     "end": 7.15
+     "start": 7.31,
+     "end": 7.55
     },
     {
      "text": "it",
-     "start": 7.15,
-     "end": 7.29
+     "start": 7.55,
+     "end": 7.69
     },
     {
      "text": "now,",
-     "start": 7.29,
-     "end": 7.57
+     "start": 7.69,
+     "end": 7.97
     },
     {
      "text": "and",
-     "start": 7.71,
-     "end": 7.75
+     "start": 8.11,
+     "end": 8.15
     },
     {
      "text": "the",
-     "start": 7.73,
-     "end": 7.81
+     "start": 8.13,
+     "end": 8.23
     },
     {
      "text": "steam",
-     "start": 7.81,
-     "end": 8.09
+     "start": 8.23,
+     "end": 8.49
     },
     {
      "text": "inside",
-     "start": 8.09,
-     "end": 8.51
+     "start": 8.49,
+     "end": 8.89
     },
     {
      "text": "would",
-     "start": 8.51,
-     "end": 8.71
+     "start": 8.89,
+     "end": 9.11
     },
     {
      "text": "blast",
-     "start": 8.71,
-     "end": 8.97
+     "start": 9.11,
+     "end": 9.37
     },
     {
      "text": "out.",
-     "start": 8.97,
-     "end": 9.31
+     "start": 9.37,
+     "end": 9.71
     }
    ],
    "emph": {
@@ -337,83 +337,83 @@
   {
    "id": "pin",
    "text": "So the lid hides a tiny pin, sitting loose in a hole near the rim.",
-   "start": 10.052,
-   "end": 14.072,
+   "start": 10.652,
+   "end": 14.672,
    "words": [
     {
      "text": "So",
-     "start": 10.052,
-     "end": 10.232
+     "start": 10.652,
+     "end": 10.832
     },
     {
      "text": "the",
-     "start": 10.232,
-     "end": 10.392
+     "start": 10.832,
+     "end": 10.992
     },
     {
      "text": "lid",
-     "start": 10.392,
-     "end": 10.592
+     "start": 10.992,
+     "end": 11.192
     },
     {
      "text": "hides",
-     "start": 10.592,
-     "end": 10.912
+     "start": 11.192,
+     "end": 11.512
     },
     {
      "text": "a",
-     "start": 10.912,
-     "end": 11.092
+     "start": 11.512,
+     "end": 11.712
     },
     {
      "text": "tiny",
-     "start": 11.092,
-     "end": 11.352
+     "start": 11.712,
+     "end": 11.952
     },
     {
      "text": "pin,",
-     "start": 11.352,
-     "end": 11.832
+     "start": 11.952,
+     "end": 12.432
     },
     {
      "text": "sitting",
-     "start": 12.172,
-     "end": 12.532
-    },
-    {
-     "text": "loose",
-     "start": 12.532,
-     "end": 12.812
-    },
-    {
-     "text": "in",
-     "start": 12.812,
-     "end": 13.052
-    },
-    {
-     "text": "a",
-     "start": 13.052,
+     "start": 12.772,
      "end": 13.132
     },
     {
-     "text": "hole",
+     "text": "loose",
      "start": 13.132,
-     "end": 13.312
+     "end": 13.412
+    },
+    {
+     "text": "in",
+     "start": 13.412,
+     "end": 13.652
+    },
+    {
+     "text": "a",
+     "start": 13.652,
+     "end": 13.732
+    },
+    {
+     "text": "hole",
+     "start": 13.732,
+     "end": 13.912
     },
     {
      "text": "near",
-     "start": 13.312,
-     "end": 13.512
+     "start": 13.912,
+     "end": 14.112
     },
     {
      "text": "the",
-     "start": 13.512,
-     "end": 13.672
+     "start": 14.112,
+     "end": 14.272
     },
     {
      "text": "rim.",
-     "start": 13.672,
-     "end": 13.872
+     "start": 14.272,
+     "end": 14.472
     }
    ],
    "emph": {
@@ -423,58 +423,58 @@
   {
    "id": "rise",
    "text": "As pressure builds, the steam pushes that pin straight up.",
-   "start": 14.272,
-   "end": 17.122,
+   "start": 15.072,
+   "end": 17.922,
    "words": [
     {
      "text": "As",
-     "start": 14.272,
-     "end": 14.432
+     "start": 15.072,
+     "end": 15.232
     },
     {
      "text": "pressure",
-     "start": 14.432,
-     "end": 14.732
+     "start": 15.232,
+     "end": 15.552
     },
     {
      "text": "builds,",
-     "start": 14.732,
-     "end": 15.132
+     "start": 15.552,
+     "end": 15.932
     },
     {
      "text": "the",
-     "start": 15.372,
-     "end": 15.412
+     "start": 16.172,
+     "end": 16.212
     },
     {
      "text": "steam",
-     "start": 15.392,
-     "end": 15.672
+     "start": 16.192,
+     "end": 16.472
     },
     {
      "text": "pushes",
-     "start": 15.672,
-     "end": 16.072
-    },
-    {
-     "text": "that",
-     "start": 16.072,
-     "end": 16.352
-    },
-    {
-     "text": "pin",
-     "start": 16.352,
-     "end": 16.572
-    },
-    {
-     "text": "straight",
-     "start": 16.572,
+     "start": 16.472,
      "end": 16.872
     },
     {
-     "text": "up.",
+     "text": "that",
      "start": 16.872,
-     "end": 17.092
+     "end": 17.152
+    },
+    {
+     "text": "pin",
+     "start": 17.152,
+     "end": 17.372
+    },
+    {
+     "text": "straight",
+     "start": 17.372,
+     "end": 17.672
+    },
+    {
+     "text": "up.",
+     "start": 17.672,
+     "end": 17.892
     }
    ],
    "emph": {
@@ -485,78 +485,78 @@
   {
    "id": "lock",
    "text": "It rises into a notch in the pot's handle, so the lid can't turn.",
-   "start": 17.322,
-   "end": 20.952,
+   "start": 18.322,
+   "end": 21.952,
    "words": [
     {
      "text": "It",
-     "start": 17.322,
-     "end": 17.442
+     "start": 18.322,
+     "end": 18.442
     },
     {
      "text": "rises",
-     "start": 17.442,
-     "end": 17.842
+     "start": 18.442,
+     "end": 18.842
     },
     {
      "text": "into",
-     "start": 17.842,
-     "end": 18.162
+     "start": 18.842,
+     "end": 19.162
     },
     {
      "text": "a",
-     "start": 18.162,
-     "end": 18.322
+     "start": 19.162,
+     "end": 19.322
     },
     {
      "text": "notch",
-     "start": 18.322,
-     "end": 18.562
+     "start": 19.322,
+     "end": 19.562
     },
     {
      "text": "in",
-     "start": 18.562,
-     "end": 18.762
+     "start": 19.562,
+     "end": 19.762
     },
     {
      "text": "the",
-     "start": 18.762,
-     "end": 18.862
+     "start": 19.762,
+     "end": 19.862
     },
     {
      "text": "pot's",
-     "start": 18.862,
-     "end": 19.222
+     "start": 19.862,
+     "end": 20.222
     },
     {
      "text": "handle,",
-     "start": 19.222,
-     "end": 19.482
+     "start": 20.222,
+     "end": 20.482
     },
     {
      "text": "so",
-     "start": 19.642,
-     "end": 19.882
+     "start": 20.642,
+     "end": 20.882
     },
     {
      "text": "the",
-     "start": 19.882,
-     "end": 20.022
+     "start": 20.882,
+     "end": 21.022
     },
     {
      "text": "lid",
-     "start": 20.022,
-     "end": 20.202
+     "start": 21.022,
+     "end": 21.202
     },
     {
      "text": "can't",
-     "start": 20.202,
-     "end": 20.542
+     "start": 21.202,
+     "end": 21.542
     },
     {
      "text": "turn.",
-     "start": 20.542,
-     "end": 20.762
+     "start": 21.542,
+     "end": 21.762
     }
    ],
    "emph": {
@@ -567,38 +567,38 @@
   {
    "id": "payoff",
    "text": "The steam locks the lid itself.",
-   "start": 21.152,
-   "end": 22.972,
+   "start": 22.352,
+   "end": 24.172,
    "words": [
     {
      "text": "The",
-     "start": 21.152,
-     "end": 21.272
+     "start": 22.352,
+     "end": 22.472
     },
     {
      "text": "steam",
-     "start": 21.272,
-     "end": 21.572
+     "start": 22.472,
+     "end": 22.772
     },
     {
      "text": "locks",
-     "start": 21.572,
-     "end": 21.932
+     "start": 22.772,
+     "end": 23.132
     },
     {
      "text": "the",
-     "start": 21.932,
-     "end": 22.172
+     "start": 23.132,
+     "end": 23.372
     },
     {
      "text": "lid",
-     "start": 22.172,
-     "end": 22.332
+     "start": 23.372,
+     "end": 23.532
     },
     {
      "text": "itself.",
-     "start": 22.332,
-     "end": 22.732
+     "start": 23.532,
+     "end": 23.932
     }
    ],
    "emph": {
@@ -608,73 +608,73 @@
   {
    "id": "twist",
    "text": "Let the steam out, and the pin drops. Now the lid turns free.",
-   "start": 23.172,
-   "end": 27.072,
+   "start": 24.572,
+   "end": 28.472,
    "words": [
     {
      "text": "Let",
-     "start": 23.172,
-     "end": 23.312
+     "start": 24.572,
+     "end": 24.712
     },
     {
      "text": "the",
-     "start": 23.312,
-     "end": 23.452
+     "start": 24.712,
+     "end": 24.852
     },
     {
      "text": "steam",
-     "start": 23.452,
-     "end": 23.692
+     "start": 24.852,
+     "end": 25.072
     },
     {
      "text": "out,",
-     "start": 23.692,
-     "end": 24.012
+     "start": 25.072,
+     "end": 25.412
     },
     {
      "text": "and",
-     "start": 24.352,
-     "end": 24.392
+     "start": 25.752,
+     "end": 25.792
     },
     {
      "text": "the",
-     "start": 24.372,
-     "end": 24.492
+     "start": 25.772,
+     "end": 25.892
     },
     {
      "text": "pin",
-     "start": 24.492,
-     "end": 24.692
+     "start": 25.892,
+     "end": 26.092
     },
     {
      "text": "drops.",
-     "start": 24.692,
-     "end": 25.092
+     "start": 26.092,
+     "end": 26.492
     },
     {
      "text": "Now",
-     "start": 25.752,
-     "end": 25.912
+     "start": 27.152,
+     "end": 27.312
     },
     {
      "text": "the",
-     "start": 25.912,
-     "end": 26.072
+     "start": 27.312,
+     "end": 27.472
     },
     {
      "text": "lid",
-     "start": 26.072,
-     "end": 26.232
+     "start": 27.472,
+     "end": 27.632
     },
     {
      "text": "turns",
-     "start": 26.232,
-     "end": 26.532
+     "start": 27.632,
+     "end": 27.932
     },
     {
      "text": "free.",
-     "start": 26.532,
-     "end": 26.832
+     "start": 27.932,
+     "end": 28.232
     }
    ],
    "emph": {
@@ -685,38 +685,38 @@
   {
    "id": "loop",
    "text": "But until that little pin drops,",
-   "start": 27.272,
-   "end": 29.002,
+   "start": 28.872,
+   "end": 30.602,
    "words": [
     {
      "text": "But",
-     "start": 27.272,
-     "end": 27.392
+     "start": 28.872,
+     "end": 28.992
     },
     {
      "text": "until",
-     "start": 27.392,
-     "end": 27.692
+     "start": 28.992,
+     "end": 29.292
     },
     {
      "text": "that",
-     "start": 27.692,
-     "end": 27.912
+     "start": 29.292,
+     "end": 29.512
     },
     {
      "text": "little",
-     "start": 27.912,
-     "end": 28.152
+     "start": 29.512,
+     "end": 29.752
     },
     {
      "text": "pin",
-     "start": 28.152,
-     "end": 28.412
+     "start": 29.752,
+     "end": 30.012
     },
     {
      "text": "drops,",
-     "start": 28.412,
-     "end": 28.732
+     "start": 30.012,
+     "end": 30.352
     }
    ],
    "emph": null
