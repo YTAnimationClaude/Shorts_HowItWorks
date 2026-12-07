@@ -1,0 +1,12 @@
+TITLE
+Power lines wear tiny dumbbells. Why?
+
+DESCRIPTION
+The dumbbells on power lines are Stockbridge dampers. A steady breeze sheds vortices that shake the line; the damper's two weights lag behind, flex its stranded steel cable, and turn that shaking into heat before it can crack the wire at the clamps.
+
+Sources: Wikipedia, "Stockbridge damper": a tuned mass damper of two masses on a short length of stranded messenger cable, clamped to the conductor near the suspension clamp; it suppresses wind-induced (aeolian) vibration, which would otherwise fatigue the conductor at its clamps, by dissipating energy through flexing of the messenger cable (friction between its strands) — https://en.wikipedia.org/wiki/Stockbridge_damper; EPRI, Transmission Line Reference Book: Wind-Induced Conductor Motion (the "Orange Book"): aeolian vibration is caused by alternate vortex shedding in steady low-speed winds, at frequencies of a few to well over a hundred cycles a second; its bending causes fatigue failure of strands at suspension clamps; Stockbridge-type dampers absorb energy by hysteresis and inter-strand friction in the messenger cable
+
+#howitworks #engineering #powerlines
+
+PINNED COMMENT
+Sources: Wikipedia "Stockbridge damper"; EPRI Transmission Line Reference Book: Wind-Induced Conductor Motion. Simplified: the vibration is shown slowed down and greatly exaggerated (real amplitudes are about the cable's thickness, at dozens of cycles a second); a real damper does not stop the wave completely, it absorbs most of its energy; real dampers are often asymmetric, with two different weights, to cover a wider range of frequencies. Invented by George H. Stockbridge in the 1920s.
