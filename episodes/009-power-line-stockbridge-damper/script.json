@@ -1,0 +1,55 @@
+{
+  "id": "009-power-line-stockbridge-damper",
+  "title": "Power lines wear tiny dumbbells. Why?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "You've seen these little dumbbells on power lines a thousand times.",
+      "emph": { "dumbbells": "accent" }
+    },
+    {
+      "id": "part",
+      "text": "It's a Stockbridge damper: two weights on a short steel cable, clamped to the line.",
+      "emph": { "Stockbridge damper": "accent", "weights": "cold", "steel cable": "accent" }
+    },
+    {
+      "id": "problem",
+      "text": "Even a gentle, steady breeze sheds little whirlpools of air off the line.",
+      "emph": { "whirlpools": "air" }
+    },
+    {
+      "id": "shake",
+      "text": "They tug it up and down, dozens of times a second.",
+      "emph": { "up and down": "accent" }
+    },
+    {
+      "id": "danger",
+      "text": "Left alone, that bending cracks the wire where it hangs from the tower.",
+      "emph": { "cracks": "stop" }
+    },
+    {
+      "id": "reach",
+      "text": "But when the wave reaches the damper, the heavy weights lag behind.",
+      "emph": { "damper": "accent", "lag behind": "cold" }
+    },
+    {
+      "id": "heat",
+      "text": "Their cable flexes, its steel strands rub together, and the shaking turns into heat.",
+      "emph": { "rub together": "accent", "heat": "hot" }
+    },
+    {
+      "id": "payoff",
+      "text": "The wave dies out right there.",
+      "emph": { "dies out": "go" }
+    },
+    {
+      "id": "loop",
+      "text": "So next time you look up at the wires,",
+      "gap_after": 0.0
+    }
+  ]
+}
