@@ -1,0 +1,55 @@
+{
+  "id": "010-pressure-cooker-lid-lock",
+  "title": "Why a pressure cooker won't let you in",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "However hard you twist, a pressure cooker won't open while it's cooking.",
+      "emph": { "won't open": "stop" }
+    },
+    {
+      "id": "part",
+      "text": "The lid twists on, and its tabs slide under tabs on the pot.",
+      "emph": { "tabs": "accent" }
+    },
+    {
+      "id": "problem",
+      "text": "Open it now, and the steam inside would blast out.",
+      "emph": { "steam": "air", "blast out": "stop" }
+    },
+    {
+      "id": "pin",
+      "text": "So the lid hides a tiny pin, sitting loose in a hole near the rim.",
+      "emph": { "pin": "hot" }
+    },
+    {
+      "id": "rise",
+      "text": "As pressure builds, the steam pushes that pin straight up.",
+      "emph": { "steam": "air", "straight up": "hot" }
+    },
+    {
+      "id": "lock",
+      "text": "It rises into a notch in the pot's handle, so the lid can't turn.",
+      "emph": { "notch": "accent", "can't turn": "stop" }
+    },
+    {
+      "id": "payoff",
+      "text": "The steam locks the lid itself.",
+      "emph": { "locks": "stop" }
+    },
+    {
+      "id": "twist",
+      "text": "Let the steam out, and the pin drops. Now the lid turns free.",
+      "emph": { "drops": "hot", "turns free": "go" }
+    },
+    {
+      "id": "loop",
+      "text": "But until that little pin drops,",
+      "gap_after": 0.0
+    }
+  ]
+}

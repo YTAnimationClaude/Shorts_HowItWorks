@@ -1,0 +1,11 @@
+{
+  "title": "Why a pressure cooker won't let you in",
+  "description": "A pressure cooker's lid twists on under tabs on the pot. As steam pressure builds, it pushes a small pin up into a notch in the pot's handle, so the lid can't turn until the pressure is gone and the pin drops.",
+  "hashtags": ["#howitworks", "#engineering", "#cooking"],
+  "sources": [
+    "Presto pressure cooker instructions (\"air vent/cover lock\"): a pressure-sensitive pin in the cover rises as pressure builds and locks the cover in place, so the cover cannot be opened while there is pressure in the cooker; it drops when the pressure is released — https://www.gopresto.com/product-support",
+    "Wikipedia, \"Pressure cooking\": modern pressure cookers have a bayonet or clamped lid with a gasket and safety interlocks that prevent the lid from being opened while the cooker is under pressure — https://en.wikipedia.org/wiki/Pressure_cooking"
+  ],
+  "pinned_comment": "Sources: Presto pressure cooker instructions (air vent/cover lock); Wikipedia \"Pressure cooking\". Simplified: designs differ by maker (some pins lock a slider or the handle, some lids clamp instead of twisting); the pin also seals the vent as it rises, which is what lets the pressure build; the steam is drawn as dotted streams; the lid's small free play before the pin stops it is exaggerated a little so you can see it.",
+  "thumbnail": { "cue": "hook:twist", "offset": 0.22 }
+}
