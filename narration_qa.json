@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "script": "You've seen these little dumbbells on power lines a thousand times.",
+  "heard": "You've seen these little dumbbells on power lines a thousand times.",
+  "match": 1.0
+ },
+ {
+  "id": "part",
+  "script": "It's a Stockbridge damper: two weights on a short steel cable, clamped to the line.",
+  "heard": "It's a Stockbridge damper. Two weights on a short steel cable, clamped to the line.",
+  "match": 1.0
+ },
+ {
+  "id": "problem",
+  "script": "Even a gentle, steady breeze sheds little whirlpools of air off the line.",
+  "heard": "Even a gentle, steady breeze sheds little whirlpools of air off the line.",
+  "match": 1.0
+ },
+ {
+  "id": "shake",
+  "script": "They tug it up and down, dozens of times a second.",
+  "heard": "They tug it up and down, dozens of times a second.",
+  "match": 1.0
+ },
+ {
+  "id": "danger",
+  "script": "Left alone, that bending cracks the wire where it hangs from the tower.",
+  "heard": "Left alone, that bending cracks the wire where it hangs from the tower.",
+  "match": 1.0
+ },
+ {
+  "id": "reach",
+  "script": "But when the wave reaches the damper, the heavy weights lag behind.",
+  "heard": "But when the wave reaches the damper, the heavy weights lag behind.",
+  "match": 1.0
+ },
+ {
+  "id": "heat",
+  "script": "Their cable flexes, its steel strands rub together, and the shaking turns into heat.",
+  "heard": "Their cable flexes, its steel strands rub together, and the shaking turns into heat.",
+  "match": 1.0
+ },
+ {
+  "id": "payoff",
+  "script": "The wave dies out right there.",
+  "heard": "The wave dies out right there.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So next time you look up at the wires,",
+  "heard": "So next time you look up at the wires,",
+  "match": 1.0
+ }
+]

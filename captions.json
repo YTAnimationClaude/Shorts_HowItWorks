@@ -1,0 +1,870 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "You've",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "text": "seen",
+    "start": 0.26,
+    "end": 0.42
+   }
+  ],
+  "start": 0.0,
+  "end": 0.42
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "these",
+    "start": 0.42,
+    "end": 0.64
+   },
+   {
+    "text": "little",
+    "start": 0.64,
+    "end": 0.86
+   }
+  ],
+  "start": 0.42,
+  "end": 0.86
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "dumbbells",
+    "start": 0.86,
+    "end": 1.46,
+    "emph": "accent"
+   },
+   {
+    "text": "on",
+    "start": 1.46,
+    "end": 1.6
+   }
+  ],
+  "start": 0.86,
+  "end": 1.6
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "power",
+    "start": 1.6,
+    "end": 1.86
+   },
+   {
+    "text": "lines",
+    "start": 1.86,
+    "end": 2.22
+   },
+   {
+    "text": "a",
+    "start": 2.22,
+    "end": 2.36
+   }
+  ],
+  "start": 1.6,
+  "end": 2.36
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "thousand",
+    "start": 2.36,
+    "end": 2.68
+   },
+   {
+    "text": "times",
+    "start": 2.68,
+    "end": 3.0
+   }
+  ],
+  "start": 2.36,
+  "end": 3.43
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "It's",
+    "start": 3.43,
+    "end": 3.61
+   },
+   {
+    "text": "a",
+    "start": 3.61,
+    "end": 3.73
+   }
+  ],
+  "start": 3.43,
+  "end": 3.73
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Stockbridge",
+    "start": 3.73,
+    "end": 4.19,
+    "emph": "accent"
+   }
+  ],
+  "start": 3.73,
+  "end": 4.19
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "damper",
+    "start": 4.19,
+    "end": 4.79,
+    "emph": "accent"
+   }
+  ],
+  "start": 4.19,
+  "end": 4.99
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "two",
+    "start": 5.25,
+    "end": 5.37
+   },
+   {
+    "text": "weights",
+    "start": 5.37,
+    "end": 5.67,
+    "emph": "cold"
+   },
+   {
+    "text": "on",
+    "start": 5.67,
+    "end": 5.91
+   }
+  ],
+  "start": 5.25,
+  "end": 5.91
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "a",
+    "start": 5.91,
+    "end": 6.03
+   },
+   {
+    "text": "short",
+    "start": 6.03,
+    "end": 6.27
+   }
+  ],
+  "start": 5.91,
+  "end": 6.27
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "steel",
+    "start": 6.27,
+    "end": 6.61,
+    "emph": "accent"
+   },
+   {
+    "text": "cable",
+    "start": 6.61,
+    "end": 7.11,
+    "emph": "accent"
+   }
+  ],
+  "start": 6.27,
+  "end": 7.37
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "clamped",
+    "start": 7.37,
+    "end": 7.65
+   },
+   {
+    "text": "to",
+    "start": 7.65,
+    "end": 7.83
+   },
+   {
+    "text": "the",
+    "start": 7.83,
+    "end": 7.91
+   }
+  ],
+  "start": 7.37,
+  "end": 7.91
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "line",
+    "start": 7.91,
+    "end": 8.17
+   }
+  ],
+  "start": 7.91,
+  "end": 8.52
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "Even",
+    "start": 8.52,
+    "end": 8.74
+   },
+   {
+    "text": "a",
+    "start": 8.74,
+    "end": 8.92
+   },
+   {
+    "text": "gentle",
+    "start": 8.92,
+    "end": 9.3
+   }
+  ],
+  "start": 8.52,
+  "end": 9.36
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "steady",
+    "start": 9.36,
+    "end": 9.68
+   },
+   {
+    "text": "breeze",
+    "start": 9.68,
+    "end": 10.04
+   }
+  ],
+  "start": 9.36,
+  "end": 10.04
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "sheds",
+    "start": 10.04,
+    "end": 10.38
+   },
+   {
+    "text": "little",
+    "start": 10.38,
+    "end": 10.7
+   }
+  ],
+  "start": 10.04,
+  "end": 10.7
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "whirlpools",
+    "start": 10.7,
+    "end": 11.36,
+    "emph": "air"
+   },
+   {
+    "text": "of",
+    "start": 11.36,
+    "end": 11.44
+   }
+  ],
+  "start": 10.7,
+  "end": 11.44
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "air",
+    "start": 11.44,
+    "end": 11.66
+   },
+   {
+    "text": "off",
+    "start": 11.66,
+    "end": 11.84
+   },
+   {
+    "text": "the",
+    "start": 11.84,
+    "end": 11.98
+   }
+  ],
+  "start": 11.44,
+  "end": 11.98
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "line",
+    "start": 11.98,
+    "end": 12.22
+   }
+  ],
+  "start": 11.98,
+  "end": 12.61
+ },
+ {
+  "line": "shake",
+  "words": [
+   {
+    "text": "They",
+    "start": 12.61,
+    "end": 12.73
+   },
+   {
+    "text": "tug",
+    "start": 12.73,
+    "end": 12.95
+   },
+   {
+    "text": "it",
+    "start": 12.95,
+    "end": 13.07
+   }
+  ],
+  "start": 12.61,
+  "end": 13.07
+ },
+ {
+  "line": "shake",
+  "words": [
+   {
+    "text": "up",
+    "start": 13.07,
+    "end": 13.19,
+    "emph": "accent"
+   },
+   {
+    "text": "and",
+    "start": 13.19,
+    "end": 13.31,
+    "emph": "accent"
+   },
+   {
+    "text": "down",
+    "start": 13.31,
+    "end": 13.61,
+    "emph": "accent"
+   }
+  ],
+  "start": 13.07,
+  "end": 14.03
+ },
+ {
+  "line": "shake",
+  "words": [
+   {
+    "text": "dozens",
+    "start": 14.03,
+    "end": 14.31
+   },
+   {
+    "text": "of",
+    "start": 14.31,
+    "end": 14.57
+   },
+   {
+    "text": "times",
+    "start": 14.57,
+    "end": 14.81
+   }
+  ],
+  "start": 14.03,
+  "end": 14.81
+ },
+ {
+  "line": "shake",
+  "words": [
+   {
+    "text": "a",
+    "start": 14.81,
+    "end": 14.99
+   },
+   {
+    "text": "second",
+    "start": 14.99,
+    "end": 15.23
+   }
+  ],
+  "start": 14.81,
+  "end": 15.43
+ },
+ {
+  "line": "danger",
+  "words": [
+   {
+    "text": "Left",
+    "start": 16.223,
+    "end": 16.403
+   },
+   {
+    "text": "alone",
+    "start": 16.403,
+    "end": 16.783
+   }
+  ],
+  "start": 16.223,
+  "end": 16.963
+ },
+ {
+  "line": "danger",
+  "words": [
+   {
+    "text": "that",
+    "start": 16.963,
+    "end": 17.023
+   },
+   {
+    "text": "bending",
+    "start": 17.023,
+    "end": 17.403
+   }
+  ],
+  "start": 16.963,
+  "end": 17.403
+ },
+ {
+  "line": "danger",
+  "words": [
+   {
+    "text": "cracks",
+    "start": 17.403,
+    "end": 17.803,
+    "emph": "stop"
+   },
+   {
+    "text": "the",
+    "start": 17.803,
+    "end": 18.043
+   },
+   {
+    "text": "wire",
+    "start": 18.043,
+    "end": 18.323
+   }
+  ],
+  "start": 17.403,
+  "end": 18.323
+ },
+ {
+  "line": "danger",
+  "words": [
+   {
+    "text": "where",
+    "start": 18.323,
+    "end": 18.583
+   },
+   {
+    "text": "it",
+    "start": 18.583,
+    "end": 18.703
+   },
+   {
+    "text": "hangs",
+    "start": 18.703,
+    "end": 18.883
+   }
+  ],
+  "start": 18.323,
+  "end": 18.883
+ },
+ {
+  "line": "danger",
+  "words": [
+   {
+    "text": "from",
+    "start": 18.883,
+    "end": 19.103
+   },
+   {
+    "text": "the",
+    "start": 19.103,
+    "end": 19.243
+   },
+   {
+    "text": "tower",
+    "start": 19.243,
+    "end": 19.503
+   }
+  ],
+  "start": 18.883,
+  "end": 19.933
+ },
+ {
+  "line": "reach",
+  "words": [
+   {
+    "text": "But",
+    "start": 19.933,
+    "end": 20.053
+   },
+   {
+    "text": "when",
+    "start": 20.053,
+    "end": 20.193
+   },
+   {
+    "text": "the",
+    "start": 20.193,
+    "end": 20.313
+   }
+  ],
+  "start": 19.933,
+  "end": 20.313
+ },
+ {
+  "line": "reach",
+  "words": [
+   {
+    "text": "wave",
+    "start": 20.313,
+    "end": 20.553
+   },
+   {
+    "text": "reaches",
+    "start": 20.553,
+    "end": 20.853
+   },
+   {
+    "text": "the",
+    "start": 20.853,
+    "end": 21.053
+   }
+  ],
+  "start": 20.313,
+  "end": 21.053
+ },
+ {
+  "line": "reach",
+  "words": [
+   {
+    "text": "damper",
+    "start": 21.053,
+    "end": 21.453,
+    "emph": "accent"
+   }
+  ],
+  "start": 21.053,
+  "end": 21.693
+ },
+ {
+  "line": "reach",
+  "words": [
+   {
+    "text": "the",
+    "start": 21.693,
+    "end": 21.733
+   },
+   {
+    "text": "heavy",
+    "start": 21.733,
+    "end": 21.953
+   }
+  ],
+  "start": 21.693,
+  "end": 21.953
+ },
+ {
+  "line": "reach",
+  "words": [
+   {
+    "text": "weights",
+    "start": 21.953,
+    "end": 22.313
+   },
+   {
+    "text": "lag",
+    "start": 22.313,
+    "end": 22.613,
+    "emph": "cold"
+   }
+  ],
+  "start": 21.953,
+  "end": 22.613
+ },
+ {
+  "line": "reach",
+  "words": [
+   {
+    "text": "behind",
+    "start": 22.613,
+    "end": 23.033,
+    "emph": "cold"
+   }
+  ],
+  "start": 22.613,
+  "end": 23.453
+ },
+ {
+  "line": "heat",
+  "words": [
+   {
+    "text": "Their",
+    "start": 23.453,
+    "end": 23.593
+   },
+   {
+    "text": "cable",
+    "start": 23.593,
+    "end": 23.953
+   }
+  ],
+  "start": 23.453,
+  "end": 23.953
+ },
+ {
+  "line": "heat",
+  "words": [
+   {
+    "text": "flexes",
+    "start": 23.953,
+    "end": 24.553
+   }
+  ],
+  "start": 23.953,
+  "end": 24.753
+ },
+ {
+  "line": "heat",
+  "words": [
+   {
+    "text": "its",
+    "start": 24.753,
+    "end": 24.853
+   },
+   {
+    "text": "steel",
+    "start": 24.853,
+    "end": 25.153
+   }
+  ],
+  "start": 24.753,
+  "end": 25.153
+ },
+ {
+  "line": "heat",
+  "words": [
+   {
+    "text": "strands",
+    "start": 25.153,
+    "end": 25.653
+   },
+   {
+    "text": "rub",
+    "start": 25.653,
+    "end": 25.833,
+    "emph": "accent"
+   }
+  ],
+  "start": 25.153,
+  "end": 25.833
+ },
+ {
+  "line": "heat",
+  "words": [
+   {
+    "text": "together",
+    "start": 25.833,
+    "end": 26.273,
+    "emph": "accent"
+   }
+  ],
+  "start": 25.833,
+  "end": 26.713
+ },
+ {
+  "line": "heat",
+  "words": [
+   {
+    "text": "and",
+    "start": 26.713,
+    "end": 26.893
+   },
+   {
+    "text": "the",
+    "start": 26.893,
+    "end": 27.013
+   },
+   {
+    "text": "shaking",
+    "start": 27.013,
+    "end": 27.353
+   }
+  ],
+  "start": 26.713,
+  "end": 27.353
+ },
+ {
+  "line": "heat",
+  "words": [
+   {
+    "text": "turns",
+    "start": 27.353,
+    "end": 27.733
+   },
+   {
+    "text": "into",
+    "start": 27.733,
+    "end": 27.993
+   },
+   {
+    "text": "heat",
+    "start": 27.993,
+    "end": 28.233,
+    "emph": "hot"
+   }
+  ],
+  "start": 27.353,
+  "end": 28.563
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "The",
+    "start": 28.563,
+    "end": 28.683
+   },
+   {
+    "text": "wave",
+    "start": 28.683,
+    "end": 28.923
+   }
+  ],
+  "start": 28.563,
+  "end": 28.923
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "dies",
+    "start": 28.923,
+    "end": 29.163,
+    "emph": "go"
+   },
+   {
+    "text": "out",
+    "start": 29.163,
+    "end": 29.403,
+    "emph": "go"
+   },
+   {
+    "text": "right",
+    "start": 29.403,
+    "end": 29.563
+   }
+  ],
+  "start": 28.923,
+  "end": 29.563
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "there",
+    "start": 29.563,
+    "end": 29.863
+   }
+  ],
+  "start": 29.563,
+  "end": 30.063
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 30.71,
+    "end": 30.91
+   },
+   {
+    "text": "next",
+    "start": 30.91,
+    "end": 31.13
+   },
+   {
+    "text": "time",
+    "start": 31.13,
+    "end": 31.45
+   }
+  ],
+  "start": 30.71,
+  "end": 31.45
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you",
+    "start": 31.45,
+    "end": 31.63
+   },
+   {
+    "text": "look",
+    "start": 31.63,
+    "end": 31.79
+   },
+   {
+    "text": "up",
+    "start": 31.79,
+    "end": 31.97
+   }
+  ],
+  "start": 31.45,
+  "end": 31.97
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "at",
+    "start": 31.97,
+    "end": 32.09
+   },
+   {
+    "text": "the",
+    "start": 32.09,
+    "end": 32.19
+   },
+   {
+    "text": "wires",
+    "start": 32.19,
+    "end": 32.47
+   }
+  ],
+  "start": 31.97,
+  "end": 32.72
+ }
+]
