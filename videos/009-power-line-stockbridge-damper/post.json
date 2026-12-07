@@ -1,0 +1,13 @@
+{
+  "approved": true,
+  "publish_at": "2026-12-11 10:00",
+  "youtube": {
+    "title": "Power lines wear tiny dumbbells. Why?",
+    "description": "The dumbbells on power lines are Stockbridge dampers. A steady breeze sheds vortices that shake the line; the damper's two weights lag behind, flex its stranded steel cable, and turn that shaking into heat before it can crack the wire at the clamps.\n\n#howitworks #engineering #powerlines",
+    "tags": [],
+    "category_id": "28",
+    "made_for_kids": false,
+    "synthetic_media": false,
+    "thumbnail": "thumbnail.jpg"
+  }
+}

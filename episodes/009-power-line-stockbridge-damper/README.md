@@ -59,4 +59,8 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-06): no reviewer,
 - The messenger is drawn with seven strands; real messenger cables often have nineteen.
 
 ## QA record
-- (filled in after the final build)
+- Automated checks (final build, 2026-12-07, ElevenLabs "Brian", one take, every line heard word-for-word): 32.83 s,
+  190 wpm (104 words), -14.0 LUFS / -2.5 dBTP, 46/46 captions in sync, loop, motion, captions safe, speech in mix
+  98.6 %: ALL AUTOMATED CHECKS PASSED.
+- No reviewer and no fact-check (owner's automatic flow). Stills every half second and the contact sheets of the
+  free-voice check build and the final were looked at; the thumbnail (cue part:weights) was looked at.
