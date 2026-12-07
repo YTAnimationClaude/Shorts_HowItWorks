@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "script": "However hard you twist, a pressure cooker won't open while it's cooking.",
+  "heard": "However hard you twist, a pressure cooker won't open while it's cooking.",
+  "match": 1.0
+ },
+ {
+  "id": "part",
+  "script": "The lid twists on, and its tabs slide under tabs on the pot.",
+  "heard": "The lid twists on, and its tabs slide under tabs on the pot.",
+  "match": 1.0
+ },
+ {
+  "id": "problem",
+  "script": "Open it now, and the steam inside would blast out.",
+  "heard": "Open it now, and the steam inside would blast out.",
+  "match": 1.0
+ },
+ {
+  "id": "pin",
+  "script": "So the lid hides a tiny pin, sitting loose in a hole near the rim.",
+  "heard": "So the lid hides a tiny pin, sitting loose in a hole near the rim.",
+  "match": 1.0
+ },
+ {
+  "id": "rise",
+  "script": "As pressure builds, the steam pushes that pin straight up.",
+  "heard": "As pressure builds, the steam pushes that pin straight up.",
+  "match": 1.0
+ },
+ {
+  "id": "lock",
+  "script": "It rises into a notch in the pot's handle, so the lid can't turn.",
+  "heard": "It rises into a notch in the pot's handle, so the lid can't turn.",
+  "match": 1.0
+ },
+ {
+  "id": "payoff",
+  "script": "The steam locks the lid itself.",
+  "heard": "The steam locks the lid itself.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "Let the steam out, and the pin drops. Now the lid turns free.",
+  "heard": "Let the steam out, and the pin drops. Now the lid turns free.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "But until that little pin drops,",
+  "heard": "But until that little pin drops,",
+  "match": 1.0
+ }
+]
