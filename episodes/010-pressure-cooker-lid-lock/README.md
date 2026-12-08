@@ -53,7 +53,11 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-06): no reviewer,
   streams; no gasket is drawn.
 
 ## QA record
-- Automated checks: (filled in after the final build)
+- Automated checks (final build, 2026-12-08, ElevenLabs "Brian", one take, every line heard word-for-word): the take came
+  out at 204.6 wpm, over QA's 200 limit, so the same take was re-spaced (line gaps 0.20 -> 0.40 s, no new synthesis).
+  30.63 s, 193.9 wpm (99 words), -14.1 LUFS / -2.1 dBTP, 40/40 captions in sync, loop, motion, captions safe, speech in
+  mix 100 %: ALL AUTOMATED CHECKS PASSED.
 - Fact review: none (owner's automatic flow, 2026-12-05)
 - Frames looked at: stills while building (one fix round: the pin sat at the lid's centre instead of its hole; the twist
-  arrow read as a squiggle from the front and moved to the front of the lid; the PIN label moved off the handle).
+  arrow read as a squiggle from the front and moved to the front of the lid; the PIN label moved off the handle); the draft contact sheets before the paid take; the final contact sheet of the
+  twist and loop; the thumbnail (a twist stopped, red arrow, hook card on, no pin shown).
