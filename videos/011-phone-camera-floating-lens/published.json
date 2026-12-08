@@ -1,0 +1,10 @@
+{
+  "youtube": {
+    "done": true,
+    "at": "2026-12-08T05:37:20Z",
+    "id": "32ny7gUXWSU",
+    "url": "https://youtube.com/shorts/32ny7gUXWSU",
+    "scheduled_for": "2026-12-12T01:00:00Z",
+    "thumbnail": "refused: POST https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=32ny7gUXWSU&uploadType=media -> HTTP 403: b'{\\n  \"error\": {\\n    \"code\": 403,\\n    \"message\": \"The authenticated user doesn\\'t have permissions to upload and set custom video thumbnails.\",\\n    \"errors\": [\\n      {\\n        \"me"
+  }
+}
