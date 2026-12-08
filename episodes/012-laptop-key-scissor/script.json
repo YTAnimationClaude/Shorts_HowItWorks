@@ -1,0 +1,19 @@
+{
+  "id": "012-laptop-key-scissor",
+  "title": "Why laptop keys don't tilt",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.3,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "Press the very corner of a laptop key. It still goes down perfectly flat.", "emph": { "flat": "accent" } },
+    { "id": "part",    "text": "Under the cap, two plastic frames cross, hinged in the middle like scissors.", "emph": { "frames": "accent", "scissors": "accent" } },
+    { "id": "problem", "text": "Without them, a corner press would tip the cap and jam it.", "emph": { "tip": "stop", "jam": "stop" } },
+    { "id": "frames",  "text": "Each frame runs from one side of the cap to the opposite side of the base.", "emph": { "opposite": "accent" } },
+    { "id": "hinge",   "text": "Push one corner, and the shared hinge makes both frames fold by the same angle.", "emph": { "hinge": "accent", "same angle": "accent" } },
+    { "id": "payoff",  "text": "Both sides sink together, dead level.", "emph": { "together": "go", "level": "go" } },
+    { "id": "dome",    "text": "Underneath, a rubber dome collapses and closes the circuit.", "emph": { "rubber dome": "air", "closes": "go" } },
+    { "id": "release", "text": "Let go, and the dome lifts the cap back up, still flat.", "emph": { "still flat": "go" } },
+    { "id": "loop",    "text": "So next time you type,", "gap_after": 0.0 }
+  ]
+}

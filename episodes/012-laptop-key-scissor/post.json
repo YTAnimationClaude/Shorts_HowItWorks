@@ -1,0 +1,11 @@
+{
+  "title": "Why laptop keys don't tilt",
+  "description": "Under a laptop key, two plastic frames cross like scissors and share one hinge, so both sides of the cap must sink by the same amount: press a corner and the key still goes down level. A rubber dome closes the contact and pushes it back up.",
+  "hashtags": ["#howitworks", "#engineering", "#laptop"],
+  "sources": [
+    "Wikipedia, \"Keyboard technology\" (scissor-switch keyboards: two interlocking plastic pieces in a scissor-like arrangement under the keycap, with a rubber dome) — https://en.wikipedia.org/wiki/Keyboard_technology",
+    "Wikipedia, \"Membrane keyboard\" / \"Dome-switch keyboard\" (the rubber dome collapses, its underside presses the membrane layers together to close the circuit, and springs the key back) — https://en.wikipedia.org/wiki/Membrane_keyboard"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Keyboard technology\" (scissor-switch); Wikipedia \"Membrane keyboard\" (the rubber dome and contacts). Simplified: the mechanism is drawn much taller than a real one (real key travel is about one to one and a half millimeters), and clip shapes differ between makers; the two frames sharing one hinge is the same idea in all of them.",
+  "thumbnail": { "cue": "hinge:hinge", "offset": 0.3 }
+}
