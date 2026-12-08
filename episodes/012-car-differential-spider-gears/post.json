@@ -1,0 +1,11 @@
+{
+  "title": "Why your tires don't scrub in corners",
+  "description": "In a turn your car's outer wheel travels farther than the inner one, yet one engine drives both. The differential's spider gears let them split the speed: whatever the inner wheel loses, the outer wheel gains.",
+  "hashtags": ["#howitworks", "#engineering", "#cars"],
+  "sources": [
+    "Wikipedia, \"Differential (mechanical device)\": in an open differential the ring gear drives the carrier, the spider (planet) gears on the carrier's cross pin mesh with a side gear on each half-shaft, and the carrier's speed is the average of the two wheel speeds — https://en.wikipedia.org/wiki/Differential_(mechanical_device)",
+    "Chevrolet, \"Around the Corner\" (Jam Handy Organization, 1937), the classic training film on how the differential works: driving straight the spider gears do not turn on their pin and both wheels turn with the carrier; in a turn the spider gears rotate, so the outer wheel turns faster and the inner slower by the same amount — https://en.wikipedia.org/wiki/Around_the_Corner_(1937_film)"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Differential (mechanical device)\"; Chevrolet's training film \"Around the Corner\" (1937). Simplified: an open rear differential with two spider gears (many have four); the differential is drawn about twice its real size next to the wheels, the bend is drawn tighter than a real road, and the speed bars show wheel speed as a share of the carrier's speed.",
+  "thumbnail": { "cue": "hook:outrunning", "offset": 0.1 }
+}

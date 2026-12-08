@@ -1,0 +1,19 @@
+{
+  "id": "012-car-differential-spider-gears",
+  "title": "Why your tires don't scrub in corners",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "lines": [
+    { "id": "hook", "text": "Your car's outer wheel is outrunning the inner one, in every turn.", "emph": { "outer wheel": "hot", "inner one": "cold" } },
+    { "id": "arc", "text": "It rolls a longer arc, yet one engine drives them both.", "emph": { "longer arc": "hot", "one engine": "accent" } },
+    { "id": "lock", "text": "Lock them on one solid axle, and a tire would skid.", "emph": { "skid": "stop" } },
+    { "id": "diff", "text": "Instead, the drive goes through the differential.", "emph": { "differential": "accent" } },
+    { "id": "ring", "text": "A big ring gear turns a cage holding two small spider gears.", "emph": { "ring gear": "accent", "spider gears": "air" } },
+    { "id": "side", "text": "They mesh with a side gear on each wheel's shaft.", "emph": { "side gear": "accent" } },
+    { "id": "straight", "text": "Going straight, the spiders don't spin. Everything turns as one.", "emph": { "as one": "go" } },
+    { "id": "turn", "text": "In a turn, the inner wheel slows, and the spiders start to roll.", "emph": { "inner wheel": "cold", "roll": "air" } },
+    { "id": "payoff", "text": "Whatever the inner wheel loses, the outer wheel gains.", "emph": { "loses": "cold", "gains": "hot" } },
+    { "id": "loop", "text": "So every time you round a corner,", "gap_after": 0.0 }
+  ]
+}
