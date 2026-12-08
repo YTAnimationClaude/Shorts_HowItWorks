@@ -1,0 +1,55 @@
+{
+  "id": "012-seatbelt-locking-ball",
+  "title": "Why your seatbelt locks when you brake",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.4,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Your seatbelt doesn't wait for you to fly forward. It feels the car stop.",
+      "emph": { "car stop": "accent" }
+    },
+    {
+      "id": "part",
+      "text": "Inside the retractor, the belt winds onto a spool with a ring of teeth.",
+      "emph": { "spool": "cold", "teeth": "accent" }
+    },
+    {
+      "id": "problem",
+      "text": "It has to let you lean forward, so normally the spool spins freely.",
+      "emph": { "spool": "cold", "spins freely": "go" }
+    },
+    {
+      "id": "ball",
+      "text": "Underneath sits a steel ball, resting in a shallow cup.",
+      "emph": { "steel ball": "hot", "cup": "accent" }
+    },
+    {
+      "id": "roll",
+      "text": "When the car brakes hard, the ball keeps going and rolls up the cup.",
+      "emph": { "keeps going": "hot", "rolls up": "hot" }
+    },
+    {
+      "id": "lever",
+      "text": "That lifts a small lever, and its tip catches the spool's teeth.",
+      "emph": { "lever": "air", "catches": "stop" }
+    },
+    {
+      "id": "payoff",
+      "text": "The spool jams. The belt locks.",
+      "emph": { "jams": "stop", "locks": "stop" }
+    },
+    {
+      "id": "twist",
+      "text": "Park on a steep slope, and the ball rolls too. Your belt won't budge.",
+      "emph": { "rolls too": "hot", "won't budge": "stop" }
+    },
+    {
+      "id": "loop",
+      "text": "So the next time you brake hard,",
+      "gap_after": 0.0
+    }
+  ]
+}
