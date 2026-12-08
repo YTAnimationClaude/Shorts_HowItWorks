@@ -1,7 +1,10 @@
 {
   "youtube": {
-    "attempts": 3,
-    "last_error": "POST https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet%2Cstatus -> HTTP 400: b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\\n    \"errors\": [\\n      {\\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\\n        \"domain\": \"youtube.video\",\\n        \"reason\": \"uploadLimitExceeded\"\\n      }\\n    ]\\n  }\\n}\\n'",
-    "last_attempt": "2026-12-06T10:53:23Z"
+    "done": true,
+    "at": "2026-12-08T10:05:19Z",
+    "id": "1IEzeYOIHZE",
+    "url": "https://youtube.com/shorts/1IEzeYOIHZE",
+    "scheduled_for": "2026-12-09T09:00:00Z",
+    "thumbnail": "refused: POST https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=1IEzeYOIHZE&uploadType=media -> HTTP 403: b'{\\n  \"error\": {\\n    \"code\": 403,\\n    \"message\": \"The authenticated user doesn\\'t have permissions to upload and set custom video thumbnails.\",\\n    \"errors\": [\\n      {\\n        \"me"
   }
 }
