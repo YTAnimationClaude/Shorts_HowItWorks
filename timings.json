@@ -1,0 +1,744 @@
+{
+ "episode": "012-laptop-key-scissor",
+ "fps": 30,
+ "frames": 974,
+ "duration": 32.46666666666667,
+ "words": 102,
+ "wpm": 188.5,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 4.14,
+  "hook:press": 0.0,
+  "hook:the": 0.2,
+  "hook:very": 0.4,
+  "hook:corner": 0.58,
+  "hook:of": 0.92,
+  "hook:a": 1.12,
+  "hook:laptop": 1.2,
+  "hook:key": 1.5,
+  "hook:it": 2.4,
+  "hook:still": 2.5,
+  "hook:goes": 2.72,
+  "hook:down": 2.96,
+  "hook:perfectly": 3.22,
+  "hook:flat": 3.64,
+  "part": 4.44,
+  "part.end": 8.99,
+  "part:under": 4.44,
+  "part:the": 4.64,
+  "part:cap": 4.78,
+  "part:two": 5.42,
+  "part:plastic": 5.6,
+  "part:frames": 5.94,
+  "part:cross": 6.42,
+  "part:hinged": 7.52,
+  "part:in": 7.68,
+  "part:the#2": 7.86,
+  "part:middle": 7.96,
+  "part:like": 8.12,
+  "part:scissors": 8.36,
+  "problem": 9.29,
+  "problem.end": 12.49,
+  "problem:without": 9.29,
+  "problem:them": 9.57,
+  "problem:a": 10.11,
+  "problem:corner": 10.29,
+  "problem:press": 10.51,
+  "problem:would": 10.81,
+  "problem:tip": 11.05,
+  "problem:the": 11.27,
+  "problem:cap": 11.45,
+  "problem:and": 11.73,
+  "problem:jam": 11.99,
+  "problem:it": 12.25,
+  "frames": 12.79,
+  "frames.end": 16.5,
+  "frames:each": 12.79,
+  "frames:frame": 13.03,
+  "frames:runs": 13.33,
+  "frames:from": 13.65,
+  "frames:one": 13.91,
+  "frames:side": 14.15,
+  "frames:of": 14.37,
+  "frames:the": 14.51,
+  "frames:cap": 14.61,
+  "frames:to": 14.85,
+  "frames:the#2": 15.11,
+  "frames:opposite": 15.25,
+  "frames:side#2": 15.51,
+  "frames:of#2": 15.87,
+  "frames:the#3": 16.01,
+  "frames:base": 16.09,
+  "hinge": 16.8,
+  "hinge.end": 21.46,
+  "hinge:push": 16.8,
+  "hinge:one": 16.98,
+  "hinge:corner": 17.24,
+  "hinge:and": 18.04,
+  "hinge:the": 18.2,
+  "hinge:shared": 18.34,
+  "hinge:hinge": 18.64,
+  "hinge:makes": 19.14,
+  "hinge:both": 19.4,
+  "hinge:frames": 19.7,
+  "hinge:fold": 20.04,
+  "hinge:by": 20.42,
+  "hinge:the#2": 20.7,
+  "hinge:same": 20.82,
+  "hinge:angle": 21.02,
+  "payoff": 21.76,
+  "payoff.end": 24.11,
+  "payoff:both": 21.76,
+  "payoff:sides": 21.94,
+  "payoff:sink": 22.34,
+  "payoff:together": 22.62,
+  "payoff:dead": 23.54,
+  "payoff:level": 23.64,
+  "dome": 24.41,
+  "dome.end": 27.47,
+  "dome:underneath": 24.41,
+  "dome:a": 25.03,
+  "dome:rubber": 25.13,
+  "dome:dome": 25.35,
+  "dome:collapses": 25.71,
+  "dome:and": 26.23,
+  "dome:closes": 26.49,
+  "dome:the": 26.79,
+  "dome:circuit": 27.07,
+  "release": 27.77,
+  "release.end": 31.15,
+  "release:let": 27.77,
+  "release:go": 27.95,
+  "release:and": 28.63,
+  "release:the": 28.79,
+  "release:dome": 28.91,
+  "release:lifts": 29.15,
+  "release:the#2": 29.39,
+  "release:cap": 29.59,
+  "release:back": 29.83,
+  "release:up": 30.07,
+  "release:still": 30.59,
+  "release:flat": 30.75,
+  "loop": 31.45,
+  "loop.end": 32.45,
+  "loop:so": 31.45,
+  "loop:next": 31.59,
+  "loop:time": 31.79,
+  "loop:you": 32.01,
+  "loop:type": 32.13
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Press the very corner of a laptop key. It still goes down perfectly flat.",
+   "start": 0.0,
+   "end": 4.14,
+   "words": [
+    {
+     "text": "Press",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "text": "the",
+     "start": 0.2,
+     "end": 0.4
+    },
+    {
+     "text": "very",
+     "start": 0.4,
+     "end": 0.58
+    },
+    {
+     "text": "corner",
+     "start": 0.58,
+     "end": 0.92
+    },
+    {
+     "text": "of",
+     "start": 0.92,
+     "end": 1.12
+    },
+    {
+     "text": "a",
+     "start": 1.12,
+     "end": 1.2
+    },
+    {
+     "text": "laptop",
+     "start": 1.2,
+     "end": 1.5
+    },
+    {
+     "text": "key.",
+     "start": 1.5,
+     "end": 1.9
+    },
+    {
+     "text": "It",
+     "start": 2.4,
+     "end": 2.5
+    },
+    {
+     "text": "still",
+     "start": 2.5,
+     "end": 2.72
+    },
+    {
+     "text": "goes",
+     "start": 2.72,
+     "end": 2.96
+    },
+    {
+     "text": "down",
+     "start": 2.96,
+     "end": 3.22
+    },
+    {
+     "text": "perfectly",
+     "start": 3.22,
+     "end": 3.64
+    },
+    {
+     "text": "flat.",
+     "start": 3.64,
+     "end": 4.0
+    }
+   ],
+   "emph": {
+    "flat": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Under the cap, two plastic frames cross, hinged in the middle like scissors.",
+   "start": 4.44,
+   "end": 8.99,
+   "words": [
+    {
+     "text": "Under",
+     "start": 4.44,
+     "end": 4.64
+    },
+    {
+     "text": "the",
+     "start": 4.64,
+     "end": 4.78
+    },
+    {
+     "text": "cap,",
+     "start": 4.78,
+     "end": 5.12
+    },
+    {
+     "text": "two",
+     "start": 5.42,
+     "end": 5.6
+    },
+    {
+     "text": "plastic",
+     "start": 5.6,
+     "end": 5.94
+    },
+    {
+     "text": "frames",
+     "start": 5.94,
+     "end": 6.42
+    },
+    {
+     "text": "cross,",
+     "start": 6.42,
+     "end": 6.86
+    },
+    {
+     "text": "hinged",
+     "start": 7.52,
+     "end": 7.68
+    },
+    {
+     "text": "in",
+     "start": 7.68,
+     "end": 7.86
+    },
+    {
+     "text": "the",
+     "start": 7.86,
+     "end": 7.96
+    },
+    {
+     "text": "middle",
+     "start": 7.96,
+     "end": 8.12
+    },
+    {
+     "text": "like",
+     "start": 8.12,
+     "end": 8.36
+    },
+    {
+     "text": "scissors.",
+     "start": 8.36,
+     "end": 8.72
+    }
+   ],
+   "emph": {
+    "frames": "accent",
+    "scissors": "accent"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "Without them, a corner press would tip the cap and jam it.",
+   "start": 9.29,
+   "end": 12.49,
+   "words": [
+    {
+     "text": "Without",
+     "start": 9.29,
+     "end": 9.57
+    },
+    {
+     "text": "them,",
+     "start": 9.57,
+     "end": 9.87
+    },
+    {
+     "text": "a",
+     "start": 10.11,
+     "end": 10.29
+    },
+    {
+     "text": "corner",
+     "start": 10.29,
+     "end": 10.51
+    },
+    {
+     "text": "press",
+     "start": 10.51,
+     "end": 10.81
+    },
+    {
+     "text": "would",
+     "start": 10.81,
+     "end": 11.05
+    },
+    {
+     "text": "tip",
+     "start": 11.05,
+     "end": 11.27
+    },
+    {
+     "text": "the",
+     "start": 11.27,
+     "end": 11.45
+    },
+    {
+     "text": "cap",
+     "start": 11.45,
+     "end": 11.73
+    },
+    {
+     "text": "and",
+     "start": 11.73,
+     "end": 11.99
+    },
+    {
+     "text": "jam",
+     "start": 11.99,
+     "end": 12.25
+    },
+    {
+     "text": "it.",
+     "start": 12.25,
+     "end": 12.43
+    }
+   ],
+   "emph": {
+    "tip": "stop",
+    "jam": "stop"
+   }
+  },
+  {
+   "id": "frames",
+   "text": "Each frame runs from one side of the cap to the opposite side of the base.",
+   "start": 12.79,
+   "end": 16.5,
+   "words": [
+    {
+     "text": "Each",
+     "start": 12.79,
+     "end": 13.03
+    },
+    {
+     "text": "frame",
+     "start": 13.03,
+     "end": 13.33
+    },
+    {
+     "text": "runs",
+     "start": 13.33,
+     "end": 13.65
+    },
+    {
+     "text": "from",
+     "start": 13.65,
+     "end": 13.91
+    },
+    {
+     "text": "one",
+     "start": 13.91,
+     "end": 14.15
+    },
+    {
+     "text": "side",
+     "start": 14.15,
+     "end": 14.37
+    },
+    {
+     "text": "of",
+     "start": 14.37,
+     "end": 14.51
+    },
+    {
+     "text": "the",
+     "start": 14.51,
+     "end": 14.61
+    },
+    {
+     "text": "cap",
+     "start": 14.61,
+     "end": 14.85
+    },
+    {
+     "text": "to",
+     "start": 14.85,
+     "end": 15.11
+    },
+    {
+     "text": "the",
+     "start": 15.11,
+     "end": 15.25
+    },
+    {
+     "text": "opposite",
+     "start": 15.25,
+     "end": 15.51
+    },
+    {
+     "text": "side",
+     "start": 15.51,
+     "end": 15.87
+    },
+    {
+     "text": "of",
+     "start": 15.87,
+     "end": 16.01
+    },
+    {
+     "text": "the",
+     "start": 16.01,
+     "end": 16.09
+    },
+    {
+     "text": "base.",
+     "start": 16.09,
+     "end": 16.31
+    }
+   ],
+   "emph": {
+    "opposite": "accent"
+   }
+  },
+  {
+   "id": "hinge",
+   "text": "Push one corner, and the shared hinge makes both frames fold by the same angle.",
+   "start": 16.8,
+   "end": 21.46,
+   "words": [
+    {
+     "text": "Push",
+     "start": 16.8,
+     "end": 16.98
+    },
+    {
+     "text": "one",
+     "start": 16.98,
+     "end": 17.24
+    },
+    {
+     "text": "corner,",
+     "start": 17.24,
+     "end": 17.62
+    },
+    {
+     "text": "and",
+     "start": 18.04,
+     "end": 18.2
+    },
+    {
+     "text": "the",
+     "start": 18.2,
+     "end": 18.34
+    },
+    {
+     "text": "shared",
+     "start": 18.34,
+     "end": 18.64
+    },
+    {
+     "text": "hinge",
+     "start": 18.64,
+     "end": 19.14
+    },
+    {
+     "text": "makes",
+     "start": 19.14,
+     "end": 19.4
+    },
+    {
+     "text": "both",
+     "start": 19.4,
+     "end": 19.7
+    },
+    {
+     "text": "frames",
+     "start": 19.7,
+     "end": 20.04
+    },
+    {
+     "text": "fold",
+     "start": 20.04,
+     "end": 20.42
+    },
+    {
+     "text": "by",
+     "start": 20.42,
+     "end": 20.7
+    },
+    {
+     "text": "the",
+     "start": 20.7,
+     "end": 20.82
+    },
+    {
+     "text": "same",
+     "start": 20.82,
+     "end": 21.02
+    },
+    {
+     "text": "angle.",
+     "start": 21.02,
+     "end": 21.34
+    }
+   ],
+   "emph": {
+    "hinge": "accent",
+    "same angle": "accent"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Both sides sink together, dead level.",
+   "start": 21.76,
+   "end": 24.11,
+   "words": [
+    {
+     "text": "Both",
+     "start": 21.76,
+     "end": 21.94
+    },
+    {
+     "text": "sides",
+     "start": 21.94,
+     "end": 22.34
+    },
+    {
+     "text": "sink",
+     "start": 22.34,
+     "end": 22.62
+    },
+    {
+     "text": "together,",
+     "start": 22.62,
+     "end": 23.06
+    },
+    {
+     "text": "dead",
+     "start": 23.54,
+     "end": 23.64
+    },
+    {
+     "text": "level.",
+     "start": 23.64,
+     "end": 23.92
+    }
+   ],
+   "emph": {
+    "together": "go",
+    "level": "go"
+   }
+  },
+  {
+   "id": "dome",
+   "text": "Underneath, a rubber dome collapses and closes the circuit.",
+   "start": 24.41,
+   "end": 27.47,
+   "words": [
+    {
+     "text": "Underneath,",
+     "start": 24.41,
+     "end": 24.95
+    },
+    {
+     "text": "a",
+     "start": 25.03,
+     "end": 25.13
+    },
+    {
+     "text": "rubber",
+     "start": 25.13,
+     "end": 25.35
+    },
+    {
+     "text": "dome",
+     "start": 25.35,
+     "end": 25.71
+    },
+    {
+     "text": "collapses",
+     "start": 25.71,
+     "end": 26.23
+    },
+    {
+     "text": "and",
+     "start": 26.23,
+     "end": 26.49
+    },
+    {
+     "text": "closes",
+     "start": 26.49,
+     "end": 26.79
+    },
+    {
+     "text": "the",
+     "start": 26.79,
+     "end": 27.07
+    },
+    {
+     "text": "circuit.",
+     "start": 27.07,
+     "end": 27.31
+    }
+   ],
+   "emph": {
+    "rubber dome": "air",
+    "closes": "go"
+   }
+  },
+  {
+   "id": "release",
+   "text": "Let go, and the dome lifts the cap back up, still flat.",
+   "start": 27.77,
+   "end": 31.15,
+   "words": [
+    {
+     "text": "Let",
+     "start": 27.77,
+     "end": 27.95
+    },
+    {
+     "text": "go,",
+     "start": 27.95,
+     "end": 28.23
+    },
+    {
+     "text": "and",
+     "start": 28.63,
+     "end": 28.79
+    },
+    {
+     "text": "the",
+     "start": 28.79,
+     "end": 28.91
+    },
+    {
+     "text": "dome",
+     "start": 28.91,
+     "end": 29.15
+    },
+    {
+     "text": "lifts",
+     "start": 29.15,
+     "end": 29.39
+    },
+    {
+     "text": "the",
+     "start": 29.39,
+     "end": 29.59
+    },
+    {
+     "text": "cap",
+     "start": 29.59,
+     "end": 29.83
+    },
+    {
+     "text": "back",
+     "start": 29.83,
+     "end": 30.07
+    },
+    {
+     "text": "up,",
+     "start": 30.07,
+     "end": 30.37
+    },
+    {
+     "text": "still",
+     "start": 30.59,
+     "end": 30.75
+    },
+    {
+     "text": "flat.",
+     "start": 30.75,
+     "end": 31.03
+    }
+   ],
+   "emph": {
+    "still flat": "go"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So next time you type,",
+   "start": 31.45,
+   "end": 32.45,
+   "words": [
+    {
+     "text": "So",
+     "start": 31.45,
+     "end": 31.59
+    },
+    {
+     "text": "next",
+     "start": 31.59,
+     "end": 31.79
+    },
+    {
+     "text": "time",
+     "start": 31.79,
+     "end": 32.01
+    },
+    {
+     "text": "you",
+     "start": 32.01,
+     "end": 32.13
+    },
+    {
+     "text": "type,",
+     "start": 32.13,
+     "end": 32.33
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

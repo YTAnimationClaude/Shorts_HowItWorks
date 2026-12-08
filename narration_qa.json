@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "script": "Press the very corner of a laptop key. It still goes down perfectly flat.",
+  "heard": "Press the very corner of a laptop key. It still goes down perfectly flat.",
+  "match": 1.0
+ },
+ {
+  "id": "part",
+  "script": "Under the cap, two plastic frames cross, hinged in the middle like scissors.",
+  "heard": "Under the cap, two plastic frames cross, hinged in the middle like scissors.",
+  "match": 1.0
+ },
+ {
+  "id": "problem",
+  "script": "Without them, a corner press would tip the cap and jam it.",
+  "heard": "Without them, a corner press would tip the cap and jam it.",
+  "match": 1.0
+ },
+ {
+  "id": "frames",
+  "script": "Each frame runs from one side of the cap to the opposite side of the base.",
+  "heard": "Each frame runs from one side of the cap to the opposite side of the base.",
+  "match": 1.0
+ },
+ {
+  "id": "hinge",
+  "script": "Push one corner, and the shared hinge makes both frames fold by the same angle.",
+  "heard": "Push one corner, and the shared hinge makes both frames fold by the same angle.",
+  "match": 1.0
+ },
+ {
+  "id": "payoff",
+  "script": "Both sides sink together, dead level.",
+  "heard": "Both sides sink together, dead level.",
+  "match": 1.0
+ },
+ {
+  "id": "dome",
+  "script": "Underneath, a rubber dome collapses and closes the circuit.",
+  "heard": "Underneath, a rubber dome collapses and closes the circuit.",
+  "match": 1.0
+ },
+ {
+  "id": "release",
+  "script": "Let go, and the dome lifts the cap back up, still flat.",
+  "heard": "Let go, and the dome lifts the cap back up, still flat.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So next time you type,",
+  "heard": "so next time you type,",
+  "match": 1.0
+ }
+]

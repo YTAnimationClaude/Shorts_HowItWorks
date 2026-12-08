@@ -1,0 +1,829 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Press",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "text": "the",
+    "start": 0.2,
+    "end": 0.4
+   },
+   {
+    "text": "very",
+    "start": 0.4,
+    "end": 0.58
+   }
+  ],
+  "start": 0.0,
+  "end": 0.58
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "corner",
+    "start": 0.58,
+    "end": 0.92
+   },
+   {
+    "text": "of",
+    "start": 0.92,
+    "end": 1.12
+   },
+   {
+    "text": "a",
+    "start": 1.12,
+    "end": 1.2
+   }
+  ],
+  "start": 0.58,
+  "end": 1.2
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "laptop",
+    "start": 1.2,
+    "end": 1.5
+   },
+   {
+    "text": "key",
+    "start": 1.5,
+    "end": 1.9
+   }
+  ],
+  "start": 1.2,
+  "end": 2.1
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "It",
+    "start": 2.4,
+    "end": 2.5
+   },
+   {
+    "text": "still",
+    "start": 2.5,
+    "end": 2.72
+   },
+   {
+    "text": "goes",
+    "start": 2.72,
+    "end": 2.96
+   }
+  ],
+  "start": 2.4,
+  "end": 2.96
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "down",
+    "start": 2.96,
+    "end": 3.22
+   },
+   {
+    "text": "perfectly",
+    "start": 3.22,
+    "end": 3.64
+   }
+  ],
+  "start": 2.96,
+  "end": 3.64
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "flat",
+    "start": 3.64,
+    "end": 4.0,
+    "emph": "accent"
+   }
+  ],
+  "start": 3.64,
+  "end": 4.44
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Under",
+    "start": 4.44,
+    "end": 4.64
+   },
+   {
+    "text": "the",
+    "start": 4.64,
+    "end": 4.78
+   },
+   {
+    "text": "cap",
+    "start": 4.78,
+    "end": 5.12
+   }
+  ],
+  "start": 4.44,
+  "end": 5.42
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "two",
+    "start": 5.42,
+    "end": 5.6
+   },
+   {
+    "text": "plastic",
+    "start": 5.6,
+    "end": 5.94
+   }
+  ],
+  "start": 5.42,
+  "end": 5.94
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "frames",
+    "start": 5.94,
+    "end": 6.42,
+    "emph": "accent"
+   },
+   {
+    "text": "cross",
+    "start": 6.42,
+    "end": 6.86
+   }
+  ],
+  "start": 5.94,
+  "end": 7.06
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "hinged",
+    "start": 7.52,
+    "end": 7.68
+   },
+   {
+    "text": "in",
+    "start": 7.68,
+    "end": 7.86
+   },
+   {
+    "text": "the",
+    "start": 7.86,
+    "end": 7.96
+   }
+  ],
+  "start": 7.52,
+  "end": 7.96
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "middle",
+    "start": 7.96,
+    "end": 8.12
+   },
+   {
+    "text": "like",
+    "start": 8.12,
+    "end": 8.36
+   }
+  ],
+  "start": 7.96,
+  "end": 8.36
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "scissors",
+    "start": 8.36,
+    "end": 8.72,
+    "emph": "accent"
+   }
+  ],
+  "start": 8.36,
+  "end": 8.92
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "Without",
+    "start": 9.29,
+    "end": 9.57
+   },
+   {
+    "text": "them",
+    "start": 9.57,
+    "end": 9.87
+   }
+  ],
+  "start": 9.29,
+  "end": 10.11
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "a",
+    "start": 10.11,
+    "end": 10.29
+   },
+   {
+    "text": "corner",
+    "start": 10.29,
+    "end": 10.51
+   },
+   {
+    "text": "press",
+    "start": 10.51,
+    "end": 10.81
+   }
+  ],
+  "start": 10.11,
+  "end": 10.81
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "would",
+    "start": 10.81,
+    "end": 11.05
+   },
+   {
+    "text": "tip",
+    "start": 11.05,
+    "end": 11.27,
+    "emph": "stop"
+   },
+   {
+    "text": "the",
+    "start": 11.27,
+    "end": 11.45
+   }
+  ],
+  "start": 10.81,
+  "end": 11.45
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "cap",
+    "start": 11.45,
+    "end": 11.73
+   },
+   {
+    "text": "and",
+    "start": 11.73,
+    "end": 11.99
+   },
+   {
+    "text": "jam",
+    "start": 11.99,
+    "end": 12.25,
+    "emph": "stop"
+   }
+  ],
+  "start": 11.45,
+  "end": 12.25
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "it",
+    "start": 12.25,
+    "end": 12.43
+   }
+  ],
+  "start": 12.25,
+  "end": 12.79
+ },
+ {
+  "line": "frames",
+  "words": [
+   {
+    "text": "Each",
+    "start": 12.79,
+    "end": 13.03
+   },
+   {
+    "text": "frame",
+    "start": 13.03,
+    "end": 13.33
+   },
+   {
+    "text": "runs",
+    "start": 13.33,
+    "end": 13.65
+   }
+  ],
+  "start": 12.79,
+  "end": 13.65
+ },
+ {
+  "line": "frames",
+  "words": [
+   {
+    "text": "from",
+    "start": 13.65,
+    "end": 13.91
+   },
+   {
+    "text": "one",
+    "start": 13.91,
+    "end": 14.15
+   },
+   {
+    "text": "side",
+    "start": 14.15,
+    "end": 14.37
+   }
+  ],
+  "start": 13.65,
+  "end": 14.37
+ },
+ {
+  "line": "frames",
+  "words": [
+   {
+    "text": "of",
+    "start": 14.37,
+    "end": 14.51
+   },
+   {
+    "text": "the",
+    "start": 14.51,
+    "end": 14.61
+   },
+   {
+    "text": "cap",
+    "start": 14.61,
+    "end": 14.85
+   }
+  ],
+  "start": 14.37,
+  "end": 14.85
+ },
+ {
+  "line": "frames",
+  "words": [
+   {
+    "text": "to",
+    "start": 14.85,
+    "end": 15.11
+   },
+   {
+    "text": "the",
+    "start": 15.11,
+    "end": 15.25
+   },
+   {
+    "text": "opposite",
+    "start": 15.25,
+    "end": 15.51,
+    "emph": "accent"
+   }
+  ],
+  "start": 14.85,
+  "end": 15.51
+ },
+ {
+  "line": "frames",
+  "words": [
+   {
+    "text": "side",
+    "start": 15.51,
+    "end": 15.87
+   },
+   {
+    "text": "of",
+    "start": 15.87,
+    "end": 16.01
+   },
+   {
+    "text": "the",
+    "start": 16.01,
+    "end": 16.09
+   }
+  ],
+  "start": 15.51,
+  "end": 16.09
+ },
+ {
+  "line": "frames",
+  "words": [
+   {
+    "text": "base",
+    "start": 16.09,
+    "end": 16.31
+   }
+  ],
+  "start": 16.09,
+  "end": 16.51
+ },
+ {
+  "line": "hinge",
+  "words": [
+   {
+    "text": "Push",
+    "start": 16.8,
+    "end": 16.98
+   },
+   {
+    "text": "one",
+    "start": 16.98,
+    "end": 17.24
+   },
+   {
+    "text": "corner",
+    "start": 17.24,
+    "end": 17.62
+   }
+  ],
+  "start": 16.8,
+  "end": 18.04
+ },
+ {
+  "line": "hinge",
+  "words": [
+   {
+    "text": "and",
+    "start": 18.04,
+    "end": 18.2
+   },
+   {
+    "text": "the",
+    "start": 18.2,
+    "end": 18.34
+   },
+   {
+    "text": "shared",
+    "start": 18.34,
+    "end": 18.64
+   }
+  ],
+  "start": 18.04,
+  "end": 18.64
+ },
+ {
+  "line": "hinge",
+  "words": [
+   {
+    "text": "hinge",
+    "start": 18.64,
+    "end": 19.14,
+    "emph": "accent"
+   },
+   {
+    "text": "makes",
+    "start": 19.14,
+    "end": 19.4
+   },
+   {
+    "text": "both",
+    "start": 19.4,
+    "end": 19.7
+   }
+  ],
+  "start": 18.64,
+  "end": 19.7
+ },
+ {
+  "line": "hinge",
+  "words": [
+   {
+    "text": "frames",
+    "start": 19.7,
+    "end": 20.04
+   },
+   {
+    "text": "fold",
+    "start": 20.04,
+    "end": 20.42
+   },
+   {
+    "text": "by",
+    "start": 20.42,
+    "end": 20.7
+   }
+  ],
+  "start": 19.7,
+  "end": 20.7
+ },
+ {
+  "line": "hinge",
+  "words": [
+   {
+    "text": "the",
+    "start": 20.7,
+    "end": 20.82
+   },
+   {
+    "text": "same",
+    "start": 20.82,
+    "end": 21.02,
+    "emph": "accent"
+   },
+   {
+    "text": "angle",
+    "start": 21.02,
+    "end": 21.34,
+    "emph": "accent"
+   }
+  ],
+  "start": 20.7,
+  "end": 21.76
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Both",
+    "start": 21.76,
+    "end": 21.94
+   },
+   {
+    "text": "sides",
+    "start": 21.94,
+    "end": 22.34
+   },
+   {
+    "text": "sink",
+    "start": 22.34,
+    "end": 22.62
+   }
+  ],
+  "start": 21.76,
+  "end": 22.62
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "together",
+    "start": 22.62,
+    "end": 23.06,
+    "emph": "go"
+   }
+  ],
+  "start": 22.62,
+  "end": 23.26
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "dead",
+    "start": 23.54,
+    "end": 23.64
+   },
+   {
+    "text": "level",
+    "start": 23.64,
+    "end": 23.92,
+    "emph": "go"
+   }
+  ],
+  "start": 23.54,
+  "end": 24.12
+ },
+ {
+  "line": "dome",
+  "words": [
+   {
+    "text": "Underneath",
+    "start": 24.41,
+    "end": 24.95
+   }
+  ],
+  "start": 24.41,
+  "end": 25.03
+ },
+ {
+  "line": "dome",
+  "words": [
+   {
+    "text": "a",
+    "start": 25.03,
+    "end": 25.13
+   },
+   {
+    "text": "rubber",
+    "start": 25.13,
+    "end": 25.35,
+    "emph": "air"
+   },
+   {
+    "text": "dome",
+    "start": 25.35,
+    "end": 25.71,
+    "emph": "air"
+   }
+  ],
+  "start": 25.03,
+  "end": 25.71
+ },
+ {
+  "line": "dome",
+  "words": [
+   {
+    "text": "collapses",
+    "start": 25.71,
+    "end": 26.23
+   },
+   {
+    "text": "and",
+    "start": 26.23,
+    "end": 26.49
+   }
+  ],
+  "start": 25.71,
+  "end": 26.49
+ },
+ {
+  "line": "dome",
+  "words": [
+   {
+    "text": "closes",
+    "start": 26.49,
+    "end": 26.79,
+    "emph": "go"
+   },
+   {
+    "text": "the",
+    "start": 26.79,
+    "end": 27.07
+   }
+  ],
+  "start": 26.49,
+  "end": 27.07
+ },
+ {
+  "line": "dome",
+  "words": [
+   {
+    "text": "circuit",
+    "start": 27.07,
+    "end": 27.31
+   }
+  ],
+  "start": 27.07,
+  "end": 27.51
+ },
+ {
+  "line": "release",
+  "words": [
+   {
+    "text": "Let",
+    "start": 27.77,
+    "end": 27.95
+   },
+   {
+    "text": "go",
+    "start": 27.95,
+    "end": 28.23
+   }
+  ],
+  "start": 27.77,
+  "end": 28.63
+ },
+ {
+  "line": "release",
+  "words": [
+   {
+    "text": "and",
+    "start": 28.63,
+    "end": 28.79
+   },
+   {
+    "text": "the",
+    "start": 28.79,
+    "end": 28.91
+   },
+   {
+    "text": "dome",
+    "start": 28.91,
+    "end": 29.15
+   }
+  ],
+  "start": 28.63,
+  "end": 29.15
+ },
+ {
+  "line": "release",
+  "words": [
+   {
+    "text": "lifts",
+    "start": 29.15,
+    "end": 29.39
+   },
+   {
+    "text": "the",
+    "start": 29.39,
+    "end": 29.59
+   },
+   {
+    "text": "cap",
+    "start": 29.59,
+    "end": 29.83
+   }
+  ],
+  "start": 29.15,
+  "end": 29.83
+ },
+ {
+  "line": "release",
+  "words": [
+   {
+    "text": "back",
+    "start": 29.83,
+    "end": 30.07
+   },
+   {
+    "text": "up",
+    "start": 30.07,
+    "end": 30.37
+   }
+  ],
+  "start": 29.83,
+  "end": 30.59
+ },
+ {
+  "line": "release",
+  "words": [
+   {
+    "text": "still",
+    "start": 30.59,
+    "end": 30.75,
+    "emph": "go"
+   },
+   {
+    "text": "flat",
+    "start": 30.75,
+    "end": 31.03,
+    "emph": "go"
+   }
+  ],
+  "start": 30.59,
+  "end": 31.45
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 31.45,
+    "end": 31.59
+   },
+   {
+    "text": "next",
+    "start": 31.59,
+    "end": 31.79
+   },
+   {
+    "text": "time",
+    "start": 31.79,
+    "end": 32.01
+   }
+  ],
+  "start": 31.45,
+  "end": 32.01
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you",
+    "start": 32.01,
+    "end": 32.13
+   },
+   {
+    "text": "type",
+    "start": 32.13,
+    "end": 32.33
+   }
+  ],
+  "start": 32.01,
+  "end": 32.58
+ }
+]
