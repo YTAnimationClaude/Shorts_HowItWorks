@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "script": "Your seat belt doesn't wait for you to fly forward. It feels the car stop.",
+  "heard": "Your seat belt doesn't wait for you to fly forward. It feels the car stop.",
+  "match": 1.0
+ },
+ {
+  "id": "part",
+  "script": "Inside the retractor, the belt wraps around a spool with a ring of teeth.",
+  "heard": "Inside the retractor, the belt wraps around a spool with a ring of teeth.",
+  "match": 1.0
+ },
+ {
+  "id": "problem",
+  "script": "It has to let you lean forward, so normally the spool spins freely.",
+  "heard": "It has to let you lean forward, so normally the spool spins freely.",
+  "match": 1.0
+ },
+ {
+  "id": "ball",
+  "script": "Underneath sits a steel ball, resting in a shallow cup.",
+  "heard": "Underneath sits a steel ball, resting in a shallow cup.",
+  "match": 1.0
+ },
+ {
+  "id": "roll",
+  "script": "When you slam on the brakes, the ball keeps going and rolls up the cup.",
+  "heard": "When you slam on the brakes, the ball keeps going and rolls up the cup.",
+  "match": 1.0
+ },
+ {
+  "id": "lever",
+  "script": "That lifts a small lever, and its tip catches the spool's teeth.",
+  "heard": "That lifts a small lever, and its tip catches the spool's teeth.",
+  "match": 1.0
+ },
+ {
+  "id": "payoff",
+  "script": "The spool jams. The belt locks.",
+  "heard": "The spool jams. The belt locks.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "Park on a steep slope, and the ball rolls too. Your belt won't budge.",
+  "heard": "Park on a steep slope, and the ball rolls too. Your belt won't budge.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So the next time you hit the brakes,",
+  "heard": "so the next time you hit the brakes,",
+  "match": 1.0
+ }
+]

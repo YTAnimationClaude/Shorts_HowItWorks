@@ -1,0 +1,867 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "seat",
+    "start": 0.14,
+    "end": 0.4
+   },
+   {
+    "text": "belt",
+    "start": 0.4,
+    "end": 0.62
+   }
+  ],
+  "start": 0.0,
+  "end": 0.62
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "doesn't",
+    "start": 0.62,
+    "end": 1.0
+   },
+   {
+    "text": "wait",
+    "start": 1.0,
+    "end": 1.1
+   },
+   {
+    "text": "for",
+    "start": 1.1,
+    "end": 1.3
+   }
+  ],
+  "start": 0.62,
+  "end": 1.3
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "you",
+    "start": 1.3,
+    "end": 1.4
+   },
+   {
+    "text": "to",
+    "start": 1.4,
+    "end": 1.52
+   },
+   {
+    "text": "fly",
+    "start": 1.52,
+    "end": 1.74
+   }
+  ],
+  "start": 1.3,
+  "end": 1.74
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "forward",
+    "start": 1.74,
+    "end": 2.08
+   }
+  ],
+  "start": 1.74,
+  "end": 2.28
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "It",
+    "start": 2.58,
+    "end": 2.72
+   },
+   {
+    "text": "feels",
+    "start": 2.72,
+    "end": 2.9
+   },
+   {
+    "text": "the",
+    "start": 2.9,
+    "end": 3.08
+   }
+  ],
+  "start": 2.58,
+  "end": 3.08
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "car",
+    "start": 3.08,
+    "end": 3.28,
+    "emph": "accent"
+   },
+   {
+    "text": "stop",
+    "start": 3.28,
+    "end": 3.52,
+    "emph": "accent"
+   }
+  ],
+  "start": 3.08,
+  "end": 3.72
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Inside",
+    "start": 4.04,
+    "end": 4.32
+   },
+   {
+    "text": "the",
+    "start": 4.32,
+    "end": 4.5
+   }
+  ],
+  "start": 4.04,
+  "end": 4.5
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "retractor",
+    "start": 4.5,
+    "end": 5.06
+   }
+  ],
+  "start": 4.5,
+  "end": 5.2
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "the",
+    "start": 5.2,
+    "end": 5.3
+   },
+   {
+    "text": "belt",
+    "start": 5.3,
+    "end": 5.5
+   },
+   {
+    "text": "wraps",
+    "start": 5.5,
+    "end": 5.82
+   }
+  ],
+  "start": 5.2,
+  "end": 5.82
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "around",
+    "start": 5.82,
+    "end": 6.1
+   },
+   {
+    "text": "a",
+    "start": 6.1,
+    "end": 6.28
+   },
+   {
+    "text": "spool",
+    "start": 6.28,
+    "end": 6.62,
+    "emph": "cold"
+   }
+  ],
+  "start": 5.82,
+  "end": 6.62
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "with",
+    "start": 6.62,
+    "end": 6.86
+   },
+   {
+    "text": "a",
+    "start": 6.86,
+    "end": 6.96
+   },
+   {
+    "text": "ring",
+    "start": 6.96,
+    "end": 7.08
+   }
+  ],
+  "start": 6.62,
+  "end": 7.08
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "of",
+    "start": 7.08,
+    "end": 7.24
+   },
+   {
+    "text": "teeth",
+    "start": 7.24,
+    "end": 7.46,
+    "emph": "accent"
+   }
+  ],
+  "start": 7.08,
+  "end": 7.66
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "It",
+    "start": 8.0,
+    "end": 8.12
+   },
+   {
+    "text": "has",
+    "start": 8.12,
+    "end": 8.28
+   },
+   {
+    "text": "to",
+    "start": 8.28,
+    "end": 8.46
+   }
+  ],
+  "start": 8.0,
+  "end": 8.46
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "let",
+    "start": 8.46,
+    "end": 8.6
+   },
+   {
+    "text": "you",
+    "start": 8.6,
+    "end": 8.76
+   },
+   {
+    "text": "lean",
+    "start": 8.76,
+    "end": 8.98
+   }
+  ],
+  "start": 8.46,
+  "end": 8.98
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "forward",
+    "start": 8.98,
+    "end": 9.38
+   }
+  ],
+  "start": 8.98,
+  "end": 9.6
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "so",
+    "start": 9.6,
+    "end": 9.8
+   },
+   {
+    "text": "normally",
+    "start": 9.8,
+    "end": 10.22
+   },
+   {
+    "text": "the",
+    "start": 10.22,
+    "end": 10.44
+   }
+  ],
+  "start": 9.6,
+  "end": 10.44
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "spool",
+    "start": 10.44,
+    "end": 10.74,
+    "emph": "cold"
+   },
+   {
+    "text": "spins",
+    "start": 10.74,
+    "end": 11.06,
+    "emph": "go"
+   }
+  ],
+  "start": 10.44,
+  "end": 11.06
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "freely",
+    "start": 11.06,
+    "end": 11.4,
+    "emph": "go"
+   }
+  ],
+  "start": 11.06,
+  "end": 11.6
+ },
+ {
+  "line": "ball",
+  "words": [
+   {
+    "text": "Underneath",
+    "start": 12.02,
+    "end": 12.56
+   },
+   {
+    "text": "sits",
+    "start": 12.56,
+    "end": 12.78
+   }
+  ],
+  "start": 12.02,
+  "end": 12.78
+ },
+ {
+  "line": "ball",
+  "words": [
+   {
+    "text": "a",
+    "start": 12.78,
+    "end": 12.94
+   },
+   {
+    "text": "steel",
+    "start": 12.94,
+    "end": 13.22,
+    "emph": "hot"
+   },
+   {
+    "text": "ball",
+    "start": 13.22,
+    "end": 13.6,
+    "emph": "hot"
+   }
+  ],
+  "start": 12.78,
+  "end": 13.88
+ },
+ {
+  "line": "ball",
+  "words": [
+   {
+    "text": "resting",
+    "start": 13.88,
+    "end": 14.2
+   },
+   {
+    "text": "in",
+    "start": 14.2,
+    "end": 14.4
+   },
+   {
+    "text": "a",
+    "start": 14.4,
+    "end": 14.52
+   }
+  ],
+  "start": 13.88,
+  "end": 14.52
+ },
+ {
+  "line": "ball",
+  "words": [
+   {
+    "text": "shallow",
+    "start": 14.52,
+    "end": 14.78
+   },
+   {
+    "text": "cup",
+    "start": 14.78,
+    "end": 15.1,
+    "emph": "accent"
+   }
+  ],
+  "start": 14.52,
+  "end": 15.3
+ },
+ {
+  "line": "roll",
+  "words": [
+   {
+    "text": "When",
+    "start": 15.57,
+    "end": 15.69
+   },
+   {
+    "text": "you",
+    "start": 15.69,
+    "end": 15.83
+   },
+   {
+    "text": "slam",
+    "start": 15.83,
+    "end": 16.03
+   }
+  ],
+  "start": 15.57,
+  "end": 16.03
+ },
+ {
+  "line": "roll",
+  "words": [
+   {
+    "text": "on",
+    "start": 16.03,
+    "end": 16.21
+   },
+   {
+    "text": "the",
+    "start": 16.21,
+    "end": 16.31
+   },
+   {
+    "text": "brakes",
+    "start": 16.31,
+    "end": 16.55
+   }
+  ],
+  "start": 16.03,
+  "end": 16.71
+ },
+ {
+  "line": "roll",
+  "words": [
+   {
+    "text": "the",
+    "start": 16.71,
+    "end": 16.77
+   },
+   {
+    "text": "ball",
+    "start": 16.77,
+    "end": 16.93
+   }
+  ],
+  "start": 16.71,
+  "end": 16.93
+ },
+ {
+  "line": "roll",
+  "words": [
+   {
+    "text": "keeps",
+    "start": 16.93,
+    "end": 17.13,
+    "emph": "hot"
+   },
+   {
+    "text": "going",
+    "start": 17.13,
+    "end": 17.49,
+    "emph": "hot"
+   },
+   {
+    "text": "and",
+    "start": 17.49,
+    "end": 17.65
+   }
+  ],
+  "start": 16.93,
+  "end": 17.65
+ },
+ {
+  "line": "roll",
+  "words": [
+   {
+    "text": "rolls",
+    "start": 17.65,
+    "end": 17.85,
+    "emph": "hot"
+   },
+   {
+    "text": "up",
+    "start": 17.85,
+    "end": 18.03,
+    "emph": "hot"
+   },
+   {
+    "text": "the",
+    "start": 18.03,
+    "end": 18.17
+   }
+  ],
+  "start": 17.65,
+  "end": 18.17
+ },
+ {
+  "line": "roll",
+  "words": [
+   {
+    "text": "cup",
+    "start": 18.17,
+    "end": 18.33
+   }
+  ],
+  "start": 18.17,
+  "end": 18.53
+ },
+ {
+  "line": "lever",
+  "words": [
+   {
+    "text": "That",
+    "start": 18.86,
+    "end": 19.02
+   },
+   {
+    "text": "lifts",
+    "start": 19.02,
+    "end": 19.2
+   },
+   {
+    "text": "a",
+    "start": 19.2,
+    "end": 19.38
+   }
+  ],
+  "start": 18.86,
+  "end": 19.38
+ },
+ {
+  "line": "lever",
+  "words": [
+   {
+    "text": "small",
+    "start": 19.38,
+    "end": 19.66
+   },
+   {
+    "text": "lever",
+    "start": 19.66,
+    "end": 19.94,
+    "emph": "air"
+   }
+  ],
+  "start": 19.38,
+  "end": 20.34
+ },
+ {
+  "line": "lever",
+  "words": [
+   {
+    "text": "and",
+    "start": 20.34,
+    "end": 20.4
+   },
+   {
+    "text": "its",
+    "start": 20.4,
+    "end": 20.58
+   },
+   {
+    "text": "tip",
+    "start": 20.58,
+    "end": 20.82
+   }
+  ],
+  "start": 20.34,
+  "end": 20.82
+ },
+ {
+  "line": "lever",
+  "words": [
+   {
+    "text": "catches",
+    "start": 20.82,
+    "end": 21.24,
+    "emph": "stop"
+   },
+   {
+    "text": "the",
+    "start": 21.24,
+    "end": 21.44
+   }
+  ],
+  "start": 20.82,
+  "end": 21.44
+ },
+ {
+  "line": "lever",
+  "words": [
+   {
+    "text": "spool's",
+    "start": 21.44,
+    "end": 21.82
+   },
+   {
+    "text": "teeth",
+    "start": 21.82,
+    "end": 21.98
+   }
+  ],
+  "start": 21.44,
+  "end": 22.18
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "The",
+    "start": 22.53,
+    "end": 22.65
+   },
+   {
+    "text": "spool",
+    "start": 22.65,
+    "end": 22.97
+   },
+   {
+    "text": "jams",
+    "start": 22.97,
+    "end": 23.33,
+    "emph": "stop"
+   }
+  ],
+  "start": 22.53,
+  "end": 23.55
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "The",
+    "start": 23.55,
+    "end": 23.59
+   },
+   {
+    "text": "belt",
+    "start": 23.59,
+    "end": 23.77
+   },
+   {
+    "text": "locks",
+    "start": 23.77,
+    "end": 24.07,
+    "emph": "stop"
+   }
+  ],
+  "start": 23.55,
+  "end": 24.27
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Park",
+    "start": 24.72,
+    "end": 24.94
+   },
+   {
+    "text": "on",
+    "start": 24.94,
+    "end": 25.1
+   },
+   {
+    "text": "a",
+    "start": 25.1,
+    "end": 25.22
+   }
+  ],
+  "start": 24.72,
+  "end": 25.22
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "steep",
+    "start": 25.22,
+    "end": 25.48
+   },
+   {
+    "text": "slope",
+    "start": 25.48,
+    "end": 25.92
+   }
+  ],
+  "start": 25.22,
+  "end": 26.32
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "and",
+    "start": 26.32,
+    "end": 26.5
+   },
+   {
+    "text": "the",
+    "start": 26.5,
+    "end": 26.62
+   },
+   {
+    "text": "ball",
+    "start": 26.62,
+    "end": 26.86
+   }
+  ],
+  "start": 26.32,
+  "end": 26.86
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "rolls",
+    "start": 26.86,
+    "end": 27.16,
+    "emph": "hot"
+   },
+   {
+    "text": "too",
+    "start": 27.16,
+    "end": 27.54,
+    "emph": "hot"
+   }
+  ],
+  "start": 26.86,
+  "end": 27.74
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Your",
+    "start": 28.3,
+    "end": 28.42
+   },
+   {
+    "text": "belt",
+    "start": 28.42,
+    "end": 28.64
+   }
+  ],
+  "start": 28.3,
+  "end": 28.64
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "won't",
+    "start": 28.64,
+    "end": 28.98,
+    "emph": "stop"
+   },
+   {
+    "text": "budge",
+    "start": 28.98,
+    "end": 29.38,
+    "emph": "stop"
+   }
+  ],
+  "start": 28.64,
+  "end": 29.81
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 29.81,
+    "end": 29.95
+   },
+   {
+    "text": "the",
+    "start": 29.95,
+    "end": 30.07
+   },
+   {
+    "text": "next",
+    "start": 30.07,
+    "end": 30.25
+   }
+  ],
+  "start": 29.81,
+  "end": 30.25
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "time",
+    "start": 30.25,
+    "end": 30.49
+   },
+   {
+    "text": "you",
+    "start": 30.49,
+    "end": 30.63
+   },
+   {
+    "text": "hit",
+    "start": 30.63,
+    "end": 30.75
+   }
+  ],
+  "start": 30.25,
+  "end": 30.75
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "the",
+    "start": 30.75,
+    "end": 30.89
+   },
+   {
+    "text": "brakes",
+    "start": 30.89,
+    "end": 31.17
+   }
+  ],
+  "start": 30.75,
+  "end": 31.42
+ }
+]

@@ -1,0 +1,776 @@
+{
+ "episode": "012-seatbelt-locking-ball",
+ "fps": 30,
+ "frames": 945,
+ "duration": 31.5,
+ "words": 107,
+ "wpm": 203.8,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.64,
+  "hook:your": 0.0,
+  "hook:seat": 0.14,
+  "hook:belt": 0.4,
+  "hook:doesn't": 0.62,
+  "hook:wait": 1.0,
+  "hook:for": 1.1,
+  "hook:you": 1.3,
+  "hook:to": 1.4,
+  "hook:fly": 1.52,
+  "hook:forward": 1.74,
+  "hook:it": 2.58,
+  "hook:feels": 2.72,
+  "hook:the": 2.9,
+  "hook:car": 3.08,
+  "hook:stop": 3.28,
+  "part": 4.04,
+  "part.end": 7.6,
+  "part:inside": 4.04,
+  "part:the": 4.32,
+  "part:retractor": 4.5,
+  "part:the#2": 5.2,
+  "part:belt": 5.3,
+  "part:wraps": 5.5,
+  "part:around": 5.82,
+  "part:a": 6.1,
+  "part:spool": 6.28,
+  "part:with": 6.62,
+  "part:a#2": 6.86,
+  "part:ring": 6.96,
+  "part:of": 7.08,
+  "part:teeth": 7.24,
+  "problem": 8.0,
+  "problem.end": 11.62,
+  "problem:it": 8.0,
+  "problem:has": 8.12,
+  "problem:to": 8.28,
+  "problem:let": 8.46,
+  "problem:you": 8.6,
+  "problem:lean": 8.76,
+  "problem:forward": 8.98,
+  "problem:so": 9.6,
+  "problem:normally": 9.8,
+  "problem:the": 10.22,
+  "problem:spool": 10.44,
+  "problem:spins": 10.74,
+  "problem:freely": 11.06,
+  "ball": 12.02,
+  "ball.end": 15.17,
+  "ball:underneath": 12.02,
+  "ball:sits": 12.56,
+  "ball:a": 12.78,
+  "ball:steel": 12.94,
+  "ball:ball": 13.22,
+  "ball:resting": 13.88,
+  "ball:in": 14.2,
+  "ball:a#2": 14.4,
+  "ball:shallow": 14.52,
+  "ball:cup": 14.78,
+  "roll": 15.57,
+  "roll.end": 18.46,
+  "roll:when": 15.57,
+  "roll:you": 15.69,
+  "roll:slam": 15.83,
+  "roll:on": 16.03,
+  "roll:the": 16.21,
+  "roll:brakes": 16.31,
+  "roll:the#2": 16.71,
+  "roll:ball": 16.77,
+  "roll:keeps": 16.93,
+  "roll:going": 17.13,
+  "roll:and": 17.49,
+  "roll:rolls": 17.65,
+  "roll:up": 17.85,
+  "roll:the#3": 18.03,
+  "roll:cup": 18.17,
+  "lever": 18.86,
+  "lever.end": 22.13,
+  "lever:that": 18.86,
+  "lever:lifts": 19.02,
+  "lever:a": 19.2,
+  "lever:small": 19.38,
+  "lever:lever": 19.66,
+  "lever:and": 20.34,
+  "lever:its": 20.4,
+  "lever:tip": 20.58,
+  "lever:catches": 20.82,
+  "lever:the": 21.24,
+  "lever:spool's": 21.44,
+  "lever:teeth": 21.82,
+  "payoff": 22.53,
+  "payoff.end": 24.32,
+  "payoff:the": 22.53,
+  "payoff:spool": 22.65,
+  "payoff:jams": 22.97,
+  "payoff:the#2": 23.55,
+  "payoff:belt": 23.59,
+  "payoff:locks": 23.77,
+  "twist": 24.72,
+  "twist.end": 29.41,
+  "twist:park": 24.72,
+  "twist:on": 24.94,
+  "twist:a": 25.1,
+  "twist:steep": 25.22,
+  "twist:slope": 25.48,
+  "twist:and": 26.32,
+  "twist:the": 26.5,
+  "twist:ball": 26.62,
+  "twist:rolls": 26.86,
+  "twist:too": 27.16,
+  "twist:your": 28.3,
+  "twist:belt": 28.42,
+  "twist:won't": 28.64,
+  "twist:budge": 28.98,
+  "loop": 29.81,
+  "loop.end": 31.47,
+  "loop:so": 29.81,
+  "loop:the": 29.95,
+  "loop:next": 30.07,
+  "loop:time": 30.25,
+  "loop:you": 30.49,
+  "loop:hit": 30.63,
+  "loop:the#2": 30.75,
+  "loop:brakes": 30.89
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your seat belt doesn't wait for you to fly forward. It feels the car stop.",
+   "start": 0.0,
+   "end": 3.64,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "text": "seat",
+     "start": 0.14,
+     "end": 0.4
+    },
+    {
+     "text": "belt",
+     "start": 0.4,
+     "end": 0.62
+    },
+    {
+     "text": "doesn't",
+     "start": 0.62,
+     "end": 1.0
+    },
+    {
+     "text": "wait",
+     "start": 1.0,
+     "end": 1.1
+    },
+    {
+     "text": "for",
+     "start": 1.1,
+     "end": 1.3
+    },
+    {
+     "text": "you",
+     "start": 1.3,
+     "end": 1.4
+    },
+    {
+     "text": "to",
+     "start": 1.4,
+     "end": 1.52
+    },
+    {
+     "text": "fly",
+     "start": 1.52,
+     "end": 1.74
+    },
+    {
+     "text": "forward.",
+     "start": 1.74,
+     "end": 2.08
+    },
+    {
+     "text": "It",
+     "start": 2.58,
+     "end": 2.72
+    },
+    {
+     "text": "feels",
+     "start": 2.72,
+     "end": 2.9
+    },
+    {
+     "text": "the",
+     "start": 2.9,
+     "end": 3.08
+    },
+    {
+     "text": "car",
+     "start": 3.08,
+     "end": 3.28
+    },
+    {
+     "text": "stop.",
+     "start": 3.28,
+     "end": 3.52
+    }
+   ],
+   "emph": {
+    "car stop": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Inside the retractor, the belt wraps around a spool with a ring of teeth.",
+   "start": 4.04,
+   "end": 7.6,
+   "words": [
+    {
+     "text": "Inside",
+     "start": 4.04,
+     "end": 4.32
+    },
+    {
+     "text": "the",
+     "start": 4.32,
+     "end": 4.5
+    },
+    {
+     "text": "retractor,",
+     "start": 4.5,
+     "end": 5.06
+    },
+    {
+     "text": "the",
+     "start": 5.2,
+     "end": 5.3
+    },
+    {
+     "text": "belt",
+     "start": 5.3,
+     "end": 5.5
+    },
+    {
+     "text": "wraps",
+     "start": 5.5,
+     "end": 5.82
+    },
+    {
+     "text": "around",
+     "start": 5.82,
+     "end": 6.1
+    },
+    {
+     "text": "a",
+     "start": 6.1,
+     "end": 6.28
+    },
+    {
+     "text": "spool",
+     "start": 6.28,
+     "end": 6.62
+    },
+    {
+     "text": "with",
+     "start": 6.62,
+     "end": 6.86
+    },
+    {
+     "text": "a",
+     "start": 6.86,
+     "end": 6.96
+    },
+    {
+     "text": "ring",
+     "start": 6.96,
+     "end": 7.08
+    },
+    {
+     "text": "of",
+     "start": 7.08,
+     "end": 7.24
+    },
+    {
+     "text": "teeth.",
+     "start": 7.24,
+     "end": 7.46
+    }
+   ],
+   "emph": {
+    "spool": "cold",
+    "teeth": "accent"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "It has to let you lean forward, so normally the spool spins freely.",
+   "start": 8.0,
+   "end": 11.62,
+   "words": [
+    {
+     "text": "It",
+     "start": 8.0,
+     "end": 8.12
+    },
+    {
+     "text": "has",
+     "start": 8.12,
+     "end": 8.28
+    },
+    {
+     "text": "to",
+     "start": 8.28,
+     "end": 8.46
+    },
+    {
+     "text": "let",
+     "start": 8.46,
+     "end": 8.6
+    },
+    {
+     "text": "you",
+     "start": 8.6,
+     "end": 8.76
+    },
+    {
+     "text": "lean",
+     "start": 8.76,
+     "end": 8.98
+    },
+    {
+     "text": "forward,",
+     "start": 8.98,
+     "end": 9.38
+    },
+    {
+     "text": "so",
+     "start": 9.6,
+     "end": 9.8
+    },
+    {
+     "text": "normally",
+     "start": 9.8,
+     "end": 10.22
+    },
+    {
+     "text": "the",
+     "start": 10.22,
+     "end": 10.44
+    },
+    {
+     "text": "spool",
+     "start": 10.44,
+     "end": 10.74
+    },
+    {
+     "text": "spins",
+     "start": 10.74,
+     "end": 11.06
+    },
+    {
+     "text": "freely.",
+     "start": 11.06,
+     "end": 11.4
+    }
+   ],
+   "emph": {
+    "spool": "cold",
+    "spins freely": "go"
+   }
+  },
+  {
+   "id": "ball",
+   "text": "Underneath sits a steel ball, resting in a shallow cup.",
+   "start": 12.02,
+   "end": 15.17,
+   "words": [
+    {
+     "text": "Underneath",
+     "start": 12.02,
+     "end": 12.56
+    },
+    {
+     "text": "sits",
+     "start": 12.56,
+     "end": 12.78
+    },
+    {
+     "text": "a",
+     "start": 12.78,
+     "end": 12.94
+    },
+    {
+     "text": "steel",
+     "start": 12.94,
+     "end": 13.22
+    },
+    {
+     "text": "ball,",
+     "start": 13.22,
+     "end": 13.6
+    },
+    {
+     "text": "resting",
+     "start": 13.88,
+     "end": 14.2
+    },
+    {
+     "text": "in",
+     "start": 14.2,
+     "end": 14.4
+    },
+    {
+     "text": "a",
+     "start": 14.4,
+     "end": 14.52
+    },
+    {
+     "text": "shallow",
+     "start": 14.52,
+     "end": 14.78
+    },
+    {
+     "text": "cup.",
+     "start": 14.78,
+     "end": 15.1
+    }
+   ],
+   "emph": {
+    "steel ball": "hot",
+    "cup": "accent"
+   }
+  },
+  {
+   "id": "roll",
+   "text": "When you slam on the brakes, the ball keeps going and rolls up the cup.",
+   "start": 15.57,
+   "end": 18.46,
+   "words": [
+    {
+     "text": "When",
+     "start": 15.57,
+     "end": 15.69
+    },
+    {
+     "text": "you",
+     "start": 15.69,
+     "end": 15.83
+    },
+    {
+     "text": "slam",
+     "start": 15.83,
+     "end": 16.03
+    },
+    {
+     "text": "on",
+     "start": 16.03,
+     "end": 16.21
+    },
+    {
+     "text": "the",
+     "start": 16.21,
+     "end": 16.31
+    },
+    {
+     "text": "brakes,",
+     "start": 16.31,
+     "end": 16.55
+    },
+    {
+     "text": "the",
+     "start": 16.71,
+     "end": 16.77
+    },
+    {
+     "text": "ball",
+     "start": 16.77,
+     "end": 16.93
+    },
+    {
+     "text": "keeps",
+     "start": 16.93,
+     "end": 17.13
+    },
+    {
+     "text": "going",
+     "start": 17.13,
+     "end": 17.49
+    },
+    {
+     "text": "and",
+     "start": 17.49,
+     "end": 17.65
+    },
+    {
+     "text": "rolls",
+     "start": 17.65,
+     "end": 17.85
+    },
+    {
+     "text": "up",
+     "start": 17.85,
+     "end": 18.03
+    },
+    {
+     "text": "the",
+     "start": 18.03,
+     "end": 18.17
+    },
+    {
+     "text": "cup.",
+     "start": 18.17,
+     "end": 18.33
+    }
+   ],
+   "emph": {
+    "keeps going": "hot",
+    "rolls up": "hot"
+   }
+  },
+  {
+   "id": "lever",
+   "text": "That lifts a small lever, and its tip catches the spool's teeth.",
+   "start": 18.86,
+   "end": 22.13,
+   "words": [
+    {
+     "text": "That",
+     "start": 18.86,
+     "end": 19.02
+    },
+    {
+     "text": "lifts",
+     "start": 19.02,
+     "end": 19.2
+    },
+    {
+     "text": "a",
+     "start": 19.2,
+     "end": 19.38
+    },
+    {
+     "text": "small",
+     "start": 19.38,
+     "end": 19.66
+    },
+    {
+     "text": "lever,",
+     "start": 19.66,
+     "end": 19.94
+    },
+    {
+     "text": "and",
+     "start": 20.34,
+     "end": 20.4
+    },
+    {
+     "text": "its",
+     "start": 20.4,
+     "end": 20.58
+    },
+    {
+     "text": "tip",
+     "start": 20.58,
+     "end": 20.82
+    },
+    {
+     "text": "catches",
+     "start": 20.82,
+     "end": 21.24
+    },
+    {
+     "text": "the",
+     "start": 21.24,
+     "end": 21.44
+    },
+    {
+     "text": "spool's",
+     "start": 21.44,
+     "end": 21.82
+    },
+    {
+     "text": "teeth.",
+     "start": 21.82,
+     "end": 21.98
+    }
+   ],
+   "emph": {
+    "lever": "air",
+    "catches": "stop"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "The spool jams. The belt locks.",
+   "start": 22.53,
+   "end": 24.32,
+   "words": [
+    {
+     "text": "The",
+     "start": 22.53,
+     "end": 22.65
+    },
+    {
+     "text": "spool",
+     "start": 22.65,
+     "end": 22.97
+    },
+    {
+     "text": "jams.",
+     "start": 22.97,
+     "end": 23.33
+    },
+    {
+     "text": "The",
+     "start": 23.55,
+     "end": 23.59
+    },
+    {
+     "text": "belt",
+     "start": 23.59,
+     "end": 23.77
+    },
+    {
+     "text": "locks.",
+     "start": 23.77,
+     "end": 24.07
+    }
+   ],
+   "emph": {
+    "jams": "stop",
+    "locks": "stop"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Park on a steep slope, and the ball rolls too. Your belt won't budge.",
+   "start": 24.72,
+   "end": 29.41,
+   "words": [
+    {
+     "text": "Park",
+     "start": 24.72,
+     "end": 24.94
+    },
+    {
+     "text": "on",
+     "start": 24.94,
+     "end": 25.1
+    },
+    {
+     "text": "a",
+     "start": 25.1,
+     "end": 25.22
+    },
+    {
+     "text": "steep",
+     "start": 25.22,
+     "end": 25.48
+    },
+    {
+     "text": "slope,",
+     "start": 25.48,
+     "end": 25.92
+    },
+    {
+     "text": "and",
+     "start": 26.32,
+     "end": 26.5
+    },
+    {
+     "text": "the",
+     "start": 26.5,
+     "end": 26.62
+    },
+    {
+     "text": "ball",
+     "start": 26.62,
+     "end": 26.86
+    },
+    {
+     "text": "rolls",
+     "start": 26.86,
+     "end": 27.16
+    },
+    {
+     "text": "too.",
+     "start": 27.16,
+     "end": 27.54
+    },
+    {
+     "text": "Your",
+     "start": 28.3,
+     "end": 28.42
+    },
+    {
+     "text": "belt",
+     "start": 28.42,
+     "end": 28.64
+    },
+    {
+     "text": "won't",
+     "start": 28.64,
+     "end": 28.98
+    },
+    {
+     "text": "budge.",
+     "start": 28.98,
+     "end": 29.38
+    }
+   ],
+   "emph": {
+    "rolls too": "hot",
+    "won't budge": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So the next time you hit the brakes,",
+   "start": 29.81,
+   "end": 31.47,
+   "words": [
+    {
+     "text": "So",
+     "start": 29.81,
+     "end": 29.95
+    },
+    {
+     "text": "the",
+     "start": 29.95,
+     "end": 30.07
+    },
+    {
+     "text": "next",
+     "start": 30.07,
+     "end": 30.25
+    },
+    {
+     "text": "time",
+     "start": 30.25,
+     "end": 30.49
+    },
+    {
+     "text": "you",
+     "start": 30.49,
+     "end": 30.63
+    },
+    {
+     "text": "hit",
+     "start": 30.63,
+     "end": 30.75
+    },
+    {
+     "text": "the",
+     "start": 30.75,
+     "end": 30.89
+    },
+    {
+     "text": "brakes,",
+     "start": 30.89,
+     "end": 31.17
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
