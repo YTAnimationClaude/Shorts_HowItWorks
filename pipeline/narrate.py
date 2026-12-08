@@ -14,7 +14,7 @@ measures exactly when every word is spoken, and writes into episodes/<ep>/build/
 The animation, captions and sound effects are all timed from timings.json — never hand-typed times.
 """
 from __future__ import annotations
-import difflib, re, sys
+import difflib, os, re, sys
 import numpy as np
 import soundfile as sf
 from scipy.signal import resample_poly
@@ -93,35 +93,36 @@ def trim(a, thresh_db=-42.0, pad=0.02):
     return a
 
 
-def drop_tail_stray(a, words, thresh_db=-42.0, max_len=0.25, min_gap=0.15, pad=0.04):
+def drop_tail_stray(a, words, max_len=0.12, min_gap=0.10, after_last=0.35, pad=0.04):
     """Cut a short sound left alone after a line's last word (the start of the next line, a click, a breath).
 
-    It must be at most `max_len` long, follow at least `min_gap` of quiet, and come after the start of the
-    line's last word as the recogniser placed it, so a short last word after a pause ("..., in.") is kept.
+    The same measure as pipeline/stray_check.py (5 ms steps, loud = within 38 dB of the line's loud parts): at most
+    `max_len` long, after at least `min_gap` of quiet, and starting at least `after_last` after the start of the
+    line's last word as the recogniser placed it, so the end of a real last word is never taken.
     Returns (audio, list of what was cut)."""
-    win = int(KOKORO_SR * 0.01)
+    hop = int(KOKORO_SR * 0.005)
     cuts = []
     while True:
-        n = len(a) // win
-        if n < 2:
+        n = len(a) // hop
+        if n < 10:
             break
-        rms = np.sqrt((a[: n * win].reshape(n, win) ** 2).mean(axis=1) + 1e-12)
-        loud = np.where(20 * np.log10(rms) > thresh_db)[0]
+        db = 20 * np.log10(np.sqrt((a[: n * hop].astype(np.float64).reshape(n, hop) ** 2).mean(axis=1)) + 1e-9)
+        loud = np.where(db > max(np.percentile(db, 95) - 38.0, -70.0))[0]
         if len(loud) < 2:
             break
-        breaks = np.where(np.diff(loud) > 1)[0]
+        breaks = np.where(np.diff(loud) > 3)[0]          # dips of up to 15 ms belong to the same sound
         if len(breaks) == 0:
             break
         s0, prev_end = loud[breaks[-1] + 1], loud[breaks[-1]]
-        length, gap = (loud[-1] - s0 + 1) * 0.01, (s0 - prev_end - 1) * 0.01
+        length, gap = (loud[-1] + 1 - s0) * 0.005, (s0 - prev_end - 1) * 0.005
         last_start = words[-1]["start"] if words else 0.0
-        if not (length <= max_len and gap >= min_gap and last_start < s0 * 0.01 - 0.05):
+        if not (length <= max_len and gap >= min_gap and s0 * 0.005 - last_start >= after_last):
             break
-        cut = min(len(a), (prev_end + 1) * win + int(pad * KOKORO_SR))
+        cut = min(len(a), (prev_end + 1) * hop + int(pad * KOKORO_SR))
         a = a[:cut].copy()
         f = min(len(a), int(0.008 * KOKORO_SR))
         a[-f:] *= np.linspace(1, 0, f)
-        cuts.append({"at": round(float(s0) * 0.01, 3), "length": round(float(length), 3), "after_quiet": round(float(gap), 3)})
+        cuts.append({"at": round(float(s0) * 0.005, 3), "length": round(float(length), 3), "after_quiet": round(float(gap), 3)})
     end = len(a) / KOKORO_SR
     for w in words:
         w["end"] = min(w["end"], end); w["start"] = min(w["start"], w["end"])
@@ -278,6 +279,13 @@ def main(ep, engine="kokoro", approval=""):
     full = np.concatenate(pieces)
     full = np.pad(full, (0, max(0, int(duration * KOKORO_SR) - len(full))))[: int(duration * KOKORO_SR)]
     sf.write(out / "voice_raw.wav", full, KOKORO_SR, subtype="PCM_16")
+    # Stutter check (owner, 2026-12-08): no short piece of a word left alone before a pause, anywhere in the narration.
+    from .stray_check import strays
+    found = strays(full, KOKORO_SR)
+    for x in found:
+        print(f"[narrate] STUTTER at {x['at']:.2f}s: a {x['length'] * 1000:.0f} ms sound alone before a {x['pause_after']:.2f}s pause")
+    if found and os.environ.get("STUTTER_OK") != "1":
+        sys.exit("[narrate] STOP: the narration stutters (see above). Fix the cut and rebuild from the saved lines; never a new take.")
     process_voice(out / "voice_raw.wav", out / "voice.wav")
 
     cues = {}

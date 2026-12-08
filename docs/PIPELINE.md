@@ -57,8 +57,10 @@ are matched to the script. Outputs:
   ElevenLabs request sends only `previous_text`, never `next_text`: with `next_text` the model often began
   the next line at the end of the clip, so that line's first sound was heard twice (26 of 234 paid lines in
   the first 26 videos). `drop_tail_stray()` in `pipeline/narrate.py` cuts any such sound that still appears
-  (at most 0.25 s long, after at least 0.15 s of quiet, after the last word has started). Do not add
-  `next_text` back.
+  (at most 0.12 s long, after at least 0.1 s of quiet, at least 0.35 s after the last word started). Do not add
+  `next_text` back. After assembling the narration, the step runs `pipeline/stray_check.py` (the same check every
+  channel runs) and stops if a short piece of a word is still left alone before a pause; fix the cut and rebuild
+  from the saved take, never a new take (`STUTTER_OK=1` only to rebuild a video already published).
 
 Re-running narrate deletes rendered frames, because every time in the video depends on it.
 
