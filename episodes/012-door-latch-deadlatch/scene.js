@@ -112,10 +112,11 @@ export default {
     const holeZ1 = (t) => (t >= T.twist && t < T.loop ? lerp(HOLE.z1, HOLE.z1w, ramp(t, widenA, widenB, 'linear')) : HOLE.z1);
     const plungerOn = (t) => (t < T.part ? 1 : t < T.plunger ? 0 : t < T.press ? ramp(t, tSecond - 0.05, tSecond + 0.3, 'outBack') : 1);
     // card: world z of its leading edge, or null when it is not in the picture
+    // the card's steady approach at the loop, carried on through frame 0 to the slope
+    const approach = (u) => zBlock - 0.25 * (tJ1 - u);
     const cardZ = (t) => {
       if (t < T.part) {
-        const z = lerp(-1.4, zBlock, ramp(t, -1.2, tJ1, 'linear'));
-        return t < tJ1 ? z : zFromR(SLACK * (jerk(t, tJ1) + jerk(t, tJ2)));
+        return t < tJ1 ? approach(t) : zFromR(SLACK * (jerk(t, tJ1) + jerk(t, tJ2)));
       }
       if (t >= T.problem && t < T.plunger) {
         if (t < tSlope) return lerp(-2.4, zBlock, ramp(t, tCardP - 0.35, tSlope, 'outCubic'));
@@ -129,7 +130,7 @@ export default {
         if (t < tCardT - 0.12) return zBlock - 0.12;
         return lerp(zBlock - 0.12, 0.02, ramp(t, tCardT - 0.12, tWins + 0.3, 'inOut'));
       }
-      if (t >= T.loop) return lerp(-2.0, -1.4, ramp(t, T.loop, T.end + 1.2, 'linear'));
+      if (t >= T.loop) return approach(t - T.end);
       return null;
     };
     const cardOn = (t) => (cardZ(t) === null ? 0 : 1);
@@ -307,6 +308,7 @@ export default {
     // ------------------------------------------------------------------ overlay: hook card + labels
     const hookLines = [['IT KNOWS THE'], ["DOOR'S ", ['SHUT', 'accent']]];
     overlay.card({ lines: hookLines, from: 0, to: 2.5, size: 104, instant: true });
+    overlay.card({ lines: hookLines, from: T.end - 0.34, to: T.end + 5, size: 104 });
     overlay.label({ text: 'Latch bolt', color: C.cold, anchor: () => V3(-0.3 + bolt.position.x, BOLT.y, (BOLT.z0 + BOLT.z1) / 2 + door.position.z), at: [150, 1090], from: tLatch, to: T.problem - 0.1 });
     overlay.label({ text: 'Deadlatch', color: C.hot, anchor: () => V3(0.1 + plunger.position.x, PLG.y, (PLG.z0 + PLG.z1) / 2 + door.position.z), at: [560, 1110], from: tDead, to: T.press - 0.1 });
     overlay.label({ text: 'Strike plate', color: C.accent, anchor: () => V3(XS, 0.75, 0.55), at: [560, 420], from: tStrike, to: T.lock - 0.1 });
