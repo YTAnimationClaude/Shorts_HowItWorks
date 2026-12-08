@@ -1,0 +1,755 @@
+{
+ "episode": "011-phone-camera-floating-lens",
+ "fps": 30,
+ "frames": 1027,
+ "duration": 34.233333333333334,
+ "words": 104,
+ "wpm": 182.3,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.85,
+  "hook:your": 0.0,
+  "hook:phone's": 0.16,
+  "hook:camera": 0.5,
+  "hook:lens": 0.8,
+  "hook:isn't": 1.1,
+  "hook:glued": 1.44,
+  "hook:in": 1.58,
+  "hook:place": 1.76,
+  "hook:it": 2.62,
+  "hook:floats": 2.72,
+  "hook:on": 2.98,
+  "hook:springs": 3.26,
+  "part": 4.25,
+  "part.end": 8.57,
+  "part:the": 4.25,
+  "part:lens": 4.37,
+  "part:sits": 4.63,
+  "part:in": 4.87,
+  "part:a": 5.03,
+  "part:tube": 5.15,
+  "part:hung": 5.99,
+  "part:between": 6.21,
+  "part:two": 6.57,
+  "part:thin": 6.91,
+  "part:springs": 7.21,
+  "part:above": 7.59,
+  "part:the#2": 7.91,
+  "part:sensor": 8.09,
+  "problem": 8.97,
+  "problem.end": 12.94,
+  "problem:to": 8.97,
+  "problem:focus": 9.09,
+  "problem:on": 9.41,
+  "problem:something": 9.63,
+  "problem:near": 10.07,
+  "problem:the": 10.87,
+  "problem:lens": 10.99,
+  "problem:must": 11.27,
+  "problem:move": 11.57,
+  "problem:away": 11.85,
+  "problem:from": 12.13,
+  "problem:the#2": 12.33,
+  "problem:sensor": 12.47,
+  "coil": 13.34,
+  "coil.end": 17.938,
+  "coil:so": 13.34,
+  "coil:a": 13.54,
+  "coil:coil": 13.7,
+  "coil:of": 13.96,
+  "coil:wire": 14.14,
+  "coil:wraps": 14.46,
+  "coil:the": 14.84,
+  "coil:tube": 15.06,
+  "coil:inside": 15.68,
+  "coil:a#2": 16.24,
+  "coil:ring": 16.48,
+  "coil:of#2": 16.6,
+  "coil:magnets": 16.76,
+  "push": 18.338,
+  "push.end": 22.048,
+  "push:send": 18.338,
+  "push:current": 18.598,
+  "push:through": 18.918,
+  "push:the": 19.158,
+  "push:coil": 19.298,
+  "push:and": 20.098,
+  "push:the#2": 20.138,
+  "push:magnets": 20.258,
+  "push:push": 20.578,
+  "push:it": 20.858,
+  "push:up": 21.018,
+  "push:lens": 21.378,
+  "push:and#2": 21.518,
+  "push:all": 21.678,
+  "spring": 22.448,
+  "spring.end": 25.598,
+  "spring:the": 22.448,
+  "spring:springs": 22.588,
+  "spring:pull": 22.828,
+  "spring:back": 23.108,
+  "spring:so": 23.628,
+  "spring:more": 23.828,
+  "spring:current": 24.048,
+  "spring:means": 24.368,
+  "spring:a": 24.588,
+  "spring:longer": 24.768,
+  "spring:slide": 25.008,
+  "payoff": 25.998,
+  "payoff.end": 27.788,
+  "payoff:that": 25.998,
+  "payoff:tiny": 26.198,
+  "payoff:slide": 26.498,
+  "payoff:is": 26.858,
+  "payoff:your": 27.058,
+  "payoff:focus": 27.178,
+  "twist": 28.188,
+  "twist.end": 32.468,
+  "twist:with": 28.188,
+  "twist:the": 28.328,
+  "twist:camera": 28.468,
+  "twist:off": 28.748,
+  "twist:only": 29.308,
+  "twist:the#2": 29.428,
+  "twist:springs": 29.608,
+  "twist:hold": 29.908,
+  "twist:it": 30.208,
+  "twist:shake": 30.828,
+  "twist:some": 31.048,
+  "twist:phones": 31.288,
+  "twist:and": 31.788,
+  "twist:it#2": 31.848,
+  "twist:rattles": 31.948,
+  "loop": 32.868,
+  "loop.end": 34.218,
+  "loop:that": 32.868,
+  "loop:rattle": 33.048,
+  "loop:is": 33.368,
+  "loop:the": 33.508,
+  "loop:proof": 33.648,
+  "loop:that#2": 33.888
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your phone's camera lens isn't glued in place. It floats on springs.",
+   "start": 0.0,
+   "end": 3.85,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "text": "phone's",
+     "start": 0.16,
+     "end": 0.5
+    },
+    {
+     "text": "camera",
+     "start": 0.5,
+     "end": 0.8
+    },
+    {
+     "text": "lens",
+     "start": 0.8,
+     "end": 1.1
+    },
+    {
+     "text": "isn't",
+     "start": 1.1,
+     "end": 1.44
+    },
+    {
+     "text": "glued",
+     "start": 1.44,
+     "end": 1.58
+    },
+    {
+     "text": "in",
+     "start": 1.58,
+     "end": 1.76
+    },
+    {
+     "text": "place.",
+     "start": 1.76,
+     "end": 2.06
+    },
+    {
+     "text": "It",
+     "start": 2.62,
+     "end": 2.72
+    },
+    {
+     "text": "floats",
+     "start": 2.72,
+     "end": 2.98
+    },
+    {
+     "text": "on",
+     "start": 2.98,
+     "end": 3.26
+    },
+    {
+     "text": "springs.",
+     "start": 3.26,
+     "end": 3.54
+    }
+   ],
+   "emph": {
+    "floats": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "The lens sits in a tube, hung between two thin springs above the sensor.",
+   "start": 4.25,
+   "end": 8.57,
+   "words": [
+    {
+     "text": "The",
+     "start": 4.25,
+     "end": 4.37
+    },
+    {
+     "text": "lens",
+     "start": 4.37,
+     "end": 4.63
+    },
+    {
+     "text": "sits",
+     "start": 4.63,
+     "end": 4.87
+    },
+    {
+     "text": "in",
+     "start": 4.87,
+     "end": 5.03
+    },
+    {
+     "text": "a",
+     "start": 5.03,
+     "end": 5.15
+    },
+    {
+     "text": "tube,",
+     "start": 5.15,
+     "end": 5.69
+    },
+    {
+     "text": "hung",
+     "start": 5.99,
+     "end": 6.21
+    },
+    {
+     "text": "between",
+     "start": 6.21,
+     "end": 6.57
+    },
+    {
+     "text": "two",
+     "start": 6.57,
+     "end": 6.91
+    },
+    {
+     "text": "thin",
+     "start": 6.91,
+     "end": 7.21
+    },
+    {
+     "text": "springs",
+     "start": 7.21,
+     "end": 7.59
+    },
+    {
+     "text": "above",
+     "start": 7.59,
+     "end": 7.91
+    },
+    {
+     "text": "the",
+     "start": 7.91,
+     "end": 8.09
+    },
+    {
+     "text": "sensor.",
+     "start": 8.09,
+     "end": 8.35
+    }
+   ],
+   "emph": {
+    "lens": "cold",
+    "springs": "accent"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "To focus on something near, the lens must move away from the sensor.",
+   "start": 8.97,
+   "end": 12.94,
+   "words": [
+    {
+     "text": "To",
+     "start": 8.97,
+     "end": 9.09
+    },
+    {
+     "text": "focus",
+     "start": 9.09,
+     "end": 9.41
+    },
+    {
+     "text": "on",
+     "start": 9.41,
+     "end": 9.63
+    },
+    {
+     "text": "something",
+     "start": 9.63,
+     "end": 10.07
+    },
+    {
+     "text": "near,",
+     "start": 10.07,
+     "end": 10.43
+    },
+    {
+     "text": "the",
+     "start": 10.87,
+     "end": 10.99
+    },
+    {
+     "text": "lens",
+     "start": 10.99,
+     "end": 11.27
+    },
+    {
+     "text": "must",
+     "start": 11.27,
+     "end": 11.57
+    },
+    {
+     "text": "move",
+     "start": 11.57,
+     "end": 11.85
+    },
+    {
+     "text": "away",
+     "start": 11.85,
+     "end": 12.13
+    },
+    {
+     "text": "from",
+     "start": 12.13,
+     "end": 12.33
+    },
+    {
+     "text": "the",
+     "start": 12.33,
+     "end": 12.47
+    },
+    {
+     "text": "sensor.",
+     "start": 12.47,
+     "end": 12.69
+    }
+   ],
+   "emph": {
+    "away": "accent"
+   }
+  },
+  {
+   "id": "coil",
+   "text": "So a coil of wire wraps the tube, inside a ring of magnets.",
+   "start": 13.34,
+   "end": 17.938,
+   "words": [
+    {
+     "text": "So",
+     "start": 13.34,
+     "end": 13.54
+    },
+    {
+     "text": "a",
+     "start": 13.54,
+     "end": 13.7
+    },
+    {
+     "text": "coil",
+     "start": 13.7,
+     "end": 13.96
+    },
+    {
+     "text": "of",
+     "start": 13.96,
+     "end": 14.14
+    },
+    {
+     "text": "wire",
+     "start": 14.14,
+     "end": 14.46
+    },
+    {
+     "text": "wraps",
+     "start": 14.46,
+     "end": 14.84
+    },
+    {
+     "text": "the",
+     "start": 14.84,
+     "end": 15.06
+    },
+    {
+     "text": "tube,",
+     "start": 15.06,
+     "end": 15.46
+    },
+    {
+     "text": "inside",
+     "start": 15.68,
+     "end": 16.24
+    },
+    {
+     "text": "a",
+     "start": 16.24,
+     "end": 16.48
+    },
+    {
+     "text": "ring",
+     "start": 16.48,
+     "end": 16.6
+    },
+    {
+     "text": "of",
+     "start": 16.6,
+     "end": 16.76
+    },
+    {
+     "text": "magnets.",
+     "start": 16.76,
+     "end": 17.2
+    }
+   ],
+   "emph": {
+    "coil": "hot",
+    "magnets": "accent"
+   }
+  },
+  {
+   "id": "push",
+   "text": "Send current through the coil, and the magnets push it up, lens and all.",
+   "start": 18.338,
+   "end": 22.048,
+   "words": [
+    {
+     "text": "Send",
+     "start": 18.338,
+     "end": 18.598
+    },
+    {
+     "text": "current",
+     "start": 18.598,
+     "end": 18.918
+    },
+    {
+     "text": "through",
+     "start": 18.918,
+     "end": 19.158
+    },
+    {
+     "text": "the",
+     "start": 19.158,
+     "end": 19.298
+    },
+    {
+     "text": "coil,",
+     "start": 19.298,
+     "end": 19.598
+    },
+    {
+     "text": "and",
+     "start": 20.098,
+     "end": 20.138
+    },
+    {
+     "text": "the",
+     "start": 20.138,
+     "end": 20.258
+    },
+    {
+     "text": "magnets",
+     "start": 20.258,
+     "end": 20.578
+    },
+    {
+     "text": "push",
+     "start": 20.578,
+     "end": 20.858
+    },
+    {
+     "text": "it",
+     "start": 20.858,
+     "end": 21.018
+    },
+    {
+     "text": "up,",
+     "start": 21.018,
+     "end": 21.218
+    },
+    {
+     "text": "lens",
+     "start": 21.378,
+     "end": 21.518
+    },
+    {
+     "text": "and",
+     "start": 21.518,
+     "end": 21.678
+    },
+    {
+     "text": "all.",
+     "start": 21.678,
+     "end": 21.878
+    }
+   ],
+   "emph": {
+    "current": "accent",
+    "up": "go"
+   }
+  },
+  {
+   "id": "spring",
+   "text": "The springs pull back, so more current means a longer slide.",
+   "start": 22.448,
+   "end": 25.598,
+   "words": [
+    {
+     "text": "The",
+     "start": 22.448,
+     "end": 22.588
+    },
+    {
+     "text": "springs",
+     "start": 22.588,
+     "end": 22.828
+    },
+    {
+     "text": "pull",
+     "start": 22.828,
+     "end": 23.108
+    },
+    {
+     "text": "back,",
+     "start": 23.108,
+     "end": 23.408
+    },
+    {
+     "text": "so",
+     "start": 23.628,
+     "end": 23.828
+    },
+    {
+     "text": "more",
+     "start": 23.828,
+     "end": 24.048
+    },
+    {
+     "text": "current",
+     "start": 24.048,
+     "end": 24.368
+    },
+    {
+     "text": "means",
+     "start": 24.368,
+     "end": 24.588
+    },
+    {
+     "text": "a",
+     "start": 24.588,
+     "end": 24.768
+    },
+    {
+     "text": "longer",
+     "start": 24.768,
+     "end": 25.008
+    },
+    {
+     "text": "slide.",
+     "start": 25.008,
+     "end": 25.428
+    }
+   ],
+   "emph": {
+    "pull back": "accent",
+    "longer slide": "cold"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "That tiny slide is your focus.",
+   "start": 25.998,
+   "end": 27.788,
+   "words": [
+    {
+     "text": "That",
+     "start": 25.998,
+     "end": 26.198
+    },
+    {
+     "text": "tiny",
+     "start": 26.198,
+     "end": 26.498
+    },
+    {
+     "text": "slide",
+     "start": 26.498,
+     "end": 26.858
+    },
+    {
+     "text": "is",
+     "start": 26.858,
+     "end": 27.058
+    },
+    {
+     "text": "your",
+     "start": 27.058,
+     "end": 27.178
+    },
+    {
+     "text": "focus.",
+     "start": 27.178,
+     "end": 27.538
+    }
+   ],
+   "emph": {
+    "focus": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "With the camera off, only the springs hold it. Shake some phones, and it rattles.",
+   "start": 28.188,
+   "end": 32.468,
+   "words": [
+    {
+     "text": "With",
+     "start": 28.188,
+     "end": 28.328
+    },
+    {
+     "text": "the",
+     "start": 28.328,
+     "end": 28.468
+    },
+    {
+     "text": "camera",
+     "start": 28.468,
+     "end": 28.748
+    },
+    {
+     "text": "off,",
+     "start": 28.748,
+     "end": 29.128
+    },
+    {
+     "text": "only",
+     "start": 29.308,
+     "end": 29.428
+    },
+    {
+     "text": "the",
+     "start": 29.428,
+     "end": 29.608
+    },
+    {
+     "text": "springs",
+     "start": 29.608,
+     "end": 29.908
+    },
+    {
+     "text": "hold",
+     "start": 29.908,
+     "end": 30.208
+    },
+    {
+     "text": "it.",
+     "start": 30.208,
+     "end": 30.588
+    },
+    {
+     "text": "Shake",
+     "start": 30.828,
+     "end": 31.048
+    },
+    {
+     "text": "some",
+     "start": 31.048,
+     "end": 31.288
+    },
+    {
+     "text": "phones,",
+     "start": 31.288,
+     "end": 31.648
+    },
+    {
+     "text": "and",
+     "start": 31.788,
+     "end": 31.848
+    },
+    {
+     "text": "it",
+     "start": 31.848,
+     "end": 31.948
+    },
+    {
+     "text": "rattles.",
+     "start": 31.948,
+     "end": 32.328
+    }
+   ],
+   "emph": {
+    "rattles": "accent"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "That rattle is the proof that",
+   "start": 32.868,
+   "end": 34.218,
+   "words": [
+    {
+     "text": "That",
+     "start": 32.868,
+     "end": 33.048
+    },
+    {
+     "text": "rattle",
+     "start": 33.048,
+     "end": 33.368
+    },
+    {
+     "text": "is",
+     "start": 33.368,
+     "end": 33.508
+    },
+    {
+     "text": "the",
+     "start": 33.508,
+     "end": 33.648
+    },
+    {
+     "text": "proof",
+     "start": 33.648,
+     "end": 33.888
+    },
+    {
+     "text": "that",
+     "start": 33.888,
+     "end": 34.128
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

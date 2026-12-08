@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "script": "Your phone's camera lens isn't glued in place. It floats on springs.",
+  "heard": "Your phone's camera lens isn't glued in place. It floats on springs.",
+  "match": 1.0
+ },
+ {
+  "id": "part",
+  "script": "The lens sits in a tube, hung between two thin springs above the sensor.",
+  "heard": "The lens sits in a tube, hung between two thin springs above the sensor.",
+  "match": 1.0
+ },
+ {
+  "id": "problem",
+  "script": "To focus on something near, the lens must move away from the sensor.",
+  "heard": "To focus on something near, the lens must move away from the sensor.",
+  "match": 1.0
+ },
+ {
+  "id": "coil",
+  "script": "So a coil of wire wraps the tube, inside a ring of magnets.",
+  "heard": "So a coil of wire wraps the tube, inside a ring of magnets.",
+  "match": 1.0
+ },
+ {
+  "id": "push",
+  "script": "Send current through the coil, and the magnets push it up, lens and all.",
+  "heard": "Send current through the coil, and the magnets push it up, lens and all.",
+  "match": 1.0
+ },
+ {
+  "id": "spring",
+  "script": "The springs pull back, so more current means a longer slide.",
+  "heard": "The springs pull back, so more current means a longer slide.",
+  "match": 1.0
+ },
+ {
+  "id": "payoff",
+  "script": "That tiny slide is your focus.",
+  "heard": "That tiny slide is your focus.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "With the camera off, only the springs hold it. Shake some phones, and it rattles.",
+  "heard": "With the camera off, only the springs hold it. Shake some phones, and it rattles.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "That rattle is the proof that",
+  "heard": "That rattle is the proof that",
+  "match": 1.0
+ }
+]

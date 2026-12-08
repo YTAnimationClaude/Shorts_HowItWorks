@@ -1,0 +1,830 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "phone's",
+    "start": 0.16,
+    "end": 0.5
+   }
+  ],
+  "start": 0.0,
+  "end": 0.5
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "camera",
+    "start": 0.5,
+    "end": 0.8
+   },
+   {
+    "text": "lens",
+    "start": 0.8,
+    "end": 1.1
+   }
+  ],
+  "start": 0.5,
+  "end": 1.1
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "isn't",
+    "start": 1.1,
+    "end": 1.44
+   },
+   {
+    "text": "glued",
+    "start": 1.44,
+    "end": 1.58
+   },
+   {
+    "text": "in",
+    "start": 1.58,
+    "end": 1.76
+   }
+  ],
+  "start": 1.1,
+  "end": 1.76
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "place",
+    "start": 1.76,
+    "end": 2.06
+   }
+  ],
+  "start": 1.76,
+  "end": 2.26
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "It",
+    "start": 2.62,
+    "end": 2.72
+   },
+   {
+    "text": "floats",
+    "start": 2.72,
+    "end": 2.98,
+    "emph": "accent"
+   },
+   {
+    "text": "on",
+    "start": 2.98,
+    "end": 3.26
+   }
+  ],
+  "start": 2.62,
+  "end": 3.26
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "springs",
+    "start": 3.26,
+    "end": 3.54
+   }
+  ],
+  "start": 3.26,
+  "end": 3.74
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "The",
+    "start": 4.25,
+    "end": 4.37
+   },
+   {
+    "text": "lens",
+    "start": 4.37,
+    "end": 4.63,
+    "emph": "cold"
+   },
+   {
+    "text": "sits",
+    "start": 4.63,
+    "end": 4.87
+   }
+  ],
+  "start": 4.25,
+  "end": 4.87
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "in",
+    "start": 4.87,
+    "end": 5.03
+   },
+   {
+    "text": "a",
+    "start": 5.03,
+    "end": 5.15
+   },
+   {
+    "text": "tube",
+    "start": 5.15,
+    "end": 5.69
+   }
+  ],
+  "start": 4.87,
+  "end": 5.99
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "hung",
+    "start": 5.99,
+    "end": 6.21
+   },
+   {
+    "text": "between",
+    "start": 6.21,
+    "end": 6.57
+   },
+   {
+    "text": "two",
+    "start": 6.57,
+    "end": 6.91
+   }
+  ],
+  "start": 5.99,
+  "end": 6.91
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "thin",
+    "start": 6.91,
+    "end": 7.21
+   },
+   {
+    "text": "springs",
+    "start": 7.21,
+    "end": 7.59,
+    "emph": "accent"
+   }
+  ],
+  "start": 6.91,
+  "end": 7.59
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "above",
+    "start": 7.59,
+    "end": 7.91
+   },
+   {
+    "text": "the",
+    "start": 7.91,
+    "end": 8.09
+   },
+   {
+    "text": "sensor",
+    "start": 8.09,
+    "end": 8.35
+   }
+  ],
+  "start": 7.59,
+  "end": 8.55
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "To",
+    "start": 8.97,
+    "end": 9.09
+   },
+   {
+    "text": "focus",
+    "start": 9.09,
+    "end": 9.41
+   },
+   {
+    "text": "on",
+    "start": 9.41,
+    "end": 9.63
+   }
+  ],
+  "start": 8.97,
+  "end": 9.63
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "something",
+    "start": 9.63,
+    "end": 10.07
+   },
+   {
+    "text": "near",
+    "start": 10.07,
+    "end": 10.43
+   }
+  ],
+  "start": 9.63,
+  "end": 10.87
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "the",
+    "start": 10.87,
+    "end": 10.99
+   },
+   {
+    "text": "lens",
+    "start": 10.99,
+    "end": 11.27
+   },
+   {
+    "text": "must",
+    "start": 11.27,
+    "end": 11.57
+   }
+  ],
+  "start": 10.87,
+  "end": 11.57
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "move",
+    "start": 11.57,
+    "end": 11.85
+   },
+   {
+    "text": "away",
+    "start": 11.85,
+    "end": 12.13,
+    "emph": "accent"
+   },
+   {
+    "text": "from",
+    "start": 12.13,
+    "end": 12.33
+   }
+  ],
+  "start": 11.57,
+  "end": 12.33
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "the",
+    "start": 12.33,
+    "end": 12.47
+   },
+   {
+    "text": "sensor",
+    "start": 12.47,
+    "end": 12.69
+   }
+  ],
+  "start": 12.33,
+  "end": 12.89
+ },
+ {
+  "line": "coil",
+  "words": [
+   {
+    "text": "So",
+    "start": 13.34,
+    "end": 13.54
+   },
+   {
+    "text": "a",
+    "start": 13.54,
+    "end": 13.7
+   },
+   {
+    "text": "coil",
+    "start": 13.7,
+    "end": 13.96,
+    "emph": "hot"
+   }
+  ],
+  "start": 13.34,
+  "end": 13.96
+ },
+ {
+  "line": "coil",
+  "words": [
+   {
+    "text": "of",
+    "start": 13.96,
+    "end": 14.14
+   },
+   {
+    "text": "wire",
+    "start": 14.14,
+    "end": 14.46
+   },
+   {
+    "text": "wraps",
+    "start": 14.46,
+    "end": 14.84
+   }
+  ],
+  "start": 13.96,
+  "end": 14.84
+ },
+ {
+  "line": "coil",
+  "words": [
+   {
+    "text": "the",
+    "start": 14.84,
+    "end": 15.06
+   },
+   {
+    "text": "tube",
+    "start": 15.06,
+    "end": 15.46
+   }
+  ],
+  "start": 14.84,
+  "end": 15.68
+ },
+ {
+  "line": "coil",
+  "words": [
+   {
+    "text": "inside",
+    "start": 15.68,
+    "end": 16.24
+   },
+   {
+    "text": "a",
+    "start": 16.24,
+    "end": 16.48
+   },
+   {
+    "text": "ring",
+    "start": 16.48,
+    "end": 16.6
+   }
+  ],
+  "start": 15.68,
+  "end": 16.6
+ },
+ {
+  "line": "coil",
+  "words": [
+   {
+    "text": "of",
+    "start": 16.6,
+    "end": 16.76
+   },
+   {
+    "text": "magnets",
+    "start": 16.76,
+    "end": 17.2,
+    "emph": "accent"
+   }
+  ],
+  "start": 16.6,
+  "end": 17.4
+ },
+ {
+  "line": "push",
+  "words": [
+   {
+    "text": "Send",
+    "start": 18.338,
+    "end": 18.598
+   },
+   {
+    "text": "current",
+    "start": 18.598,
+    "end": 18.918,
+    "emph": "accent"
+   }
+  ],
+  "start": 18.338,
+  "end": 18.918
+ },
+ {
+  "line": "push",
+  "words": [
+   {
+    "text": "through",
+    "start": 18.918,
+    "end": 19.158
+   },
+   {
+    "text": "the",
+    "start": 19.158,
+    "end": 19.298
+   },
+   {
+    "text": "coil",
+    "start": 19.298,
+    "end": 19.598
+   }
+  ],
+  "start": 18.918,
+  "end": 19.798
+ },
+ {
+  "line": "push",
+  "words": [
+   {
+    "text": "and",
+    "start": 20.098,
+    "end": 20.138
+   },
+   {
+    "text": "the",
+    "start": 20.138,
+    "end": 20.258
+   },
+   {
+    "text": "magnets",
+    "start": 20.258,
+    "end": 20.578
+   }
+  ],
+  "start": 20.098,
+  "end": 20.578
+ },
+ {
+  "line": "push",
+  "words": [
+   {
+    "text": "push",
+    "start": 20.578,
+    "end": 20.858
+   },
+   {
+    "text": "it",
+    "start": 20.858,
+    "end": 21.018
+   },
+   {
+    "text": "up",
+    "start": 21.018,
+    "end": 21.218,
+    "emph": "go"
+   }
+  ],
+  "start": 20.578,
+  "end": 21.378
+ },
+ {
+  "line": "push",
+  "words": [
+   {
+    "text": "lens",
+    "start": 21.378,
+    "end": 21.518
+   },
+   {
+    "text": "and",
+    "start": 21.518,
+    "end": 21.678
+   },
+   {
+    "text": "all",
+    "start": 21.678,
+    "end": 21.878
+   }
+  ],
+  "start": 21.378,
+  "end": 22.078
+ },
+ {
+  "line": "spring",
+  "words": [
+   {
+    "text": "The",
+    "start": 22.448,
+    "end": 22.588
+   },
+   {
+    "text": "springs",
+    "start": 22.588,
+    "end": 22.828
+   }
+  ],
+  "start": 22.448,
+  "end": 22.828
+ },
+ {
+  "line": "spring",
+  "words": [
+   {
+    "text": "pull",
+    "start": 22.828,
+    "end": 23.108,
+    "emph": "accent"
+   },
+   {
+    "text": "back",
+    "start": 23.108,
+    "end": 23.408,
+    "emph": "accent"
+   }
+  ],
+  "start": 22.828,
+  "end": 23.628
+ },
+ {
+  "line": "spring",
+  "words": [
+   {
+    "text": "so",
+    "start": 23.628,
+    "end": 23.828
+   },
+   {
+    "text": "more",
+    "start": 23.828,
+    "end": 24.048
+   },
+   {
+    "text": "current",
+    "start": 24.048,
+    "end": 24.368
+   }
+  ],
+  "start": 23.628,
+  "end": 24.368
+ },
+ {
+  "line": "spring",
+  "words": [
+   {
+    "text": "means",
+    "start": 24.368,
+    "end": 24.588
+   },
+   {
+    "text": "a",
+    "start": 24.588,
+    "end": 24.768
+   }
+  ],
+  "start": 24.368,
+  "end": 24.768
+ },
+ {
+  "line": "spring",
+  "words": [
+   {
+    "text": "longer",
+    "start": 24.768,
+    "end": 25.008,
+    "emph": "cold"
+   },
+   {
+    "text": "slide",
+    "start": 25.008,
+    "end": 25.428,
+    "emph": "cold"
+   }
+  ],
+  "start": 24.768,
+  "end": 25.628
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "That",
+    "start": 25.998,
+    "end": 26.198
+   },
+   {
+    "text": "tiny",
+    "start": 26.198,
+    "end": 26.498
+   },
+   {
+    "text": "slide",
+    "start": 26.498,
+    "end": 26.858
+   }
+  ],
+  "start": 25.998,
+  "end": 26.858
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "is",
+    "start": 26.858,
+    "end": 27.058
+   },
+   {
+    "text": "your",
+    "start": 27.058,
+    "end": 27.178
+   },
+   {
+    "text": "focus",
+    "start": 27.178,
+    "end": 27.538,
+    "emph": "go"
+   }
+  ],
+  "start": 26.858,
+  "end": 27.738
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "With",
+    "start": 28.188,
+    "end": 28.328
+   },
+   {
+    "text": "the",
+    "start": 28.328,
+    "end": 28.468
+   },
+   {
+    "text": "camera",
+    "start": 28.468,
+    "end": 28.748
+   }
+  ],
+  "start": 28.188,
+  "end": 28.748
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "off",
+    "start": 28.748,
+    "end": 29.128
+   }
+  ],
+  "start": 28.748,
+  "end": 29.308
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "only",
+    "start": 29.308,
+    "end": 29.428
+   },
+   {
+    "text": "the",
+    "start": 29.428,
+    "end": 29.608
+   },
+   {
+    "text": "springs",
+    "start": 29.608,
+    "end": 29.908
+   }
+  ],
+  "start": 29.308,
+  "end": 29.908
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "hold",
+    "start": 29.908,
+    "end": 30.208
+   },
+   {
+    "text": "it",
+    "start": 30.208,
+    "end": 30.588
+   }
+  ],
+  "start": 29.908,
+  "end": 30.828
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Shake",
+    "start": 30.828,
+    "end": 31.048
+   },
+   {
+    "text": "some",
+    "start": 31.048,
+    "end": 31.288
+   }
+  ],
+  "start": 30.828,
+  "end": 31.288
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "phones",
+    "start": 31.288,
+    "end": 31.648
+   }
+  ],
+  "start": 31.288,
+  "end": 31.788
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "and",
+    "start": 31.788,
+    "end": 31.848
+   },
+   {
+    "text": "it",
+    "start": 31.848,
+    "end": 31.948
+   },
+   {
+    "text": "rattles",
+    "start": 31.948,
+    "end": 32.328,
+    "emph": "accent"
+   }
+  ],
+  "start": 31.788,
+  "end": 32.528
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "That",
+    "start": 32.868,
+    "end": 33.048
+   },
+   {
+    "text": "rattle",
+    "start": 33.048,
+    "end": 33.368
+   },
+   {
+    "text": "is",
+    "start": 33.368,
+    "end": 33.508
+   }
+  ],
+  "start": 32.868,
+  "end": 33.508
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "the",
+    "start": 33.508,
+    "end": 33.648
+   },
+   {
+    "text": "proof",
+    "start": 33.648,
+    "end": 33.888
+   },
+   {
+    "text": "that",
+    "start": 33.888,
+    "end": 34.128
+   }
+  ],
+  "start": 33.508,
+  "end": 34.378
+ }
+]
