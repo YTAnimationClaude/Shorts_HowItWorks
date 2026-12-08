@@ -1,0 +1,13 @@
+{
+  "approved": true,
+  "publish_at": "2026-12-12 02:00",
+  "youtube": {
+    "title": "Shake your phone. Hear that rattle?",
+    "description": "A phone camera's lens hangs on two thin springs inside a ring of magnets. Current in a coil around it slides the lens a fraction of a millimeter to focus; with the camera off, only the springs hold it, so it can rattle.\n\n#howitworks #engineering #smartphone",
+    "tags": [],
+    "category_id": "28",
+    "made_for_kids": false,
+    "synthetic_media": false,
+    "thumbnail": "thumbnail.jpg"
+  }
+}
