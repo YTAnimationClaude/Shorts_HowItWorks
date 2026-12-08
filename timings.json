@@ -1,17 +1,17 @@
 {
  "episode": "012-door-latch-deadlatch",
  "fps": 30,
- "frames": 931,
- "duration": 31.033333333333335,
+ "frames": 979,
+ "duration": 32.63333333333333,
  "words": 106,
- "wpm": 204.9,
+ "wpm": 194.9,
  "cues": {
   "hook": 0.0,
   "hook.end": 3.68,
   "hook:that": 0.0,
   "hook:little": 0.18,
   "hook:plunger": 0.46,
-  "hook:beside": 0.96,
+  "hook:beside": 0.94,
   "hook:your": 1.36,
   "hook:door": 1.58,
   "hook:latch": 1.82,
@@ -21,115 +21,115 @@
   "hook:a": 2.74,
   "hook:credit": 2.98,
   "hook:card": 3.18,
-  "part": 4.08,
-  "part.end": 7.74,
-  "part:the": 4.08,
-  "part:latch": 4.22,
-  "part:bolt": 4.44,
-  "part:is": 4.74,
-  "part:slanted": 4.92,
-  "part:so": 5.6,
-  "part:the#2": 5.84,
-  "part:door": 6.0,
-  "part:pushes": 6.2,
-  "part:it": 6.54,
-  "part:in": 6.78,
-  "part:as": 6.96,
-  "part:it#2": 7.12,
-  "part:shuts": 7.26,
-  "problem": 8.14,
-  "problem.end": 10.98,
-  "problem:but": 8.14,
-  "problem:a": 8.24,
-  "problem:card": 8.36,
-  "problem:pushed": 8.6,
-  "problem:against": 8.86,
-  "problem:that": 9.14,
-  "problem:slope": 9.38,
-  "problem:can": 9.7,
-  "problem:slide": 9.94,
-  "problem:it": 10.22,
-  "problem:back": 10.34,
-  "problem:too": 10.52,
-  "plunger": 11.38,
-  "plunger.end": 14.24,
-  "plunger:so": 11.38,
-  "plunger:next": 11.52,
-  "plunger:to": 11.74,
-  "plunger:it": 11.92,
-  "plunger:sits": 12.04,
-  "plunger:a": 12.24,
-  "plunger:second": 12.42,
-  "plunger:plunger": 12.72,
-  "plunger:the": 13.5,
-  "plunger:deadlatch": 13.6,
-  "press": 14.64,
-  "press.end": 18.26,
-  "press:when": 14.64,
-  "press:the": 14.76,
-  "press:door": 14.9,
-  "press:shuts": 15.08,
-  "press:it": 15.72,
-  "press:misses": 15.76,
-  "press:the#2": 16.08,
-  "press:strike": 16.3,
-  "press:plate's": 16.58,
-  "press:hole": 16.94,
-  "press:and": 17.16,
-  "press:stays": 17.36,
-  "press:pressed": 17.58,
-  "press:in": 17.86,
-  "lock": 18.66,
-  "lock.end": 21.334,
-  "lock:pressed": 18.66,
-  "lock:in": 18.96,
-  "lock:it": 19.26,
-  "lock:locks": 19.3,
-  "lock:the": 19.56,
-  "lock:latch": 19.76,
-  "lock:bolt": 20.0,
-  "lock:in#2": 20.2,
-  "lock:place": 20.38,
-  "payoff": 21.733,
-  "payoff.end": 23.753,
-  "payoff:now": 21.733,
-  "payoff:the": 21.873,
-  "payoff:card": 22.034,
-  "payoff:meets": 22.313,
-  "payoff:a": 22.553,
-  "payoff:bolt": 22.733,
-  "payoff:that": 22.933,
-  "payoff:won't": 23.093,
-  "payoff:move": 23.354,
-  "twist": 24.154,
-  "twist.end": 28.873,
-  "twist:but": 24.154,
-  "twist:if": 24.274,
-  "twist:the": 24.373,
-  "twist:strike": 24.514,
-  "twist:hole": 24.774,
-  "twist:is": 25.014,
-  "twist:too": 25.154,
-  "twist:wide": 25.334,
-  "twist:the#2": 26.074,
-  "twist:plunger": 26.134,
-  "twist:slips": 26.494,
-  "twist:in": 26.694,
-  "twist:too#2": 26.954,
-  "twist:and": 27.674,
-  "twist:the#3": 27.834,
-  "twist:card": 27.954,
-  "twist:wins": 28.213,
-  "loop": 29.274,
-  "loop.end": 31.024,
-  "loop:so": 29.274,
-  "loop:as": 29.414,
-  "loop:long": 29.534,
-  "loop:as#2": 29.754,
-  "loop:that": 29.954,
-  "loop:hole": 30.094,
-  "loop:fits": 30.274,
-  "loop:tight": 30.534
+  "part": 4.28,
+  "part.end": 7.94,
+  "part:the": 4.28,
+  "part:latch": 4.42,
+  "part:bolt": 4.64,
+  "part:is": 4.94,
+  "part:slanted": 5.12,
+  "part:so": 5.8,
+  "part:the#2": 6.04,
+  "part:door": 6.2,
+  "part:pushes": 6.4,
+  "part:it": 6.74,
+  "part:in": 6.98,
+  "part:as": 7.16,
+  "part:it#2": 7.32,
+  "part:shuts": 7.46,
+  "problem": 8.54,
+  "problem.end": 11.38,
+  "problem:but": 8.54,
+  "problem:a": 8.64,
+  "problem:card": 8.76,
+  "problem:pushed": 9.0,
+  "problem:against": 9.26,
+  "problem:that": 9.54,
+  "problem:slope": 9.78,
+  "problem:can": 10.1,
+  "problem:slide": 10.34,
+  "problem:it": 10.62,
+  "problem:back": 10.74,
+  "problem:too": 10.92,
+  "plunger": 11.98,
+  "plunger.end": 14.84,
+  "plunger:so": 11.98,
+  "plunger:next": 12.12,
+  "plunger:to": 12.32,
+  "plunger:it": 12.52,
+  "plunger:sits": 12.64,
+  "plunger:a": 12.84,
+  "plunger:second": 13.02,
+  "plunger:plunger": 13.32,
+  "plunger:the": 14.1,
+  "plunger:deadlatch": 14.2,
+  "press": 15.44,
+  "press.end": 19.06,
+  "press:when": 15.44,
+  "press:the": 15.56,
+  "press:door": 15.7,
+  "press:shuts": 15.88,
+  "press:it": 16.5,
+  "press:misses": 16.56,
+  "press:the#2": 16.88,
+  "press:strike": 17.1,
+  "press:plate's": 17.38,
+  "press:hole": 17.74,
+  "press:and": 17.96,
+  "press:stays": 18.16,
+  "press:pressed": 18.38,
+  "press:in": 18.66,
+  "lock": 19.66,
+  "lock.end": 22.334,
+  "lock:pressed": 19.66,
+  "lock:in": 19.96,
+  "lock:it": 20.26,
+  "lock:locks": 20.3,
+  "lock:the": 20.58,
+  "lock:latch": 20.76,
+  "lock:bolt": 21.0,
+  "lock:in#2": 21.2,
+  "lock:place": 21.38,
+  "payoff": 22.934,
+  "payoff.end": 24.954,
+  "payoff:now": 22.934,
+  "payoff:the": 23.074,
+  "payoff:card": 23.234,
+  "payoff:meets": 23.514,
+  "payoff:a": 23.754,
+  "payoff:bolt": 23.934,
+  "payoff:that": 24.114,
+  "payoff:won't": 24.314,
+  "payoff:move": 24.554,
+  "twist": 25.554,
+  "twist.end": 30.273,
+  "twist:but": 25.554,
+  "twist:if": 25.674,
+  "twist:the": 25.774,
+  "twist:strike": 25.914,
+  "twist:hole": 26.174,
+  "twist:is": 26.414,
+  "twist:too": 26.554,
+  "twist:wide": 26.734,
+  "twist:the#2": 27.474,
+  "twist:plunger": 27.534,
+  "twist:slips": 27.874,
+  "twist:in": 28.094,
+  "twist:too#2": 28.354,
+  "twist:and": 29.094,
+  "twist:the#3": 29.234,
+  "twist:card": 29.354,
+  "twist:wins": 29.614,
+  "loop": 30.873,
+  "loop.end": 32.623,
+  "loop:so": 30.873,
+  "loop:as": 31.013,
+  "loop:long": 31.133,
+  "loop:as#2": 31.353,
+  "loop:that": 31.553,
+  "loop:hole": 31.693,
+  "loop:fits": 31.873,
+  "loop:tight": 32.133
  },
  "lines": [
   {
@@ -151,11 +151,11 @@
     {
      "text": "plunger",
      "start": 0.46,
-     "end": 0.96
+     "end": 0.94
     },
     {
      "text": "beside",
-     "start": 0.96,
+     "start": 0.94,
      "end": 1.36
     },
     {
@@ -212,78 +212,78 @@
   {
    "id": "part",
    "text": "The latch bolt is slanted, so the door pushes it in as it shuts.",
-   "start": 4.08,
-   "end": 7.74,
+   "start": 4.28,
+   "end": 7.94,
    "words": [
     {
      "text": "The",
-     "start": 4.08,
-     "end": 4.22
+     "start": 4.28,
+     "end": 4.42
     },
     {
      "text": "latch",
-     "start": 4.22,
-     "end": 4.44
+     "start": 4.42,
+     "end": 4.64
     },
     {
      "text": "bolt",
-     "start": 4.44,
-     "end": 4.74
+     "start": 4.64,
+     "end": 4.94
     },
     {
      "text": "is",
-     "start": 4.74,
-     "end": 4.92
+     "start": 4.94,
+     "end": 5.12
     },
     {
      "text": "slanted,",
-     "start": 4.92,
-     "end": 5.4
+     "start": 5.12,
+     "end": 5.6
     },
     {
      "text": "so",
-     "start": 5.6,
-     "end": 5.84
+     "start": 5.8,
+     "end": 6.04
     },
     {
      "text": "the",
-     "start": 5.84,
-     "end": 6.0
-    },
-    {
-     "text": "door",
-     "start": 6.0,
+     "start": 6.04,
      "end": 6.2
     },
     {
-     "text": "pushes",
+     "text": "door",
      "start": 6.2,
-     "end": 6.54
+     "end": 6.4
+    },
+    {
+     "text": "pushes",
+     "start": 6.4,
+     "end": 6.74
     },
     {
      "text": "it",
-     "start": 6.54,
-     "end": 6.78
+     "start": 6.74,
+     "end": 6.98
     },
     {
      "text": "in",
-     "start": 6.78,
-     "end": 6.96
+     "start": 6.98,
+     "end": 7.16
     },
     {
      "text": "as",
-     "start": 6.96,
-     "end": 7.12
+     "start": 7.16,
+     "end": 7.32
     },
     {
      "text": "it",
-     "start": 7.12,
-     "end": 7.26
+     "start": 7.32,
+     "end": 7.46
     },
     {
      "text": "shuts.",
-     "start": 7.26,
-     "end": 7.5
+     "start": 7.46,
+     "end": 7.7
     }
    ],
    "emph": {
@@ -294,68 +294,68 @@
   {
    "id": "problem",
    "text": "But a card pushed against that slope can slide it back too.",
-   "start": 8.14,
-   "end": 10.98,
+   "start": 8.54,
+   "end": 11.38,
    "words": [
     {
      "text": "But",
-     "start": 8.14,
-     "end": 8.24
+     "start": 8.54,
+     "end": 8.64
     },
     {
      "text": "a",
-     "start": 8.24,
-     "end": 8.36
+     "start": 8.64,
+     "end": 8.76
     },
     {
      "text": "card",
-     "start": 8.36,
-     "end": 8.6
+     "start": 8.76,
+     "end": 9.0
     },
     {
      "text": "pushed",
-     "start": 8.6,
-     "end": 8.86
+     "start": 9.0,
+     "end": 9.26
     },
     {
      "text": "against",
-     "start": 8.86,
-     "end": 9.14
+     "start": 9.26,
+     "end": 9.54
     },
     {
      "text": "that",
-     "start": 9.14,
-     "end": 9.38
+     "start": 9.54,
+     "end": 9.78
     },
     {
      "text": "slope",
-     "start": 9.38,
-     "end": 9.7
+     "start": 9.78,
+     "end": 10.1
     },
     {
      "text": "can",
-     "start": 9.7,
-     "end": 9.94
-    },
-    {
-     "text": "slide",
-     "start": 9.94,
-     "end": 10.22
-    },
-    {
-     "text": "it",
-     "start": 10.22,
+     "start": 10.1,
      "end": 10.34
     },
     {
-     "text": "back",
+     "text": "slide",
      "start": 10.34,
-     "end": 10.52
+     "end": 10.62
+    },
+    {
+     "text": "it",
+     "start": 10.62,
+     "end": 10.74
+    },
+    {
+     "text": "back",
+     "start": 10.74,
+     "end": 10.92
     },
     {
      "text": "too.",
-     "start": 10.52,
-     "end": 10.8
+     "start": 10.92,
+     "end": 11.2
     }
    ],
    "emph": {
@@ -366,58 +366,58 @@
   {
    "id": "plunger",
    "text": "So next to it sits a second plunger: the deadlatch.",
-   "start": 11.38,
-   "end": 14.24,
+   "start": 11.98,
+   "end": 14.84,
    "words": [
     {
      "text": "So",
-     "start": 11.38,
-     "end": 11.52
+     "start": 11.98,
+     "end": 12.12
     },
     {
      "text": "next",
-     "start": 11.52,
-     "end": 11.74
+     "start": 12.12,
+     "end": 12.32
     },
     {
      "text": "to",
-     "start": 11.74,
-     "end": 11.92
+     "start": 12.32,
+     "end": 12.52
     },
     {
      "text": "it",
-     "start": 11.92,
-     "end": 12.04
+     "start": 12.52,
+     "end": 12.64
     },
     {
      "text": "sits",
-     "start": 12.04,
-     "end": 12.24
+     "start": 12.64,
+     "end": 12.84
     },
     {
      "text": "a",
-     "start": 12.24,
-     "end": 12.42
+     "start": 12.84,
+     "end": 13.02
     },
     {
      "text": "second",
-     "start": 12.42,
-     "end": 12.72
+     "start": 13.02,
+     "end": 13.32
     },
     {
      "text": "plunger:",
-     "start": 12.72,
-     "end": 13.18
+     "start": 13.32,
+     "end": 13.78
     },
     {
      "text": "the",
-     "start": 13.5,
-     "end": 13.6
+     "start": 14.1,
+     "end": 14.2
     },
     {
      "text": "deadlatch.",
-     "start": 13.6,
-     "end": 14.06
+     "start": 14.2,
+     "end": 14.68
     }
    ],
    "emph": {
@@ -427,78 +427,78 @@
   {
    "id": "press",
    "text": "When the door shuts, it misses the strike plate's hole and stays pressed in.",
-   "start": 14.64,
-   "end": 18.26,
+   "start": 15.44,
+   "end": 19.06,
    "words": [
     {
      "text": "When",
-     "start": 14.64,
-     "end": 14.76
+     "start": 15.44,
+     "end": 15.56
     },
     {
      "text": "the",
-     "start": 14.76,
-     "end": 14.9
+     "start": 15.56,
+     "end": 15.7
     },
     {
      "text": "door",
-     "start": 14.9,
-     "end": 15.08
+     "start": 15.7,
+     "end": 15.88
     },
     {
      "text": "shuts,",
-     "start": 15.08,
-     "end": 15.42
+     "start": 15.88,
+     "end": 16.22
     },
     {
      "text": "it",
-     "start": 15.72,
-     "end": 15.76
+     "start": 16.5,
+     "end": 16.56
     },
     {
      "text": "misses",
-     "start": 15.76,
-     "end": 16.08
+     "start": 16.56,
+     "end": 16.88
     },
     {
      "text": "the",
-     "start": 16.08,
-     "end": 16.3
+     "start": 16.88,
+     "end": 17.1
     },
     {
      "text": "strike",
-     "start": 16.3,
-     "end": 16.58
+     "start": 17.1,
+     "end": 17.38
     },
     {
      "text": "plate's",
-     "start": 16.58,
-     "end": 16.94
+     "start": 17.38,
+     "end": 17.74
     },
     {
      "text": "hole",
-     "start": 16.94,
-     "end": 17.16
+     "start": 17.74,
+     "end": 17.96
     },
     {
      "text": "and",
-     "start": 17.16,
-     "end": 17.36
+     "start": 17.96,
+     "end": 18.16
     },
     {
      "text": "stays",
-     "start": 17.36,
-     "end": 17.58
+     "start": 18.16,
+     "end": 18.38
     },
     {
      "text": "pressed",
-     "start": 17.58,
-     "end": 17.86
+     "start": 18.38,
+     "end": 18.66
     },
     {
      "text": "in.",
-     "start": 17.86,
-     "end": 18.14
+     "start": 18.66,
+     "end": 18.94
     }
    ],
    "emph": {
@@ -509,53 +509,53 @@
   {
    "id": "lock",
    "text": "Pressed in, it locks the latch bolt in place.",
-   "start": 18.66,
-   "end": 21.334,
+   "start": 19.66,
+   "end": 22.334,
    "words": [
     {
      "text": "Pressed",
-     "start": 18.66,
-     "end": 18.96
+     "start": 19.66,
+     "end": 19.96
     },
     {
      "text": "in,",
-     "start": 18.96,
-     "end": 19.16
+     "start": 19.96,
+     "end": 20.16
     },
     {
      "text": "it",
-     "start": 19.26,
-     "end": 19.3
+     "start": 20.26,
+     "end": 20.3
     },
     {
      "text": "locks",
-     "start": 19.3,
-     "end": 19.56
+     "start": 20.3,
+     "end": 20.58
     },
     {
      "text": "the",
-     "start": 19.56,
-     "end": 19.76
+     "start": 20.58,
+     "end": 20.76
     },
     {
      "text": "latch",
-     "start": 19.76,
-     "end": 20.0
+     "start": 20.76,
+     "end": 21.0
     },
     {
      "text": "bolt",
-     "start": 20.0,
-     "end": 20.2
+     "start": 21.0,
+     "end": 21.2
     },
     {
      "text": "in",
-     "start": 20.2,
-     "end": 20.38
+     "start": 21.2,
+     "end": 21.38
     },
     {
      "text": "place.",
-     "start": 20.38,
-     "end": 20.68
+     "start": 21.38,
+     "end": 21.68
     }
    ],
    "emph": {
@@ -566,53 +566,53 @@
   {
    "id": "payoff",
    "text": "Now the card meets a bolt that won't move.",
-   "start": 21.733,
-   "end": 23.753,
+   "start": 22.934,
+   "end": 24.954,
    "words": [
     {
      "text": "Now",
-     "start": 21.733,
-     "end": 21.873
+     "start": 22.934,
+     "end": 23.074
     },
     {
      "text": "the",
-     "start": 21.873,
-     "end": 22.034
+     "start": 23.074,
+     "end": 23.234
     },
     {
      "text": "card",
-     "start": 22.034,
-     "end": 22.313
+     "start": 23.234,
+     "end": 23.514
     },
     {
      "text": "meets",
-     "start": 22.313,
-     "end": 22.553
+     "start": 23.514,
+     "end": 23.754
     },
     {
      "text": "a",
-     "start": 22.553,
-     "end": 22.733
+     "start": 23.754,
+     "end": 23.934
     },
     {
      "text": "bolt",
-     "start": 22.733,
-     "end": 22.933
+     "start": 23.934,
+     "end": 24.114
     },
     {
      "text": "that",
-     "start": 22.933,
-     "end": 23.093
+     "start": 24.114,
+     "end": 24.314
     },
     {
      "text": "won't",
-     "start": 23.093,
-     "end": 23.354
+     "start": 24.314,
+     "end": 24.554
     },
     {
      "text": "move.",
-     "start": 23.354,
-     "end": 23.613
+     "start": 24.554,
+     "end": 24.814
     }
    ],
    "emph": {
@@ -622,93 +622,93 @@
   {
    "id": "twist",
    "text": "But if the strike hole is too wide, the plunger slips in too, and the card wins.",
-   "start": 24.154,
-   "end": 28.873,
+   "start": 25.554,
+   "end": 30.273,
    "words": [
     {
      "text": "But",
-     "start": 24.154,
-     "end": 24.274
+     "start": 25.554,
+     "end": 25.674
     },
     {
      "text": "if",
-     "start": 24.274,
-     "end": 24.373
+     "start": 25.674,
+     "end": 25.774
     },
     {
      "text": "the",
-     "start": 24.373,
-     "end": 24.514
+     "start": 25.774,
+     "end": 25.914
     },
     {
      "text": "strike",
-     "start": 24.514,
-     "end": 24.774
+     "start": 25.914,
+     "end": 26.174
     },
     {
      "text": "hole",
-     "start": 24.774,
-     "end": 25.014
+     "start": 26.174,
+     "end": 26.414
     },
     {
      "text": "is",
-     "start": 25.014,
-     "end": 25.154
+     "start": 26.414,
+     "end": 26.554
     },
     {
      "text": "too",
-     "start": 25.154,
-     "end": 25.334
+     "start": 26.554,
+     "end": 26.734
     },
     {
      "text": "wide,",
-     "start": 25.334,
-     "end": 25.754
+     "start": 26.734,
+     "end": 27.154
     },
     {
      "text": "the",
-     "start": 26.074,
-     "end": 26.134
+     "start": 27.474,
+     "end": 27.534
     },
     {
      "text": "plunger",
-     "start": 26.134,
-     "end": 26.494
+     "start": 27.534,
+     "end": 27.874
     },
     {
      "text": "slips",
-     "start": 26.494,
-     "end": 26.694
+     "start": 27.874,
+     "end": 28.094
     },
     {
      "text": "in",
-     "start": 26.694,
-     "end": 26.954
+     "start": 28.094,
+     "end": 28.354
     },
     {
      "text": "too,",
-     "start": 26.954,
-     "end": 27.254
+     "start": 28.354,
+     "end": 28.654
     },
     {
      "text": "and",
-     "start": 27.674,
-     "end": 27.834
+     "start": 29.094,
+     "end": 29.234
     },
     {
      "text": "the",
-     "start": 27.834,
-     "end": 27.954
+     "start": 29.234,
+     "end": 29.354
     },
     {
      "text": "card",
-     "start": 27.954,
-     "end": 28.213
+     "start": 29.354,
+     "end": 29.614
     },
     {
      "text": "wins.",
-     "start": 28.213,
-     "end": 28.553
+     "start": 29.614,
+     "end": 29.954
     }
    ],
    "emph": {
@@ -719,48 +719,48 @@
   {
    "id": "loop",
    "text": "So as long as that hole fits tight,",
-   "start": 29.274,
-   "end": 31.024,
+   "start": 30.873,
+   "end": 32.623,
    "words": [
     {
      "text": "So",
-     "start": 29.274,
-     "end": 29.414
+     "start": 30.873,
+     "end": 31.013
     },
     {
      "text": "as",
-     "start": 29.414,
-     "end": 29.534
+     "start": 31.013,
+     "end": 31.133
     },
     {
      "text": "long",
-     "start": 29.534,
-     "end": 29.754
+     "start": 31.133,
+     "end": 31.353
     },
     {
      "text": "as",
-     "start": 29.754,
-     "end": 29.954
+     "start": 31.353,
+     "end": 31.553
     },
     {
      "text": "that",
-     "start": 29.954,
-     "end": 30.094
+     "start": 31.553,
+     "end": 31.693
     },
     {
      "text": "hole",
-     "start": 30.094,
-     "end": 30.274
+     "start": 31.693,
+     "end": 31.873
     },
     {
      "text": "fits",
-     "start": 30.274,
-     "end": 30.534
+     "start": 31.873,
+     "end": 32.133
     },
     {
      "text": "tight,",
-     "start": 30.534,
-     "end": 30.854
+     "start": 32.133,
+     "end": 32.453
     }
    ],
    "emph": null
