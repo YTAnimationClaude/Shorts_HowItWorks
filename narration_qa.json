@@ -1,0 +1,62 @@
+[
+ {
+  "id": "hook",
+  "script": "Your car's outer wheel is outrunning the inner one, in every turn.",
+  "heard": "Your car's outer wheel is outrunning the inner one, in every turn.",
+  "match": 1.0
+ },
+ {
+  "id": "arc",
+  "script": "It rolls a longer arc, yet one engine drives them both.",
+  "heard": "It rolls a longer arc, yet one engine drives them both.",
+  "match": 1.0
+ },
+ {
+  "id": "lock",
+  "script": "Lock them on one solid axle, and a tire would skid.",
+  "heard": "Lock them on one solid axle, and a tire would skid.",
+  "match": 1.0
+ },
+ {
+  "id": "diff",
+  "script": "Instead, the drive goes through the differential.",
+  "heard": "Instead, the drive goes through the differential.",
+  "match": 1.0
+ },
+ {
+  "id": "ring",
+  "script": "A big ring gear turns a cage holding two small spider gears.",
+  "heard": "A big ring gear turns a cage holding two small spider gears.",
+  "match": 1.0
+ },
+ {
+  "id": "side",
+  "script": "They mesh with a side gear on each wheel's shaft.",
+  "heard": "They mesh with a side gear on each wheel's shaft.",
+  "match": 1.0
+ },
+ {
+  "id": "straight",
+  "script": "Going straight, the spiders don't spin. Everything turns as one.",
+  "heard": "Going straight, the spiders don't spin. Everything turns as one.",
+  "match": 1.0
+ },
+ {
+  "id": "turn",
+  "script": "In a turn, the inner wheel slows, and the spiders start to roll.",
+  "heard": "In a turn, the inner wheel slows, and the spiders start to roll.",
+  "match": 1.0
+ },
+ {
+  "id": "payoff",
+  "script": "Whatever the inner wheel loses, the outer wheel gains.",
+  "heard": "Whatever the inner wheel loses, the outer wheel gains.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So every time you round a corner,",
+  "heard": "so every time you round a corner,",
+  "match": 1.0
+ }
+]

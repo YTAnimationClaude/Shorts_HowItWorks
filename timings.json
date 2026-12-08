@@ -1,0 +1,757 @@
+{
+ "episode": "012-car-differential-spider-gears",
+ "fps": 30,
+ "frames": 1020,
+ "duration": 34.0,
+ "words": 102,
+ "wpm": 180.0,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.59,
+  "hook:your": 0.0,
+  "hook:car's": 0.18,
+  "hook:outer": 0.58,
+  "hook:wheel": 0.88,
+  "hook:is": 1.18,
+  "hook:outrunning": 1.38,
+  "hook:the": 1.82,
+  "hook:inner": 2.06,
+  "hook:one": 2.24,
+  "hook:in": 2.68,
+  "hook:every": 2.88,
+  "hook:turn": 3.12,
+  "arc": 3.79,
+  "arc.end": 7.492,
+  "arc:it": 3.79,
+  "arc:rolls": 3.93,
+  "arc:a": 4.19,
+  "arc:longer": 4.41,
+  "arc:arc": 4.69,
+  "arc:yet": 5.23,
+  "arc:one": 5.33,
+  "arc:engine": 5.65,
+  "arc:drives": 5.93,
+  "arc:them": 6.29,
+  "arc:both": 6.51,
+  "lock": 7.692,
+  "lock.end": 11.022,
+  "lock:lock": 7.692,
+  "lock:them": 7.912,
+  "lock:on": 8.092,
+  "lock:one": 8.252,
+  "lock:solid": 8.552,
+  "lock:axle": 8.892,
+  "lock:and": 9.772,
+  "lock:a": 9.952,
+  "lock:tire": 10.052,
+  "lock:would": 10.312,
+  "lock:skid": 10.532,
+  "diff": 11.222,
+  "diff.end": 13.872,
+  "diff:instead": 11.222,
+  "diff:the": 12.102,
+  "diff:drive": 12.242,
+  "diff:goes": 12.522,
+  "diff:through": 12.782,
+  "diff:the#2": 13.042,
+  "diff:differential": 13.202,
+  "ring": 14.072,
+  "ring.end": 17.452,
+  "ring:a": 14.072,
+  "ring:big": 14.212,
+  "ring:ring": 14.372,
+  "ring:gear": 14.612,
+  "ring:turns": 14.872,
+  "ring:a#2": 15.152,
+  "ring:cage": 15.332,
+  "ring:holding": 15.652,
+  "ring:two": 15.992,
+  "ring:small": 16.272,
+  "ring:spider": 16.612,
+  "ring:gears": 16.912,
+  "side": 17.652,
+  "side.end": 21.012,
+  "side:they": 17.652,
+  "side:mesh": 17.812,
+  "side:with": 18.092,
+  "side:a": 18.312,
+  "side:side": 18.452,
+  "side:gear": 18.752,
+  "side:on": 19.052,
+  "side:each": 19.312,
+  "side:wheel's": 19.572,
+  "side:shaft": 20.012,
+  "straight": 21.212,
+  "straight.end": 24.922,
+  "straight:going": 21.212,
+  "straight:straight": 21.452,
+  "straight:the": 22.052,
+  "straight:spiders": 22.072,
+  "straight:don't": 22.392,
+  "straight:spin": 22.732,
+  "straight:everything": 23.632,
+  "straight:turns": 23.932,
+  "straight:as": 24.252,
+  "straight:one": 24.492,
+  "turn": 25.122,
+  "turn.end": 29.012,
+  "turn:in": 25.122,
+  "turn:a": 25.262,
+  "turn:turn": 25.402,
+  "turn:the": 25.922,
+  "turn:inner": 25.962,
+  "turn:wheel": 26.182,
+  "turn:slows": 26.402,
+  "turn:and": 27.422,
+  "turn:the#2": 27.582,
+  "turn:spiders": 27.682,
+  "turn:start": 28.042,
+  "turn:to": 28.402,
+  "turn:roll": 28.582,
+  "payoff": 29.212,
+  "payoff.end": 32.192,
+  "payoff:whatever": 29.212,
+  "payoff:the": 29.452,
+  "payoff:inner": 29.632,
+  "payoff:wheel": 29.852,
+  "payoff:loses": 30.052,
+  "payoff:the#2": 31.052,
+  "payoff:outer": 31.132,
+  "payoff:wheel#2": 31.312,
+  "payoff:gains": 31.532,
+  "loop": 32.392,
+  "loop.end": 33.972,
+  "loop:so": 32.392,
+  "loop:every": 32.532,
+  "loop:time": 32.772,
+  "loop:you": 32.972,
+  "loop:round": 33.112,
+  "loop:a": 33.312,
+  "loop:corner": 33.492
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your car's outer wheel is outrunning the inner one, in every turn.",
+   "start": 0.0,
+   "end": 3.59,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "text": "car's",
+     "start": 0.18,
+     "end": 0.58
+    },
+    {
+     "text": "outer",
+     "start": 0.58,
+     "end": 0.88
+    },
+    {
+     "text": "wheel",
+     "start": 0.88,
+     "end": 1.18
+    },
+    {
+     "text": "is",
+     "start": 1.18,
+     "end": 1.38
+    },
+    {
+     "text": "outrunning",
+     "start": 1.38,
+     "end": 1.82
+    },
+    {
+     "text": "the",
+     "start": 1.82,
+     "end": 2.06
+    },
+    {
+     "text": "inner",
+     "start": 2.06,
+     "end": 2.24
+    },
+    {
+     "text": "one,",
+     "start": 2.24,
+     "end": 2.56
+    },
+    {
+     "text": "in",
+     "start": 2.68,
+     "end": 2.88
+    },
+    {
+     "text": "every",
+     "start": 2.88,
+     "end": 3.12
+    },
+    {
+     "text": "turn.",
+     "start": 3.12,
+     "end": 3.4
+    }
+   ],
+   "emph": {
+    "outer wheel": "hot",
+    "inner one": "cold"
+   }
+  },
+  {
+   "id": "arc",
+   "text": "It rolls a longer arc, yet one engine drives them both.",
+   "start": 3.79,
+   "end": 7.492,
+   "words": [
+    {
+     "text": "It",
+     "start": 3.79,
+     "end": 3.93
+    },
+    {
+     "text": "rolls",
+     "start": 3.93,
+     "end": 4.19
+    },
+    {
+     "text": "a",
+     "start": 4.19,
+     "end": 4.41
+    },
+    {
+     "text": "longer",
+     "start": 4.41,
+     "end": 4.69
+    },
+    {
+     "text": "arc,",
+     "start": 4.69,
+     "end": 5.07
+    },
+    {
+     "text": "yet",
+     "start": 5.23,
+     "end": 5.33
+    },
+    {
+     "text": "one",
+     "start": 5.33,
+     "end": 5.65
+    },
+    {
+     "text": "engine",
+     "start": 5.65,
+     "end": 5.93
+    },
+    {
+     "text": "drives",
+     "start": 5.93,
+     "end": 6.29
+    },
+    {
+     "text": "them",
+     "start": 6.29,
+     "end": 6.51
+    },
+    {
+     "text": "both.",
+     "start": 6.51,
+     "end": 6.73
+    }
+   ],
+   "emph": {
+    "longer arc": "hot",
+    "one engine": "accent"
+   }
+  },
+  {
+   "id": "lock",
+   "text": "Lock them on one solid axle, and a tire would skid.",
+   "start": 7.692,
+   "end": 11.022,
+   "words": [
+    {
+     "text": "Lock",
+     "start": 7.692,
+     "end": 7.912
+    },
+    {
+     "text": "them",
+     "start": 7.912,
+     "end": 8.092
+    },
+    {
+     "text": "on",
+     "start": 8.092,
+     "end": 8.252
+    },
+    {
+     "text": "one",
+     "start": 8.252,
+     "end": 8.552
+    },
+    {
+     "text": "solid",
+     "start": 8.552,
+     "end": 8.892
+    },
+    {
+     "text": "axle,",
+     "start": 8.892,
+     "end": 9.252
+    },
+    {
+     "text": "and",
+     "start": 9.772,
+     "end": 9.952
+    },
+    {
+     "text": "a",
+     "start": 9.952,
+     "end": 10.052
+    },
+    {
+     "text": "tire",
+     "start": 10.052,
+     "end": 10.312
+    },
+    {
+     "text": "would",
+     "start": 10.312,
+     "end": 10.532
+    },
+    {
+     "text": "skid.",
+     "start": 10.532,
+     "end": 10.852
+    }
+   ],
+   "emph": {
+    "skid": "stop"
+   }
+  },
+  {
+   "id": "diff",
+   "text": "Instead, the drive goes through the differential.",
+   "start": 11.222,
+   "end": 13.872,
+   "words": [
+    {
+     "text": "Instead,",
+     "start": 11.222,
+     "end": 11.722
+    },
+    {
+     "text": "the",
+     "start": 12.102,
+     "end": 12.242
+    },
+    {
+     "text": "drive",
+     "start": 12.242,
+     "end": 12.522
+    },
+    {
+     "text": "goes",
+     "start": 12.522,
+     "end": 12.782
+    },
+    {
+     "text": "through",
+     "start": 12.782,
+     "end": 13.042
+    },
+    {
+     "text": "the",
+     "start": 13.042,
+     "end": 13.202
+    },
+    {
+     "text": "differential.",
+     "start": 13.202,
+     "end": 13.542
+    }
+   ],
+   "emph": {
+    "differential": "accent"
+   }
+  },
+  {
+   "id": "ring",
+   "text": "A big ring gear turns a cage holding two small spider gears.",
+   "start": 14.072,
+   "end": 17.452,
+   "words": [
+    {
+     "text": "A",
+     "start": 14.072,
+     "end": 14.212
+    },
+    {
+     "text": "big",
+     "start": 14.212,
+     "end": 14.372
+    },
+    {
+     "text": "ring",
+     "start": 14.372,
+     "end": 14.612
+    },
+    {
+     "text": "gear",
+     "start": 14.612,
+     "end": 14.872
+    },
+    {
+     "text": "turns",
+     "start": 14.872,
+     "end": 15.152
+    },
+    {
+     "text": "a",
+     "start": 15.152,
+     "end": 15.332
+    },
+    {
+     "text": "cage",
+     "start": 15.332,
+     "end": 15.652
+    },
+    {
+     "text": "holding",
+     "start": 15.652,
+     "end": 15.992
+    },
+    {
+     "text": "two",
+     "start": 15.992,
+     "end": 16.272
+    },
+    {
+     "text": "small",
+     "start": 16.272,
+     "end": 16.612
+    },
+    {
+     "text": "spider",
+     "start": 16.612,
+     "end": 16.912
+    },
+    {
+     "text": "gears.",
+     "start": 16.912,
+     "end": 17.232
+    }
+   ],
+   "emph": {
+    "ring gear": "accent",
+    "spider gears": "air"
+   }
+  },
+  {
+   "id": "side",
+   "text": "They mesh with a side gear on each wheel's shaft.",
+   "start": 17.652,
+   "end": 21.012,
+   "words": [
+    {
+     "text": "They",
+     "start": 17.652,
+     "end": 17.812
+    },
+    {
+     "text": "mesh",
+     "start": 17.812,
+     "end": 18.092
+    },
+    {
+     "text": "with",
+     "start": 18.092,
+     "end": 18.312
+    },
+    {
+     "text": "a",
+     "start": 18.312,
+     "end": 18.452
+    },
+    {
+     "text": "side",
+     "start": 18.452,
+     "end": 18.752
+    },
+    {
+     "text": "gear",
+     "start": 18.752,
+     "end": 19.052
+    },
+    {
+     "text": "on",
+     "start": 19.052,
+     "end": 19.312
+    },
+    {
+     "text": "each",
+     "start": 19.312,
+     "end": 19.572
+    },
+    {
+     "text": "wheel's",
+     "start": 19.572,
+     "end": 20.012
+    },
+    {
+     "text": "shaft.",
+     "start": 20.012,
+     "end": 20.312
+    }
+   ],
+   "emph": {
+    "side gear": "accent"
+   }
+  },
+  {
+   "id": "straight",
+   "text": "Going straight, the spiders don't spin. Everything turns as one.",
+   "start": 21.212,
+   "end": 24.922,
+   "words": [
+    {
+     "text": "Going",
+     "start": 21.212,
+     "end": 21.452
+    },
+    {
+     "text": "straight,",
+     "start": 21.452,
+     "end": 21.792
+    },
+    {
+     "text": "the",
+     "start": 22.052,
+     "end": 22.092
+    },
+    {
+     "text": "spiders",
+     "start": 22.072,
+     "end": 22.392
+    },
+    {
+     "text": "don't",
+     "start": 22.392,
+     "end": 22.732
+    },
+    {
+     "text": "spin.",
+     "start": 22.732,
+     "end": 23.012
+    },
+    {
+     "text": "Everything",
+     "start": 23.632,
+     "end": 23.932
+    },
+    {
+     "text": "turns",
+     "start": 23.932,
+     "end": 24.252
+    },
+    {
+     "text": "as",
+     "start": 24.252,
+     "end": 24.492
+    },
+    {
+     "text": "one.",
+     "start": 24.492,
+     "end": 24.752
+    }
+   ],
+   "emph": {
+    "as one": "go"
+   }
+  },
+  {
+   "id": "turn",
+   "text": "In a turn, the inner wheel slows, and the spiders start to roll.",
+   "start": 25.122,
+   "end": 29.012,
+   "words": [
+    {
+     "text": "In",
+     "start": 25.122,
+     "end": 25.262
+    },
+    {
+     "text": "a",
+     "start": 25.262,
+     "end": 25.402
+    },
+    {
+     "text": "turn,",
+     "start": 25.402,
+     "end": 25.702
+    },
+    {
+     "text": "the",
+     "start": 25.922,
+     "end": 25.962
+    },
+    {
+     "text": "inner",
+     "start": 25.962,
+     "end": 26.182
+    },
+    {
+     "text": "wheel",
+     "start": 26.182,
+     "end": 26.402
+    },
+    {
+     "text": "slows,",
+     "start": 26.402,
+     "end": 26.822
+    },
+    {
+     "text": "and",
+     "start": 27.422,
+     "end": 27.582
+    },
+    {
+     "text": "the",
+     "start": 27.582,
+     "end": 27.682
+    },
+    {
+     "text": "spiders",
+     "start": 27.682,
+     "end": 28.042
+    },
+    {
+     "text": "start",
+     "start": 28.042,
+     "end": 28.402
+    },
+    {
+     "text": "to",
+     "start": 28.402,
+     "end": 28.582
+    },
+    {
+     "text": "roll.",
+     "start": 28.582,
+     "end": 28.822
+    }
+   ],
+   "emph": {
+    "inner wheel": "cold",
+    "roll": "air"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Whatever the inner wheel loses, the outer wheel gains.",
+   "start": 29.212,
+   "end": 32.192,
+   "words": [
+    {
+     "text": "Whatever",
+     "start": 29.212,
+     "end": 29.452
+    },
+    {
+     "text": "the",
+     "start": 29.452,
+     "end": 29.632
+    },
+    {
+     "text": "inner",
+     "start": 29.632,
+     "end": 29.852
+    },
+    {
+     "text": "wheel",
+     "start": 29.852,
+     "end": 30.052
+    },
+    {
+     "text": "loses,",
+     "start": 30.052,
+     "end": 30.452
+    },
+    {
+     "text": "the",
+     "start": 31.052,
+     "end": 31.132
+    },
+    {
+     "text": "outer",
+     "start": 31.132,
+     "end": 31.312
+    },
+    {
+     "text": "wheel",
+     "start": 31.312,
+     "end": 31.532
+    },
+    {
+     "text": "gains.",
+     "start": 31.532,
+     "end": 31.872
+    }
+   ],
+   "emph": {
+    "loses": "cold",
+    "gains": "hot"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So every time you round a corner,",
+   "start": 32.392,
+   "end": 33.972,
+   "words": [
+    {
+     "text": "So",
+     "start": 32.392,
+     "end": 32.532
+    },
+    {
+     "text": "every",
+     "start": 32.532,
+     "end": 32.772
+    },
+    {
+     "text": "time",
+     "start": 32.772,
+     "end": 32.972
+    },
+    {
+     "text": "you",
+     "start": 32.972,
+     "end": 33.112
+    },
+    {
+     "text": "round",
+     "start": 33.112,
+     "end": 33.312
+    },
+    {
+     "text": "a",
+     "start": 33.312,
+     "end": 33.492
+    },
+    {
+     "text": "corner,",
+     "start": 33.492,
+     "end": 33.712
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

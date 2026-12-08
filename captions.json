@@ -1,0 +1,843 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "text": "car's",
+    "start": 0.18,
+    "end": 0.58
+   }
+  ],
+  "start": 0.0,
+  "end": 0.58
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "outer",
+    "start": 0.58,
+    "end": 0.88,
+    "emph": "hot"
+   },
+   {
+    "text": "wheel",
+    "start": 0.88,
+    "end": 1.18,
+    "emph": "hot"
+   },
+   {
+    "text": "is",
+    "start": 1.18,
+    "end": 1.38
+   }
+  ],
+  "start": 0.58,
+  "end": 1.38
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "outrunning",
+    "start": 1.38,
+    "end": 1.82
+   },
+   {
+    "text": "the",
+    "start": 1.82,
+    "end": 2.06
+   }
+  ],
+  "start": 1.38,
+  "end": 2.06
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "inner",
+    "start": 2.06,
+    "end": 2.24,
+    "emph": "cold"
+   },
+   {
+    "text": "one",
+    "start": 2.24,
+    "end": 2.56,
+    "emph": "cold"
+   }
+  ],
+  "start": 2.06,
+  "end": 2.68
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "in",
+    "start": 2.68,
+    "end": 2.88
+   },
+   {
+    "text": "every",
+    "start": 2.88,
+    "end": 3.12
+   },
+   {
+    "text": "turn",
+    "start": 3.12,
+    "end": 3.4
+   }
+  ],
+  "start": 2.68,
+  "end": 3.79
+ },
+ {
+  "line": "arc",
+  "words": [
+   {
+    "text": "It",
+    "start": 3.79,
+    "end": 3.93
+   },
+   {
+    "text": "rolls",
+    "start": 3.93,
+    "end": 4.19
+   },
+   {
+    "text": "a",
+    "start": 4.19,
+    "end": 4.41
+   }
+  ],
+  "start": 3.79,
+  "end": 4.41
+ },
+ {
+  "line": "arc",
+  "words": [
+   {
+    "text": "longer",
+    "start": 4.41,
+    "end": 4.69,
+    "emph": "hot"
+   },
+   {
+    "text": "arc",
+    "start": 4.69,
+    "end": 5.07,
+    "emph": "hot"
+   }
+  ],
+  "start": 4.41,
+  "end": 5.23
+ },
+ {
+  "line": "arc",
+  "words": [
+   {
+    "text": "yet",
+    "start": 5.23,
+    "end": 5.33
+   },
+   {
+    "text": "one",
+    "start": 5.33,
+    "end": 5.65,
+    "emph": "accent"
+   },
+   {
+    "text": "engine",
+    "start": 5.65,
+    "end": 5.93,
+    "emph": "accent"
+   }
+  ],
+  "start": 5.23,
+  "end": 5.93
+ },
+ {
+  "line": "arc",
+  "words": [
+   {
+    "text": "drives",
+    "start": 5.93,
+    "end": 6.29
+   },
+   {
+    "text": "them",
+    "start": 6.29,
+    "end": 6.51
+   },
+   {
+    "text": "both",
+    "start": 6.51,
+    "end": 6.73
+   }
+  ],
+  "start": 5.93,
+  "end": 6.93
+ },
+ {
+  "line": "lock",
+  "words": [
+   {
+    "text": "Lock",
+    "start": 7.692,
+    "end": 7.912
+   },
+   {
+    "text": "them",
+    "start": 7.912,
+    "end": 8.092
+   },
+   {
+    "text": "on",
+    "start": 8.092,
+    "end": 8.252
+   }
+  ],
+  "start": 7.692,
+  "end": 8.252
+ },
+ {
+  "line": "lock",
+  "words": [
+   {
+    "text": "one",
+    "start": 8.252,
+    "end": 8.552
+   },
+   {
+    "text": "solid",
+    "start": 8.552,
+    "end": 8.892
+   },
+   {
+    "text": "axle",
+    "start": 8.892,
+    "end": 9.252
+   }
+  ],
+  "start": 8.252,
+  "end": 9.452
+ },
+ {
+  "line": "lock",
+  "words": [
+   {
+    "text": "and",
+    "start": 9.772,
+    "end": 9.952
+   },
+   {
+    "text": "a",
+    "start": 9.952,
+    "end": 10.052
+   },
+   {
+    "text": "tire",
+    "start": 10.052,
+    "end": 10.312
+   }
+  ],
+  "start": 9.772,
+  "end": 10.312
+ },
+ {
+  "line": "lock",
+  "words": [
+   {
+    "text": "would",
+    "start": 10.312,
+    "end": 10.532
+   },
+   {
+    "text": "skid",
+    "start": 10.532,
+    "end": 10.852,
+    "emph": "stop"
+   }
+  ],
+  "start": 10.312,
+  "end": 11.222
+ },
+ {
+  "line": "diff",
+  "words": [
+   {
+    "text": "Instead",
+    "start": 11.222,
+    "end": 11.722
+   }
+  ],
+  "start": 11.222,
+  "end": 12.102
+ },
+ {
+  "line": "diff",
+  "words": [
+   {
+    "text": "the",
+    "start": 12.102,
+    "end": 12.242
+   },
+   {
+    "text": "drive",
+    "start": 12.242,
+    "end": 12.522
+   },
+   {
+    "text": "goes",
+    "start": 12.522,
+    "end": 12.782
+   }
+  ],
+  "start": 12.102,
+  "end": 12.782
+ },
+ {
+  "line": "diff",
+  "words": [
+   {
+    "text": "through",
+    "start": 12.782,
+    "end": 13.042
+   },
+   {
+    "text": "the",
+    "start": 13.042,
+    "end": 13.202
+   }
+  ],
+  "start": 12.782,
+  "end": 13.202
+ },
+ {
+  "line": "diff",
+  "words": [
+   {
+    "text": "differential",
+    "start": 13.202,
+    "end": 13.542,
+    "emph": "accent"
+   }
+  ],
+  "start": 13.202,
+  "end": 13.742
+ },
+ {
+  "line": "ring",
+  "words": [
+   {
+    "text": "A",
+    "start": 14.072,
+    "end": 14.212
+   },
+   {
+    "text": "big",
+    "start": 14.212,
+    "end": 14.372
+   }
+  ],
+  "start": 14.072,
+  "end": 14.372
+ },
+ {
+  "line": "ring",
+  "words": [
+   {
+    "text": "ring",
+    "start": 14.372,
+    "end": 14.612,
+    "emph": "accent"
+   },
+   {
+    "text": "gear",
+    "start": 14.612,
+    "end": 14.872,
+    "emph": "accent"
+   },
+   {
+    "text": "turns",
+    "start": 14.872,
+    "end": 15.152
+   }
+  ],
+  "start": 14.372,
+  "end": 15.152
+ },
+ {
+  "line": "ring",
+  "words": [
+   {
+    "text": "a",
+    "start": 15.152,
+    "end": 15.332
+   },
+   {
+    "text": "cage",
+    "start": 15.332,
+    "end": 15.652
+   },
+   {
+    "text": "holding",
+    "start": 15.652,
+    "end": 15.992
+   }
+  ],
+  "start": 15.152,
+  "end": 15.992
+ },
+ {
+  "line": "ring",
+  "words": [
+   {
+    "text": "two",
+    "start": 15.992,
+    "end": 16.272
+   },
+   {
+    "text": "small",
+    "start": 16.272,
+    "end": 16.612
+   }
+  ],
+  "start": 15.992,
+  "end": 16.612
+ },
+ {
+  "line": "ring",
+  "words": [
+   {
+    "text": "spider",
+    "start": 16.612,
+    "end": 16.912,
+    "emph": "air"
+   },
+   {
+    "text": "gears",
+    "start": 16.912,
+    "end": 17.232,
+    "emph": "air"
+   }
+  ],
+  "start": 16.612,
+  "end": 17.652
+ },
+ {
+  "line": "side",
+  "words": [
+   {
+    "text": "They",
+    "start": 17.652,
+    "end": 17.812
+   },
+   {
+    "text": "mesh",
+    "start": 17.812,
+    "end": 18.092
+   },
+   {
+    "text": "with",
+    "start": 18.092,
+    "end": 18.312
+   }
+  ],
+  "start": 17.652,
+  "end": 18.312
+ },
+ {
+  "line": "side",
+  "words": [
+   {
+    "text": "a",
+    "start": 18.312,
+    "end": 18.452
+   },
+   {
+    "text": "side",
+    "start": 18.452,
+    "end": 18.752,
+    "emph": "accent"
+   },
+   {
+    "text": "gear",
+    "start": 18.752,
+    "end": 19.052,
+    "emph": "accent"
+   }
+  ],
+  "start": 18.312,
+  "end": 19.052
+ },
+ {
+  "line": "side",
+  "words": [
+   {
+    "text": "on",
+    "start": 19.052,
+    "end": 19.312
+   },
+   {
+    "text": "each",
+    "start": 19.312,
+    "end": 19.572
+   },
+   {
+    "text": "wheel's",
+    "start": 19.572,
+    "end": 20.012
+   }
+  ],
+  "start": 19.052,
+  "end": 20.012
+ },
+ {
+  "line": "side",
+  "words": [
+   {
+    "text": "shaft",
+    "start": 20.012,
+    "end": 20.312
+   }
+  ],
+  "start": 20.012,
+  "end": 20.512
+ },
+ {
+  "line": "straight",
+  "words": [
+   {
+    "text": "Going",
+    "start": 21.212,
+    "end": 21.452
+   },
+   {
+    "text": "straight",
+    "start": 21.452,
+    "end": 21.792
+   }
+  ],
+  "start": 21.212,
+  "end": 22.052
+ },
+ {
+  "line": "straight",
+  "words": [
+   {
+    "text": "the",
+    "start": 22.052,
+    "end": 22.092
+   },
+   {
+    "text": "spiders",
+    "start": 22.072,
+    "end": 22.392
+   }
+  ],
+  "start": 22.052,
+  "end": 22.392
+ },
+ {
+  "line": "straight",
+  "words": [
+   {
+    "text": "don't",
+    "start": 22.392,
+    "end": 22.732
+   },
+   {
+    "text": "spin",
+    "start": 22.732,
+    "end": 23.012
+   }
+  ],
+  "start": 22.392,
+  "end": 23.212
+ },
+ {
+  "line": "straight",
+  "words": [
+   {
+    "text": "Everything",
+    "start": 23.632,
+    "end": 23.932
+   },
+   {
+    "text": "turns",
+    "start": 23.932,
+    "end": 24.252
+   }
+  ],
+  "start": 23.632,
+  "end": 24.252
+ },
+ {
+  "line": "straight",
+  "words": [
+   {
+    "text": "as",
+    "start": 24.252,
+    "end": 24.492,
+    "emph": "go"
+   },
+   {
+    "text": "one",
+    "start": 24.492,
+    "end": 24.752,
+    "emph": "go"
+   }
+  ],
+  "start": 24.252,
+  "end": 25.122
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "In",
+    "start": 25.122,
+    "end": 25.262
+   },
+   {
+    "text": "a",
+    "start": 25.262,
+    "end": 25.402
+   },
+   {
+    "text": "turn",
+    "start": 25.402,
+    "end": 25.702
+   }
+  ],
+  "start": 25.122,
+  "end": 25.922
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "the",
+    "start": 25.922,
+    "end": 25.962
+   },
+   {
+    "text": "inner",
+    "start": 25.962,
+    "end": 26.182,
+    "emph": "cold"
+   },
+   {
+    "text": "wheel",
+    "start": 26.182,
+    "end": 26.402,
+    "emph": "cold"
+   }
+  ],
+  "start": 25.922,
+  "end": 26.402
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "slows",
+    "start": 26.402,
+    "end": 26.822
+   }
+  ],
+  "start": 26.402,
+  "end": 27.022
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "and",
+    "start": 27.422,
+    "end": 27.582
+   },
+   {
+    "text": "the",
+    "start": 27.582,
+    "end": 27.682
+   },
+   {
+    "text": "spiders",
+    "start": 27.682,
+    "end": 28.042
+   }
+  ],
+  "start": 27.422,
+  "end": 28.042
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "start",
+    "start": 28.042,
+    "end": 28.402
+   },
+   {
+    "text": "to",
+    "start": 28.402,
+    "end": 28.582
+   },
+   {
+    "text": "roll",
+    "start": 28.582,
+    "end": 28.822,
+    "emph": "air"
+   }
+  ],
+  "start": 28.042,
+  "end": 29.212
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Whatever",
+    "start": 29.212,
+    "end": 29.452
+   },
+   {
+    "text": "the",
+    "start": 29.452,
+    "end": 29.632
+   }
+  ],
+  "start": 29.212,
+  "end": 29.632
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "inner",
+    "start": 29.632,
+    "end": 29.852
+   },
+   {
+    "text": "wheel",
+    "start": 29.852,
+    "end": 30.052
+   }
+  ],
+  "start": 29.632,
+  "end": 30.052
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "loses",
+    "start": 30.052,
+    "end": 30.452,
+    "emph": "cold"
+   }
+  ],
+  "start": 30.052,
+  "end": 30.652
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "the",
+    "start": 31.052,
+    "end": 31.132
+   },
+   {
+    "text": "outer",
+    "start": 31.132,
+    "end": 31.312
+   },
+   {
+    "text": "wheel",
+    "start": 31.312,
+    "end": 31.532
+   }
+  ],
+  "start": 31.052,
+  "end": 31.532
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "gains",
+    "start": 31.532,
+    "end": 31.872,
+    "emph": "hot"
+   }
+  ],
+  "start": 31.532,
+  "end": 32.072
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 32.392,
+    "end": 32.532
+   },
+   {
+    "text": "every",
+    "start": 32.532,
+    "end": 32.772
+   },
+   {
+    "text": "time",
+    "start": 32.772,
+    "end": 32.972
+   }
+  ],
+  "start": 32.392,
+  "end": 32.972
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you",
+    "start": 32.972,
+    "end": 33.112
+   },
+   {
+    "text": "round",
+    "start": 33.112,
+    "end": 33.312
+   },
+   {
+    "text": "a",
+    "start": 33.312,
+    "end": 33.492
+   }
+  ],
+  "start": 32.972,
+  "end": 33.492
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "corner",
+    "start": 33.492,
+    "end": 33.712
+   }
+  ],
+  "start": 33.492,
+  "end": 33.962
+ }
+]
