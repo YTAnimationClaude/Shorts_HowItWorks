@@ -597,6 +597,26 @@ def save_state(state_file, state, slug, platform):
 CLIENTS = {"youtube": YouTube, "instagram": Instagram, "tiktok": TikTok}
 
 
+
+def slot_holders(posts):
+    """One video per slot, always (owner, 2026-12-08: "every channel ... always 1 slot per video"). For each
+    publish_at, the video that holds it is the one already on YouTube, else the first approved one in order;
+    any other approved video with the same publish_at is not uploaded (published.json: youtube.slot_conflict)
+    until its post.json gets a slot of its own."""
+    holders = {}
+    for uploaded in (True, False):
+        for slug, post, state, _ in posts:
+            if not (post.get("approved") and post.get("youtube") and post.get("publish_at")):
+                continue
+            if bool((state.get("youtube") or {}).get("done")) != uploaded:
+                continue
+            try:
+                holders.setdefault(parse_when(post["publish_at"]), slug)
+            except ValueError:
+                continue
+    return holders
+
+
 def run(http=None, now=None, fetch=fetch_video):
     http = http or Http()
     now = now or dt.datetime.now(dt.timezone.utc)
@@ -604,7 +624,9 @@ def run(http=None, now=None, fetch=fetch_video):
     yt_quota_hit = False
     # Earliest publish_at first (2026-12-08): when YouTube's daily upload limit stops a run part way, the video
     # due soonest is the one already uploaded.
-    for slug, post, state, state_file in sorted(load_posts(), key=lambda x: str(x[1].get("publish_at") or "~")):
+    posts = sorted(load_posts(), key=lambda x: str(x[1].get("publish_at") or "~"))
+    holders = slot_holders(posts)
+    for slug, post, state, state_file in posts:
         errs = validate(slug, post)
         if errs:
             print(f"{slug}: post.json has problems, skipping: {'; '.join(errs)}")
@@ -616,6 +638,14 @@ def run(http=None, now=None, fetch=fetch_video):
             print(f"{slug}: held by YouTube's limits past its publish_at; waiting for a new slot in post.json")
             save_state(state_file, state, slug, "youtube")
         todo = [p for p in PLATFORMS if due(post, state, p, now) and not (p == "youtube" and yt_quota_hit)]
+        holder = holders.get(parse_when(post["publish_at"])) if post.get("publish_at") else None
+        if "youtube" in todo and holder not in (None, slug):
+            todo.remove("youtube")   # one video per slot: this slot belongs to another video
+            ys = state.setdefault("youtube", {})
+            print(f"{slug}: not uploaded: its slot {post['publish_at']} is held by {holder}; give it a free slot")
+            if ys.get("slot_conflict") != holder:
+                ys["slot_conflict"] = holder
+                save_state(state_file, state, slug, "youtube")
         if not todo:
             continue
         try:
