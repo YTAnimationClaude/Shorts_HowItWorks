@@ -361,7 +361,7 @@ export default {
     function setMarkers(A, t, road) {
       const show = road ? window01(t, tEvery - 0.1, tSpidTurn + 0.3, 0.2, 0.2) : window01(t, T.payoff - 3.2, T.loop + 0.2, 0.2, 0.2) * (t >= tSpidTurn ? 1 : 0);
       const green = t < tEnterTurn + 0.2;
-      const boost = 1 + 0.7 * pulse(t, tOne + 0.1, 0.45);
+      const boost = 0.7 + 0.25 * pulse(t, tOne + 0.1, 0.45);
       const marks = [[A.side.i.hubMark, COLDG], [A.side.o.hubMark, HOTG], [A.carrierMark, green ? GO : ACC], [A.side.i.wheelMark, COLDG], [A.side.o.wheelMark, HOTG]];
       for (const [m, c] of marks) { m.material.opacity = show; m.visible = show > 0.01; m.material.color.copy(green ? GO : c).multiplyScalar(green ? boost : 1); }
     }
