@@ -1,0 +1,12 @@
+TITLE
+That little pin by your door latch
+
+DESCRIPTION
+Many door latches have a small plunger beside the slanted bolt: the deadlatch. When the door is shut, the strike plate holds it pressed in, and that locks the bolt so a card can't push it back.
+
+Sources: Wikipedia, "Latch (hardware)" / "Deadlatch": a deadlatch (deadlocking latch) has an auxiliary plunger or guard bolt beside the spring latch bolt; when the door is closed the plunger is held depressed by the strike plate, which locks the latch bolt against being pushed back ("loiding" or "shimming" with a card) — https://en.wikipedia.org/wiki/Latch_(hardware); ANSI/BHMA A156.2 (bored and preassembled locks and latches) and manufacturer installation instructions (e.g. Schlage, Kwikset deadlatching latches): the deadlocking plunger must rest on the strike plate, not enter the strike opening; if the strike is misaligned or its opening is too large, the plunger enters it and the deadlocking feature does not work — https://www.schlage.com/en/home/support.html
+
+#howitworks #engineering #locks
+
+PINNED COMMENT
+Sources: Wikipedia "Latch (hardware)"/deadlatch; ANSI/BHMA A156.2 and lock makers' installation notes (Schlage, Kwikset). Simplified: the parts inside the latch are drawn as one spring-loaded stop dropping into a notch in the bolt (real latches use a small lever or slide); turning the knob still pulls both back (not shown); the door stop on the frame is left out; the door slides shut instead of swinging, since its edge barely turns in the last few millimeters.
