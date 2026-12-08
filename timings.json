@@ -1,0 +1,761 @@
+{
+ "episode": "012-breaker-trip-free",
+ "fps": 30,
+ "frames": 1074,
+ "duration": 35.8,
+ "words": 105,
+ "wpm": 176.0,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.71,
+  "hook:this": 0.0,
+  "hook:breaker": 0.16,
+  "hook:trips": 0.44,
+  "hook:even": 0.94,
+  "hook:while": 1.32,
+  "hook:you": 1.56,
+  "hook:hold": 1.72,
+  "hook:its": 1.9,
+  "hook:switch": 2.06,
+  "hook:on": 2.3,
+  "part": 2.91,
+  "part.end": 8.237,
+  "part:your": 2.91,
+  "part:switch": 3.03,
+  "part:never": 3.25,
+  "part:touches": 3.59,
+  "part:the": 3.93,
+  "part:contacts": 4.13,
+  "part:it": 5.21,
+  "part:drives": 5.29,
+  "part:them": 5.57,
+  "part:through": 5.79,
+  "part:a": 5.97,
+  "part:jointed": 6.13,
+  "part:link": 6.49,
+  "part:the#2": 7.25,
+  "part:knee": 7.37,
+  "problem": 8.437,
+  "problem.end": 11.777,
+  "problem:a": 8.437,
+  "problem:knee": 8.557,
+  "problem:folds": 8.737,
+  "problem:easily": 9.037,
+  "problem:so": 9.757,
+  "problem:a#2": 9.837,
+  "problem:small": 9.957,
+  "problem:latch": 10.257,
+  "problem:holds": 10.597,
+  "problem:it": 10.857,
+  "problem:locked": 11.017,
+  "problem:stiff": 11.257,
+  "close": 11.977,
+  "close.end": 17.649,
+  "close:push": 11.977,
+  "close:the": 12.157,
+  "close:switch": 12.317,
+  "close:on": 12.557,
+  "close:and": 13.257,
+  "close:the#2": 13.437,
+  "close:stiff": 13.557,
+  "close:knee": 13.817,
+  "close:presses": 14.157,
+  "close:the#3": 14.557,
+  "close:contacts": 14.777,
+  "close:shut": 15.257,
+  "close:against": 15.837,
+  "close:a": 16.197,
+  "close:strong": 16.417,
+  "close:spring": 16.637,
+  "trip": 17.849,
+  "trip.end": 22.479,
+  "trip:now": 17.849,
+  "trip:a": 18.009,
+  "trip:fault": 18.169,
+  "trip:the": 19.189,
+  "trip:trip": 19.329,
+  "trip:coil": 19.529,
+  "trip:fires": 19.869,
+  "trip:a#2": 20.289,
+  "trip:plunger": 20.449,
+  "trip:which": 21.189,
+  "trip:knocks": 21.309,
+  "trip:the#2": 21.569,
+  "trip:latch": 21.749,
+  "trip:away": 21.969,
+  "fold": 22.679,
+  "fold.end": 25.269,
+  "fold:the": 22.679,
+  "fold:knee": 22.799,
+  "fold:folds": 22.959,
+  "fold:and": 23.599,
+  "fold:your": 23.619,
+  "fold:switch": 23.739,
+  "fold:is": 24.019,
+  "fold:pushing": 24.239,
+  "fold:on": 24.519,
+  "fold:nothing": 24.759,
+  "payoff": 25.469,
+  "payoff.end": 27.429,
+  "payoff:the": 25.469,
+  "payoff:spring": 25.589,
+  "payoff:snaps": 25.889,
+  "payoff:the#2": 26.269,
+  "payoff:contacts": 26.469,
+  "payoff:open": 26.909,
+  "twist": 27.629,
+  "twist.end": 33.905,
+  "twist:engineers": 27.629,
+  "twist:call": 27.989,
+  "twist:it": 28.329,
+  "twist:tripfree": 28.529,
+  "twist:no": 29.729,
+  "twist:thumb": 29.909,
+  "twist:tape": 30.569,
+  "twist:or": 31.109,
+  "twist:jammed": 31.149,
+  "twist:switch": 31.669,
+  "twist:can": 32.049,
+  "twist:hold": 32.289,
+  "twist:a": 32.489,
+  "twist:fault": 32.609,
+  "twist:on": 32.809,
+  "loop": 34.105,
+  "loop.end": 35.785,
+  "loop:so": 34.105,
+  "loop:push": 34.305,
+  "loop:as": 34.585,
+  "loop:hard": 34.885,
+  "loop:as#2": 35.205,
+  "loop:you": 35.345,
+  "loop:like": 35.445
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This breaker trips even while you hold its switch on.",
+   "start": 0.0,
+   "end": 2.71,
+   "words": [
+    {
+     "text": "This",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "text": "breaker",
+     "start": 0.16,
+     "end": 0.44
+    },
+    {
+     "text": "trips",
+     "start": 0.44,
+     "end": 0.94
+    },
+    {
+     "text": "even",
+     "start": 0.94,
+     "end": 1.32
+    },
+    {
+     "text": "while",
+     "start": 1.32,
+     "end": 1.56
+    },
+    {
+     "text": "you",
+     "start": 1.56,
+     "end": 1.72
+    },
+    {
+     "text": "hold",
+     "start": 1.72,
+     "end": 1.9
+    },
+    {
+     "text": "its",
+     "start": 1.9,
+     "end": 2.06
+    },
+    {
+     "text": "switch",
+     "start": 2.06,
+     "end": 2.3
+    },
+    {
+     "text": "on.",
+     "start": 2.3,
+     "end": 2.58
+    }
+   ],
+   "emph": {
+    "trips": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Your switch never touches the contacts. It drives them through a jointed link: the knee.",
+   "start": 2.91,
+   "end": 8.237,
+   "words": [
+    {
+     "text": "Your",
+     "start": 2.91,
+     "end": 3.03
+    },
+    {
+     "text": "switch",
+     "start": 3.03,
+     "end": 3.25
+    },
+    {
+     "text": "never",
+     "start": 3.25,
+     "end": 3.59
+    },
+    {
+     "text": "touches",
+     "start": 3.59,
+     "end": 3.93
+    },
+    {
+     "text": "the",
+     "start": 3.93,
+     "end": 4.13
+    },
+    {
+     "text": "contacts.",
+     "start": 4.13,
+     "end": 4.55
+    },
+    {
+     "text": "It",
+     "start": 5.21,
+     "end": 5.29
+    },
+    {
+     "text": "drives",
+     "start": 5.29,
+     "end": 5.57
+    },
+    {
+     "text": "them",
+     "start": 5.57,
+     "end": 5.79
+    },
+    {
+     "text": "through",
+     "start": 5.79,
+     "end": 5.97
+    },
+    {
+     "text": "a",
+     "start": 5.97,
+     "end": 6.13
+    },
+    {
+     "text": "jointed",
+     "start": 6.13,
+     "end": 6.49
+    },
+    {
+     "text": "link:",
+     "start": 6.49,
+     "end": 6.69
+    },
+    {
+     "text": "the",
+     "start": 7.25,
+     "end": 7.37
+    },
+    {
+     "text": "knee.",
+     "start": 7.37,
+     "end": 7.61
+    }
+   ],
+   "emph": {
+    "knee": "cold"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "A knee folds easily, so a small latch holds it locked stiff.",
+   "start": 8.437,
+   "end": 11.777,
+   "words": [
+    {
+     "text": "A",
+     "start": 8.437,
+     "end": 8.557
+    },
+    {
+     "text": "knee",
+     "start": 8.557,
+     "end": 8.737
+    },
+    {
+     "text": "folds",
+     "start": 8.737,
+     "end": 9.037
+    },
+    {
+     "text": "easily,",
+     "start": 9.037,
+     "end": 9.517
+    },
+    {
+     "text": "so",
+     "start": 9.757,
+     "end": 9.837
+    },
+    {
+     "text": "a",
+     "start": 9.837,
+     "end": 9.957
+    },
+    {
+     "text": "small",
+     "start": 9.957,
+     "end": 10.257
+    },
+    {
+     "text": "latch",
+     "start": 10.257,
+     "end": 10.597
+    },
+    {
+     "text": "holds",
+     "start": 10.597,
+     "end": 10.857
+    },
+    {
+     "text": "it",
+     "start": 10.857,
+     "end": 11.017
+    },
+    {
+     "text": "locked",
+     "start": 11.017,
+     "end": 11.257
+    },
+    {
+     "text": "stiff.",
+     "start": 11.257,
+     "end": 11.577
+    }
+   ],
+   "emph": {
+    "folds": "stop",
+    "latch": "hot"
+   }
+  },
+  {
+   "id": "close",
+   "text": "Push the switch on, and the stiff knee presses the contacts shut, against a strong spring.",
+   "start": 11.977,
+   "end": 17.649,
+   "words": [
+    {
+     "text": "Push",
+     "start": 11.977,
+     "end": 12.157
+    },
+    {
+     "text": "the",
+     "start": 12.157,
+     "end": 12.317
+    },
+    {
+     "text": "switch",
+     "start": 12.317,
+     "end": 12.557
+    },
+    {
+     "text": "on,",
+     "start": 12.557,
+     "end": 12.937
+    },
+    {
+     "text": "and",
+     "start": 13.257,
+     "end": 13.437
+    },
+    {
+     "text": "the",
+     "start": 13.437,
+     "end": 13.557
+    },
+    {
+     "text": "stiff",
+     "start": 13.557,
+     "end": 13.817
+    },
+    {
+     "text": "knee",
+     "start": 13.817,
+     "end": 14.157
+    },
+    {
+     "text": "presses",
+     "start": 14.157,
+     "end": 14.557
+    },
+    {
+     "text": "the",
+     "start": 14.557,
+     "end": 14.777
+    },
+    {
+     "text": "contacts",
+     "start": 14.777,
+     "end": 15.257
+    },
+    {
+     "text": "shut,",
+     "start": 15.257,
+     "end": 15.617
+    },
+    {
+     "text": "against",
+     "start": 15.837,
+     "end": 16.197
+    },
+    {
+     "text": "a",
+     "start": 16.197,
+     "end": 16.417
+    },
+    {
+     "text": "strong",
+     "start": 16.417,
+     "end": 16.637
+    },
+    {
+     "text": "spring.",
+     "start": 16.637,
+     "end": 16.957
+    }
+   ],
+   "emph": {
+    "contacts": "accent",
+    "spring": "accent"
+   }
+  },
+  {
+   "id": "trip",
+   "text": "Now a fault. The trip coil fires a plunger, which knocks the latch away.",
+   "start": 17.849,
+   "end": 22.479,
+   "words": [
+    {
+     "text": "Now",
+     "start": 17.849,
+     "end": 18.009
+    },
+    {
+     "text": "a",
+     "start": 18.009,
+     "end": 18.169
+    },
+    {
+     "text": "fault.",
+     "start": 18.169,
+     "end": 18.469
+    },
+    {
+     "text": "The",
+     "start": 19.189,
+     "end": 19.329
+    },
+    {
+     "text": "trip",
+     "start": 19.329,
+     "end": 19.529
+    },
+    {
+     "text": "coil",
+     "start": 19.529,
+     "end": 19.869
+    },
+    {
+     "text": "fires",
+     "start": 19.869,
+     "end": 20.289
+    },
+    {
+     "text": "a",
+     "start": 20.289,
+     "end": 20.449
+    },
+    {
+     "text": "plunger,",
+     "start": 20.449,
+     "end": 20.949
+    },
+    {
+     "text": "which",
+     "start": 21.189,
+     "end": 21.309
+    },
+    {
+     "text": "knocks",
+     "start": 21.309,
+     "end": 21.569
+    },
+    {
+     "text": "the",
+     "start": 21.569,
+     "end": 21.749
+    },
+    {
+     "text": "latch",
+     "start": 21.749,
+     "end": 21.969
+    },
+    {
+     "text": "away.",
+     "start": 21.969,
+     "end": 22.249
+    }
+   ],
+   "emph": {
+    "trip coil": "accent",
+    "latch": "hot"
+   }
+  },
+  {
+   "id": "fold",
+   "text": "The knee folds, and your switch is pushing on nothing.",
+   "start": 22.679,
+   "end": 25.269,
+   "words": [
+    {
+     "text": "The",
+     "start": 22.679,
+     "end": 22.799
+    },
+    {
+     "text": "knee",
+     "start": 22.799,
+     "end": 22.959
+    },
+    {
+     "text": "folds,",
+     "start": 22.959,
+     "end": 23.359
+    },
+    {
+     "text": "and",
+     "start": 23.599,
+     "end": 23.639
+    },
+    {
+     "text": "your",
+     "start": 23.619,
+     "end": 23.739
+    },
+    {
+     "text": "switch",
+     "start": 23.739,
+     "end": 24.019
+    },
+    {
+     "text": "is",
+     "start": 24.019,
+     "end": 24.239
+    },
+    {
+     "text": "pushing",
+     "start": 24.239,
+     "end": 24.519
+    },
+    {
+     "text": "on",
+     "start": 24.519,
+     "end": 24.759
+    },
+    {
+     "text": "nothing.",
+     "start": 24.759,
+     "end": 24.999
+    }
+   ],
+   "emph": {
+    "knee": "cold",
+    "nothing": "accent"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "The spring snaps the contacts open.",
+   "start": 25.469,
+   "end": 27.429,
+   "words": [
+    {
+     "text": "The",
+     "start": 25.469,
+     "end": 25.589
+    },
+    {
+     "text": "spring",
+     "start": 25.589,
+     "end": 25.889
+    },
+    {
+     "text": "snaps",
+     "start": 25.889,
+     "end": 26.269
+    },
+    {
+     "text": "the",
+     "start": 26.269,
+     "end": 26.469
+    },
+    {
+     "text": "contacts",
+     "start": 26.469,
+     "end": 26.909
+    },
+    {
+     "text": "open.",
+     "start": 26.909,
+     "end": 27.269
+    }
+   ],
+   "emph": {
+    "open": "accent"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Engineers call it trip-free: no thumb, tape, or jammed switch can hold a fault on.",
+   "start": 27.629,
+   "end": 33.905,
+   "words": [
+    {
+     "text": "Engineers",
+     "start": 27.629,
+     "end": 27.989
+    },
+    {
+     "text": "call",
+     "start": 27.989,
+     "end": 28.329
+    },
+    {
+     "text": "it",
+     "start": 28.329,
+     "end": 28.529
+    },
+    {
+     "text": "trip-free:",
+     "start": 28.529,
+     "end": 29.209
+    },
+    {
+     "text": "no",
+     "start": 29.729,
+     "end": 29.909
+    },
+    {
+     "text": "thumb,",
+     "start": 29.909,
+     "end": 30.309
+    },
+    {
+     "text": "tape,",
+     "start": 30.569,
+     "end": 30.849
+    },
+    {
+     "text": "or",
+     "start": 31.109,
+     "end": 31.149
+    },
+    {
+     "text": "jammed",
+     "start": 31.149,
+     "end": 31.669
+    },
+    {
+     "text": "switch",
+     "start": 31.669,
+     "end": 32.049
+    },
+    {
+     "text": "can",
+     "start": 32.049,
+     "end": 32.289
+    },
+    {
+     "text": "hold",
+     "start": 32.289,
+     "end": 32.489
+    },
+    {
+     "text": "a",
+     "start": 32.489,
+     "end": 32.609
+    },
+    {
+     "text": "fault",
+     "start": 32.609,
+     "end": 32.809
+    },
+    {
+     "text": "on.",
+     "start": 32.809,
+     "end": 33.089
+    }
+   ],
+   "emph": {
+    "trip-free": "go"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So push as hard as you like:",
+   "start": 34.105,
+   "end": 35.785,
+   "words": [
+    {
+     "text": "So",
+     "start": 34.105,
+     "end": 34.305
+    },
+    {
+     "text": "push",
+     "start": 34.305,
+     "end": 34.585
+    },
+    {
+     "text": "as",
+     "start": 34.585,
+     "end": 34.885
+    },
+    {
+     "text": "hard",
+     "start": 34.885,
+     "end": 35.205
+    },
+    {
+     "text": "as",
+     "start": 35.205,
+     "end": 35.345
+    },
+    {
+     "text": "you",
+     "start": 35.345,
+     "end": 35.445
+    },
+    {
+     "text": "like:",
+     "start": 35.445,
+     "end": 35.685
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "script": "This breaker trips even while you hold its switch on.",
+  "heard": "This breaker trips even while you hold its switch on.",
+  "match": 1.0
+ },
+ {
+  "id": "part",
+  "script": "Your switch never touches the contacts. It drives them through a jointed link: the knee.",
+  "heard": "Your switch never touches the contacts. It drives them through a jointed link. The knee.",
+  "match": 1.0
+ },
+ {
+  "id": "problem",
+  "script": "A knee folds easily, so a small latch holds it locked stiff.",
+  "heard": "A knee folds easily, so a small latch holds it locked stiff.",
+  "match": 1.0
+ },
+ {
+  "id": "close",
+  "script": "Push the switch on, and the stiff knee presses the contacts shut, against a strong spring.",
+  "heard": "Push the switch on, and the stiff knee presses the contacts shut, against a strong spring.",
+  "match": 1.0
+ },
+ {
+  "id": "trip",
+  "script": "Now a fault. The trip coil fires a plunger, which knocks the latch away.",
+  "heard": "Now a fault. The trip coil fires a plunger, which knocks the latch away.",
+  "match": 1.0
+ },
+ {
+  "id": "fold",
+  "script": "The knee folds, and your switch is pushing on nothing.",
+  "heard": "The knee folds, and your switch is pushing on nothing.",
+  "match": 1.0
+ },
+ {
+  "id": "payoff",
+  "script": "The spring snaps the contacts open.",
+  "heard": "The spring snaps the contacts open.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "Engineers call it trip-free: no thumb, tape, or jammed switch can hold a fault on.",
+  "heard": "Engineers call it trip-free, no thumb, tape, or jammed switch can hold a fault on.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So push as hard as you like:",
+  "heard": "So push as hard as you like.",
+  "match": 1.0
+ }
+]
