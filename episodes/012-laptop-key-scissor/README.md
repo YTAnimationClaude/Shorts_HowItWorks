@@ -62,7 +62,7 @@ the cap can only move straight down. The angle wedges, glow lines and bottom-out
   layers.
 
 ## QA record
-- Automated checks: …
-- Voice: …
+- Automated checks: ALL AUTOMATED CHECKS PASSED (final, Brian): 32.47 s, 188.5 wpm, -14.1 LUFS / -2.3 dBTP, 42/42 captions in sync, loop diff 0.27
+- Voice: one ElevenLabs take (Brian, 533 characters), every line heard word-for-word; take on branch `voice/012-laptop-key-scissor`
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: stills every 0.5 s while building, the draft contact sheet before the paid take
+- Frames looked at: stills every 0.5 s while building, the draft contact sheet before the paid take, the final contact sheet and the thumbnail
