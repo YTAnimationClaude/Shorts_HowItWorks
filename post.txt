@@ -1,0 +1,12 @@
+TITLE
+Why your seatbelt locks when you brake
+
+DESCRIPTION
+A seatbelt's spool turns freely so you can lean forward. Under it, a steel ball sits in a shallow cup: when the car brakes hard, the ball keeps going, rolls up the cup and lifts a lever into the spool's teeth, and the belt locks.
+
+Sources: Wikipedia, "Seat belt" (retractors): emergency locking retractors use a vehicle-sensitive sensor, typically a weighted pendulum or a ball, that moves when the car decelerates sharply or tilts and engages a pawl with a ratchet on the spool, so the belt cannot pay out; a second, webbing-sensitive lock reacts to the belt being pulled out fast — https://en.wikipedia.org/wiki/Seat_belt; US Federal Motor Vehicle Safety Standard No. 209, "Seat belt assemblies" (49 CFR 571.209), S4.3(j): an emergency-locking retractor must lock before the webbing extends 25 mm when the retractor is subjected to an acceleration of 0.7 g, and must not lock at 0.3 g or less, nor when tilted 15 degrees or less (so it reacts to real braking and steep tilts, not to bumps) — https://www.law.cornell.edu/cfr/text/49/571.209
+
+#howitworks #engineering #cars
+
+PINNED COMMENT
+Sources: Wikipedia "Seat belt" (retractors); US FMVSS 209 (seat belt assemblies). Simplified: in most real retractors the sensor's lever catches a small ratchet on the locking mechanism, which then swings a stronger pawl into the spool's teeth (shown here as one step); a second sensor locks the belt when you pull it out fast; the cup, ball and lever are drawn bigger than life so you can see them, and the rewind spring and the plastic housing details are left out.
