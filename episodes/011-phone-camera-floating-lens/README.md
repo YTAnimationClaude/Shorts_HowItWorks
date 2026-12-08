@@ -53,6 +53,10 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-06): no reviewer,
   held by springs and magnets; the video shows the autofocus lens.
 
 ## QA record
-- Automated checks: …
+- Automated checks (final build, 2026-12-08, ElevenLabs "Brian", one take, every line heard word-for-word): 34.23 s,
+  182.3 wpm (104 words), -14.0 LUFS / -2.2 dBTP, 41/41 captions in sync, loop, motion, captions safe, speech in mix
+  100 %: ALL AUTOMATED CHECKS PASSED.
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: …
+- Frames looked at: stills while building (one fix round: shots widened so the module stays in frame, the light rays
+  shortened clear of the wordmark, the focus blur ring enlarged); the draft contact sheets before the paid take; the
+  final contact sheet of the spring, payoff and twist; the thumbnail (hook card on, module with the coil and rays).
