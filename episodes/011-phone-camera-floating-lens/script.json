@@ -1,0 +1,75 @@
+{
+  "id": "011-phone-camera-floating-lens",
+  "title": "Shake your phone. Hear that rattle?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.4,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Your phone's camera lens isn't glued in place. It floats on springs.",
+      "emph": {
+        "floats": "accent"
+      }
+    },
+    {
+      "id": "part",
+      "text": "The lens sits in a tube, hung between two thin springs above the sensor.",
+      "emph": {
+        "lens": "cold",
+        "springs": "accent"
+      }
+    },
+    {
+      "id": "problem",
+      "text": "To focus on something near, the lens must move away from the sensor.",
+      "emph": {
+        "away": "accent"
+      }
+    },
+    {
+      "id": "coil",
+      "text": "So a coil of wire wraps the tube, inside a ring of magnets.",
+      "emph": {
+        "coil": "hot",
+        "magnets": "accent"
+      }
+    },
+    {
+      "id": "push",
+      "text": "Send current through the coil, and the magnets push it up, lens and all.",
+      "emph": {
+        "current": "accent",
+        "up": "go"
+      }
+    },
+    {
+      "id": "spring",
+      "text": "The springs pull back, so more current means a longer slide.",
+      "emph": {
+        "pull back": "accent",
+        "longer slide": "cold"
+      }
+    },
+    {
+      "id": "payoff",
+      "text": "That tiny slide is your focus.",
+      "emph": {
+        "focus": "go"
+      }
+    },
+    {
+      "id": "twist",
+      "text": "With the camera off, only the springs hold it. Shake some phones, and it rattles.",
+      "emph": {
+        "rattles": "accent"
+      }
+    },
+    {
+      "id": "loop",
+      "text": "That rattle is the proof that",
+      "gap_after": 0.0
+    }
+  ]
+}

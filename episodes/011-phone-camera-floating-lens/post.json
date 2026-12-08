@@ -1,0 +1,11 @@
+{
+  "title": "Shake your phone. Hear that rattle?",
+  "description": "A phone camera's lens hangs on two thin springs inside a ring of magnets. Current in a coil around it slides the lens a fraction of a millimeter to focus; with the camera off, only the springs hold it, so it can rattle.",
+  "hashtags": ["#howitworks", "#engineering", "#smartphone"],
+  "sources": [
+    "Wikipedia, \"Voice coil\" / \"Autofocus\": phone camera modules focus with a voice coil motor (VCM): a coil on the lens holder sits in the field of permanent magnets, and the lens holder is suspended on leaf springs, so the current sets how far the lens moves against the springs — https://en.wikipedia.org/wiki/Voice_coil",
+    "Apple Support, \"If you hear a sound from the camera on your iPhone\" (about the camera's moving parts): the lens in a stabilized/autofocus camera is held by springs and magnets and can move and make a faint sound when the phone is shaken while the camera is off; this is normal — https://support.apple.com/"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Voice coil\" (VCM autofocus actuators); Apple Support on the faint sound some iPhone cameras make when shaken. Simplified: one generic autofocus motor; real ones differ in magnet layout and spring shape; the lens's travel (about a third of a millimeter in a real module) is exaggerated so you can see it; the light rays are drawn in one plane; in many phones the rattle comes from the stabilizer's moving lens, which is also held by springs and magnets.",
+  "thumbnail": { "cue": "hook:floats", "offset": 0.1 }
+}
