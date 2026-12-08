@@ -31,7 +31,7 @@ export default {
     const tCar = cue('hook:car');
     const tStopH = cue('hook:stop');
     const tRetr = cue('part:retractor');
-    const tWinds = cue('part:winds');
+    const tWinds = cue('part:wraps');
     const tSpoolP = cue('part:spool');
     const tTeethP = cue('part:teeth');
     const tLean = cue('problem:lean');
@@ -54,7 +54,7 @@ export default {
     const tSteep = cue('twist:steep');
     const tRolls2 = cue('twist:rolls');
     const tBudge = cue("twist:won't");
-    const tBrakeL = cue('loop:brake');
+    const tBrakeL = cue('loop:brakes');
 
     // ------------------------------------------------------------------ dimensions (inner-group coordinates)
     const SC = [0, 0.5];                          // spool axis (along z)

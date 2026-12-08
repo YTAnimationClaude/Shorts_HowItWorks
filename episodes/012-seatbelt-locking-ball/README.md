@@ -9,24 +9,24 @@ locks. #howitworks #engineering #cars
 Made by the automatic Idea Board worker (owner's Keep, 2026-12-08): no reviewer, no fact-check, one ElevenLabs take
 (see `ideas/AUTOMATION.md`).
 
-## Script (104 words)
+## Script (106 words)
 
-> Your seatbelt doesn't wait for you to fly forward. It feels the car stop.
-> Inside the retractor, the belt winds onto a spool with a ring of teeth.
+> Your seat belt doesn't wait for you to fly forward. It feels the car stop.
+> Inside the retractor, the belt wraps around a spool with a ring of teeth.
 > It has to let you lean forward, so normally the spool spins freely.
 > Underneath sits a steel ball, resting in a shallow cup.
-> When the car brakes hard, the ball keeps going and rolls up the cup.
+> When you slam on the brakes, the ball keeps going and rolls up the cup.
 > That lifts a small lever, and its tip catches the spool's teeth.
 > The spool jams. The belt locks.
 > Park on a steep slope, and the ball rolls too. Your belt won't budge.
-> So the next time you brake hard, ⟲
+> So the next time you hit the brakes, ⟲
 
 ## Shot list
 
 | Line | Set | Picture |
 |---|---|---|
 | hook | A (three-quarter, from the left front) | The belt pays out slowly (stripes move up); the cover turns to glass; yellow pull arrow on "fly forward"; on "car stop" the ball rolls forward, the lever's tip rises, the spool stops on a tooth (red ring with white core at the tip, shake), arrow red |
-| part | B (end-on, through the glass cover) | Whip; the belt winds back on "winds" (spool turns the other way); SPOOL label; the teeth glow yellow on "teeth" (TEETH label); push in to the teeth |
+| part | B (end-on, through the glass cover) | Whip; the belt winds back on "wraps" (spool turns the other way); SPOOL label; the teeth glow yellow on "teeth" (TEETH label); push in to the teeth |
 | problem | A | Whip; belt pulled out (yellow arrow on "lean forward"); on "spins freely" the spool speeds up, a green curved arrow round the hub, the arrow turns green |
 | ball | C (close on the sensor) | Whip; the ball glows (STEEL BALL label); a yellow ring round the cup's rim on "cup" |
 | roll | C | Small jolt on "brakes"; an orange arrow points forward on "keeps going"; the ball rolls part-way up the cup on "rolls up", lifting the lever a little |
