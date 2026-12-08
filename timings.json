@@ -1,0 +1,769 @@
+{
+ "episode": "012-door-latch-deadlatch",
+ "fps": 30,
+ "frames": 931,
+ "duration": 31.033333333333335,
+ "words": 106,
+ "wpm": 204.9,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.68,
+  "hook:that": 0.0,
+  "hook:little": 0.18,
+  "hook:plunger": 0.46,
+  "hook:beside": 0.96,
+  "hook:your": 1.36,
+  "hook:door": 1.58,
+  "hook:latch": 1.82,
+  "hook:is": 2.06,
+  "hook:what": 2.28,
+  "hook:stops": 2.46,
+  "hook:a": 2.74,
+  "hook:credit": 2.98,
+  "hook:card": 3.18,
+  "part": 4.08,
+  "part.end": 7.74,
+  "part:the": 4.08,
+  "part:latch": 4.22,
+  "part:bolt": 4.44,
+  "part:is": 4.74,
+  "part:slanted": 4.92,
+  "part:so": 5.6,
+  "part:the#2": 5.84,
+  "part:door": 6.0,
+  "part:pushes": 6.2,
+  "part:it": 6.54,
+  "part:in": 6.78,
+  "part:as": 6.96,
+  "part:it#2": 7.12,
+  "part:shuts": 7.26,
+  "problem": 8.14,
+  "problem.end": 10.98,
+  "problem:but": 8.14,
+  "problem:a": 8.24,
+  "problem:card": 8.36,
+  "problem:pushed": 8.6,
+  "problem:against": 8.86,
+  "problem:that": 9.14,
+  "problem:slope": 9.38,
+  "problem:can": 9.7,
+  "problem:slide": 9.94,
+  "problem:it": 10.22,
+  "problem:back": 10.34,
+  "problem:too": 10.52,
+  "plunger": 11.38,
+  "plunger.end": 14.24,
+  "plunger:so": 11.38,
+  "plunger:next": 11.52,
+  "plunger:to": 11.74,
+  "plunger:it": 11.92,
+  "plunger:sits": 12.04,
+  "plunger:a": 12.24,
+  "plunger:second": 12.42,
+  "plunger:plunger": 12.72,
+  "plunger:the": 13.5,
+  "plunger:deadlatch": 13.6,
+  "press": 14.64,
+  "press.end": 18.26,
+  "press:when": 14.64,
+  "press:the": 14.76,
+  "press:door": 14.9,
+  "press:shuts": 15.08,
+  "press:it": 15.72,
+  "press:misses": 15.76,
+  "press:the#2": 16.08,
+  "press:strike": 16.3,
+  "press:plate's": 16.58,
+  "press:hole": 16.94,
+  "press:and": 17.16,
+  "press:stays": 17.36,
+  "press:pressed": 17.58,
+  "press:in": 17.86,
+  "lock": 18.66,
+  "lock.end": 21.334,
+  "lock:pressed": 18.66,
+  "lock:in": 18.96,
+  "lock:it": 19.26,
+  "lock:locks": 19.3,
+  "lock:the": 19.56,
+  "lock:latch": 19.76,
+  "lock:bolt": 20.0,
+  "lock:in#2": 20.2,
+  "lock:place": 20.38,
+  "payoff": 21.733,
+  "payoff.end": 23.753,
+  "payoff:now": 21.733,
+  "payoff:the": 21.873,
+  "payoff:card": 22.034,
+  "payoff:meets": 22.313,
+  "payoff:a": 22.553,
+  "payoff:bolt": 22.733,
+  "payoff:that": 22.933,
+  "payoff:won't": 23.093,
+  "payoff:move": 23.354,
+  "twist": 24.154,
+  "twist.end": 28.873,
+  "twist:but": 24.154,
+  "twist:if": 24.274,
+  "twist:the": 24.373,
+  "twist:strike": 24.514,
+  "twist:hole": 24.774,
+  "twist:is": 25.014,
+  "twist:too": 25.154,
+  "twist:wide": 25.334,
+  "twist:the#2": 26.074,
+  "twist:plunger": 26.134,
+  "twist:slips": 26.494,
+  "twist:in": 26.694,
+  "twist:too#2": 26.954,
+  "twist:and": 27.674,
+  "twist:the#3": 27.834,
+  "twist:card": 27.954,
+  "twist:wins": 28.213,
+  "loop": 29.274,
+  "loop.end": 31.024,
+  "loop:so": 29.274,
+  "loop:as": 29.414,
+  "loop:long": 29.534,
+  "loop:as#2": 29.754,
+  "loop:that": 29.954,
+  "loop:hole": 30.094,
+  "loop:fits": 30.274,
+  "loop:tight": 30.534
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "That little plunger beside your door latch is what stops a credit card.",
+   "start": 0.0,
+   "end": 3.68,
+   "words": [
+    {
+     "text": "That",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "text": "little",
+     "start": 0.18,
+     "end": 0.46
+    },
+    {
+     "text": "plunger",
+     "start": 0.46,
+     "end": 0.96
+    },
+    {
+     "text": "beside",
+     "start": 0.96,
+     "end": 1.36
+    },
+    {
+     "text": "your",
+     "start": 1.36,
+     "end": 1.58
+    },
+    {
+     "text": "door",
+     "start": 1.58,
+     "end": 1.82
+    },
+    {
+     "text": "latch",
+     "start": 1.82,
+     "end": 2.06
+    },
+    {
+     "text": "is",
+     "start": 2.06,
+     "end": 2.28
+    },
+    {
+     "text": "what",
+     "start": 2.28,
+     "end": 2.46
+    },
+    {
+     "text": "stops",
+     "start": 2.46,
+     "end": 2.74
+    },
+    {
+     "text": "a",
+     "start": 2.74,
+     "end": 2.98
+    },
+    {
+     "text": "credit",
+     "start": 2.98,
+     "end": 3.18
+    },
+    {
+     "text": "card.",
+     "start": 3.18,
+     "end": 3.52
+    }
+   ],
+   "emph": {
+    "plunger": "hot",
+    "stops": "stop"
+   }
+  },
+  {
+   "id": "part",
+   "text": "The latch bolt is slanted, so the door pushes it in as it shuts.",
+   "start": 4.08,
+   "end": 7.74,
+   "words": [
+    {
+     "text": "The",
+     "start": 4.08,
+     "end": 4.22
+    },
+    {
+     "text": "latch",
+     "start": 4.22,
+     "end": 4.44
+    },
+    {
+     "text": "bolt",
+     "start": 4.44,
+     "end": 4.74
+    },
+    {
+     "text": "is",
+     "start": 4.74,
+     "end": 4.92
+    },
+    {
+     "text": "slanted,",
+     "start": 4.92,
+     "end": 5.4
+    },
+    {
+     "text": "so",
+     "start": 5.6,
+     "end": 5.84
+    },
+    {
+     "text": "the",
+     "start": 5.84,
+     "end": 6.0
+    },
+    {
+     "text": "door",
+     "start": 6.0,
+     "end": 6.2
+    },
+    {
+     "text": "pushes",
+     "start": 6.2,
+     "end": 6.54
+    },
+    {
+     "text": "it",
+     "start": 6.54,
+     "end": 6.78
+    },
+    {
+     "text": "in",
+     "start": 6.78,
+     "end": 6.96
+    },
+    {
+     "text": "as",
+     "start": 6.96,
+     "end": 7.12
+    },
+    {
+     "text": "it",
+     "start": 7.12,
+     "end": 7.26
+    },
+    {
+     "text": "shuts.",
+     "start": 7.26,
+     "end": 7.5
+    }
+   ],
+   "emph": {
+    "latch bolt": "cold",
+    "slanted": "accent"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "But a card pushed against that slope can slide it back too.",
+   "start": 8.14,
+   "end": 10.98,
+   "words": [
+    {
+     "text": "But",
+     "start": 8.14,
+     "end": 8.24
+    },
+    {
+     "text": "a",
+     "start": 8.24,
+     "end": 8.36
+    },
+    {
+     "text": "card",
+     "start": 8.36,
+     "end": 8.6
+    },
+    {
+     "text": "pushed",
+     "start": 8.6,
+     "end": 8.86
+    },
+    {
+     "text": "against",
+     "start": 8.86,
+     "end": 9.14
+    },
+    {
+     "text": "that",
+     "start": 9.14,
+     "end": 9.38
+    },
+    {
+     "text": "slope",
+     "start": 9.38,
+     "end": 9.7
+    },
+    {
+     "text": "can",
+     "start": 9.7,
+     "end": 9.94
+    },
+    {
+     "text": "slide",
+     "start": 9.94,
+     "end": 10.22
+    },
+    {
+     "text": "it",
+     "start": 10.22,
+     "end": 10.34
+    },
+    {
+     "text": "back",
+     "start": 10.34,
+     "end": 10.52
+    },
+    {
+     "text": "too.",
+     "start": 10.52,
+     "end": 10.8
+    }
+   ],
+   "emph": {
+    "slope": "accent",
+    "slide it back": "stop"
+   }
+  },
+  {
+   "id": "plunger",
+   "text": "So next to it sits a second plunger: the deadlatch.",
+   "start": 11.38,
+   "end": 14.24,
+   "words": [
+    {
+     "text": "So",
+     "start": 11.38,
+     "end": 11.52
+    },
+    {
+     "text": "next",
+     "start": 11.52,
+     "end": 11.74
+    },
+    {
+     "text": "to",
+     "start": 11.74,
+     "end": 11.92
+    },
+    {
+     "text": "it",
+     "start": 11.92,
+     "end": 12.04
+    },
+    {
+     "text": "sits",
+     "start": 12.04,
+     "end": 12.24
+    },
+    {
+     "text": "a",
+     "start": 12.24,
+     "end": 12.42
+    },
+    {
+     "text": "second",
+     "start": 12.42,
+     "end": 12.72
+    },
+    {
+     "text": "plunger:",
+     "start": 12.72,
+     "end": 13.18
+    },
+    {
+     "text": "the",
+     "start": 13.5,
+     "end": 13.6
+    },
+    {
+     "text": "deadlatch.",
+     "start": 13.6,
+     "end": 14.06
+    }
+   ],
+   "emph": {
+    "deadlatch": "hot"
+   }
+  },
+  {
+   "id": "press",
+   "text": "When the door shuts, it misses the strike plate's hole and stays pressed in.",
+   "start": 14.64,
+   "end": 18.26,
+   "words": [
+    {
+     "text": "When",
+     "start": 14.64,
+     "end": 14.76
+    },
+    {
+     "text": "the",
+     "start": 14.76,
+     "end": 14.9
+    },
+    {
+     "text": "door",
+     "start": 14.9,
+     "end": 15.08
+    },
+    {
+     "text": "shuts,",
+     "start": 15.08,
+     "end": 15.42
+    },
+    {
+     "text": "it",
+     "start": 15.72,
+     "end": 15.76
+    },
+    {
+     "text": "misses",
+     "start": 15.76,
+     "end": 16.08
+    },
+    {
+     "text": "the",
+     "start": 16.08,
+     "end": 16.3
+    },
+    {
+     "text": "strike",
+     "start": 16.3,
+     "end": 16.58
+    },
+    {
+     "text": "plate's",
+     "start": 16.58,
+     "end": 16.94
+    },
+    {
+     "text": "hole",
+     "start": 16.94,
+     "end": 17.16
+    },
+    {
+     "text": "and",
+     "start": 17.16,
+     "end": 17.36
+    },
+    {
+     "text": "stays",
+     "start": 17.36,
+     "end": 17.58
+    },
+    {
+     "text": "pressed",
+     "start": 17.58,
+     "end": 17.86
+    },
+    {
+     "text": "in.",
+     "start": 17.86,
+     "end": 18.14
+    }
+   ],
+   "emph": {
+    "strike plate's": "accent",
+    "pressed in": "hot"
+   }
+  },
+  {
+   "id": "lock",
+   "text": "Pressed in, it locks the latch bolt in place.",
+   "start": 18.66,
+   "end": 21.334,
+   "words": [
+    {
+     "text": "Pressed",
+     "start": 18.66,
+     "end": 18.96
+    },
+    {
+     "text": "in,",
+     "start": 18.96,
+     "end": 19.16
+    },
+    {
+     "text": "it",
+     "start": 19.26,
+     "end": 19.3
+    },
+    {
+     "text": "locks",
+     "start": 19.3,
+     "end": 19.56
+    },
+    {
+     "text": "the",
+     "start": 19.56,
+     "end": 19.76
+    },
+    {
+     "text": "latch",
+     "start": 19.76,
+     "end": 20.0
+    },
+    {
+     "text": "bolt",
+     "start": 20.0,
+     "end": 20.2
+    },
+    {
+     "text": "in",
+     "start": 20.2,
+     "end": 20.38
+    },
+    {
+     "text": "place.",
+     "start": 20.38,
+     "end": 20.68
+    }
+   ],
+   "emph": {
+    "locks": "stop",
+    "latch bolt": "cold"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Now the card meets a bolt that won't move.",
+   "start": 21.733,
+   "end": 23.753,
+   "words": [
+    {
+     "text": "Now",
+     "start": 21.733,
+     "end": 21.873
+    },
+    {
+     "text": "the",
+     "start": 21.873,
+     "end": 22.034
+    },
+    {
+     "text": "card",
+     "start": 22.034,
+     "end": 22.313
+    },
+    {
+     "text": "meets",
+     "start": 22.313,
+     "end": 22.553
+    },
+    {
+     "text": "a",
+     "start": 22.553,
+     "end": 22.733
+    },
+    {
+     "text": "bolt",
+     "start": 22.733,
+     "end": 22.933
+    },
+    {
+     "text": "that",
+     "start": 22.933,
+     "end": 23.093
+    },
+    {
+     "text": "won't",
+     "start": 23.093,
+     "end": 23.354
+    },
+    {
+     "text": "move.",
+     "start": 23.354,
+     "end": 23.613
+    }
+   ],
+   "emph": {
+    "won't move": "stop"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "But if the strike hole is too wide, the plunger slips in too, and the card wins.",
+   "start": 24.154,
+   "end": 28.873,
+   "words": [
+    {
+     "text": "But",
+     "start": 24.154,
+     "end": 24.274
+    },
+    {
+     "text": "if",
+     "start": 24.274,
+     "end": 24.373
+    },
+    {
+     "text": "the",
+     "start": 24.373,
+     "end": 24.514
+    },
+    {
+     "text": "strike",
+     "start": 24.514,
+     "end": 24.774
+    },
+    {
+     "text": "hole",
+     "start": 24.774,
+     "end": 25.014
+    },
+    {
+     "text": "is",
+     "start": 25.014,
+     "end": 25.154
+    },
+    {
+     "text": "too",
+     "start": 25.154,
+     "end": 25.334
+    },
+    {
+     "text": "wide,",
+     "start": 25.334,
+     "end": 25.754
+    },
+    {
+     "text": "the",
+     "start": 26.074,
+     "end": 26.134
+    },
+    {
+     "text": "plunger",
+     "start": 26.134,
+     "end": 26.494
+    },
+    {
+     "text": "slips",
+     "start": 26.494,
+     "end": 26.694
+    },
+    {
+     "text": "in",
+     "start": 26.694,
+     "end": 26.954
+    },
+    {
+     "text": "too,",
+     "start": 26.954,
+     "end": 27.254
+    },
+    {
+     "text": "and",
+     "start": 27.674,
+     "end": 27.834
+    },
+    {
+     "text": "the",
+     "start": 27.834,
+     "end": 27.954
+    },
+    {
+     "text": "card",
+     "start": 27.954,
+     "end": 28.213
+    },
+    {
+     "text": "wins.",
+     "start": 28.213,
+     "end": 28.553
+    }
+   ],
+   "emph": {
+    "too wide": "accent",
+    "card wins": "go"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So as long as that hole fits tight,",
+   "start": 29.274,
+   "end": 31.024,
+   "words": [
+    {
+     "text": "So",
+     "start": 29.274,
+     "end": 29.414
+    },
+    {
+     "text": "as",
+     "start": 29.414,
+     "end": 29.534
+    },
+    {
+     "text": "long",
+     "start": 29.534,
+     "end": 29.754
+    },
+    {
+     "text": "as",
+     "start": 29.754,
+     "end": 29.954
+    },
+    {
+     "text": "that",
+     "start": 29.954,
+     "end": 30.094
+    },
+    {
+     "text": "hole",
+     "start": 30.094,
+     "end": 30.274
+    },
+    {
+     "text": "fits",
+     "start": 30.274,
+     "end": 30.534
+    },
+    {
+     "text": "tight,",
+     "start": 30.534,
+     "end": 30.854
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

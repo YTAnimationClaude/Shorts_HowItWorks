@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "script": "That little plunger beside your door latch is what stops a credit card.",
+  "heard": "That little plunger beside your door latch is what stops a credit card.",
+  "match": 1.0
+ },
+ {
+  "id": "part",
+  "script": "The latch bolt is slanted, so the door pushes it in as it shuts.",
+  "heard": "The latch bolt is slanted, so the door pushes it in as it shuts.",
+  "match": 1.0
+ },
+ {
+  "id": "problem",
+  "script": "But a card pushed against that slope can slide it back too.",
+  "heard": "But a card pushed against that slope can slide it back too.",
+  "match": 1.0
+ },
+ {
+  "id": "plunger",
+  "script": "So next to it sits a second plunger: the deadlatch.",
+  "heard": "So next to it sits a second plunger, the deadlatch.",
+  "match": 1.0
+ },
+ {
+  "id": "press",
+  "script": "When the door shuts, it misses the strike plate's hole and stays pressed in.",
+  "heard": "When the door shuts, it misses the strike plate's hole and stays pressed in.",
+  "match": 1.0
+ },
+ {
+  "id": "lock",
+  "script": "Pressed in, it locks the latch bolt in place.",
+  "heard": "Pressed in, it locks the latch bolt in place.",
+  "match": 1.0
+ },
+ {
+  "id": "payoff",
+  "script": "Now the card meets a bolt that won't move.",
+  "heard": "Now the card meets a bolt that won't move.",
+  "match": 1.0
+ },
+ {
+  "id": "twist",
+  "script": "But if the strike hole is too wide, the plunger slips in too, and the card wins.",
+  "heard": "But if the strike hole is too wide, the plunger slips in too, and the card wins.",
+  "match": 1.0
+ },
+ {
+  "id": "loop",
+  "script": "So as long as that hole fits tight,",
+  "heard": "so as long as that hole fits tight,",
+  "match": 1.0
+ }
+]
