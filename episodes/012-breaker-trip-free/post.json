@@ -1,0 +1,12 @@
+{
+  "title": "You can't hold a tripped breaker on",
+  "description": "A circuit breaker's switch never drives the contacts directly: it pushes them through a jointed link held stiff by a latch. When a fault knocks the latch away, the link folds and a spring snaps the contacts open, even if you hold the switch on.",
+  "hashtags": ["#howitworks", "#engineering", "#electrical"],
+  "sources": [
+    "IEC 60050-441 (International Electrotechnical Vocabulary), \"trip-free mechanical switching device\": its moving contacts return to and stay in the open position when an opening is started, even if the closing command is maintained — https://www.electropedia.org/",
+    "Ruben D. Garzon, \"High Voltage Circuit Breakers: Design and Applications\" (Marcel Dekker/CRC), operating mechanisms: a toggle linkage held by a latch drives the contacts closed; releasing the latch collapses the toggle and the opening spring parts the contacts — https://www.routledge.com/High-Voltage-Circuit-Breakers-Design-and-Applications-Second-Edition/Garzon/p/book/9780824707989",
+    "Wikipedia, \"Circuit breaker\" (miniature circuit breakers: a solenoid trips the mechanism on a short circuit, a bimetallic strip on a sustained overload) — https://en.wikipedia.org/wiki/Circuit_breaker"
+  ],
+  "pinned_comment": "Sources: IEC 60050-441 (IEV), \"trip-free mechanical switching device\"; R. D. Garzon, \"High Voltage Circuit Breakers: Design and Applications\" (operating mechanisms); Wikipedia, \"Circuit breaker\". Simplified: the linkage is drawn as one knee of two equal links with the latch on it; real breakers arrange the latch, cradle and links differently from maker to maker. Only the magnetic trip (the coil, for short circuits) is shown; slow overloads trip the same latch through a bending bimetal strip. The arc chute and the contact spring are left out, and the parts are coloured to tell them apart.",
+  "thumbnail": { "cue": "hook:hold", "offset": 0.3 }
+}

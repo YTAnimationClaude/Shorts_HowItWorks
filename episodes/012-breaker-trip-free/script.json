@@ -1,0 +1,19 @@
+{
+  "id": "012-breaker-trip-free",
+  "title": "You can't hold a tripped breaker on",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "This breaker trips even while you hold its switch on.", "emph": { "trips": "accent" } },
+    { "id": "part",    "text": "Your switch never touches the contacts. It drives them through a jointed link: the knee.", "emph": { "knee": "cold" } },
+    { "id": "problem", "text": "A knee folds easily, so a small latch holds it locked stiff.", "emph": { "folds": "stop", "latch": "hot" } },
+    { "id": "close",   "text": "Push the switch on, and the stiff knee presses the contacts shut, against a strong spring.", "emph": { "contacts": "accent", "spring": "accent" } },
+    { "id": "trip",    "text": "Now a fault. The trip coil fires a plunger, which knocks the latch away.", "emph": { "trip coil": "accent", "latch": "hot" } },
+    { "id": "fold",    "text": "The knee folds, and your switch is pushing on nothing.", "emph": { "knee": "cold", "nothing": "accent" } },
+    { "id": "payoff",  "text": "The spring snaps the contacts open.", "emph": { "open": "accent" } },
+    { "id": "twist",   "text": "Engineers call it trip-free: no thumb, tape, or jammed switch can hold a fault on.", "emph": { "trip-free": "go" } },
+    { "id": "loop",    "text": "So push as hard as you like:", "gap_after": 0.0 }
+  ]
+}

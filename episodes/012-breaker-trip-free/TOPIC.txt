@@ -1,0 +1,1 @@
+A circuit breaker trips even while you hold its switch on: the trip-free knee linkage
