@@ -54,6 +54,9 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-08): no reviewer,
 - Proportions are chosen for clarity; the plunger is shown beside the bolt on its flat side, as in common bored latches.
 
 ## QA record
-- Automated checks: (filled in after the final build)
+- Automated checks (final build, 2026-12-08, ElevenLabs "Brian", one take, every line heard word-for-word): the take came
+  out at 205 wpm, over QA's 200 limit, so the same take was re-spaced (line gaps 0.40 -> 0.60 s, no new synthesis).
+  32.63 s, 194.9 wpm (106 words), -14.0 LUFS / -2.1 dBTP, 41/41 captions in sync, loop, motion, captions safe, speech in
+  mix 98.6 %: ALL AUTOMATED CHECKS PASSED.
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: stills every second of the free-voice build (2026-12-08)
+- Frames looked at: stills every second of the free-voice build, QA contact sheets of the draft and the final, thumbnail (2026-12-08)
