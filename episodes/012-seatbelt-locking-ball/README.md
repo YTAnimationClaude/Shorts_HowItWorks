@@ -55,4 +55,13 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-08): no reviewer,
   frees again on level ground.
 
 ## QA record
-- (filled in after the final build)
+- Automated checks (final build, 2026-12-08, ElevenLabs "Brian", one take, every line heard word-for-word): the take came
+  out at 204 wpm, over QA's 200 limit, so the same take was re-spaced (line gaps 0.40 -> 0.60 s, no new synthesis).
+  33.10 s, 194.0 wpm (107 words), -14.0 LUFS / -2.4 dBTP, 43/43 captions in sync, loop, motion, captions safe, speech in
+  mix 100 %: ALL AUTOMATED CHECKS PASSED.
+- Fact review: none (owner's automatic flow, 2026-12-05)
+- Frames looked at: stills while building (one fix round: wide shots pushed in, the belt's pull arrow lowered clear of the
+  wordmark); the draft's first run failed only the recogniser check ("brakes" heard as "breaks", "winds" as "wins",
+  "seatbelt" as "seat belt"), so those words were changed before the paid take; the draft contact sheets before the paid
+  take; the final contact sheet of the payoff, twist and loop; the thumbnail (the ball rolling forward, lever rising,
+  hook card on).
