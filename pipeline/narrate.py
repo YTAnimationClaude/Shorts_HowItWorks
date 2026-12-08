@@ -62,7 +62,9 @@ def synth_lines_elevenlabs(script, approval: str):
     for i, ln in enumerate(lines):
         body = {"text": ln.get("say", ln["text"]), "model_id": cfg["model_id"], "voice_settings": cfg["voice_settings"]}
         if i > 0: body["previous_text"] = lines[i - 1].get("say", lines[i - 1]["text"])
-        if i + 1 < len(lines): body["next_text"] = lines[i + 1].get("say", lines[i + 1]["text"])
+        # No "next_text" (2026-12-08): with it, ElevenLabs often starts saying the next line at the end of
+        # this clip, so the next line's first sound was heard twice, like a stutter ("s ... Some of it").
+        # Seen on 005-smoke-alarm-scatter-chamber. drop_tail_stray() below removes any such sound that still appears.
         with tempfile.NamedTemporaryFile(suffix=".pcm") as f:
             r = subprocess.run(["curl", "-sS", "-f", "-X", "POST", "-H", f"xi-api-key: {key}", "-H", "content-type: application/json",
                                 "-d", json.dumps(body), "-o", f.name,
@@ -89,6 +91,41 @@ def trim(a, thresh_db=-42.0, pad=0.02):
     f = int(0.008 * KOKORO_SR)
     a[:f] *= np.linspace(0, 1, f); a[-f:] *= np.linspace(1, 0, f)
     return a
+
+
+def drop_tail_stray(a, words, thresh_db=-42.0, max_len=0.25, min_gap=0.15, pad=0.04):
+    """Cut a short sound left alone after a line's last word (the start of the next line, a click, a breath).
+
+    It must be at most `max_len` long, follow at least `min_gap` of quiet, and come after the start of the
+    line's last word as the recogniser placed it, so a short last word after a pause ("..., in.") is kept.
+    Returns (audio, list of what was cut)."""
+    win = int(KOKORO_SR * 0.01)
+    cuts = []
+    while True:
+        n = len(a) // win
+        if n < 2:
+            break
+        rms = np.sqrt((a[: n * win].reshape(n, win) ** 2).mean(axis=1) + 1e-12)
+        loud = np.where(20 * np.log10(rms) > thresh_db)[0]
+        if len(loud) < 2:
+            break
+        breaks = np.where(np.diff(loud) > 1)[0]
+        if len(breaks) == 0:
+            break
+        s0, prev_end = loud[breaks[-1] + 1], loud[breaks[-1]]
+        length, gap = (loud[-1] - s0 + 1) * 0.01, (s0 - prev_end - 1) * 0.01
+        last_start = words[-1]["start"] if words else 0.0
+        if not (length <= max_len and gap >= min_gap and last_start < s0 * 0.01 - 0.05):
+            break
+        cut = min(len(a), (prev_end + 1) * win + int(pad * KOKORO_SR))
+        a = a[:cut].copy()
+        f = min(len(a), int(0.008 * KOKORO_SR))
+        a[-f:] *= np.linspace(1, 0, f)
+        cuts.append({"at": round(float(s0) * 0.01, 3), "length": round(float(length), 3), "after_quiet": round(float(gap), 3)})
+    end = len(a) / KOKORO_SR
+    for w in words:
+        w["end"] = min(w["end"], end); w["start"] = min(w["start"], w["end"])
+    return a, cuts
 
 
 def align_words(model, audio24, text):
@@ -220,13 +257,16 @@ def main(ep, engine="kokoro", approval=""):
         pieces.append(np.zeros(int(t * KOKORO_SR), dtype=np.float32))
     for ln, a in zip(script["lines"], audio):
         words, heard, score = align_words(asr, a, ln["text"])
+        a, strays = drop_tail_stray(a, words)
         dur = len(a) / KOKORO_SR
         for w in words:
             w["start"] = round(w["start"] + t, 3); w["end"] = round(w["end"] + t, 3)
         lines.append({"id": ln["id"], "text": ln["text"], "start": round(t, 3), "end": round(t + dur, 3), "words": words, "emph": ln.get("emph")})
-        qa.append({"id": ln["id"], "script": ln["text"], "heard": heard, "match": round(score, 3)})
+        qa.append({"id": ln["id"], "script": ln["text"], "heard": heard, "match": round(score, 3), "stray_cut": strays})
         flag = "" if score >= 0.999 else "   <-- CHECK"
         print(f"  {ln['id']:>8} {t:6.2f}-{t + dur:6.2f}  match={score:.2f}  heard: {heard}{flag}")
+        for c in strays:
+            print(f"           cut a stray sound after the last word: {c['length']:.2f}s at {c['at']:.2f}s, after {c['after_quiet']:.2f}s of quiet")
         pieces.append(a)
         g = float(ln.get("gap_after", gap))
         pieces.append(np.zeros(int(g * KOKORO_SR), dtype=np.float32))

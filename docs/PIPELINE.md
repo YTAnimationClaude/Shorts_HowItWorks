@@ -52,7 +52,13 @@ are matched to the script. Outputs:
 - `timings.json` — `duration`, `frames`, `wpm`, per-line and per-word times, and `cues`.
 - `captions.json` — caption cards.
 - `narration_qa.json` — what the recogniser heard per line. A line that is not heard word-for-word is
-  flagged; fix it with a `"say"` respelling.
+  flagged; fix it with a `"say"` respelling. `stray_cut` lists any short sound the step cut after a line's
+  last word (owner, 2026-12-08: the voice "says the first letter of the new word, like a stutter"). The
+  ElevenLabs request sends only `previous_text`, never `next_text`: with `next_text` the model often began
+  the next line at the end of the clip, so that line's first sound was heard twice (26 of 234 paid lines in
+  the first 26 videos). `drop_tail_stray()` in `pipeline/narrate.py` cuts any such sound that still appears
+  (at most 0.25 s long, after at least 0.15 s of quiet, after the last word has started). Do not add
+  `next_text` back.
 
 Re-running narrate deletes rendered frames, because every time in the video depends on it.
 
