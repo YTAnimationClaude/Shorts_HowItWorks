@@ -35,6 +35,22 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "publish" / "config.json").read_text())
 PLATFORMS = ("youtube", "instagram", "tiktok")
 MAX_ATTEMPTS = 3  # per platform per video; after that a human must look
+QUOTA_RETRY = dt.timedelta(hours=2)  # YouTube's upload cap ("uploadLimitExceeded"): wait, never give up
+QUOTA_STALE = dt.timedelta(hours=1)  # a held video whose publish_at passed by more than this waits for a new slot
+QUOTA_MARKS = ("uploadLimitExceeded", "exceeded the number of videos they may upload", "quotaExceeded",
+               "rateLimitExceeded", "userRateLimitExceeded")
+
+
+def quota_limited(err) -> bool:
+    """True for YouTube's daily upload cap or API quota, which lift by themselves (not a failure of the video)."""
+    return bool(err) and any(m in err for m in QUOTA_MARKS)
+
+
+def quota_stale(post, s, now) -> bool:
+    """A video held by YouTube's limits whose publish_at passed more than QUOTA_STALE ago. Uploading it now would
+    make it public at once, together with every other held video (the burst of 2026-12-06), so it is not uploaded
+    until post.json gets a new publish_at (the board's check job gives it the next free slot)."""
+    return quota_limited(s.get("last_error")) and now > parse_when(post["publish_at"]) + QUOTA_STALE
 
 
 class PublishError(Exception):
@@ -525,7 +541,16 @@ def due(post, state, platform, now):
     if not post.get("approved") or not post.get(platform):
         return False
     s = state.get(platform, {})
-    if s.get("done") or s.get("attempts", 0) >= MAX_ATTEMPTS:
+    if s.get("done"):
+        return False
+    if platform == "youtube" and quota_limited(s.get("last_error")):
+        # YouTube's daily upload cap is a wait, not a failure: try again once QUOTA_RETRY has passed,
+        # however many attempts were recorded before (videos refused on 2026-11-29 counted 3).
+        if quota_stale(post, s, now):
+            return False
+        last = s.get("last_attempt")
+        return not last or now >= parse_when(last) + QUOTA_RETRY
+    if s.get("attempts", 0) >= MAX_ATTEMPTS:
         return False
     if platform == "youtube":
         return True  # uploaded at once; YouTube itself releases it at publish_at
@@ -576,13 +601,21 @@ def run(http=None, now=None, fetch=fetch_video):
     http = http or Http()
     now = now or dt.datetime.now(dt.timezone.utc)
     clients, failures = {}, 0
-    for slug, post, state, state_file in load_posts():
+    yt_quota_hit = False
+    # Earliest publish_at first (2026-12-08): when YouTube's daily upload limit stops a run part way, the video
+    # due soonest is the one already uploaded.
+    for slug, post, state, state_file in sorted(load_posts(), key=lambda x: str(x[1].get("publish_at") or "~")):
         errs = validate(slug, post)
         if errs:
             print(f"{slug}: post.json has problems, skipping: {'; '.join(errs)}")
             failures += post.get("approved", False)
             continue
-        todo = [p for p in PLATFORMS if due(post, state, p, now)]
+        yt = state.get("youtube", {})
+        if post.get("approved") and not yt.get("done") and quota_stale(post, yt, now) and not yt.get("needs_new_slot"):
+            yt["needs_new_slot"] = True   # read by the board's check job, which picks the next free slot
+            print(f"{slug}: held by YouTube's limits past its publish_at; waiting for a new slot in post.json")
+            save_state(state_file, state, slug, "youtube")
+        todo = [p for p in PLATFORMS if due(post, state, p, now) and not (p == "youtube" and yt_quota_hit)]
         if not todo:
             continue
         try:
@@ -605,6 +638,15 @@ def run(http=None, now=None, fetch=fetch_video):
                     state.pop(platform)
                 continue
             except Exception as e:  # record and move on to the next platform
+                if platform == "youtube" and quota_limited(str(e)):
+                    yt_quota_hit = True   # no more YouTube uploads in this run
+                    s["quota_waits"] = s.get("quota_waits", 0) + 1   # not an attempt: retried after QUOTA_RETRY
+                    s["last_error"] = str(e)[:500]
+                    s["last_attempt"] = iso_utc(now)
+                    print(f"  waiting: YouTube's daily upload limit is reached; tried again on a run after "
+                          f"{QUOTA_RETRY} (wait {s['quota_waits']})")
+                    save_state(state_file, state, slug, platform)
+                    continue
                 s["attempts"] = s.get("attempts", 0) + 1
                 s["last_error"] = str(e)[:500]
                 s["last_attempt"] = iso_utc(now)

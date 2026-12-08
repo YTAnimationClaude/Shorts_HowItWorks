@@ -10,6 +10,9 @@ on:
   schedule:
     # Around the posting slots (18:00, 19:00, 01:00 CET/CEST), in UTC, twice an hour.
     - cron: "3,33 16-18,23,0 * * *"
+    # Every two hours as well (2026-12-08, as on Follow That Dollar): a video held back by YouTube's daily upload
+    # limit is tried again 2 hours later (publish.py, QUOTA_RETRY); one whose slot passed meanwhile waits for a new slot.
+    - cron: "13 1-23/2 * * *"
   workflow_dispatch:
     inputs:
       mode:
