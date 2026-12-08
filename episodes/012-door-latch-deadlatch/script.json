@@ -1,0 +1,55 @@
+{
+  "id": "012-door-latch-deadlatch",
+  "title": "That little pin by your door latch",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.4,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "That little plunger beside your door latch is what stops a credit card.",
+      "emph": { "plunger": "hot", "stops": "stop" }
+    },
+    {
+      "id": "part",
+      "text": "The latch bolt is slanted, so the door pushes it in as it shuts.",
+      "emph": { "latch bolt": "cold", "slanted": "accent" }
+    },
+    {
+      "id": "problem",
+      "text": "But a card pushed against that slope can slide it back too.",
+      "emph": { "slope": "accent", "slide it back": "stop" }
+    },
+    {
+      "id": "plunger",
+      "text": "So next to it sits a second plunger: the deadlatch.",
+      "emph": { "deadlatch": "hot" }
+    },
+    {
+      "id": "press",
+      "text": "When the door shuts, it misses the strike plate's hole and stays pressed in.",
+      "emph": { "strike plate's": "accent", "pressed in": "hot" }
+    },
+    {
+      "id": "lock",
+      "text": "Pressed in, it locks the latch bolt in place.",
+      "emph": { "locks": "stop", "latch bolt": "cold" }
+    },
+    {
+      "id": "payoff",
+      "text": "Now the card meets a bolt that won't move.",
+      "emph": { "won't move": "stop" }
+    },
+    {
+      "id": "twist",
+      "text": "But if the strike hole is too wide, the plunger slips in too, and the card wins.",
+      "emph": { "too wide": "accent", "card wins": "go" }
+    },
+    {
+      "id": "loop",
+      "text": "So as long as that hole fits tight,",
+      "gap_after": 0.0
+    }
+  ]
+}
