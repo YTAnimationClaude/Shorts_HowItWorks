@@ -1,0 +1,13 @@
+{
+  "approved": true,
+  "publish_at": "2026-12-12 10:00",
+  "youtube": {
+    "title": "You can't hold a tripped breaker on",
+    "description": "A circuit breaker's switch never drives the contacts directly: it pushes them through a jointed link held stiff by a latch. When a fault knocks the latch away, the link folds and a spring snaps the contacts open, even if you hold the switch on.\n\n#howitworks #engineering #electrical",
+    "tags": [],
+    "category_id": "28",
+    "made_for_kids": false,
+    "synthetic_media": false,
+    "thumbnail": "thumbnail.jpg"
+  }
+}

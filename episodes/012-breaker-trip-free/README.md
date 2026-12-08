@@ -62,8 +62,9 @@ so the knee folds by exactly the right amount whatever the switch does.
 - The links, the latch and the contacts are coloured to tell them apart.
 
 ## QA record
-- Automated checks (free-voice draft): ALL AUTOMATED CHECKS PASSED: 35.33 s, 105 words, 178 wpm, -14.1 LUFS / -2.2 dBTP,
-  speech in mix 100%, 44/44 captions in sync
+- Automated checks (final, ElevenLabs Brian, one take): ALL AUTOMATED CHECKS PASSED: 35.80 s, 105 words, 176 wpm,
+  -14.0 LUFS / -2.1 dBTP, speech in mix 99%, loop 0.24, 44/44 captions in sync (free-voice draft also passed)
 - Fact review: none (owner's automatic flow, 2026-12-05)
 - Frames looked at: half-second stills while building (one fix round: wide shots tightened, fault glow toned down,
-  switch glow replaced by a ring, a pulse added on "trip-free"), and a draft contact sheet
+  switch glow replaced by a ring, a pulse added on "trip-free", the part close-up widened to keep the contacts in
+frame), a draft contact sheet, and a one-per-1.5-second sheet of the final plus the thumbnail
