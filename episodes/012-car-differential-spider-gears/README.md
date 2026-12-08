@@ -58,3 +58,9 @@ Made by the automatic Idea Board worker (owner's Keep): no reviewer, no fact-che
 - "A tire would skid": with both wheels locked to one axle, the tyres would have to scrub or slip in every turn.
 
 ## QA record
+- Automated checks (final, ElevenLabs "Brian", one take): ALL AUTOMATED CHECKS PASSED — 34.00 s, 102 words, 180 wpm,
+  -14.1 LUFS / -2.4 dBTP, 43/43 caption cards in sync, recogniser match 100 %, loop difference 0.31.
+- Free-voice draft (for timing only): one AAC true-peak overshoot from a sibilant of the free voice; gone with the paid take.
+- Fact review: none (owner's automatic flow, no checker).
+- Frames looked at: stills every few seconds while building, the draft contact sheets (one fix: softer green marker
+  glow on "as one"), and the final's first contact sheet and thumbnail.
