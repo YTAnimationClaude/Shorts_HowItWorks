@@ -1,0 +1,12 @@
+TITLE
+What Park really does in your car
+
+DESCRIPTION
+Shifting an automatic car into Park does not use the brakes. It pushes a metal finger, the parking pawl, into a gap between the teeth of a wheel in the gearbox, so the wheels cannot turn. If it lands on a tooth, a spring keeps pressing until the car rolls a little and it clunks in.
+
+Sources: Wikipedia, "Parking pawl": a parking pawl is a device fitted to an automatic transmission that locks it when the selector is placed in Park; a pin (the pawl) engages a notched wheel on the transmission's output shaft, so the shaft and the driven wheels cannot turn; it is not designed to stop a moving car, and a parking brake is recommended in addition, especially on slopes — https://en.wikipedia.org/wiki/Parking_pawl; HowStuffWorks, "How Automatic Transmissions Work" (the parking pawl): in Park a pin, the parking pawl, is pushed into notches on a gear on the transmission's output shaft, so the output shaft, and the car, cannot turn; the shift lever moves it through a rod, and a spring lets the pawl wait on a tooth until it can drop in — https://auto.howstuffworks.com/automatic-transmission.htm
+
+#howitworks #engineering #cars
+
+PINNED COMMENT
+Sources: Wikipedia "Parking pawl"; HowStuffWorks "How Automatic Transmissions Work". Simplified: the parking gear sits on the gearbox's output shaft and reaches the wheels through the differential (drawn here on one shaft with a wheel behind the gearbox); the pawl's return spring is left out; the wedge on the rod is drawn flat (many are a cone); parts are drawn bigger than life. Park is not a substitute for the parking brake on a slope.
