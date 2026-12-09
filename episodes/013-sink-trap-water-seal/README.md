@@ -58,6 +58,10 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-09): no reviewer,
 - The hook says what the bend is for: it can also happen to catch a dropped ring, but that is not its job.
 
 ## QA record
-- Automated checks: …
+- Automated checks (final build, 2026-12-09, ElevenLabs "Tyler", one take): ALL AUTOMATED CHECKS PASSED — 30.83 s,
+  198.5 wpm (102 words), -14.3 LUFS / -1.8 dBTP, 41/41 captions in sync, speech recogniser 100%; every line heard
+  word-for-word in the take.
 - Fact review: none (owner's automatic flow)
-- Frames looked at: …
+- Frames looked at: stills while building the scene (one fix round: steel sink so the wordmark stays readable, a
+  yellow line tracing the U); a draft contact sheet before the paid take; the final's last contact sheet; thumbnail
+  (hook moment, no reveal).
