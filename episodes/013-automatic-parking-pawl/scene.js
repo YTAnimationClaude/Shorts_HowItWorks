@@ -171,8 +171,9 @@ export default {
     const W1 = 0.42;                               // slow roll at the loop point (rad/s)
 
     // hook: the rod finishes its stroke on "brake"; the gap is centred under the pawl's tooth at that moment
-    const rodHook = (t) => lerp(R_NEAR, R_IN, ramp(t, tBrakeH - 0.22, tBrakeH + 0.12, 'inOut'));
-    const PHI_H = PHI_GAP + 0.04 + W1 * tBrakeH;
+    const tAtH = cue('hook:all');
+    const rodHook = (t) => lerp(R_NEAR, R_IN, ramp(t, tAtH - 0.1, tAtH + 0.16, 'inOut'));
+    const PHI_H = PHI_GAP + 0.04 + W1 * tAtH;
     const phiFreeHook = (t) => PHI_H - W1 * t;
     const LH = lockPhase(phiFreeHook, rodHook, 0, T.part);
     // part / problem: rod out, the gear and the wheel turn freely
@@ -446,7 +447,7 @@ export default {
 
       // push arrow on the rod (outside the gearbox): yellow while you shift
       let pa = 0;
-      if (t < T.part) pa = window01(t, -1, tBrakeH + 0.35, 0.1, 0.25);
+      if (t < T.part) pa = window01(t, -1, tAtH + 0.35, 0.1, 0.25);
       else if (t >= T.pawl && t < T.payoff) pa = window01(t, tPush - 0.15, tDrops + 0.4, 0.15, 0.25);
       else if (t >= T.twist && t < T.snap) pa = window01(t, T.twist + 0.05, tPressing + 0.3, 0.15, 0.25);
       else if (t >= T.loop) pa = window01(t, tShiftL - 0.15, T.end + 1, 0.15, 0.1);
@@ -487,7 +488,7 @@ export default {
     const cutWhoosh = (t) => SND(t - 0.16, 'whoosh', -11, { dur: 0.45 });
     SND(0.0, 'shimmer', -8);
     SND(0.05, 'turn', -20, { dur: Math.max(0.3, tBrakeH - 0.3) });
-    SND(tBrakeH - 0.22, 'slide', -15, { dur: 0.3 });              // the rod drives the wedge in
+    SND(tAtH - 0.06, 'slide', -21, { dur: 0.16 });                // the rod drives the wedge in
     SND(tLockH + 0.02, 'clunk', -10, { pitch: 1.05 });           // the pawl's tooth meets the gear
     cutWhoosh(T.part);
     SND(T.part + 0.1, 'turn', -17, { dur: T.problem - T.part - 0.3 });

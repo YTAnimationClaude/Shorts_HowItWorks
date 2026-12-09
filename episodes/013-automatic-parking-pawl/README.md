@@ -61,7 +61,16 @@ Named parts in the narration: toothed wheel, parking pawl, spring (three).
   P position itself locks the gearbox.
 
 ## QA record
-- Automated checks: (filled after the final build)
+- Automated checks (final build, 2026-12-09, ElevenLabs "Tyler", one take, every line heard word-for-word by the narrate
+  step): 29.80 s, 195 wpm (97 words, Tyler's natural pace), -14.4 LUFS / -1.8 dBTP, 40/40 captions in sync, loop, motion,
+  captions safe, format all PASS. **speech_in_mix FAIL at 96.9 % (needs 97 %)**, homophones only: the recogniser writes
+  "pole" for "pawl" (twice; it does so on the voice track alone too) and, with the music bed under it, "break" for
+  "brake" (the voice track alone is heard as "brake", 97.9 %; removing every hook effect did not change it, so it is the
+  standard music bed, not this episode's mix). The words are spoken correctly. Kept per `ideas/AUTOMATION.md` step 5
+  (one take, never a second), as for episode 005; flagged on the Idea Board card.
+- Audio fix (no new take): the take had a sharp "p" burst at the end of "keeps" (21.74 s) that the AAC encode pushed to
+  +0.5 dBTP; that 50 ms was lowered 6 dB in `build/voice.wav` (the original take is on branch
+  `voice/013-automatic-parking-pawl`). The hook's clunk was moved off the word "brake" onto "all".
 - Fact review: none (owner's automatic flow, 2026-12-05)
 - Frames looked at: stills while building (one fix round: the pawl's turning direction was reversed, close shots widened,
-  the shift arrow moved inside the frame).
+  the shift arrow moved onto the rod); the draft contact sheets before the paid take; the final contact sheet.
