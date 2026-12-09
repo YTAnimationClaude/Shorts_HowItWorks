@@ -10,8 +10,8 @@ Collection `ideas`, one document per idea, id = the idea's **slug** (lowercase l
 | Field | Who writes it | Meaning |
 |---|---|---|
 | `title` | Claude | Working title, as it could appear on YouTube; never gives away the reveal |
-| `summary` | Claude | **Required.** 2 to 4 plain sentences that explain the idea on their own: the everyday object, the clever trick inside it, and what the cutaway shows |
-| `hook` | Claude | The first spoken line: one short, concrete, surprising claim, written like a title |
+| `summary` | Claude | **Required.** 2 to 4 plain sentences that explain the idea on their own: the everyday object, the clever trick inside it, and what the cutaway shows. Written so an 11-year-old gets it: the trick in three steps at most, at most three named parts |
+| `hook` | Claude | The first spoken line: names the object in its first three words and makes one claim that sounds wrong or shows a stake, 10 words or fewer, no part names (`docs/SCRIPT_GUIDE.md`, "Strong hook, easy explanation", 2026-12-09) |
 | `reveal` | Claude | The aha, held to the last line |
 | `why` | Claude | Why it can work, in one line, from the channel's data where there is some |
 | `seconds` | Claude | Expected length |

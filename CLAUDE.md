@@ -57,7 +57,7 @@ What "the same standard" means in numbers (the pilot's own):
 | Pace | 191 wpm (Brian) / 184 wpm (free voice) | 175–195 |
 | Shots | 9, joined by 6 whip-pans between 2 sets | a new shot or clear move every 3–5 s |
 | Visual events | one every 1.5–2.5 s, none longer than 2.5 s apart | same |
-| Named parts / labels | 5 labels, at most 2 at once | ≤ 5 |
+| Named parts / labels | 5 labels, at most 2 at once | ≤ 5 labels; ≤ 3 parts named in the narration (2026-12-09) |
 | Captions | 44 cards of 1–3 words | same style, auto-generated |
 | Sound | 102 effects from the palette, music 16.5 LU under the voice | same recipe |
 | Master | -14.0 LUFS, -2.0 dBTP | -14 ±1 LUFS, ≤ -1 dBTP |
@@ -140,6 +140,11 @@ Read in this order before starting an episode (after `docs/RUNBOOK.md`):
   part doing something it does not do. A reviewer subagent (`docs/REVIEWER_BRIEF.md`) fact-checks the
   draft before the final render.
 - **One idea.** One object, one mechanism, one payoff. If the script needs "also", cut it.
+- **Strong hook, easy explanation** (owner, 2026-12-09: "hook needs to be stronger and explanations a bit
+  easier, sometimes they get complicated"). The hook names the object and makes one claim that sounds wrong
+  or shows a stake, in 10 words or fewer. An 11-year-old understands every sentence on one hearing: at most
+  three named parts in the narration, one action per sentence, no positions described in words, the
+  mechanism in three steps at most. Full rule: `docs/SCRIPT_GUIDE.md`, "Strong hook, easy explanation".
 - **The stage never changes.** Same studio, same palette, same fonts, same caption style, same sound
   palette (`engine/brand.js`, `engine/stage.js`, `pipeline/sfx.py`, `pipeline/music.py`). Per-episode
   restyling is not allowed; improve the brand files for all episodes or not at all.
