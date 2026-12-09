@@ -1,0 +1,29 @@
+{
+  "id": "013-fire-extinguisher-dip-tube",
+  "title": "Why extinguishers fail upside down",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "lines": [
+    { "id": "hook", "text": "Your fire extinguisher doesn't work upside down. It just hisses.",
+      "emph": { "upside down": "accent", "hisses": "air" } },
+    { "id": "part", "text": "Inside is just powder, with gas squeezed in on top, pushing down hard.",
+      "emph": { "powder": "hot", "gas": "air", "pushing down": "air" } },
+    { "id": "sealed", "text": "Until you squeeze the handle, the top stays sealed, so nothing moves.",
+      "emph": { "handle": "accent", "sealed": "stop" } },
+    { "id": "tube", "text": "But a long tube reaches all the way down into the powder.",
+      "emph": { "tube": "cold", "powder": "hot" } },
+    { "id": "open", "text": "Squeeze, and the top opens.",
+      "emph": { "opens": "go" } },
+    { "id": "push", "text": "The gas presses down, and the powder's only way out is up the tube.",
+      "emph": { "gas": "air", "presses down": "air", "up the tube": "cold" } },
+    { "id": "payoff", "text": "Powder blasts out.",
+      "emph": { "blasts out": "hot" } },
+    { "id": "flip", "text": "Flip it over, and the powder falls away from the tube's end.",
+      "emph": { "falls away": "hot", "tube's end": "accent" } },
+    { "id": "gas", "text": "Now the tube's end sits in gas, so only gas comes out.",
+      "emph": { "gas": "air", "only gas": "air" } },
+    { "id": "loop", "text": "So keep it upright, because", "gap_after": 0.0,
+      "emph": { "upright": "accent" } }
+  ]
+}
