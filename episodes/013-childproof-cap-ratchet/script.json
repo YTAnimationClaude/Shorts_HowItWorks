@@ -1,0 +1,19 @@
+{
+  "id": "013-childproof-cap-ratchet",
+  "title": "Why you have to push to open this cap",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.3,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "Your medicine cap isn't broken. It's spinning on purpose.", "emph": { "purpose": "accent" } },
+    { "id": "part",    "text": "It's really two caps. Only the inner cap is screwed onto the bottle.", "emph": { "two caps": "accent", "inner cap": "cold" } },
+    { "id": "problem", "text": "The outer cap, the one you grip, sits on top, free to spin.", "emph": { "outer cap": "hot", "spin": "accent" } },
+    { "id": "slip",    "text": "Twist it, and the slanted teeth between the caps slide up and over each other.", "emph": { "slanted teeth": "accent" } },
+    { "id": "click",   "text": "The outer cap lifts, slips, and clicks back down.", "emph": { "slips": "stop" } },
+    { "id": "press",   "text": "Press down, and the teeth can't lift anymore. They lock together.", "emph": { "press down": "accent", "lock together": "go" } },
+    { "id": "payoff",  "text": "Now both caps turn as one, and the bottle opens.", "emph": { "as one": "go", "opens": "go" } },
+    { "id": "twist",   "text": "A small child can push, or twist. Doing both at once is the hard part.", "emph": { "push": "accent", "twist": "accent", "both at once": "accent" } },
+    { "id": "loop",    "text": "So when your cap just clicks and spins,", "gap_after": 0.0 }
+  ]
+}

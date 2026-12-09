@@ -1,0 +1,11 @@
+{
+  "title": "Why you have to push to open this cap",
+  "description": "A child-resistant medicine cap is two caps. Twisted alone, slanted teeth between them just ride over each other and click; pushed down, the teeth lock and both caps turn together.",
+  "hashtags": ["#howitworks", "#engineering", "#design"],
+  "sources": [
+    "Wikipedia, \"Child-resistant packaging\" (push-and-turn closures: a two-part cap that only unscrews when pressed down while turned) — https://en.wikipedia.org/wiki/Child-resistant_packaging",
+    "US Consumer Product Safety Commission, Poison Prevention Packaging Act guidance (special packaging that is hard for children under five to open but not hard for adults) — https://www.cpsc.gov/Business--Manufacturing/Business-Education/Poison-Prevention-Packaging"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Child-resistant packaging\"; US CPSC, Poison Prevention Packaging Act guidance. Simplified: the teeth are drawn much bigger and fewer than on a real cap, the thread is drawn as one raised ridge on the neck, and many push-and-turn caps use extra lugs for the push; the idea is the same: twist alone and the outer cap slips, push and twist and it grips.",
+  "thumbnail": { "cue": "hook:spinning", "offset": 0.0 }
+}
