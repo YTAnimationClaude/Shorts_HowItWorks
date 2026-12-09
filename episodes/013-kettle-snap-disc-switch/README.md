@@ -56,5 +56,9 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-09): no reviewer,
 - "Many kettles then keep boiling": not every model; some have a second sensor or a lid switch.
 
 ## QA record
-- Automated checks: …
-- Frames looked at: …
+- Automated checks (final, ElevenLabs Tyler, one take, every line heard word-for-word): ALL AUTOMATED CHECKS PASSED —
+  32.53 s, 101 words, 186 wpm, -14.3 LUFS / -1.7 dBTP, 44/44 caption cards in sync, speech in mix 100 %.
+  The recogniser spells the word "disk" for one voice and "disc" for the other; `pipeline/qa.py` now counts the two
+  spellings as one word (the text uses the US "disk").
+- Frames looked at: stills every 0.5 s while building; draft and final contact sheets and the thumbnail (no reviewer:
+  automatic flow).
