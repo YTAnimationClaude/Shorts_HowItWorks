@@ -1,0 +1,19 @@
+{
+  "id": "013-automatic-parking-pawl",
+  "title": "What Park really does in your car",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.3,
+  "lines": [
+    { "id": "hook", "text": "Your car's Park setting isn't a brake at all.", "emph": { "isn't a brake": "accent" } },
+    { "id": "part", "text": "Inside the gearbox, a toothed wheel turns every time your wheels turn.", "emph": { "toothed wheel": "cold" } },
+    { "id": "problem", "text": "In Neutral, nothing holds it, so the car rolls freely.", "emph": { "rolls freely": "go" } },
+    { "id": "pawl", "text": "Shift into Park, and you push a small metal finger: the parking pawl.", "emph": { "metal finger": "hot", "parking pawl": "hot" } },
+    { "id": "drop", "text": "It drops into a gap between two teeth.", "emph": { "gap": "accent" } },
+    { "id": "payoff", "text": "The wheel is trapped. Your car can't roll.", "emph": { "trapped": "stop", "can't roll": "stop" } },
+    { "id": "twist", "text": "If the pawl hits a tooth instead, a spring keeps it pressing.", "emph": { "tooth": "accent", "spring": "air" } },
+    { "id": "snap", "text": "The car rolls a little, and it snaps into the next gap.", "emph": { "snaps": "accent" } },
+    { "id": "clunk", "text": "That's the clunk you sometimes feel.", "emph": { "clunk": "accent" } },
+    { "id": "loop", "text": "So every time you shift into Park,", "gap_after": 0.0 }
+  ]
+}
