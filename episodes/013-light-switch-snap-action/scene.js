@@ -172,7 +172,7 @@ export default {
 
       // annotations
       M.fingerMat = emis(C.accent);
-      M.finger = P.arrow(M.fingerMat, { shaft: 0.03, head: 0.08, headLength: 0.16 }); M.finger.renderOrder = 12; scene.add(M.finger);
+      M.finger = P.arrow(M.fingerMat, { shaft: 0.036, head: 0.095, headLength: 0.19 }); M.finger.renderOrder = 12; scene.add(M.finger);
       M.backMat = emis(C.stop);
       M.back = P.arrow(M.backMat, { shaft: 0.028, head: 0.075, headLength: 0.15 }); M.back.renderOrder = 12; scene.add(M.back);
       M.shoveMat = emis(C.hot);
@@ -233,11 +233,11 @@ export default {
     overlay.label({ text: 'Middle', color: C.accent, anchor: () => new THREE.Vector3(-0.5, 0, 0.3), at: [330, 470], from: cue('middle:middle') - 0.1, to: cue('snap:way') });
 
     // ------------------------------------------------------------------ camera
-    const W0 = { center: [-0.45, 0, 0], width: 3.5, az: 58, el: 12 };
+    const W0 = { center: [-0.45, 0, 0], width: 3.5, az: 44, el: 12 };
     const shots = [
       [0, W0],
-      [cue('hook:finger'), { center: [-0.4, -0.05, 0], width: 3.2, az: 50, el: 11 }, 'inOut'],
-      ...whipOut(T.inside, { center: [-0.4, -0.05, 0], width: 3.1, az: 46, el: 11 }, -40),
+      [cue('hook:finger'), { center: [-0.4, -0.05, 0], width: 3.2, az: 38, el: 11 }, 'inOut'],
+      ...whipOut(T.inside, { center: [-0.4, -0.05, 0], width: 3.1, az: 36, el: 11 }, -40),
       ...whipIn(T.inside, { center: [-0.62, 0, 0], width: 3.4, az: 18, el: 8 }, 45),
       [cue('inside:metal'), { center: [-0.72, 0, 0], width: 3.1, az: 10, el: 7 }, 'inOut'],
       [cue('inside.end'), { center: [-0.75, -0.05, 0], width: 3.0, az: 6, el: 7 }, 'linear'],
@@ -251,9 +251,9 @@ export default {
       [T.click + 0.1, { center: [-0.52, -0.05, 0], width: 3.25, az: -16, el: 8 }, 'linear'],
       [cue('click:instant'), { center: [-1.15, -0.5, 0], width: 2.0, az: 14, el: 9 }, 'inOut'],
       ...whipOut(T.twist, { center: [-1.13, -0.48, 0], width: 2.05, az: 22, el: 9 }, 40),
-      ...whipIn(T.twist, { center: [-0.4, -0.05, 0], width: 3.1, az: 64, el: 10 }, -45),
-      [tFall, { center: [-0.42, -0.02, 0], width: 3.2, az: 58, el: 11 }, 'linear'],
-      [cue('loop'), { center: [-0.42, 0, 0], width: 3.3, az: 54, el: 12 }, 'linear'],
+      ...whipIn(T.twist, { center: [-0.35, -0.08, 0], width: 2.9, az: 36, el: 9 }, -45),
+      [tFall, { center: [-0.38, -0.05, 0], width: 3.0, az: 40, el: 10 }, 'linear'],
+      [cue('loop'), { center: [-0.42, 0, 0], width: 3.3, az: 42, el: 12 }, 'linear'],
       [T.end, W0, 'inOut'],
     ];
     assertShotOrder(shots);
@@ -307,9 +307,9 @@ export default {
           gap = lerp(0.3, 0.14, ramp(t, cue('loop:every'), T.end, 'inOut'));
         }
         const p = paddlePt(f, half);
-        const dir = new THREE.Vector3(0.8, 0.32 * half, 0.3).normalize();
+        const dir = new THREE.Vector3(0.8, 0.3 * half, 0.45).normalize();
         const tipP = new THREE.Vector3(...p).addScaledVector(dir, 0.02 + gap);
-        M.finger.setFromTo(tipP.clone().addScaledVector(dir, 0.6), tipP, 1);
+        M.finger.setFromTo(tipP.clone().addScaledVector(dir, 0.75), tipP, 1);
         M.fingerMat.opacity = a; M.finger.visible = a > 0.01;
       }
 
@@ -317,10 +317,10 @@ export default {
       {
         const top = paddlePt(th, 1);
         const ba = window01(t, cue('back:fights') - 0.05, cue('middle') + 0.15, 0.2, 0.25) * (sec ? 1 : 0);
-        M.back.setFromTo([top[0] + 0.06, top[1] + 0.12, 0.3], [top[0] + 0.52, top[1] + 0.12, 0.3], ramp(t, cue('back:fights') - 0.05, cue('back:fights') + 0.3, 'outCubic'));
+        M.back.setFromTo([top[0] + 0.02, top[1] - 0.3, 0.3], [top[0] + 0.48, top[1] - 0.3, 0.3], ramp(t, cue('back:fights') - 0.05, cue('back:fights') + 0.3, 'outCubic'));
         M.backMat.opacity = ba; M.back.visible = ba > 0.01;
         const sa = window01(t, cue('snap:other') - 0.1, cue('snap:flip') + 0.3, 0.2, 0.3) * (sec ? 1 : 0);
-        M.shove.setFromTo([top[0] + 0.5, top[1] + 0.12, 0.3], [top[0] + 0.04, top[1] + 0.12, 0.3], ramp(t, cue('snap:other') - 0.1, cue('snap:other') + 0.25, 'outCubic'));
+        M.shove.setFromTo([top[0] + 0.5, top[1] - 0.3, 0.3], [top[0] + 0.02, top[1] - 0.3, 0.3], ramp(t, cue('snap:other') - 0.1, cue('snap:other') + 0.25, 'outCubic'));
         M.shoveMat.opacity = sa; M.shove.visible = sa > 0.01;
       }
 
