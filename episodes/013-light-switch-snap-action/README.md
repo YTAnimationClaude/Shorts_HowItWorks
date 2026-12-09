@@ -58,3 +58,7 @@ sound track come from the same scan.
 - The spark on the "slowly" line shows what would happen, not something the real switch does.
 
 ## QA record
+- Automated checks: ALL AUTOMATED CHECKS PASSED (final, Tyler): 33.70 s, 179.8 wpm, -14.3 LUFS / -1.7 dBTP, 41/41 captions in sync, loop diff 0.23
+- Voice: one ElevenLabs take (Tyler, 527 characters), every line heard word-for-word; take on branch `voice/013-light-switch-snap-action`
+- Fact review: none (owner's automatic flow, 2026-12-05)
+- Frames looked at: stills while building, the draft contact sheets (one fix round: room-view angle, arrows separated), the final contact sheets and the thumbnail
