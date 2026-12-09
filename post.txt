@@ -1,0 +1,12 @@
+TITLE
+Why extinguishers fail upside down
+
+DESCRIPTION
+A fire extinguisher has no pump. Gas squeezed in above the powder presses down on it, and a tube that reaches to the bottom is the powder's only way out. Turn it upside down, and the tube's end sits in the gas, so only gas comes out.
+
+Sources: Wikipedia, "Fire extinguisher": stored-pressure extinguishers keep the agent and the expellant gas (usually nitrogen) in one cylinder; the agent is discharged through a siphon tube reaching to the bottom — https://en.wikipedia.org/wiki/Fire_extinguisher; NFPA 10, "Standard for Portable Fire Extinguishers", and manufacturers' operating manuals: extinguishers are operated upright; held inverted, a dip-tube extinguisher releases only its expellant gas — https://www.nfpa.org/codes-and-standards/nfpa-10-standard-development/10
+
+#howitworks #engineering #safety
+
+PINNED COMMENT
+Sources: Wikipedia "Fire extinguisher"; NFPA 10 and manufacturers' manuals. Simplified: shown is the common stored-pressure powder extinguisher; the gauge, safety pin, valve spring and seals are left out, the valve, tube and hose are drawn bigger than life, and the powder slides as one block when it turns over.
