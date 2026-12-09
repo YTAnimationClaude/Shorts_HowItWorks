@@ -35,7 +35,7 @@
       175,
       195
     ],
-    "pace_unmeasured": "Tyler's pace on a script is not measured yet (no test take: zero credits). The first Tyler video must report its measured wpm (narrate prints it; timings.json 'wpm') and record it here under 'first_use'. If it is outside 175–195, the only fix is one light time-domain adjustment of the same take (re-spacing the line gaps, as done on 010 and 012), never a second take.",
+    "pace": "Tyler's natural pace is approved by the owner as it is (2026-12-09: \"Its fine his speed is fine dont worry\"): no speed-up or slow-down for pace (pauses trimmed as usual); the 175–195 wpm range no longer forces an adjustment for Tyler. The word count stays 95–110.",
     "credits_per_character": 1.0,
     "credits_note": "Brian was billed 238 credits for 539 characters on the pilot. Expect a similar rate; confirm on the first Tyler video.",
     "preview_url": "https://api.elevenlabs.io/v1/voices/rPMkKgdwgIwqv4fXgR6N",

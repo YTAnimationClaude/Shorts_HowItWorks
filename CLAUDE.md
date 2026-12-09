@@ -57,7 +57,7 @@ What "the same standard" means in numbers (the pilot's own):
 |---|---|---|
 | Length | 33.6 s | 28–36 s |
 | Script | 107 words, 8 lines | 95–110 words |
-| Pace | 191 wpm (Brian) / 184 wpm (free voice); Tyler not yet measured | 175–195 |
+| Pace | 191 wpm (Brian) / 184 wpm (free voice) | 175–195; Tyler's natural pace approved as it is (2026-12-09) |
 | Shots | 9, joined by 6 whip-pans between 2 sets | a new shot or clear move every 3–5 s |
 | Visual events | one every 1.5–2.5 s, none longer than 2.5 s apart | same |
 | Named parts / labels | 5 labels, at most 2 at once | ≤ 5 labels; ≤ 3 parts named in the narration (2026-12-09) |
@@ -66,12 +66,10 @@ What "the same standard" means in numbers (the pilot's own):
 | Master | -14.0 LUFS, -2.0 dBTP | -14 ±1 LUFS, ≤ -1 dBTP |
 | Hook card | 5 words, one in yellow | 3–5 words |
 
-**Tyler's pace (2026-12-09).** Tyler has not voiced a script yet; nothing was generated to measure him. The
-first video voiced with Tyler must check its measured pace (`narrate` prints it; `build/timings.json` →
-`wpm`), report it in its hand-over (or the idea's `error`/notes in an automatic session), and record it in
-`channel/voice.json` → `paid` → `first_use`. If it is outside 175–195, the existing rule holds: at most one
-light time-domain adjustment of the same take (re-spacing the line gaps, as on 010 and 012), never a second
-take and never a settings change for one episode.
+**Tyler's pace (owner, 2026-12-09: "Its fine his speed is fine dont worry").** Tyler's natural pace is
+approved as it is: no speed-up or slow-down for pace (pauses trimmed as usual), and the 175–195 wpm range no
+longer forces an adjustment for Tyler. The word count stays 95–110. Never a second take and never a settings
+change for one episode.
 
 How it was made, and how every video is made (`docs/RUNBOOK.md` has the commands):
 

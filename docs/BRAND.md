@@ -59,8 +59,9 @@ fire sprinkler bulb, train wheels (why they are cones), bicycle freewheel, click
     used: stability 0.5, similarity 0.75, style 0, speaker boost on, speed 1.0. Young, American, clear,
     matter-of-fact: a guy explaining something to camera. The owner's words: "Ok 8 tyler" (row 8 of
     branch `voice-samples-2`).
-    - Pace: not measured on a script yet. The first Tyler video reports its wpm (see `CLAUDE.md`, "Tyler's
-      pace"); outside 175–195 the only fix is one light time-domain adjustment of the same take.
+    - Pace: Tyler's natural pace is approved by the owner as it is (2026-12-09, "Its fine his speed is
+      fine dont worry"): no speed-up or slow-down for pace (pauses trimmed as usual); the 175–195 wpm range
+      no longer forces an adjustment for Tyler. The word count stays 95–110.
     - A library voice can be withdrawn by its owner. If a call fails with voice-not-found, stop and tell
       the owner; do not substitute another voice.
     - Cost: Brian's pilot (539 characters) was billed 238 credits; expect about the same.
