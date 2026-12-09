@@ -1,0 +1,716 @@
+{
+ "episode": "013-padlock-shackle-snap",
+ "fps": 30,
+ "frames": 907,
+ "duration": 30.233333333333334,
+ "words": 97,
+ "wpm": 192.5,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.15,
+  "hook:your": 0.0,
+  "hook:padlock's": 0.16,
+  "hook:key": 0.74,
+  "hook:has": 0.96,
+  "hook:never": 1.22,
+  "hook:once": 1.42,
+  "hook:locked": 1.68,
+  "hook:it": 1.96,
+  "part": 2.45,
+  "part.end": 8.17,
+  "part:inside": 2.45,
+  "part:a": 3.15,
+  "part:spring": 3.23,
+  "part:presses": 3.61,
+  "part:a#2": 4.19,
+  "part:little": 4.51,
+  "part:steel": 4.77,
+  "part:bar": 5.21,
+  "part:against": 5.77,
+  "part:the": 6.23,
+  "part:shackle": 6.49,
+  "part:the#2": 7.49,
+  "part:latch": 7.71,
+  "problem": 8.47,
+  "problem.end": 12.04,
+  "problem:so": 8.47,
+  "problem:when": 8.73,
+  "problem:you": 9.11,
+  "problem:push": 9.29,
+  "problem:the": 9.47,
+  "problem:shackle": 9.69,
+  "problem:down": 10.03,
+  "problem:the#2": 10.89,
+  "problem:latch": 10.99,
+  "problem:is": 11.27,
+  "problem:in": 11.55,
+  "problem:the#3": 11.69,
+  "problem:way": 11.79,
+  "slope": 12.34,
+  "slope.end": 15.86,
+  "slope:but": 12.34,
+  "slope:the": 12.54,
+  "slope:latch": 12.86,
+  "slope:has": 13.06,
+  "slope:a": 13.24,
+  "slope:sloped": 13.4,
+  "slope:face": 13.74,
+  "slope:so": 14.34,
+  "slope:the#2": 14.5,
+  "slope:shackle": 14.64,
+  "slope:shoves": 15.04,
+  "slope:it": 15.34,
+  "slope:aside": 15.46,
+  "snap": 16.16,
+  "snap.end": 19.78,
+  "snap:then": 16.16,
+  "snap:a": 16.32,
+  "snap:notch": 16.56,
+  "snap:in": 16.76,
+  "snap:the": 16.94,
+  "snap:shackle": 17.02,
+  "snap:reaches": 17.38,
+  "snap:it": 17.64,
+  "snap:and": 18.2,
+  "snap:the#2": 18.28,
+  "snap:spring": 18.4,
+  "snap:snaps": 18.7,
+  "snap:the#3": 19.1,
+  "snap:latch": 19.34,
+  "snap:in#2": 19.54,
+  "payoff": 20.08,
+  "payoff.end": 20.84,
+  "payoff:click": 20.08,
+  "payoff:it's": 20.54,
+  "payoff:locked": 20.64,
+  "twist": 21.14,
+  "twist.end": 24.99,
+  "twist:pull": 21.14,
+  "twist:up": 21.28,
+  "twist:as": 21.42,
+  "twist:hard": 21.56,
+  "twist:as#2": 21.7,
+  "twist:you": 21.8,
+  "twist:like": 21.88,
+  "twist:this": 22.64,
+  "twist:side": 22.78,
+  "twist:has": 23.06,
+  "twist:no": 23.32,
+  "twist:slope": 23.58,
+  "twist:so": 24.04,
+  "twist:nothing": 24.22,
+  "twist:moves": 24.56,
+  "key": 25.29,
+  "key.end": 27.67,
+  "key:only": 25.29,
+  "key:turning": 25.51,
+  "key:the": 25.75,
+  "key:key": 25.99,
+  "key:drags": 26.21,
+  "key:the#2": 26.73,
+  "key:latch": 26.87,
+  "key:back": 27.11,
+  "key:out": 27.37,
+  "loop": 27.97,
+  "loop.end": 30.22,
+  "loop:so": 27.97,
+  "loop:in": 28.25,
+  "loop:all": 28.89,
+  "loop:the": 29.13,
+  "loop:years": 29.29,
+  "loop:you've": 29.49,
+  "loop:used": 29.81,
+  "loop:it": 30.03
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your padlock's key has never once locked it.",
+   "start": 0.0,
+   "end": 2.15,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "text": "padlock's",
+     "start": 0.16,
+     "end": 0.74
+    },
+    {
+     "text": "key",
+     "start": 0.74,
+     "end": 0.96
+    },
+    {
+     "text": "has",
+     "start": 0.96,
+     "end": 1.22
+    },
+    {
+     "text": "never",
+     "start": 1.22,
+     "end": 1.42
+    },
+    {
+     "text": "once",
+     "start": 1.42,
+     "end": 1.68
+    },
+    {
+     "text": "locked",
+     "start": 1.68,
+     "end": 1.96
+    },
+    {
+     "text": "it.",
+     "start": 1.96,
+     "end": 2.12
+    }
+   ],
+   "emph": {
+    "never once": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Inside, a spring presses a little steel bar against the shackle: the latch.",
+   "start": 2.45,
+   "end": 8.17,
+   "words": [
+    {
+     "text": "Inside,",
+     "start": 2.45,
+     "end": 2.85
+    },
+    {
+     "text": "a",
+     "start": 3.15,
+     "end": 3.23
+    },
+    {
+     "text": "spring",
+     "start": 3.23,
+     "end": 3.61
+    },
+    {
+     "text": "presses",
+     "start": 3.61,
+     "end": 4.19
+    },
+    {
+     "text": "a",
+     "start": 4.19,
+     "end": 4.51
+    },
+    {
+     "text": "little",
+     "start": 4.51,
+     "end": 4.77
+    },
+    {
+     "text": "steel",
+     "start": 4.77,
+     "end": 5.21
+    },
+    {
+     "text": "bar",
+     "start": 5.21,
+     "end": 5.77
+    },
+    {
+     "text": "against",
+     "start": 5.77,
+     "end": 6.23
+    },
+    {
+     "text": "the",
+     "start": 6.23,
+     "end": 6.49
+    },
+    {
+     "text": "shackle:",
+     "start": 6.49,
+     "end": 6.93
+    },
+    {
+     "text": "the",
+     "start": 7.49,
+     "end": 7.71
+    },
+    {
+     "text": "latch.",
+     "start": 7.71,
+     "end": 7.97
+    }
+   ],
+   "emph": {
+    "shackle": "hot",
+    "latch": "cold"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "So when you push the shackle down, the latch is in the way.",
+   "start": 8.47,
+   "end": 12.04,
+   "words": [
+    {
+     "text": "So",
+     "start": 8.47,
+     "end": 8.73
+    },
+    {
+     "text": "when",
+     "start": 8.73,
+     "end": 9.11
+    },
+    {
+     "text": "you",
+     "start": 9.11,
+     "end": 9.29
+    },
+    {
+     "text": "push",
+     "start": 9.29,
+     "end": 9.47
+    },
+    {
+     "text": "the",
+     "start": 9.47,
+     "end": 9.69
+    },
+    {
+     "text": "shackle",
+     "start": 9.69,
+     "end": 10.03
+    },
+    {
+     "text": "down,",
+     "start": 10.03,
+     "end": 10.41
+    },
+    {
+     "text": "the",
+     "start": 10.89,
+     "end": 10.99
+    },
+    {
+     "text": "latch",
+     "start": 10.99,
+     "end": 11.27
+    },
+    {
+     "text": "is",
+     "start": 11.27,
+     "end": 11.55
+    },
+    {
+     "text": "in",
+     "start": 11.55,
+     "end": 11.69
+    },
+    {
+     "text": "the",
+     "start": 11.69,
+     "end": 11.79
+    },
+    {
+     "text": "way.",
+     "start": 11.79,
+     "end": 12.01
+    }
+   ],
+   "emph": {
+    "shackle": "hot",
+    "in the way": "accent"
+   }
+  },
+  {
+   "id": "slope",
+   "text": "But the latch has a sloped face, so the shackle shoves it aside.",
+   "start": 12.34,
+   "end": 15.86,
+   "words": [
+    {
+     "text": "But",
+     "start": 12.34,
+     "end": 12.54
+    },
+    {
+     "text": "the",
+     "start": 12.54,
+     "end": 12.86
+    },
+    {
+     "text": "latch",
+     "start": 12.86,
+     "end": 13.06
+    },
+    {
+     "text": "has",
+     "start": 13.06,
+     "end": 13.24
+    },
+    {
+     "text": "a",
+     "start": 13.24,
+     "end": 13.4
+    },
+    {
+     "text": "sloped",
+     "start": 13.4,
+     "end": 13.74
+    },
+    {
+     "text": "face,",
+     "start": 13.74,
+     "end": 14.12
+    },
+    {
+     "text": "so",
+     "start": 14.34,
+     "end": 14.5
+    },
+    {
+     "text": "the",
+     "start": 14.5,
+     "end": 14.64
+    },
+    {
+     "text": "shackle",
+     "start": 14.64,
+     "end": 15.04
+    },
+    {
+     "text": "shoves",
+     "start": 15.04,
+     "end": 15.34
+    },
+    {
+     "text": "it",
+     "start": 15.34,
+     "end": 15.46
+    },
+    {
+     "text": "aside.",
+     "start": 15.46,
+     "end": 15.78
+    }
+   ],
+   "emph": {
+    "sloped face": "accent",
+    "shoves it aside": "hot"
+   }
+  },
+  {
+   "id": "snap",
+   "text": "Then a notch in the shackle reaches it, and the spring snaps the latch in.",
+   "start": 16.16,
+   "end": 19.78,
+   "words": [
+    {
+     "text": "Then",
+     "start": 16.16,
+     "end": 16.32
+    },
+    {
+     "text": "a",
+     "start": 16.32,
+     "end": 16.56
+    },
+    {
+     "text": "notch",
+     "start": 16.56,
+     "end": 16.76
+    },
+    {
+     "text": "in",
+     "start": 16.76,
+     "end": 16.94
+    },
+    {
+     "text": "the",
+     "start": 16.94,
+     "end": 17.02
+    },
+    {
+     "text": "shackle",
+     "start": 17.02,
+     "end": 17.38
+    },
+    {
+     "text": "reaches",
+     "start": 17.38,
+     "end": 17.64
+    },
+    {
+     "text": "it,",
+     "start": 17.64,
+     "end": 18.1
+    },
+    {
+     "text": "and",
+     "start": 18.2,
+     "end": 18.28
+    },
+    {
+     "text": "the",
+     "start": 18.28,
+     "end": 18.4
+    },
+    {
+     "text": "spring",
+     "start": 18.4,
+     "end": 18.7
+    },
+    {
+     "text": "snaps",
+     "start": 18.7,
+     "end": 19.1
+    },
+    {
+     "text": "the",
+     "start": 19.1,
+     "end": 19.34
+    },
+    {
+     "text": "latch",
+     "start": 19.34,
+     "end": 19.54
+    },
+    {
+     "text": "in.",
+     "start": 19.54,
+     "end": 19.76
+    }
+   ],
+   "emph": {
+    "notch": "accent",
+    "snaps": "cold"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Click. It's locked.",
+   "start": 20.08,
+   "end": 20.84,
+   "words": [
+    {
+     "text": "Click.",
+     "start": 20.08,
+     "end": 20.28
+    },
+    {
+     "text": "It's",
+     "start": 20.54,
+     "end": 20.64
+    },
+    {
+     "text": "locked.",
+     "start": 20.64,
+     "end": 20.82
+    }
+   ],
+   "emph": {
+    "click": "accent",
+    "locked": "accent"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Pull up as hard as you like. This side has no slope, so nothing moves.",
+   "start": 21.14,
+   "end": 24.99,
+   "words": [
+    {
+     "text": "Pull",
+     "start": 21.14,
+     "end": 21.28
+    },
+    {
+     "text": "up",
+     "start": 21.28,
+     "end": 21.42
+    },
+    {
+     "text": "as",
+     "start": 21.42,
+     "end": 21.56
+    },
+    {
+     "text": "hard",
+     "start": 21.56,
+     "end": 21.7
+    },
+    {
+     "text": "as",
+     "start": 21.7,
+     "end": 21.8
+    },
+    {
+     "text": "you",
+     "start": 21.8,
+     "end": 21.88
+    },
+    {
+     "text": "like.",
+     "start": 21.88,
+     "end": 22.12
+    },
+    {
+     "text": "This",
+     "start": 22.64,
+     "end": 22.78
+    },
+    {
+     "text": "side",
+     "start": 22.78,
+     "end": 23.06
+    },
+    {
+     "text": "has",
+     "start": 23.06,
+     "end": 23.32
+    },
+    {
+     "text": "no",
+     "start": 23.32,
+     "end": 23.58
+    },
+    {
+     "text": "slope,",
+     "start": 23.58,
+     "end": 23.94
+    },
+    {
+     "text": "so",
+     "start": 24.04,
+     "end": 24.22
+    },
+    {
+     "text": "nothing",
+     "start": 24.22,
+     "end": 24.56
+    },
+    {
+     "text": "moves.",
+     "start": 24.56,
+     "end": 24.86
+    }
+   ],
+   "emph": {
+    "no slope": "accent",
+    "nothing moves": "stop"
+   }
+  },
+  {
+   "id": "key",
+   "text": "Only turning the key drags the latch back out.",
+   "start": 25.29,
+   "end": 27.67,
+   "words": [
+    {
+     "text": "Only",
+     "start": 25.29,
+     "end": 25.51
+    },
+    {
+     "text": "turning",
+     "start": 25.51,
+     "end": 25.75
+    },
+    {
+     "text": "the",
+     "start": 25.75,
+     "end": 25.99
+    },
+    {
+     "text": "key",
+     "start": 25.99,
+     "end": 26.21
+    },
+    {
+     "text": "drags",
+     "start": 26.21,
+     "end": 26.73
+    },
+    {
+     "text": "the",
+     "start": 26.73,
+     "end": 26.87
+    },
+    {
+     "text": "latch",
+     "start": 26.87,
+     "end": 27.11
+    },
+    {
+     "text": "back",
+     "start": 27.11,
+     "end": 27.37
+    },
+    {
+     "text": "out.",
+     "start": 27.37,
+     "end": 27.61
+    }
+   ],
+   "emph": {
+    "key": "accent",
+    "back out": "go"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So in all the years you've used it,",
+   "start": 27.97,
+   "end": 30.22,
+   "words": [
+    {
+     "text": "So",
+     "start": 27.97,
+     "end": 28.25
+    },
+    {
+     "text": "in",
+     "start": 28.25,
+     "end": 28.89
+    },
+    {
+     "text": "all",
+     "start": 28.89,
+     "end": 29.13
+    },
+    {
+     "text": "the",
+     "start": 29.13,
+     "end": 29.29
+    },
+    {
+     "text": "years",
+     "start": 29.29,
+     "end": 29.49
+    },
+    {
+     "text": "you've",
+     "start": 29.49,
+     "end": 29.81
+    },
+    {
+     "text": "used",
+     "start": 29.81,
+     "end": 30.03
+    },
+    {
+     "text": "it,",
+     "start": 30.03,
+     "end": 30.19
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

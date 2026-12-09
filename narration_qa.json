@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "Your padlock's key has never once locked it.",
+  "heard": "Your padlock's key has never once locked it.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Inside, a spring presses a little steel bar against the shackle: the latch.",
+  "heard": "Inside, a spring presses a little steel bar against the shackle. The latch.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "So when you push the shackle down, the latch is in the way.",
+  "heard": "So when you push the shackle down, the latch is in the way.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "slope",
+  "script": "But the latch has a sloped face, so the shackle shoves it aside.",
+  "heard": "But the latch has a sloped face, so the shackle shoves it aside.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "snap",
+  "script": "Then a notch in the shackle reaches it, and the spring snaps the latch in.",
+  "heard": "Then a notch in the shackle reaches it, and the spring snaps the latch in.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Click. It's locked.",
+  "heard": "Click. It's locked.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Pull up as hard as you like. This side has no slope, so nothing moves.",
+  "heard": "Pull up as hard as you like. This side has no slope, so nothing moves.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "key",
+  "script": "Only turning the key drags the latch back out.",
+  "heard": "Only turning the key drags the latch back out.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So in all the years you've used it,",
+  "heard": "So in all the years you've used it,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
