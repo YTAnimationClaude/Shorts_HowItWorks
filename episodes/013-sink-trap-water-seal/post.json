@@ -1,0 +1,11 @@
+{
+  "title": "Why your sink pipe never empties",
+  "description": "The bend under your sink always keeps a little water in it, on purpose. That leftover water plugs the pipe like a cork, so gas from the sewer can't get up into your room.",
+  "hashtags": ["#howitworks", "#engineering", "#plumbing"],
+  "sources": [
+    "Wikipedia, \"Trap (plumbing)\" (the U-bend keeps a water seal that stops sewer gases entering the building; the seal can be lost by evaporation when a fixture is not used) — https://en.wikipedia.org/wiki/Trap_(plumbing)",
+    "HowStuffWorks, \"How Home Plumbing Works\" (the trap holds water after each use, which blocks sewer gas from coming back up the drain) — https://home.howstuffworks.com/home-improvement/plumbing/plumbing.htm"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Trap (plumbing)\"; HowStuffWorks \"How Home Plumbing Works\". Simplified: the trap and the wall pipe are drawn cut in half and see-through; the vent pipe that keeps the drain at air pressure is left out; drying out takes weeks and is shown in a few seconds; the gas is drawn as teal dots.",
+  "thumbnail": { "cue": "hook:lost", "offset": 0.0 }
+}

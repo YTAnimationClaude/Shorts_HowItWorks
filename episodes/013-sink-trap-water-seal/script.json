@@ -1,0 +1,20 @@
+{
+  "id": "013-sink-trap-water-seal",
+  "title": "Why your sink pipe never empties",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "Your sink's bent pipe isn't there to catch lost rings.", "emph": { "lost rings": "accent" } },
+    { "id": "part",    "text": "That U-shaped bend is called a trap, and it always holds water.", "emph": { "trap": "accent", "holds water": "cold" } },
+    { "id": "problem", "text": "Past the bend, the drain runs to the sewer, full of smelly gas.", "emph": { "smelly gas": "air" } },
+    { "id": "rush",    "text": "Empty the sink, and water rushes down through the bend.", "emph": { "rushes": "cold" } },
+    { "id": "stop",    "text": "When the flow stops, the last water can't climb back out.", "emph": { "can't climb": "accent" } },
+    { "id": "settle",  "text": "It settles in the bottom of the bend.", "emph": { "bottom": "accent" } },
+    { "id": "cork",    "text": "That leftover water plugs the pipe like a cork.", "emph": { "like a cork": "cold" } },
+    { "id": "payoff",  "text": "Sewer gas hits the water and stops.", "emph": { "stops": "stop" } },
+    { "id": "twist",   "text": "Leave a sink unused for weeks, and that water dries up. Then the smell gets in.", "emph": { "dries up": "stop", "smell gets in": "stop" } },
+    { "id": "loop",    "text": "So no matter what you've heard,", "gap_after": 0.0 }
+  ]
+}
