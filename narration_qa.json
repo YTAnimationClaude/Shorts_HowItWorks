@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "Your fire extinguisher doesn't work upside down. It just hisses.",
+  "heard": "Your fire extinguisher doesn't work upside down. It just hisses.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Inside is just powder, with gas squeezed in on top, pushing down hard.",
+  "heard": "Inside is just powder, with gas squeezed in on top, pushing down hard.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "sealed",
+  "script": "Until you squeeze the handle, the top stays sealed, so nothing moves.",
+  "heard": "Until you squeeze the handle, the top stays sealed, so nothing moves.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "tube",
+  "script": "But a long tube reaches all the way down into the powder.",
+  "heard": "But a long tube reaches all the way down into the powder.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "open",
+  "script": "Squeeze, and the top opens.",
+  "heard": "Squeeze, and the top opens.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "push",
+  "script": "The gas presses down, and the powder's only way out is up the tube.",
+  "heard": "The gas presses down, and the powder's only way out is up the tube.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Powder blasts out.",
+  "heard": "Powder blasts out.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "flip",
+  "script": "Flip it over, and the powder falls away from the tube's end.",
+  "heard": "Flip it over, and the powder falls away from the tube's end.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "gas",
+  "script": "Now the tube's end sits in gas, so only gas comes out.",
+  "heard": "Now the tube's end sits in gas, so only gas comes out.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So keep it upright, because",
+  "heard": "So keep it upright, because",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

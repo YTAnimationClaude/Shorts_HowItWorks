@@ -1,0 +1,739 @@
+{
+ "episode": "013-fire-extinguisher-dip-tube",
+ "fps": 30,
+ "frames": 911,
+ "duration": 30.366666666666667,
+ "words": 98,
+ "wpm": 193.6,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.63,
+  "hook:your": 0.0,
+  "hook:fire": 0.14,
+  "hook:extinguisher": 0.42,
+  "hook:doesn't": 1.04,
+  "hook:work": 1.46,
+  "hook:upside": 1.64,
+  "hook:down": 2.06,
+  "hook:it": 2.72,
+  "hook:just": 2.84,
+  "hook:hisses": 3.04,
+  "part": 3.83,
+  "part.end": 7.59,
+  "part:inside": 3.83,
+  "part:is": 4.21,
+  "part:just": 4.43,
+  "part:powder": 4.61,
+  "part:with": 5.15,
+  "part:gas": 5.25,
+  "part:squeezed": 5.53,
+  "part:in": 5.91,
+  "part:on": 6.11,
+  "part:top": 6.29,
+  "part:pushing": 6.77,
+  "part:down": 6.89,
+  "part:hard": 7.21,
+  "sealed": 7.79,
+  "sealed.end": 12.03,
+  "sealed:until": 7.79,
+  "sealed:you": 8.05,
+  "sealed:squeeze": 8.21,
+  "sealed:the": 8.49,
+  "sealed:handle": 8.73,
+  "sealed:the#2": 9.55,
+  "sealed:top": 9.69,
+  "sealed:stays": 9.93,
+  "sealed:sealed": 10.27,
+  "sealed:so": 10.93,
+  "sealed:nothing": 11.19,
+  "sealed:moves": 11.53,
+  "tube": 12.23,
+  "tube.end": 15.28,
+  "tube:but": 12.23,
+  "tube:a": 12.41,
+  "tube:long": 12.67,
+  "tube:tube": 12.95,
+  "tube:reaches": 13.33,
+  "tube:all": 13.69,
+  "tube:the": 14.03,
+  "tube:way": 14.15,
+  "tube:down": 14.31,
+  "tube:into": 14.55,
+  "tube:the#2": 14.81,
+  "tube:powder": 14.95,
+  "open": 15.48,
+  "open.end": 17.13,
+  "open:squeeze": 15.48,
+  "open:and": 16.2,
+  "open:the": 16.22,
+  "open:top": 16.34,
+  "open:opens": 16.52,
+  "push": 17.33,
+  "push.end": 20.98,
+  "push:the": 17.33,
+  "push:gas": 17.43,
+  "push:presses": 17.67,
+  "push:down": 18.03,
+  "push:and": 18.79,
+  "push:the#2": 18.85,
+  "push:powder's": 18.95,
+  "push:only": 19.39,
+  "push:way": 19.57,
+  "push:out": 19.85,
+  "push:is": 20.11,
+  "push:up": 20.33,
+  "push:the#3": 20.53,
+  "push:tube": 20.69,
+  "payoff": 21.18,
+  "payoff.end": 22.14,
+  "payoff:powder": 21.18,
+  "payoff:blasts": 21.44,
+  "payoff:out": 21.78,
+  "flip": 22.34,
+  "flip.end": 25.41,
+  "flip:flip": 22.34,
+  "flip:it": 22.48,
+  "flip:over": 22.6,
+  "flip:and": 23.18,
+  "flip:the": 23.26,
+  "flip:powder": 23.38,
+  "flip:falls": 23.66,
+  "flip:away": 23.98,
+  "flip:from": 24.32,
+  "flip:the#2": 24.52,
+  "flip:tube's": 24.68,
+  "flip:end": 25.12,
+  "gas": 25.61,
+  "gas.end": 28.62,
+  "gas:now": 25.61,
+  "gas:the": 25.77,
+  "gas:tube's": 25.93,
+  "gas:end": 26.25,
+  "gas:sits": 26.41,
+  "gas:in": 26.65,
+  "gas:gas": 26.87,
+  "gas:so": 27.43,
+  "gas:only": 27.57,
+  "gas:gas#2": 27.85,
+  "gas:comes": 28.13,
+  "gas:out": 28.35,
+  "loop": 28.82,
+  "loop.end": 30.36,
+  "loop:so": 28.82,
+  "loop:keep": 29.02,
+  "loop:it": 29.3,
+  "loop:upright": 29.42,
+  "loop:because": 29.9
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your fire extinguisher doesn't work upside down. It just hisses.",
+   "start": 0.0,
+   "end": 3.63,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "text": "fire",
+     "start": 0.14,
+     "end": 0.42
+    },
+    {
+     "text": "extinguisher",
+     "start": 0.42,
+     "end": 1.04
+    },
+    {
+     "text": "doesn't",
+     "start": 1.04,
+     "end": 1.46
+    },
+    {
+     "text": "work",
+     "start": 1.46,
+     "end": 1.64
+    },
+    {
+     "text": "upside",
+     "start": 1.64,
+     "end": 2.06
+    },
+    {
+     "text": "down.",
+     "start": 2.06,
+     "end": 2.44
+    },
+    {
+     "text": "It",
+     "start": 2.72,
+     "end": 2.84
+    },
+    {
+     "text": "just",
+     "start": 2.84,
+     "end": 3.04
+    },
+    {
+     "text": "hisses.",
+     "start": 3.04,
+     "end": 3.44
+    }
+   ],
+   "emph": {
+    "upside down": "accent",
+    "hisses": "air"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Inside is just powder, with gas squeezed in on top, pushing down hard.",
+   "start": 3.83,
+   "end": 7.59,
+   "words": [
+    {
+     "text": "Inside",
+     "start": 3.83,
+     "end": 4.21
+    },
+    {
+     "text": "is",
+     "start": 4.21,
+     "end": 4.43
+    },
+    {
+     "text": "just",
+     "start": 4.43,
+     "end": 4.61
+    },
+    {
+     "text": "powder,",
+     "start": 4.61,
+     "end": 4.99
+    },
+    {
+     "text": "with",
+     "start": 5.15,
+     "end": 5.25
+    },
+    {
+     "text": "gas",
+     "start": 5.25,
+     "end": 5.53
+    },
+    {
+     "text": "squeezed",
+     "start": 5.53,
+     "end": 5.91
+    },
+    {
+     "text": "in",
+     "start": 5.91,
+     "end": 6.11
+    },
+    {
+     "text": "on",
+     "start": 6.11,
+     "end": 6.29
+    },
+    {
+     "text": "top,",
+     "start": 6.29,
+     "end": 6.55
+    },
+    {
+     "text": "pushing",
+     "start": 6.77,
+     "end": 6.89
+    },
+    {
+     "text": "down",
+     "start": 6.89,
+     "end": 7.21
+    },
+    {
+     "text": "hard.",
+     "start": 7.21,
+     "end": 7.51
+    }
+   ],
+   "emph": {
+    "powder": "hot",
+    "gas": "air",
+    "pushing down": "air"
+   }
+  },
+  {
+   "id": "sealed",
+   "text": "Until you squeeze the handle, the top stays sealed, so nothing moves.",
+   "start": 7.79,
+   "end": 12.03,
+   "words": [
+    {
+     "text": "Until",
+     "start": 7.79,
+     "end": 8.05
+    },
+    {
+     "text": "you",
+     "start": 8.05,
+     "end": 8.21
+    },
+    {
+     "text": "squeeze",
+     "start": 8.21,
+     "end": 8.49
+    },
+    {
+     "text": "the",
+     "start": 8.49,
+     "end": 8.73
+    },
+    {
+     "text": "handle,",
+     "start": 8.73,
+     "end": 9.05
+    },
+    {
+     "text": "the",
+     "start": 9.55,
+     "end": 9.69
+    },
+    {
+     "text": "top",
+     "start": 9.69,
+     "end": 9.93
+    },
+    {
+     "text": "stays",
+     "start": 9.93,
+     "end": 10.27
+    },
+    {
+     "text": "sealed,",
+     "start": 10.27,
+     "end": 10.65
+    },
+    {
+     "text": "so",
+     "start": 10.93,
+     "end": 11.19
+    },
+    {
+     "text": "nothing",
+     "start": 11.19,
+     "end": 11.53
+    },
+    {
+     "text": "moves.",
+     "start": 11.53,
+     "end": 11.87
+    }
+   ],
+   "emph": {
+    "handle": "accent",
+    "sealed": "stop"
+   }
+  },
+  {
+   "id": "tube",
+   "text": "But a long tube reaches all the way down into the powder.",
+   "start": 12.23,
+   "end": 15.28,
+   "words": [
+    {
+     "text": "But",
+     "start": 12.23,
+     "end": 12.41
+    },
+    {
+     "text": "a",
+     "start": 12.41,
+     "end": 12.67
+    },
+    {
+     "text": "long",
+     "start": 12.67,
+     "end": 12.95
+    },
+    {
+     "text": "tube",
+     "start": 12.95,
+     "end": 13.33
+    },
+    {
+     "text": "reaches",
+     "start": 13.33,
+     "end": 13.69
+    },
+    {
+     "text": "all",
+     "start": 13.69,
+     "end": 14.03
+    },
+    {
+     "text": "the",
+     "start": 14.03,
+     "end": 14.15
+    },
+    {
+     "text": "way",
+     "start": 14.15,
+     "end": 14.31
+    },
+    {
+     "text": "down",
+     "start": 14.31,
+     "end": 14.55
+    },
+    {
+     "text": "into",
+     "start": 14.55,
+     "end": 14.81
+    },
+    {
+     "text": "the",
+     "start": 14.81,
+     "end": 14.95
+    },
+    {
+     "text": "powder.",
+     "start": 14.95,
+     "end": 15.15
+    }
+   ],
+   "emph": {
+    "tube": "cold",
+    "powder": "hot"
+   }
+  },
+  {
+   "id": "open",
+   "text": "Squeeze, and the top opens.",
+   "start": 15.48,
+   "end": 17.13,
+   "words": [
+    {
+     "text": "Squeeze,",
+     "start": 15.48,
+     "end": 16.04
+    },
+    {
+     "text": "and",
+     "start": 16.2,
+     "end": 16.24
+    },
+    {
+     "text": "the",
+     "start": 16.22,
+     "end": 16.34
+    },
+    {
+     "text": "top",
+     "start": 16.34,
+     "end": 16.52
+    },
+    {
+     "text": "opens.",
+     "start": 16.52,
+     "end": 16.84
+    }
+   ],
+   "emph": {
+    "opens": "go"
+   }
+  },
+  {
+   "id": "push",
+   "text": "The gas presses down, and the powder's only way out is up the tube.",
+   "start": 17.33,
+   "end": 20.98,
+   "words": [
+    {
+     "text": "The",
+     "start": 17.33,
+     "end": 17.43
+    },
+    {
+     "text": "gas",
+     "start": 17.43,
+     "end": 17.67
+    },
+    {
+     "text": "presses",
+     "start": 17.67,
+     "end": 18.03
+    },
+    {
+     "text": "down,",
+     "start": 18.03,
+     "end": 18.41
+    },
+    {
+     "text": "and",
+     "start": 18.79,
+     "end": 18.85
+    },
+    {
+     "text": "the",
+     "start": 18.85,
+     "end": 18.95
+    },
+    {
+     "text": "powder's",
+     "start": 18.95,
+     "end": 19.39
+    },
+    {
+     "text": "only",
+     "start": 19.39,
+     "end": 19.57
+    },
+    {
+     "text": "way",
+     "start": 19.57,
+     "end": 19.85
+    },
+    {
+     "text": "out",
+     "start": 19.85,
+     "end": 20.11
+    },
+    {
+     "text": "is",
+     "start": 20.11,
+     "end": 20.33
+    },
+    {
+     "text": "up",
+     "start": 20.33,
+     "end": 20.53
+    },
+    {
+     "text": "the",
+     "start": 20.53,
+     "end": 20.69
+    },
+    {
+     "text": "tube.",
+     "start": 20.69,
+     "end": 20.91
+    }
+   ],
+   "emph": {
+    "gas": "air",
+    "presses down": "air",
+    "up the tube": "cold"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Powder blasts out.",
+   "start": 21.18,
+   "end": 22.14,
+   "words": [
+    {
+     "text": "Powder",
+     "start": 21.18,
+     "end": 21.44
+    },
+    {
+     "text": "blasts",
+     "start": 21.44,
+     "end": 21.78
+    },
+    {
+     "text": "out.",
+     "start": 21.78,
+     "end": 22.06
+    }
+   ],
+   "emph": {
+    "blasts out": "hot"
+   }
+  },
+  {
+   "id": "flip",
+   "text": "Flip it over, and the powder falls away from the tube's end.",
+   "start": 22.34,
+   "end": 25.41,
+   "words": [
+    {
+     "text": "Flip",
+     "start": 22.34,
+     "end": 22.48
+    },
+    {
+     "text": "it",
+     "start": 22.48,
+     "end": 22.6
+    },
+    {
+     "text": "over,",
+     "start": 22.6,
+     "end": 22.86
+    },
+    {
+     "text": "and",
+     "start": 23.18,
+     "end": 23.26
+    },
+    {
+     "text": "the",
+     "start": 23.26,
+     "end": 23.38
+    },
+    {
+     "text": "powder",
+     "start": 23.38,
+     "end": 23.66
+    },
+    {
+     "text": "falls",
+     "start": 23.66,
+     "end": 23.98
+    },
+    {
+     "text": "away",
+     "start": 23.98,
+     "end": 24.32
+    },
+    {
+     "text": "from",
+     "start": 24.32,
+     "end": 24.52
+    },
+    {
+     "text": "the",
+     "start": 24.52,
+     "end": 24.68
+    },
+    {
+     "text": "tube's",
+     "start": 24.68,
+     "end": 25.12
+    },
+    {
+     "text": "end.",
+     "start": 25.12,
+     "end": 25.26
+    }
+   ],
+   "emph": {
+    "falls away": "hot",
+    "tube's end": "accent"
+   }
+  },
+  {
+   "id": "gas",
+   "text": "Now the tube's end sits in gas, so only gas comes out.",
+   "start": 25.61,
+   "end": 28.62,
+   "words": [
+    {
+     "text": "Now",
+     "start": 25.61,
+     "end": 25.77
+    },
+    {
+     "text": "the",
+     "start": 25.77,
+     "end": 25.93
+    },
+    {
+     "text": "tube's",
+     "start": 25.93,
+     "end": 26.25
+    },
+    {
+     "text": "end",
+     "start": 26.25,
+     "end": 26.41
+    },
+    {
+     "text": "sits",
+     "start": 26.41,
+     "end": 26.65
+    },
+    {
+     "text": "in",
+     "start": 26.65,
+     "end": 26.87
+    },
+    {
+     "text": "gas,",
+     "start": 26.87,
+     "end": 27.17
+    },
+    {
+     "text": "so",
+     "start": 27.43,
+     "end": 27.57
+    },
+    {
+     "text": "only",
+     "start": 27.57,
+     "end": 27.85
+    },
+    {
+     "text": "gas",
+     "start": 27.85,
+     "end": 28.13
+    },
+    {
+     "text": "comes",
+     "start": 28.13,
+     "end": 28.35
+    },
+    {
+     "text": "out.",
+     "start": 28.35,
+     "end": 28.59
+    }
+   ],
+   "emph": {
+    "gas": "air",
+    "only gas": "air"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So keep it upright, because",
+   "start": 28.82,
+   "end": 30.36,
+   "words": [
+    {
+     "text": "So",
+     "start": 28.82,
+     "end": 29.02
+    },
+    {
+     "text": "keep",
+     "start": 29.02,
+     "end": 29.3
+    },
+    {
+     "text": "it",
+     "start": 29.3,
+     "end": 29.42
+    },
+    {
+     "text": "upright,",
+     "start": 29.42,
+     "end": 29.76
+    },
+    {
+     "text": "because",
+     "start": 29.9,
+     "end": 30.14
+    }
+   ],
+   "emph": {
+    "upright": "accent"
+   }
+  }
+ ]
+}
