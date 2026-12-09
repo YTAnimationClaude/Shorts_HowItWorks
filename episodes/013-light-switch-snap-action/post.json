@@ -1,0 +1,11 @@
+{
+  "title": "Your light switch can't stop halfway",
+  "description": "A wall switch hides a spring-loaded plunger riding on a rocking metal bar. Push past the middle and the squeezed spring snaps the switch the rest of the way, so the contacts meet or part in an instant.",
+  "hashtags": ["#howitworks", "#engineering", "#lightswitch"],
+  "sources": [
+    "Wikipedia, \"Light switch\" (wall switches, toggle and rocker types, quick make and break with a spring mechanism) — https://en.wikipedia.org/wiki/Light_switch",
+    "Wikipedia, \"Switch\" (contact arcing, snap action and over-centre mechanisms that make or break contacts quickly regardless of actuator speed) — https://en.wikipedia.org/wiki/Switch"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Light switch\" and \"Switch\" (snap action, contact arcing). Simplified: one common rocker layout is drawn, much larger, with the snap slowed down; toggle switches and other makes use differently shaped springs and bars, but the same over-centre idea.",
+  "thumbnail": { "cue": "middle:middle", "offset": 0.3 }
+}

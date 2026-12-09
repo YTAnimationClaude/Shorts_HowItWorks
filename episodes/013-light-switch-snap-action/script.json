@@ -1,0 +1,20 @@
+{
+  "id": "013-light-switch-snap-action",
+  "title": "Your light switch can't stop halfway",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.4,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",   "text": "Your light switch isn't flipped by your finger. Not fully.", "emph": { "not fully": "accent" } },
+    { "id": "inside", "text": "Inside, a spring pushes on a metal bar that can tip either way.", "emph": { "spring": "hot", "metal bar": "cold" } },
+    { "id": "spark",  "text": "If its contacts moved slowly, they would spark and burn away.", "emph": { "contacts": "accent", "spark": "stop" } },
+    { "id": "press",  "text": "As you push, the spring gets squeezed shorter and shorter.", "emph": { "squeezed": "hot" } },
+    { "id": "back",   "text": "Until the middle, it fights you, pushing the switch back.", "emph": { "back": "stop" } },
+    { "id": "middle", "text": "Then you pass the middle.", "emph": { "middle": "accent" } },
+    { "id": "snap",   "text": "Now the spring shoves the other way and finishes the flip for you.", "emph": { "finishes the flip": "accent" } },
+    { "id": "click",  "text": "The contacts meet in an instant, so the spark is tiny.", "emph": { "meet": "go", "instant": "accent" } },
+    { "id": "twist",  "text": "Try to hold it halfway. It always falls to one side.", "emph": { "halfway": "accent" } },
+    { "id": "loop",   "text": "So every time you hit the lights,", "gap_after": 0.0 }
+  ]
+}
