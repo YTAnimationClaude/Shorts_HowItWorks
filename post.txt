@@ -1,0 +1,12 @@
+TITLE
+Your kettle never checks the water
+
+DESCRIPTION
+Most electric kettles never measure the water. At the boil, steam is led down a little tube onto a two-metal disk; the heat makes it snap inside out, and that flips the switch off.
+
+Sources: Wikipedia, "Electric kettle": most kettles switch off at the boil with a bimetallic control; steam from the boiling water is channelled to the bimetal element, which heats, changes shape and opens the switch; John C. Taylor's snap-acting bimetal controls (Otter Controls, Strix) made this common; a kettle whose lid is left open may not switch off because the steam does not reach the sensor — https://en.wikipedia.org/wiki/Electric_kettle; Explain That Stuff (Chris Woodford), "Electric kettles": a steam tube carries steam from the top of the kettle down to a thermostat at the base; the thermostat is a bimetallic strip/disk of two metals that expand by different amounts, so it bends when heated and snaps over, pushing the switch off — https://www.explainthatstuff.com/electrickettles.html
+
+#howitworks #engineering #kitchen
+
+PINNED COMMENT
+Sources: Wikipedia "Electric kettle"; Explain That Stuff, "Electric kettles". Simplified: the steam channel is drawn inside the handle (in real kettles it runs down the back of the body or the handle mount to the control at the base); the disk pushes a rod that trips the spring-loaded switch, drawn here as one rocker; the snap is slowed down to be seen; the element is drawn as an open coil, though many kettles hide it under a flat floor; a separate boil-dry cut-out is not shown.
