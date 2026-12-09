@@ -43,4 +43,11 @@ twist, doing both at once is the hard part (1, 2).
 | loop | A | whip-pan back to the opening shot, the outer cap spinning, the shell solid again |
 
 ## QA record
-- (filled in after the final build)
+- Voice: one ElevenLabs take (Tyler, 533 characters), every line heard word-for-word, Tyler's natural pace
+  (181.2 wpm, 34.10 s), no re-spacing; the take is saved on branch `voice/013-childproof-cap-ratchet`.
+- Automated checks (final, paid voice): ALL AUTOMATED CHECKS PASSED — 34.10 s, 181.2 wpm, 103 words, -14.4 LUFS /
+  -1.6 dBTP, 45/45 captions in sync, captions safe, speech_in_mix 100 %, loop 5.29 vs 7.20.
+- Frames looked at: stills every 0.5 s while building (one fix round: the close-up of the teeth pushed in, the teeth
+  made taller and fewer, two bloom flares toned down); the draft's contact sheet of the slip/click/press lines before
+  the paid take; the final contact sheet of the payoff, twist and loop lines; the thumbnail.
+- No independent reviewer and no fact-check (owner's standing instruction for the automatic flow).
