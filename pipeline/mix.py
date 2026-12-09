@@ -26,7 +26,11 @@ ON_WORD_DB = 3.0                # extra reduction for an impact that overlaps a 
 # True-peak-safe limiter: limit at 4x oversampling (inter-sample peaks) and leave headroom for the AAC
 # encode, which adds a few tenths of a dB. A plain sample-peak limiter let a deep voice through at -0.1 dBTP.
 CEILING_DB = MASTER_TP - 1.0
-LIMITER = f"aresample=192000:resampler=soxr,alimiter=limit={10 ** (CEILING_DB / 20):.4f}:attack=2:release=60:level=disabled,aresample={SR}:resampler=soxr"
+def limiter(ceiling_db=CEILING_DB):
+    return f"aresample=192000:resampler=soxr,alimiter=limit={10 ** (ceiling_db / 20):.4f}:attack=2:release=60:level=disabled,aresample={SR}:resampler=soxr"
+
+
+LIMITER = limiter()
 
 
 def db(x):
@@ -99,10 +103,28 @@ def main(ep):
              f"volume={gain + (MASTER_LUFS - f_lufs):.2f}dB,{LIMITER}",
              "-ar", SR, "-c:a", "pcm_s24le", out / "master.wav"])
         f_lufs, f_tp = lufs(out / "master.wav")
+    # The AAC encode can overshoot a sharp voice transient by more than the 1 dB headroom (a bright voice
+    # went from -2.0 dBTP in the master to -0.4 dBTP in the MP4). Test-encode the master; only if the AAC
+    # copy is over the target, lower the limiter's ceiling by the excess and master again.
+    ceiling, aac_tp = CEILING_DB, None
+    for _ in range(3):
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", out / "master.wav", "-c:a", "aac", "-b:a", "256k",
+             "-ar", SR, "-ac", "2", out / "_aac.m4a"])
+        _, aac_tp = lufs(out / "_aac.m4a")
+        if aac_tp <= MASTER_TP - 0.3:
+            break
+        ceiling -= aac_tp - (MASTER_TP - 0.5)
+        g = gain + (MASTER_LUFS - f_lufs) if abs(f_lufs - MASTER_LUFS) > 0.4 else gain
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", out / "premaster.wav", "-af",
+             f"volume={g:.2f}dB,{limiter(ceiling)}",
+             "-ar", SR, "-c:a", "pcm_s24le", out / "master.wav"])
+        f_lufs, f_tp = lufs(out / "master.wav")
+    (out / "_aac.m4a").unlink(missing_ok=True)
     for tmp in ("_v.wav", "_m.wav"):
         (out / tmp).unlink(missing_ok=True)
     report = {"duration": duration, "voice_lufs": round(v_lufs, 2), "music_lufs_before_duck": round(v_lufs - MUSIC_BELOW_VOICE_LU, 2),
-              "sfx_events": len(events), "impacts_ducked_on_words": on_word, "music": info, "master_lufs": f_lufs, "master_true_peak_db": f_tp}
+              "sfx_events": len(events), "impacts_ducked_on_words": on_word, "music": info, "master_lufs": f_lufs, "master_true_peak_db": f_tp,
+              "limiter_ceiling_db": round(ceiling, 2), "aac_true_peak_db": aac_tp}
     save_json(out / "mix_report.json", report)
     print(f"[mix] {len(events)} sfx, music {info['bpm']} bpm / {info['bars']} bars, master {f_lufs:.1f} LUFS, peak {f_tp:.1f} dBTP")
 

@@ -57,7 +57,13 @@ Made by the automatic Idea Board worker (owner's Keep, 2026-12-09): no reviewer,
   behind, but the tube's mouth ends up in the gas either way.
 
 ## QA record
-- Automated checks: (filled in after the final build)
+- Automated checks (final build, 2026-12-10, ElevenLabs "Tyler", one take, every line heard word-for-word): 30.37 s,
+  193.6 wpm (98 words), -14.8 LUFS / -2.8 dBTP, 44/44 captions in sync, loop, motion, captions safe, speech in mix 100 %:
+  ALL AUTOMATED CHECKS PASSED. The first final failed loudness only: the master was -2.0 dBTP but the AAC encode
+  overshot a voice transient ("gas", 17.5 s) to -0.4 dBTP. Fixed for every episode in `pipeline/mix.py` (test-encode
+  the master to AAC and, only if it overshoots, lower the limiter ceiling and master again); rebuilt from the saved take.
 - Fact review: none (owner's automatic flow, 2026-12-05)
 - Frames looked at: stills while building (one fix round: part shot widened clear of the wordmark, gas volume lifted off
-  the powder surface, the stream drawn over the tube's tint)
+  the powder surface, the stream drawn over the tube's tint, the squeeze arrow kept out of the bottom keep-clear zone when upside down); the
+  draft contact sheets before the paid take; the final contact sheet of the hook and part; the thumbnail (upside down,
+  gas hissing out, hook card on)
