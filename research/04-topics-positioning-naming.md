@@ -182,7 +182,7 @@ Searches for every mechanism return dozens of near-identical "How X Works 🤔 #
 
 **Recommended positioning: "the clever trick inside everyday things", done right.** The format is (b) plus (c), with (a) as the craft standard and (e) as the moat:
 - One object and one "aha" per Short, ideally a myth or a "you've used this forever" fact.
-- The 1-second hook shows the familiar object and a question or false belief ("Your key doesn't push the pins to the top").
+- The 1-second hook shows the familiar object and a false belief, said as a "You're wrong" line (owner's choice, 2026-12-09, for every idea: "Your key doesn't push the pins to the top"; full rule in `02-hooks-structure-retention.md` §3).
 - Then comes a **signature transition**: the object splits along a glowing section plane into a clean cutaway. The same move every time becomes the channel's visual brand.
 - The payoff is a slow-motion replay of the mechanism with labels.
 - Sources go in the pinned comment or description.

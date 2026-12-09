@@ -121,6 +121,9 @@ Zack D. Films' famous mechanism Shorts are therefore **22–30 s**, narrated at 
   - The flamethrower Short narrates trigger → valve → pressurized fuel → ignition at the nozzle as one continuous action.
 
 ### Hook types ranked for mechanism explainers [Inference from the above]
+**Channel decision (owner, 2026-12-09): every hook is the "You're wrong" type.** The owner compared four levels (explainer, surprising fact, "you're wrong", punch) and chose "you're wrong" for all videos and all future ideas: the hook names what the viewer assumes about the object and says it is not so. Reference hooks: "Your kettle has no idea your water is boiling."; "The roar in a plane toilet isn't coming from the plane."; "That tab on your rearview mirror isn't for adjusting it."; "Your medicine cap isn't broken. It's spinning on purpose." True (narrow with "most"/"many"), no giveaway, no part names, 10 words or fewer, the object within the first five words. It is the myth-bust type (3 below) made the channel standard; the rule itself is in `docs/SCRIPT_GUIDE.md`, "Strong hook, easy explanation", and every refill and build applies it (`ideas/AUTOMATION.md`).
+
+The research ranking that led to it:
 1. **Cold open on the most striking frame, with narration already in the action.** Example: "When you pull this trigger, a valve opens…" Second person, present tense, mechanism visibly moving at frame 0. *This is the proven niche pattern.*
 2. **Everyday-object curiosity gap.** Example: "You've used this a thousand times — here's what's actually inside." Strong for everyday objects. Pay it off in under 3 s with the cut-away.
 3. **Myth-bust / contradiction.** Example: "Everyone thinks bullets shatter when they hit a blade. Not always." Strong because it promises a correction.
@@ -240,7 +243,7 @@ The overall range was **160–215 wpm**. General explainer guidance (130–150 w
 | **Word count** | **85–105 words** for a 32 s Short (≈ 160–190 wpm after trimming pauses). Hard cap: 115 words at 40 s |
 | **Speaking rate** | **~170 wpm** (Zack D. ≈168). Speed up to ~185 in list-like step runs. Never below 150 |
 | **Sentence rules** | ≤12 words per sentence (hook ≤10). Second person + present tense. One technical term per sentence, max. ~6th-grade vocabulary. No filler openers ("So,", "Hey guys", "In this video") |
-| **Hook (0–2.0 s)** | Frame 0 = the mechanism already moving, hero framing, plus a 2–5-word on-screen text hook. The first spoken line puts the viewer inside the action ("When you…", "This tiny spring is the only thing…", or myth → "Not quite"). The answer to *what* is visible by 2 s. The *why* is withheld |
+| **Hook (0–2.0 s)** | Frame 0 = the mechanism already moving, hero framing, plus a 2–5-word on-screen text hook. The first spoken line is a "You're wrong" hook (owner, 2026-12-09): it names what the viewer assumes about the object and says it is not so ("Your kettle has no idea your water is boiling."). The answer to *what* is visible by 2 s. The *why* is withheld |
 | **Structure** | Hook (0–2 s) → reveal/set-up (2–5 s) → 3–5 mechanism steps, one idea each (5–27 s) → payoff/twist "that's why…" (27–31 s) → loop seam (last 0.5–1 s) |
 | **Beat frequency** | New visual event every **1.5–2.5 s** (cut, camera move, cross-section reveal, part highlight, zoom). No static frame >2.5 s. Each narrated step gets its own visual change, synced to the noun |
 | **Ending / loop rule** | End on the payoff line. No spoken CTA, no outro, no fade. The last frame matches the first frame's composition, and where possible the last sentence leads grammatically into the first. Subscribe prompts go in a pinned comment |

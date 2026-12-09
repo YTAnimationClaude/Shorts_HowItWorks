@@ -50,7 +50,10 @@ approximate; the patterns below are supported by several independent sources eac
 - **Hook:** the mechanism is already moving in the first frame; the first line puts the viewer in the
   action, second person, present tense. Framed hooks ("you've used this forever", a false belief) beat
   plain "How X works" — an accurate cutaway channel with plain titles sits at ~1K views a Short, while
-  framed-hook channels with a dozen videos reach tens of millions.
+  framed-hook channels with a dozen videos reach tens of millions. **Channel decision (owner, 2026-12-09):**
+  every hook, now and for all future ideas, is the "You're wrong" type: it names what the viewer assumes
+  about the object and says it is not so ("Your kettle has no idea your water is boiling."). Details:
+  `02-hooks-structure-retention.md` §3 and `docs/SCRIPT_GUIDE.md`, "Strong hook, easy explanation".
 - **Pace:** a new visual event every 1.5–2.5 s; narration 160–215 wpm.
 - **Ending:** no outro, no spoken call to action; the last line flows back into the first (loop).
 - **Captions:** burned-in, 1–3 words at a time, active word highlighted, heavy sans (Montserrat Black
@@ -81,7 +84,7 @@ approximate; the patterns below are supported by several independent sources eac
 | How it is made | three.js scenes rendered frame by frame in headless Chromium, assembled with ffmpeg | Measured in this container: 0.4–2 s per frame at 1080x1920. Blender Cycles on 4 CPU cores would take hours per Short. Fully deterministic and scriptable. |
 | Voice | A calm, even American male narrator: Kokoro `am_michael` (free, local) now; ElevenLabs "Brian" proposed for after approval | Owner's rule (free voice first) and the owner's choice of a man's voice. The research: the performing read is confident, even, "documentary-curious" at 170–200 wpm; `am_michael` is the recommended male Kokoro voice; "Adam" is overused and "Brian" is the named alternative. (Kokoro's top-graded voices are female — `af_heart` A vs C+ for the best male voices — so the free voice is a compromise until the paid one is approved.) |
 | Pace | ~185–195 wpm, 95–110 words | Inside the 160–215 range of the leaders, slightly brisk so 30 s carries a full explanation. |
-| Hook | Mechanism moving in frame 0 + a 3–5 word card + second-person first line | §4. |
+| Hook | Mechanism moving in frame 0 + a 3–5 word card + a "You're wrong" first line (owner, 2026-12-09: "Your kettle has no idea your water is boiling.") | §4; owner's choice of hook level. |
 | Ending | No outro; last clause feeds the first line; picture returns to frame 0 | §4. |
 | Captions | Montserrat Black, 1–3 words, active word highlighted, concept words colour-matched to the parts | §4 plus our own colour system. |
 | Sound | All effects and music synthesised in code | No licences, no Content-ID risk (Pixabay tracks can trigger claims), and a consistent sonic identity. |
