@@ -1,0 +1,740 @@
+{
+ "episode": "013-remote-button-carbon-pill",
+ "fps": 30,
+ "frames": 985,
+ "duration": 32.833333333333336,
+ "words": 97,
+ "wpm": 177.3,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.26,
+  "hook:your": 0.0,
+  "hook:tv": 0.14,
+  "hook:remote": 0.38,
+  "hook:has": 0.78,
+  "hook:no": 1.04,
+  "hook:clicky": 1.3,
+  "hook:switch": 1.74,
+  "hook:under": 2.06,
+  "hook:each": 2.54,
+  "hook:button": 2.82,
+  "part": 3.51,
+  "part.end": 6.45,
+  "part:every": 3.51,
+  "part:button": 3.77,
+  "part:is": 4.05,
+  "part:just": 4.27,
+  "part:a": 4.45,
+  "part:soft": 4.65,
+  "part:bump": 4.95,
+  "part:in": 5.27,
+  "part:one": 5.61,
+  "part:sheet": 5.89,
+  "part:of": 6.11,
+  "part:rubber": 6.29,
+  "problem": 6.7,
+  "problem.end": 8.26,
+  "problem:but": 6.7,
+  "problem:rubber": 6.82,
+  "problem:can't": 7.1,
+  "problem:carry": 7.48,
+  "problem:electricity": 7.64,
+  "pill": 8.51,
+  "pill.end": 11.17,
+  "pill:so": 8.51,
+  "pill:each": 8.75,
+  "pill:bump": 9.11,
+  "pill:hides": 9.41,
+  "pill:a": 9.77,
+  "pill:tiny": 9.99,
+  "pill:black": 10.33,
+  "pill:pill": 10.77,
+  "carbon": 11.42,
+  "carbon.end": 14.16,
+  "carbon:it's": 11.42,
+  "carbon:rubber": 11.64,
+  "carbon:mixed": 11.9,
+  "carbon:with": 12.16,
+  "carbon:carbon": 12.4,
+  "carbon:which": 12.94,
+  "carbon:carries": 13.12,
+  "carbon:electricity": 13.5,
+  "tracks": 14.41,
+  "tracks.end": 18.25,
+  "tracks:underneath": 14.41,
+  "tracks:two": 15.37,
+  "tracks:copper": 15.59,
+  "tracks:tracks": 15.97,
+  "tracks:wait": 16.43,
+  "tracks:with": 17.27,
+  "tracks:a": 17.41,
+  "tracks:gap": 17.53,
+  "tracks:between": 17.71,
+  "tracks:them": 18.05,
+  "press": 18.5,
+  "press.end": 20.45,
+  "press:press": 18.5,
+  "press:and": 19.28,
+  "press:the": 19.34,
+  "press:bump": 19.44,
+  "press:squashes": 19.64,
+  "press:down": 20.12,
+  "bridge": 20.7,
+  "bridge.end": 24.01,
+  "bridge:the": 20.7,
+  "bridge:pill": 20.84,
+  "bridge:lands": 21.08,
+  "bridge:on": 21.42,
+  "bridge:both": 21.7,
+  "bridge:tracks": 21.96,
+  "bridge:like": 22.5,
+  "bridge:a": 22.68,
+  "bridge:plank": 22.84,
+  "bridge:across": 23.1,
+  "bridge:a#2": 23.44,
+  "bridge:stream": 23.64,
+  "payoff": 24.26,
+  "payoff.end": 27.63,
+  "payoff:current": 24.26,
+  "payoff:crosses": 24.54,
+  "payoff:the": 25.54,
+  "payoff:remote": 25.66,
+  "payoff:knows": 25.92,
+  "payoff:which": 26.3,
+  "payoff:button": 26.68,
+  "payoff:you": 27.0,
+  "payoff:pressed": 27.22,
+  "twist": 27.88,
+  "twist.end": 30.79,
+  "twist:a": 27.88,
+  "twist:dead": 28.0,
+  "twist:button": 28.2,
+  "twist:often": 28.52,
+  "twist:means": 28.86,
+  "twist:a#2": 29.26,
+  "twist:worn": 29.5,
+  "twist:or": 29.86,
+  "twist:dirty": 30.16,
+  "twist:pill": 30.46,
+  "loop": 31.04,
+  "loop.end": 32.81,
+  "loop:so": 31.04,
+  "loop:every": 31.28,
+  "loop:time": 31.66,
+  "loop:you": 31.84,
+  "loop:change": 32.02,
+  "loop:the": 32.22,
+  "loop:channel": 32.42
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your TV remote has no clicky switch under each button.",
+   "start": 0.0,
+   "end": 3.26,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "text": "TV",
+     "start": 0.14,
+     "end": 0.38
+    },
+    {
+     "text": "remote",
+     "start": 0.38,
+     "end": 0.78
+    },
+    {
+     "text": "has",
+     "start": 0.78,
+     "end": 1.04
+    },
+    {
+     "text": "no",
+     "start": 1.04,
+     "end": 1.3
+    },
+    {
+     "text": "clicky",
+     "start": 1.3,
+     "end": 1.74
+    },
+    {
+     "text": "switch",
+     "start": 1.74,
+     "end": 2.06
+    },
+    {
+     "text": "under",
+     "start": 2.06,
+     "end": 2.54
+    },
+    {
+     "text": "each",
+     "start": 2.54,
+     "end": 2.82
+    },
+    {
+     "text": "button.",
+     "start": 2.82,
+     "end": 3.12
+    }
+   ],
+   "emph": {
+    "no": "stop"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Every button is just a soft bump in one sheet of rubber.",
+   "start": 3.51,
+   "end": 6.45,
+   "words": [
+    {
+     "text": "Every",
+     "start": 3.51,
+     "end": 3.77
+    },
+    {
+     "text": "button",
+     "start": 3.77,
+     "end": 4.05
+    },
+    {
+     "text": "is",
+     "start": 4.05,
+     "end": 4.27
+    },
+    {
+     "text": "just",
+     "start": 4.27,
+     "end": 4.45
+    },
+    {
+     "text": "a",
+     "start": 4.45,
+     "end": 4.65
+    },
+    {
+     "text": "soft",
+     "start": 4.65,
+     "end": 4.95
+    },
+    {
+     "text": "bump",
+     "start": 4.95,
+     "end": 5.27
+    },
+    {
+     "text": "in",
+     "start": 5.27,
+     "end": 5.61
+    },
+    {
+     "text": "one",
+     "start": 5.61,
+     "end": 5.89
+    },
+    {
+     "text": "sheet",
+     "start": 5.89,
+     "end": 6.11
+    },
+    {
+     "text": "of",
+     "start": 6.11,
+     "end": 6.29
+    },
+    {
+     "text": "rubber.",
+     "start": 6.29,
+     "end": 6.43
+    }
+   ],
+   "emph": {
+    "bump": "cold",
+    "rubber": "cold"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "But rubber can't carry electricity.",
+   "start": 6.7,
+   "end": 8.26,
+   "words": [
+    {
+     "text": "But",
+     "start": 6.7,
+     "end": 6.82
+    },
+    {
+     "text": "rubber",
+     "start": 6.82,
+     "end": 7.1
+    },
+    {
+     "text": "can't",
+     "start": 7.1,
+     "end": 7.48
+    },
+    {
+     "text": "carry",
+     "start": 7.48,
+     "end": 7.64
+    },
+    {
+     "text": "electricity.",
+     "start": 7.64,
+     "end": 8.02
+    }
+   ],
+   "emph": {
+    "can't": "stop"
+   }
+  },
+  {
+   "id": "pill",
+   "text": "So each bump hides a tiny black pill.",
+   "start": 8.51,
+   "end": 11.17,
+   "words": [
+    {
+     "text": "So",
+     "start": 8.51,
+     "end": 8.75
+    },
+    {
+     "text": "each",
+     "start": 8.75,
+     "end": 9.11
+    },
+    {
+     "text": "bump",
+     "start": 9.11,
+     "end": 9.41
+    },
+    {
+     "text": "hides",
+     "start": 9.41,
+     "end": 9.77
+    },
+    {
+     "text": "a",
+     "start": 9.77,
+     "end": 9.99
+    },
+    {
+     "text": "tiny",
+     "start": 9.99,
+     "end": 10.33
+    },
+    {
+     "text": "black",
+     "start": 10.33,
+     "end": 10.77
+    },
+    {
+     "text": "pill.",
+     "start": 10.77,
+     "end": 11.07
+    }
+   ],
+   "emph": {
+    "black pill": "accent"
+   }
+  },
+  {
+   "id": "carbon",
+   "text": "It's rubber mixed with carbon, which carries electricity.",
+   "start": 11.42,
+   "end": 14.16,
+   "words": [
+    {
+     "text": "It's",
+     "start": 11.42,
+     "end": 11.64
+    },
+    {
+     "text": "rubber",
+     "start": 11.64,
+     "end": 11.9
+    },
+    {
+     "text": "mixed",
+     "start": 11.9,
+     "end": 12.16
+    },
+    {
+     "text": "with",
+     "start": 12.16,
+     "end": 12.4
+    },
+    {
+     "text": "carbon,",
+     "start": 12.4,
+     "end": 12.76
+    },
+    {
+     "text": "which",
+     "start": 12.94,
+     "end": 13.12
+    },
+    {
+     "text": "carries",
+     "start": 13.12,
+     "end": 13.5
+    },
+    {
+     "text": "electricity.",
+     "start": 13.5,
+     "end": 13.94
+    }
+   ],
+   "emph": {
+    "carbon": "accent",
+    "carries": "go"
+   }
+  },
+  {
+   "id": "tracks",
+   "text": "Underneath, two copper tracks wait, with a gap between them.",
+   "start": 14.41,
+   "end": 18.25,
+   "words": [
+    {
+     "text": "Underneath,",
+     "start": 14.41,
+     "end": 14.99
+    },
+    {
+     "text": "two",
+     "start": 15.37,
+     "end": 15.59
+    },
+    {
+     "text": "copper",
+     "start": 15.59,
+     "end": 15.97
+    },
+    {
+     "text": "tracks",
+     "start": 15.97,
+     "end": 16.43
+    },
+    {
+     "text": "wait,",
+     "start": 16.43,
+     "end": 16.83
+    },
+    {
+     "text": "with",
+     "start": 17.27,
+     "end": 17.41
+    },
+    {
+     "text": "a",
+     "start": 17.41,
+     "end": 17.53
+    },
+    {
+     "text": "gap",
+     "start": 17.53,
+     "end": 17.71
+    },
+    {
+     "text": "between",
+     "start": 17.71,
+     "end": 18.05
+    },
+    {
+     "text": "them.",
+     "start": 18.05,
+     "end": 18.23
+    }
+   ],
+   "emph": {
+    "copper tracks": "hot",
+    "gap": "accent"
+   }
+  },
+  {
+   "id": "press",
+   "text": "Press, and the bump squashes down.",
+   "start": 18.5,
+   "end": 20.45,
+   "words": [
+    {
+     "text": "Press,",
+     "start": 18.5,
+     "end": 18.78
+    },
+    {
+     "text": "and",
+     "start": 19.28,
+     "end": 19.34
+    },
+    {
+     "text": "the",
+     "start": 19.34,
+     "end": 19.44
+    },
+    {
+     "text": "bump",
+     "start": 19.44,
+     "end": 19.64
+    },
+    {
+     "text": "squashes",
+     "start": 19.64,
+     "end": 20.12
+    },
+    {
+     "text": "down.",
+     "start": 20.12,
+     "end": 20.42
+    }
+   ],
+   "emph": {
+    "squashes": "cold"
+   }
+  },
+  {
+   "id": "bridge",
+   "text": "The pill lands on both tracks, like a plank across a stream.",
+   "start": 20.7,
+   "end": 24.01,
+   "words": [
+    {
+     "text": "The",
+     "start": 20.7,
+     "end": 20.84
+    },
+    {
+     "text": "pill",
+     "start": 20.84,
+     "end": 21.08
+    },
+    {
+     "text": "lands",
+     "start": 21.08,
+     "end": 21.42
+    },
+    {
+     "text": "on",
+     "start": 21.42,
+     "end": 21.7
+    },
+    {
+     "text": "both",
+     "start": 21.7,
+     "end": 21.96
+    },
+    {
+     "text": "tracks,",
+     "start": 21.96,
+     "end": 22.4
+    },
+    {
+     "text": "like",
+     "start": 22.5,
+     "end": 22.68
+    },
+    {
+     "text": "a",
+     "start": 22.68,
+     "end": 22.84
+    },
+    {
+     "text": "plank",
+     "start": 22.84,
+     "end": 23.1
+    },
+    {
+     "text": "across",
+     "start": 23.1,
+     "end": 23.44
+    },
+    {
+     "text": "a",
+     "start": 23.44,
+     "end": 23.64
+    },
+    {
+     "text": "stream.",
+     "start": 23.64,
+     "end": 23.92
+    }
+   ],
+   "emph": {
+    "both": "go",
+    "plank": "accent"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Current crosses. The remote knows which button you pressed.",
+   "start": 24.26,
+   "end": 27.63,
+   "words": [
+    {
+     "text": "Current",
+     "start": 24.26,
+     "end": 24.54
+    },
+    {
+     "text": "crosses.",
+     "start": 24.54,
+     "end": 24.98
+    },
+    {
+     "text": "The",
+     "start": 25.54,
+     "end": 25.66
+    },
+    {
+     "text": "remote",
+     "start": 25.66,
+     "end": 25.92
+    },
+    {
+     "text": "knows",
+     "start": 25.92,
+     "end": 26.3
+    },
+    {
+     "text": "which",
+     "start": 26.3,
+     "end": 26.68
+    },
+    {
+     "text": "button",
+     "start": 26.68,
+     "end": 27.0
+    },
+    {
+     "text": "you",
+     "start": 27.0,
+     "end": 27.22
+    },
+    {
+     "text": "pressed.",
+     "start": 27.22,
+     "end": 27.44
+    }
+   ],
+   "emph": {
+    "crosses": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "A dead button often means a worn or dirty pill.",
+   "start": 27.88,
+   "end": 30.79,
+   "words": [
+    {
+     "text": "A",
+     "start": 27.88,
+     "end": 28.0
+    },
+    {
+     "text": "dead",
+     "start": 28.0,
+     "end": 28.2
+    },
+    {
+     "text": "button",
+     "start": 28.2,
+     "end": 28.52
+    },
+    {
+     "text": "often",
+     "start": 28.52,
+     "end": 28.86
+    },
+    {
+     "text": "means",
+     "start": 28.86,
+     "end": 29.26
+    },
+    {
+     "text": "a",
+     "start": 29.26,
+     "end": 29.5
+    },
+    {
+     "text": "worn",
+     "start": 29.5,
+     "end": 29.86
+    },
+    {
+     "text": "or",
+     "start": 29.86,
+     "end": 30.16
+    },
+    {
+     "text": "dirty",
+     "start": 30.16,
+     "end": 30.46
+    },
+    {
+     "text": "pill.",
+     "start": 30.46,
+     "end": 30.72
+    }
+   ],
+   "emph": {
+    "worn": "stop",
+    "dirty": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So every time you change the channel,",
+   "start": 31.04,
+   "end": 32.81,
+   "words": [
+    {
+     "text": "So",
+     "start": 31.04,
+     "end": 31.28
+    },
+    {
+     "text": "every",
+     "start": 31.28,
+     "end": 31.66
+    },
+    {
+     "text": "time",
+     "start": 31.66,
+     "end": 31.84
+    },
+    {
+     "text": "you",
+     "start": 31.84,
+     "end": 32.02
+    },
+    {
+     "text": "change",
+     "start": 32.02,
+     "end": 32.22
+    },
+    {
+     "text": "the",
+     "start": 32.22,
+     "end": 32.42
+    },
+    {
+     "text": "channel,",
+     "start": 32.42,
+     "end": 32.62
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

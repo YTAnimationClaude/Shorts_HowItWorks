@@ -1,0 +1,798 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "TV",
+    "start": 0.14,
+    "end": 0.38
+   },
+   {
+    "text": "remote",
+    "start": 0.38,
+    "end": 0.78
+   }
+  ],
+  "start": 0.0,
+  "end": 0.78
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "has",
+    "start": 0.78,
+    "end": 1.04
+   },
+   {
+    "text": "no",
+    "start": 1.04,
+    "end": 1.3,
+    "emph": "stop"
+   },
+   {
+    "text": "clicky",
+    "start": 1.3,
+    "end": 1.74
+   }
+  ],
+  "start": 0.78,
+  "end": 1.74
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "switch",
+    "start": 1.74,
+    "end": 2.06
+   },
+   {
+    "text": "under",
+    "start": 2.06,
+    "end": 2.54
+   }
+  ],
+  "start": 1.74,
+  "end": 2.54
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "each",
+    "start": 2.54,
+    "end": 2.82
+   },
+   {
+    "text": "button",
+    "start": 2.82,
+    "end": 3.12
+   }
+  ],
+  "start": 2.54,
+  "end": 3.51
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Every",
+    "start": 3.51,
+    "end": 3.77
+   },
+   {
+    "text": "button",
+    "start": 3.77,
+    "end": 4.05
+   },
+   {
+    "text": "is",
+    "start": 4.05,
+    "end": 4.27
+   }
+  ],
+  "start": 3.51,
+  "end": 4.27
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "just",
+    "start": 4.27,
+    "end": 4.45
+   },
+   {
+    "text": "a",
+    "start": 4.45,
+    "end": 4.65
+   },
+   {
+    "text": "soft",
+    "start": 4.65,
+    "end": 4.95
+   }
+  ],
+  "start": 4.27,
+  "end": 4.95
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "bump",
+    "start": 4.95,
+    "end": 5.27,
+    "emph": "cold"
+   },
+   {
+    "text": "in",
+    "start": 5.27,
+    "end": 5.61
+   },
+   {
+    "text": "one",
+    "start": 5.61,
+    "end": 5.89
+   }
+  ],
+  "start": 4.95,
+  "end": 5.89
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "sheet",
+    "start": 5.89,
+    "end": 6.11
+   },
+   {
+    "text": "of",
+    "start": 6.11,
+    "end": 6.29
+   },
+   {
+    "text": "rubber",
+    "start": 6.29,
+    "end": 6.43,
+    "emph": "cold"
+   }
+  ],
+  "start": 5.89,
+  "end": 6.7
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "But",
+    "start": 6.7,
+    "end": 6.82
+   },
+   {
+    "text": "rubber",
+    "start": 6.82,
+    "end": 7.1
+   },
+   {
+    "text": "can't",
+    "start": 7.1,
+    "end": 7.48,
+    "emph": "stop"
+   }
+  ],
+  "start": 6.7,
+  "end": 7.48
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "carry",
+    "start": 7.48,
+    "end": 7.64
+   }
+  ],
+  "start": 7.48,
+  "end": 7.64
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "electricity",
+    "start": 7.64,
+    "end": 8.02
+   }
+  ],
+  "start": 7.64,
+  "end": 8.22
+ },
+ {
+  "line": "pill",
+  "words": [
+   {
+    "text": "So",
+    "start": 8.51,
+    "end": 8.75
+   },
+   {
+    "text": "each",
+    "start": 8.75,
+    "end": 9.11
+   },
+   {
+    "text": "bump",
+    "start": 9.11,
+    "end": 9.41
+   }
+  ],
+  "start": 8.51,
+  "end": 9.41
+ },
+ {
+  "line": "pill",
+  "words": [
+   {
+    "text": "hides",
+    "start": 9.41,
+    "end": 9.77
+   },
+   {
+    "text": "a",
+    "start": 9.77,
+    "end": 9.99
+   },
+   {
+    "text": "tiny",
+    "start": 9.99,
+    "end": 10.33
+   }
+  ],
+  "start": 9.41,
+  "end": 10.33
+ },
+ {
+  "line": "pill",
+  "words": [
+   {
+    "text": "black",
+    "start": 10.33,
+    "end": 10.77,
+    "emph": "accent"
+   },
+   {
+    "text": "pill",
+    "start": 10.77,
+    "end": 11.07,
+    "emph": "accent"
+   }
+  ],
+  "start": 10.33,
+  "end": 11.42
+ },
+ {
+  "line": "carbon",
+  "words": [
+   {
+    "text": "It's",
+    "start": 11.42,
+    "end": 11.64
+   },
+   {
+    "text": "rubber",
+    "start": 11.64,
+    "end": 11.9
+   }
+  ],
+  "start": 11.42,
+  "end": 11.9
+ },
+ {
+  "line": "carbon",
+  "words": [
+   {
+    "text": "mixed",
+    "start": 11.9,
+    "end": 12.16
+   },
+   {
+    "text": "with",
+    "start": 12.16,
+    "end": 12.4
+   }
+  ],
+  "start": 11.9,
+  "end": 12.4
+ },
+ {
+  "line": "carbon",
+  "words": [
+   {
+    "text": "carbon",
+    "start": 12.4,
+    "end": 12.76,
+    "emph": "accent"
+   }
+  ],
+  "start": 12.4,
+  "end": 12.94
+ },
+ {
+  "line": "carbon",
+  "words": [
+   {
+    "text": "which",
+    "start": 12.94,
+    "end": 13.12
+   },
+   {
+    "text": "carries",
+    "start": 13.12,
+    "end": 13.5,
+    "emph": "go"
+   }
+  ],
+  "start": 12.94,
+  "end": 13.5
+ },
+ {
+  "line": "carbon",
+  "words": [
+   {
+    "text": "electricity",
+    "start": 13.5,
+    "end": 13.94
+   }
+  ],
+  "start": 13.5,
+  "end": 14.14
+ },
+ {
+  "line": "tracks",
+  "words": [
+   {
+    "text": "Underneath",
+    "start": 14.41,
+    "end": 14.99
+   }
+  ],
+  "start": 14.41,
+  "end": 15.37
+ },
+ {
+  "line": "tracks",
+  "words": [
+   {
+    "text": "two",
+    "start": 15.37,
+    "end": 15.59
+   },
+   {
+    "text": "copper",
+    "start": 15.59,
+    "end": 15.97,
+    "emph": "hot"
+   }
+  ],
+  "start": 15.37,
+  "end": 15.97
+ },
+ {
+  "line": "tracks",
+  "words": [
+   {
+    "text": "tracks",
+    "start": 15.97,
+    "end": 16.43,
+    "emph": "hot"
+   },
+   {
+    "text": "wait",
+    "start": 16.43,
+    "end": 16.83
+   }
+  ],
+  "start": 15.97,
+  "end": 17.27
+ },
+ {
+  "line": "tracks",
+  "words": [
+   {
+    "text": "with",
+    "start": 17.27,
+    "end": 17.41
+   },
+   {
+    "text": "a",
+    "start": 17.41,
+    "end": 17.53
+   },
+   {
+    "text": "gap",
+    "start": 17.53,
+    "end": 17.71,
+    "emph": "accent"
+   }
+  ],
+  "start": 17.27,
+  "end": 17.71
+ },
+ {
+  "line": "tracks",
+  "words": [
+   {
+    "text": "between",
+    "start": 17.71,
+    "end": 18.05
+   },
+   {
+    "text": "them",
+    "start": 18.05,
+    "end": 18.23
+   }
+  ],
+  "start": 17.71,
+  "end": 18.5
+ },
+ {
+  "line": "press",
+  "words": [
+   {
+    "text": "Press",
+    "start": 18.5,
+    "end": 18.78
+   }
+  ],
+  "start": 18.5,
+  "end": 18.98
+ },
+ {
+  "line": "press",
+  "words": [
+   {
+    "text": "and",
+    "start": 19.28,
+    "end": 19.34
+   },
+   {
+    "text": "the",
+    "start": 19.34,
+    "end": 19.44
+   },
+   {
+    "text": "bump",
+    "start": 19.44,
+    "end": 19.64
+   }
+  ],
+  "start": 19.28,
+  "end": 19.64
+ },
+ {
+  "line": "press",
+  "words": [
+   {
+    "text": "squashes",
+    "start": 19.64,
+    "end": 20.12,
+    "emph": "cold"
+   },
+   {
+    "text": "down",
+    "start": 20.12,
+    "end": 20.42
+   }
+  ],
+  "start": 19.64,
+  "end": 20.7
+ },
+ {
+  "line": "bridge",
+  "words": [
+   {
+    "text": "The",
+    "start": 20.7,
+    "end": 20.84
+   },
+   {
+    "text": "pill",
+    "start": 20.84,
+    "end": 21.08
+   },
+   {
+    "text": "lands",
+    "start": 21.08,
+    "end": 21.42
+   }
+  ],
+  "start": 20.7,
+  "end": 21.42
+ },
+ {
+  "line": "bridge",
+  "words": [
+   {
+    "text": "on",
+    "start": 21.42,
+    "end": 21.7
+   },
+   {
+    "text": "both",
+    "start": 21.7,
+    "end": 21.96,
+    "emph": "go"
+   },
+   {
+    "text": "tracks",
+    "start": 21.96,
+    "end": 22.4
+   }
+  ],
+  "start": 21.42,
+  "end": 22.5
+ },
+ {
+  "line": "bridge",
+  "words": [
+   {
+    "text": "like",
+    "start": 22.5,
+    "end": 22.68
+   },
+   {
+    "text": "a",
+    "start": 22.68,
+    "end": 22.84
+   },
+   {
+    "text": "plank",
+    "start": 22.84,
+    "end": 23.1,
+    "emph": "accent"
+   }
+  ],
+  "start": 22.5,
+  "end": 23.1
+ },
+ {
+  "line": "bridge",
+  "words": [
+   {
+    "text": "across",
+    "start": 23.1,
+    "end": 23.44
+   },
+   {
+    "text": "a",
+    "start": 23.44,
+    "end": 23.64
+   },
+   {
+    "text": "stream",
+    "start": 23.64,
+    "end": 23.92
+   }
+  ],
+  "start": 23.1,
+  "end": 24.26
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Current",
+    "start": 24.26,
+    "end": 24.54
+   },
+   {
+    "text": "crosses",
+    "start": 24.54,
+    "end": 24.98,
+    "emph": "go"
+   }
+  ],
+  "start": 24.26,
+  "end": 25.18
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "The",
+    "start": 25.54,
+    "end": 25.66
+   },
+   {
+    "text": "remote",
+    "start": 25.66,
+    "end": 25.92
+   },
+   {
+    "text": "knows",
+    "start": 25.92,
+    "end": 26.3
+   }
+  ],
+  "start": 25.54,
+  "end": 26.3
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "which",
+    "start": 26.3,
+    "end": 26.68
+   },
+   {
+    "text": "button",
+    "start": 26.68,
+    "end": 27.0
+   },
+   {
+    "text": "you",
+    "start": 27.0,
+    "end": 27.22
+   }
+  ],
+  "start": 26.3,
+  "end": 27.22
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "pressed",
+    "start": 27.22,
+    "end": 27.44
+   }
+  ],
+  "start": 27.22,
+  "end": 27.88
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "A",
+    "start": 27.88,
+    "end": 28.0
+   },
+   {
+    "text": "dead",
+    "start": 28.0,
+    "end": 28.2
+   },
+   {
+    "text": "button",
+    "start": 28.2,
+    "end": 28.52
+   }
+  ],
+  "start": 27.88,
+  "end": 28.52
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "often",
+    "start": 28.52,
+    "end": 28.86
+   },
+   {
+    "text": "means",
+    "start": 28.86,
+    "end": 29.26
+   },
+   {
+    "text": "a",
+    "start": 29.26,
+    "end": 29.5
+   }
+  ],
+  "start": 28.52,
+  "end": 29.5
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "worn",
+    "start": 29.5,
+    "end": 29.86,
+    "emph": "stop"
+   },
+   {
+    "text": "or",
+    "start": 29.86,
+    "end": 30.16
+   },
+   {
+    "text": "dirty",
+    "start": 30.16,
+    "end": 30.46,
+    "emph": "stop"
+   }
+  ],
+  "start": 29.5,
+  "end": 30.46
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "pill",
+    "start": 30.46,
+    "end": 30.72
+   }
+  ],
+  "start": 30.46,
+  "end": 31.04
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 31.04,
+    "end": 31.28
+   },
+   {
+    "text": "every",
+    "start": 31.28,
+    "end": 31.66
+   },
+   {
+    "text": "time",
+    "start": 31.66,
+    "end": 31.84
+   }
+  ],
+  "start": 31.04,
+  "end": 31.84
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you",
+    "start": 31.84,
+    "end": 32.02
+   },
+   {
+    "text": "change",
+    "start": 32.02,
+    "end": 32.22
+   },
+   {
+    "text": "the",
+    "start": 32.22,
+    "end": 32.42
+   }
+  ],
+  "start": 31.84,
+  "end": 32.42
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "channel",
+    "start": 32.42,
+    "end": 32.62
+   }
+  ],
+  "start": 32.42,
+  "end": 32.87
+ }
+]

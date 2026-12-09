@@ -1,0 +1,79 @@
+[
+ {
+  "id": "hook",
+  "script": "Your TV remote has no clicky switch under each button.",
+  "heard": "Your TV remote has no clicky switch under each button.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Every button is just a soft bump in one sheet of rubber.",
+  "heard": "Every button is just a soft bump in one sheet of rubber.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "But rubber can't carry electricity.",
+  "heard": "But rubber can't carry electricity.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "pill",
+  "script": "So each bump hides a tiny black pill.",
+  "heard": "So each bump hides a tiny black pill.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "carbon",
+  "script": "It's rubber mixed with carbon, which carries electricity.",
+  "heard": "It's rubber mixed with carbon, which carries electricity.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "tracks",
+  "script": "Underneath, two copper tracks wait, with a gap between them.",
+  "heard": "Underneath, two copper tracks wait, with a gap between them.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "press",
+  "script": "Press, and the bump squashes down.",
+  "heard": "Press, and the bump squashes down.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "bridge",
+  "script": "The pill lands on both tracks, like a plank across a stream.",
+  "heard": "The pill lands on both tracks, like a plank across a stream.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Current crosses. The remote knows which button you pressed.",
+  "heard": "Current crosses. The remote knows which button you pressed.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "A dead button often means a worn or dirty pill.",
+  "heard": "A dead button often means a worn or dirty pill.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So every time you change the channel,",
+  "heard": "So every time you change the channel,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
