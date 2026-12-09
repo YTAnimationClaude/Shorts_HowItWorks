@@ -1,0 +1,11 @@
+{
+  "title": "Why a padlock locks without its key",
+  "description": "Most padlocks snap shut on their own: a spring pushes a latch with a sloped face against the shackle, the shackle shoves it aside, and the latch snaps into a notch. Pulling meets its flat side, so only the key can draw it back.",
+  "hashtags": ["#howitworks", "#engineering", "#locks"],
+  "sources": [
+    "Wikipedia, \"Padlock\": most padlocks are spring-latched; pressing the shackle into the body lets a spring-loaded locking latch engage a notch in the shackle without the key, and turning the key retracts the latch to release the shackle - https://en.wikipedia.org/wiki/Padlock",
+    "Marc Weber Tobias, \"Locks, Safes and Security\" (Charles C. Thomas), padlock chapter: in spring-latch (snap) padlocks a beveled, spring-loaded latch is cammed aside by the entering shackle and drops into the shackle's notch; the plug's cam or tailpiece withdraws it; a shackle spring lifts the shackle when released - https://www.ccthomas.com"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Padlock\"; Marc Weber Tobias, \"Locks, Safes and Security\" (padlock chapter). Simplified: one latch and one notch are shown (many padlocks latch both legs, some use balls instead of a latch; those ball-bearing and key-retaining padlocks need the key to lock); the plug's pin stack is left out, and the cam is drawn as one pin on top of the plug.",
+  "thumbnail": { "cue": "hook:never", "offset": 0.1 }
+}

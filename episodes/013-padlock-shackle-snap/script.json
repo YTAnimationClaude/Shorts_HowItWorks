@@ -1,0 +1,55 @@
+{
+  "id": "013-padlock-shackle-snap",
+  "title": "Why a padlock locks without its key",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.3,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Your padlock's key has never once locked it.",
+      "emph": { "never once": "accent" }
+    },
+    {
+      "id": "part",
+      "text": "Inside, a spring presses a little steel bar against the shackle: the latch.",
+      "emph": { "shackle": "hot", "latch": "cold" }
+    },
+    {
+      "id": "problem",
+      "text": "So when you push the shackle down, the latch is in the way.",
+      "emph": { "shackle": "hot", "in the way": "accent" }
+    },
+    {
+      "id": "slope",
+      "text": "But the latch has a sloped face, so the shackle shoves it aside.",
+      "emph": { "sloped face": "accent", "shoves it aside": "hot" }
+    },
+    {
+      "id": "snap",
+      "text": "Then a notch in the shackle reaches it, and the spring snaps the latch in.",
+      "emph": { "notch": "accent", "snaps": "cold" }
+    },
+    {
+      "id": "payoff",
+      "text": "Click. It's locked.",
+      "emph": { "click": "accent", "locked": "accent" }
+    },
+    {
+      "id": "twist",
+      "text": "Pull up as hard as you like. This side has no slope, so nothing moves.",
+      "emph": { "no slope": "accent", "nothing moves": "stop" }
+    },
+    {
+      "id": "key",
+      "text": "Only turning the key drags the latch back out.",
+      "emph": { "key": "accent", "back out": "go" }
+    },
+    {
+      "id": "loop",
+      "text": "So in all the years you've used it,",
+      "gap_after": 0.0
+    }
+  ]
+}
