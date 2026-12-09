@@ -102,7 +102,7 @@ a { color: var(--accent) }
 <script>
 const BOARD = { channel: "Glass Gearbox", repo: "YTAnimationClaude/Shorts_HowItWorks", url: "https://claude.ai/artifact/NRoFkSTE7KQf8kAwJ5c7fN",
   labels: { summary: "The object and its trick", hook: "Hook (first line)", reveal: "The aha (held to the end)", why: "Why it can work" } /*LABELS*/,
-  auto: { threshold: 1, cap: 6, working: 6, refillAt: 50, refillAdd: 50, skipVoice: true, fast: true } /*AUTO*/ };
+  auto: { threshold: 1, cap: 8, working: 8, refillAt: 50, refillAdd: 50, skipVoice: true, fast: true } /*AUTO*/ };
 const PIPE = BOARD.auto && BOARD.auto.fast ? ["in_production"] : ["in_production", "voicing", "revising", "publishing"];
 const STATUSES = BOARD.auto && BOARD.auto.fast ? [
   ["new", "To review"], ["kept", "Kept"], ["pipeline", "Being made"], ["scheduled", "Scheduled"],
@@ -533,7 +533,7 @@ function renderStart() {
   p.textContent = "";
   if (BOARD.auto) {
     const waiting = kept.filter(i => !i.job && !i.error).length, need = Math.max(0, BOARD.auto.threshold - waiting);
-    if (BOARD.auto.fast) p.append(el("strong", null, "Automatic production is on"), el("div", "sub", `Every kept idea is made by Claude, voiced with one ElevenLabs take (your Keep pays for it) and scheduled on YouTube at the next free slot: 18:00, 02:00 or 10:00 Central European time (the channel's first video goes out at once). Up to ${BOARD.auto.working} are made at once; ${waiting} waiting.`));
+    if (BOARD.auto.fast) p.append(el("strong", null, "Automatic production is on"), el("div", "sub", `Every kept idea is made by Claude, voiced with one ElevenLabs take (your Keep pays for it) and scheduled on YouTube at the next free slot: 02:00, 08:00, 14:00 or 20:00 Central European time (until December 13 also 06:00, next to 02:00, 10:00 and 18:00). Up to ${BOARD.auto.working} are made at once; ${waiting} waiting.`));
     else p.append(el("strong", null, "Automatic production is on"), el("div", "sub", need ? `${waiting} kept. Claude starts making videos when ${BOARD.auto.threshold} are kept (${need} more). Up to ${BOARD.auto.cap} videos in the pipeline until published, ${BOARD.auto.working} being made at once. Drafts arrive in Approve voice.` : `${waiting} kept ideas are waiting for a free place (up to ${BOARD.auto.cap} videos in the pipeline until published, ${BOARD.auto.working} being made at once).`));
     const go = el("button", "btn primary", "Start now"); go.type = "button"; go.disabled = !waiting;
     go.onclick = () => { startNowFlag = true; clearTimeout(autoTimer); if (!loaded || !ideasFresh) showToast("Still connecting: it starts as soon as the board is up to date.", false); autoStart(); };
