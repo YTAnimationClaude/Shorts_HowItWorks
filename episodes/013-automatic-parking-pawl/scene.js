@@ -451,8 +451,7 @@ export default {
       else if (t >= T.twist && t < T.snap) pa = window01(t, T.twist + 0.05, tPressing + 0.3, 0.15, 0.25);
       else if (t >= T.loop) pa = window01(t, tShiftL - 0.15, T.end + 1, 0.15, 0.1);
       mPush.opacity = pa; mPush.color.copy(YEL);
-      const push = 0.06 * Math.sin(Math.min(1, Math.max(0, (t % 1)))) * 0;
-      pushArrow.setFromTo([HX0 - 0.42 + push, YR + 0.2, 0.0], [HX0 - 0.06 + push, YR + 0.2, 0.0], pa > 0.01 ? 1 : 0);
+      pushArrow.setFromTo([s.r - 0.42, YR + 0.2, 0.06], [s.r - 0.02, YR + 0.2, 0.06], pa > 0.01 ? 1 : 0);
 
       // "rolls freely": green curved arrow round the gear's hub
       const ga = t >= T.problem && t < T.pawl ? window01(t, tRollsF - 0.1, T.pawl - 0.05, 0.15, 0.15) : 0;
