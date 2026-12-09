@@ -7,7 +7,7 @@ something new to do. Write the script and the shot list together.
 
 | Beat | Time | Words | Job |
 |---|---|---|---|
-| **Hook** | 0–3 s | 6–10 | The mechanism is already moving in frame 0. First line names the object and makes one claim that sounds wrong or shows a stake ("Strong hook, easy explanation" below). A 3–5 word card (top of frame) adds a second curiosity, it does not repeat the voice. |
+| **Hook** | 0–3 s | 6–10 | The mechanism is already moving in frame 0. First line names the object and says that what the viewer assumes about it is not so: the "You're wrong" hook ("Strong hook, easy explanation" below). A 3–5 word card (top of frame) adds a second curiosity, it does not repeat the voice. |
 | **The part** | 3–8 s | 12–16 | Name the one part that matters and what it is for. |
 | **The problem** | 8–12 s | 10–14 | What stops it / what it must overcome. |
 | **Mechanism** | 12–24 s | 35–45 | Two or three steps, one idea per sentence, each with its own visual event. Name parts as they light up. |
@@ -43,16 +43,29 @@ Not every topic needs the twist; every topic needs the hook, the payoff and the 
 The owner: "hook needs to be stronger and explanations a bit easier, sometimes they get complicated". This
 section wins over anything above that says otherwise.
 
-**The hook (the first line, 0–3 s)**
-- Names the everyday object in its first three words, the way the viewer knows it ("Your shower", "This
-  breaker", "Pressure cookers").
-- Makes one claim that sounds wrong, or shows a stake the viewer feels (a danger avoided, a habit they
-  have, something that "shouldn't" work): "Your shower knows when you're about to get burned." Never a
-  neutral description ("Inside is a valve…"), never a question that can be answered "no".
-- 10 words or fewer, everyday words, no part names, no numbers that need a unit.
-- Never gives away the mechanism: the answer still comes at the payoff.
-- Write five candidates and keep the one a stranger scrolling past would most want answered. The title
-  said aloud is often it.
+**The hook (the first line, 0–3 s): "You're wrong" style** (owner, 2026-12-09: "Ok i choose you're wrong";
+chosen from four levels: explainer, surprising fact, "you're wrong", punch. This is the only hook style;
+it sharpens the bullets that stood here before, and wins where they differ.)
+- **Goes straight against what the viewer assumes about the object.** It names the thing the viewer
+  believes (the kettle checks the water, the tab adjusts the mirror, the cap is broken) and says it is not
+  so. Usually a negation: "isn't", "doesn't", "has no idea", "never".
+- **True.** Narrow it where needed ("most", "many", "your" for the common kind). A contradiction that is
+  false for the object the viewer owns is not allowed.
+- **Never gives away the trick and never names the parts.** It says what the object is *not* doing; the
+  payoff says what it *is* doing.
+- **10 words or fewer**, one or two short sentences, everyday words, no numbers that need a unit.
+- **Names the object within its first five words**, the way the viewer knows it ("Your kettle", "That tab
+  on your rearview mirror").
+- A real contradiction of a common belief, not a teaser: not "Here's the secret of…", not a question,
+  not a neutral fact ("Your kettle switches off without ever checking the water" is the old, weaker
+  style; "Your kettle is blind" is too short to say what is wrong).
+- Write five candidates and keep the one a stranger scrolling past would most want to argue with.
+
+The reference set (the owner's choice):
+- "Your kettle has no idea your water is boiling."
+- "The roar in a plane toilet isn't coming from the plane."
+- "That tab on your rearview mirror isn't for adjusting it."
+- "Your medicine cap isn't broken. It's spinning on purpose."
 
 **The explanation**
 - An 11-year-old understands every sentence on one hearing. Read the script aloud once as if to a child;

@@ -141,8 +141,10 @@ Read in this order before starting an episode (after `docs/RUNBOOK.md`):
   draft before the final render.
 - **One idea.** One object, one mechanism, one payoff. If the script needs "also", cut it.
 - **Strong hook, easy explanation** (owner, 2026-12-09: "hook needs to be stronger and explanations a bit
-  easier, sometimes they get complicated"). The hook names the object and makes one claim that sounds wrong
-  or shows a stake, in 10 words or fewer. An 11-year-old understands every sentence on one hearing: at most
+  easier, sometimes they get complicated"). The hook is in the **"You're wrong" style** (owner's choice,
+  2026-12-09): it names what the viewer assumes about the object and says it is not so ("Your kettle has
+  no idea your water is boiling."), true, no giveaway, no part names, 10 words or fewer, the object within
+  the first five words. An 11-year-old understands every sentence on one hearing: at most
   three named parts in the narration, one action per sentence, no positions described in words, the
   mechanism in three steps at most. Full rule: `docs/SCRIPT_GUIDE.md`, "Strong hook, easy explanation".
 - **The stage never changes.** Same studio, same palette, same fonts, same caption style, same sound
