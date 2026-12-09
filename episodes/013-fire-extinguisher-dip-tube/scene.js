@@ -467,7 +467,6 @@ export default {
       // squeeze arrow on the lever end
       let sa = 0;
       if (t >= T.open && t < T.push) sa = window01(t, tSqueeze - 0.1, tOpens + 0.3, 0.1, 0.2);
-      else if (t >= T.gas && t < T.loop) sa = window01(t, tNow - 0.1, tNow + 0.6, 0.1, 0.2);
       sqMat.opacity = sa; sqArrow.visible = sa > 0.01;
       if (sqArrow.visible) {
         const lx = PIV[0] + Math.cos(a) * (LEV_L - 0.15), ly = PIV[1] + Math.sin(a) * (LEV_L - 0.15);
