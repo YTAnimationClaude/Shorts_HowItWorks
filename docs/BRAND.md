@@ -46,29 +46,31 @@ fire sprinkler bulb, train wheels (why they are cones), bicycle freewheel, click
 
 ## Voice and tone
 
-- **Narrator:** one calm, even, confident American male voice — the "documentary-curious" read the
-  research found in the niche's leaders (about 170–200 words a minute, mostly level, emphasis on verbs
-  and numbers). Never hyped. He explains to a smart friend. The owner chose a man's voice on 2026-12-03.
+- **Narrator:** one clear, even, confident American male voice — a young creator explaining something
+  straight to camera (the owner's choice of Tyler, 2026-12-09, over the deeper "documentary" voices), at
+  the pace the research found in the niche's leaders (about 170–200 words a minute, mostly level, emphasis
+  on verbs and numbers). Never hyped. He explains to a smart friend. The owner chose a man's voice on 2026-12-03.
   The single source of truth is `channel/voice.json`.
   - **Now (free, local):** Kokoro `am_michael`, speed 1.0 — the male Kokoro voice the research
     recommends; measured 184 wpm and heard word-for-word on the pilot.
-  - **The channel's paid voice (chosen by the owner 2026-12-03; pilot narration generated with it):**
-    ElevenLabs **"Brian — Deep,
-    Resonant and Comforting"** (`nPczCjzI2devNBz1zQrb`), model `eleven_multilingual_v2` (ElevenLabs'
-    voice-over model), stability 0.5, similarity 0.75, style 0, speaker boost on, speed 1.0 (191 wpm on
-    the pilot — inside the 175–195 target, so it stays).
-    - Why Brian: the research names it as the alternative to the overused "Adam"; it is American, deep
-      and even, which is the register that performs; and it is already in the account, so nothing has to
-      be added and no library owner can withdraw it.
-    - Runners-up (both library voices that would have to be added to the account — ask the owner
-      first): "Max — Elearning and Documentary", "Todd — Clear, Engaging and Educational".
-    - Cost: the pilot's 539 characters were billed 238 credits. Budget 250–600 per episode.
-    - Each further generation needs the owner's yes in chat (CLAUDE.md rule 2).
-    - How it was chosen: free calls only — voice lists and the public preview samples, measured for
-      pace, clarity (speech-recogniser confidence) and pitch. **No session can hear; the owner's ear
-      decides.** Listen to the three previews before approving.
-    - To use it after approval: `python -m pipeline.build <ep> --engine elevenlabs --owner-approved
+  - **The channel's paid voice (chosen by the owner 2026-12-09, replacing Brian):** ElevenLabs
+    **"Tyler – Clear US YouTube Creator Voice"** (`rPMkKgdwgIwqv4fXgR6N`; a shared library voice, added
+    to the account as "Tyler (Glass Gearbox)"), model `eleven_multilingual_v2`, the same settings Brian
+    used: stability 0.5, similarity 0.75, style 0, speaker boost on, speed 1.0. Young, American, clear,
+    matter-of-fact: a guy explaining something to camera. The owner's words: "Ok 8 tyler" (row 8 of
+    branch `voice-samples-2`).
+    - Pace: not measured on a script yet. The first Tyler video reports its wpm (see `CLAUDE.md`, "Tyler's
+      pace"); outside 175–195 the only fix is one light time-domain adjustment of the same take.
+    - A library voice can be withdrawn by its owner. If a call fails with voice-not-found, stop and tell
+      the owner; do not substitute another voice.
+    - Cost: Brian's pilot (539 characters) was billed 238 credits; expect about the same.
+    - Each generation needs the owner's yes in chat (CLAUDE.md rule 2), or in automatic sessions the
+      owner's Keep on the Idea Board (one take per video).
+    - To use it: `python -m pipeline.build <ep> --engine elevenlabs --owner-approved
       "<the owner's words and date>"`.
+  - **Previous paid voice (2026-12-03 to 2026-12-09):** ElevenLabs "Brian — Deep, Resonant and Comforting"
+    (`nPczCjzI2devNBz1zQrb`), same model and settings, 191 wpm on the pilot. Every video made before
+    2026-12-09 keeps Brian; it is not used for new builds (`channel/voice.json` → `previous_paid`).
 - **Writing:** second person, present tense, concrete nouns, short sentences. Real part names, each
   introduced once and shown on screen at the moment it is said.
 - **Never:** "Did you know", "In this video", "Let's dive in", "Subscribe", exclamation marks, jokes that

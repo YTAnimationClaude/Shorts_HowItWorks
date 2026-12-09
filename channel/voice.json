@@ -1,5 +1,5 @@
 {
-  "_note": "The channel's narrator: one calm, even, 'documentary-curious' American male voice (owner's decision 2026-12-03). 'free' (Kokoro) is used for every draft. 'paid' (ElevenLabs Brian) is the channel's chosen voice: the owner picked it on 2026-12-03 and approved generating the pilot's narration with it. Every further generation still needs the owner's yes in chat for that use (CLAUDE.md rule 2) unless the owner gives a standing approval.",
+  "_note": "The channel's narrator: one clear, even American male voice (owner's decision 2026-12-03). 'free' (Kokoro) is used for drafts. 'paid' is the channel's ElevenLabs voice: Tyler since 2026-12-09 (chosen by the owner, replacing Brian). Every new build voices with 'paid'. Videos already made, scheduled or published keep Brian (see 'previous_paid'). Each generation needs the owner's yes in chat (CLAUDE.md rule 2), or, in automatic sessions, the owner's Keep on the Idea Board (one take per video).",
   "free": {
     "engine": "kokoro",
     "voice": "am_michael",
@@ -8,10 +8,18 @@
   },
   "paid": {
     "engine": "elevenlabs",
-    "status": "chosen by the owner 2026-12-03; pilot narration approved and generated. Each further use needs the owner's yes.",
-    "voice_name": "Brian - Deep, Resonant and Comforting",
-    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "status": "chosen by the owner 2026-12-09, replacing Brian (\"Ok 8 tyler\", from branch voice-samples-2, row 8). Added to the account 2026-12-09 (free, one voice slot). Not yet used for a video.",
+    "voice_name": "Tyler – Clear US YouTube Creator Voice",
+    "account_name": "Tyler (Glass Gearbox)",
+    "voice_id": "rPMkKgdwgIwqv4fXgR6N",
     "in_account": true,
+    "source": {
+      "kind": "shared library voice (copied into the account)",
+      "public_owner_id": "0cff0b350cfc5cbc3bacf2adb5e157011119e23c9a428275e2cc9584f8e15d0c",
+      "original_voice_id": "rPMkKgdwgIwqv4fXgR6N",
+      "labels": "young, male, American (en-US), upbeat, social_media",
+      "note": "Adding kept the same voice_id. eleven_multilingual_v2 is in the voice's verified models. A library voice can be withdrawn by its owner; if a call fails with voice-not-found, stop and tell the owner."
+    },
     "model_id": "eleven_multilingual_v2",
     "output_format": "pcm_24000",
     "voice_settings": {
@@ -21,14 +29,40 @@
       "use_speaker_boost": true,
       "speed": 1.0
     },
-    "delivery": "Even, confident, unhurried; no hype. Speed 1.0 gives 191 wpm on the pilot — keep it. Do not change settings per episode.",
+    "voice_settings_note": "Kept from Brian on purpose (same model and settings for every episode). The voice record's own defaults are stability 0.57, similarity 0.64, style 0.07, speed 1.01: close enough that there is no reason to change. Do not change settings per episode.",
+    "delivery": "Clear, friendly, matter-of-fact; no hype. Speed 1.0.",
     "target_wpm": [
       175,
       195
     ],
+    "pace_unmeasured": "Tyler's pace on a script is not measured yet (no test take: zero credits). The first Tyler video must report its measured wpm (narrate prints it; timings.json 'wpm') and record it here under 'first_use'. If it is outside 175–195, the only fix is one light time-domain adjustment of the same take (re-spacing the line gaps, as done on 010 and 012), never a second take.",
     "credits_per_character": 1.0,
-    "preview_url": "https://api.elevenlabs.io/v1/voices/nPczCjzI2devNBz1zQrb",
-    "preview_note": "In the ElevenLabs app: Voices → search 'Brian' → play. The API link above returns the voice record; its preview_url field is the sample MP3 (it needs the account key).",
+    "credits_note": "Brian was billed 238 credits for 539 characters on the pilot. Expect a similar rate; confirm on the first Tyler video.",
+    "preview_url": "https://api.elevenlabs.io/v1/voices/rPMkKgdwgIwqv4fXgR6N",
+    "preview_note": "Sample: branch voice-samples-2, voice-samples-2/08-tyler-youtube.mp3 (the voice's free preview)."
+  },
+  "previous_paid": {
+    "_note": "The channel's paid voice from 2026-12-03 to 2026-12-09. Kept for reference: every video made, scheduled or published before 2026-12-09 is voiced with Brian. Not used for new builds.",
+    "voice_name": "Brian - Deep, Resonant and Comforting",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "model_id": "eleven_multilingual_v2",
+    "output_format": "pcm_24000",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.0,
+      "use_speaker_boost": true,
+      "speed": 1.0
+    },
+    "first_use": {
+      "episode": "001-pin-tumbler-lock",
+      "date": "2026-12-03",
+      "characters": 539,
+      "credits_charged": 238,
+      "pace_wpm": 191,
+      "result": "every line heard word-for-word; speed 1.0 lands inside the 175–195 wpm target, so speed stays 1.0"
+    },
+    "credits_note": "Billed 238 credits for 539 characters on first use (less than one per character on this plan). Budget ~250–600 per episode until more episodes confirm the rate.",
     "runners_up": [
       {
         "voice_name": "Max - Elearning and Documentary",
@@ -43,15 +77,6 @@
         "why": "Younger and brighter, closest to the Zack D. register; natural pace 187 wpm. Also a library voice."
       }
     ],
-    "rejected": "Adam (the default faceless-channel voice — the research calls it overused); British voices (Daniel, George: the niche's leaders are American); character and social-media voices.",
-    "first_use": {
-      "episode": "001-pin-tumbler-lock",
-      "date": "2026-12-03",
-      "characters": 539,
-      "credits_charged": 238,
-      "pace_wpm": 191,
-      "result": "every line heard word-for-word; speed 1.0 lands inside the 175–195 wpm target, so speed stays 1.0"
-    },
-    "credits_note": "Billed 238 credits for 539 characters on first use (less than one per character on this plan). Budget ~250–600 per episode until more episodes confirm the rate."
+    "rejected": "Adam (the default faceless-channel voice — the research calls it overused); British voices (Daniel, George: the niche's leaders are American); character and social-media voices."
   }
 }

@@ -33,11 +33,11 @@ checks that a checkout still draws the approved look.
 
 ## Open items for the owner
 
-1. **Paid narration:** each video's Brian narration needs your yes in chat (about 240 credits each),
+1. **Paid narration:** each video's Tyler narration needs your yes in chat (about 240 credits each),
    unless you give a standing approval — then the rule in `CLAUDE.md` is updated to say so.
-2. **Voice:** the pilot's final narration is ElevenLabs "Brian" (your choice, approved for the pilot;
-   238 credits). Drafts use the free Kokoro voice `am_michael`. Say whether Brian may be used for every
-   final video without asking each time, or whether you want to approve each one.
+2. **Voice:** new videos are voiced with ElevenLabs "Tyler" (your choice, 2026-12-09, replacing "Brian",
+   which voiced the pilot and every video made before then). Drafts use the free Kokoro voice
+   `am_michael`. Automatic videos use your Keep on the Idea Board as the consent for their one take.
 3. **Name:** "Glass Gearbox" appeared free on YouTube on 2026-12-03; a trademark search is still to do.
 4. **Next topics** (evidence in `research/04-…`): fire sprinkler, train wheels, bicycle freewheel, click pen.
 

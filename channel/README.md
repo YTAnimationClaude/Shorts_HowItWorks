@@ -23,7 +23,7 @@ search (USPTO / EUIPO) has been done**. Check both before committing. If `@Glass
 | `banner-2560x1440.png` | 2560×1440 | Branding → Banner image | Wordmark, tagline and art all sit inside the 1546×423 strip phones show |
 | `watermark-150.png` | 150×150, transparent | Branding → Video watermark | Display time: "Entire video". Shown on long-form only, not on Shorts |
 | `thumbnail-template.jpg` | 1080×1920 | — | Example of the Shorts cover frame (see below) |
-| `voice.json` | — | — | The channel's narrator (free voice in use; paid voice proposed) |
+| `voice.json` | — | — | The channel's narrator (free Kokoro voice for drafts; paid voice ElevenLabs Tyler since 2026-12-09) |
 | `src/assets.html`, `src/lock-art.png` | — | — | Source of the artwork; regenerate with `node tools/make_channel_assets.mjs` |
 
 ## Basic info (Customisation → Basic info)
@@ -77,6 +77,6 @@ choose the frame nearest the thumbnail, or upload the JPG where a custom thumbna
 
 ## Voice
 
-See `voice.json` and `docs/BRAND.md` § Voice and tone. The free Kokoro voice `am_michael` is in use.
-The proposed ElevenLabs voice is "Brian"; nothing has been generated with it and it needs the owner's
-yes in chat first.
+See `voice.json` and `docs/BRAND.md` § Voice and tone. Drafts use the free Kokoro voice `am_michael`.
+The paid ElevenLabs voice is "Tyler – Clear US YouTube Creator Voice" (owner's choice 2026-12-09, replacing
+"Brian"); each generation needs the owner's yes (or, in automatic sessions, the Keep on the Idea Board).

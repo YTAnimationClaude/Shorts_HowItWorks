@@ -46,7 +46,7 @@ def synth_lines_elevenlabs(script, approval: str):
     Only reachable with:  python -m pipeline.narrate <ep> --engine elevenlabs --owner-approved "<what the owner said, and when>"
     The owner's rule (CLAUDE.md): never run this without the owner's yes in chat for this specific use.
     Voice, model and settings come from channel/voice.json so every episode sounds the same.
-    First used on episode 001 (2026-12-03, owner-approved): worked first time, 191 wpm at speed 1.0.
+    Paid voice: Tyler (rPMkKgdwgIwqv4fXgR6N) since 2026-12-09, replacing Brian (191 wpm at speed 1.0 on episode 001).
     Run it ONCE per episode, then build with `--from sounds` so it is not generated again.
     """
     import json, os, subprocess, tempfile

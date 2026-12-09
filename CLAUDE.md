@@ -22,12 +22,15 @@ This channel is made automatically from its Idea Board: [Idea Board Glass Gearbo
 
 1. **Free voice first.** Every draft, and every video until the owner approves its paid narration, is
    made with the local Kokoro voice (`pipeline/narrate.py`, `am_michael`). The narrator is a **man's
-   voice** (owner's decision). The channel's paid voice is **ElevenLabs "Brian"**, chosen by the owner on
-   2026-12-03. `channel/voice.json` is the single source for both voices and their settings.
+   voice** (owner's decision). The channel's paid voice is **ElevenLabs "Tyler – Clear US YouTube Creator
+   Voice"** (`rPMkKgdwgIwqv4fXgR6N`, in the account as "Tyler (Glass Gearbox)"), chosen by the owner on
+   2026-12-09 ("Ok 8 tyler"), replacing Brian (the voice from 2026-12-03 to 2026-12-09). Every new build
+   voices with Tyler; videos already made, scheduled or published keep Brian. `channel/voice.json` is the
+   single source for both voices and their settings (`paid` = Tyler, `previous_paid` = Brian).
 2. **No ElevenLabs credits without the owner's yes in chat** for that specific use. State what you would
    generate and roughly how many credits first. Free calls (list voices, check balance) are fine.
    Subagents never call ElevenLabs. The owner approved Brian for the pilot's narration (2026-12-03);
-   that approval covered that one use. For each later video, ask before generating — unless the owner has
+   that approval covered that one use. Choosing Tyler (2026-12-09) approved no generation by itself. For each later video, ask before generating — unless the owner has
    since given a standing approval, in which case record it here.
 3. **Subagents run on Opus 5.5 at high effort**, always (`model: "opus"`, `effort: "high"`).
 4. **Do not publish anything on your own.** Posting is done by the publishing hub (`publish/`, GitHub
@@ -54,7 +57,7 @@ What "the same standard" means in numbers (the pilot's own):
 |---|---|---|
 | Length | 33.6 s | 28–36 s |
 | Script | 107 words, 8 lines | 95–110 words |
-| Pace | 191 wpm (Brian) / 184 wpm (free voice) | 175–195 |
+| Pace | 191 wpm (Brian) / 184 wpm (free voice); Tyler not yet measured | 175–195 |
 | Shots | 9, joined by 6 whip-pans between 2 sets | a new shot or clear move every 3–5 s |
 | Visual events | one every 1.5–2.5 s, none longer than 2.5 s apart | same |
 | Named parts / labels | 5 labels, at most 2 at once | ≤ 5 labels; ≤ 3 parts named in the narration (2026-12-09) |
@@ -62,6 +65,13 @@ What "the same standard" means in numbers (the pilot's own):
 | Sound | 102 effects from the palette, music 16.5 LU under the voice | same recipe |
 | Master | -14.0 LUFS, -2.0 dBTP | -14 ±1 LUFS, ≤ -1 dBTP |
 | Hook card | 5 words, one in yellow | 3–5 words |
+
+**Tyler's pace (2026-12-09).** Tyler has not voiced a script yet; nothing was generated to measure him. The
+first video voiced with Tyler must check its measured pace (`narrate` prints it; `build/timings.json` →
+`wpm`), report it in its hand-over (or the idea's `error`/notes in an automatic session), and record it in
+`channel/voice.json` → `paid` → `first_use`. If it is outside 175–195, the existing rule holds: at most one
+light time-domain adjustment of the same take (re-spacing the line gaps, as on 010 and 012), never a second
+take and never a settings change for one episode.
 
 How it was made, and how every video is made (`docs/RUNBOOK.md` has the commands):
 
