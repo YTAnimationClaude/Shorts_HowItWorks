@@ -7,13 +7,13 @@
   "tail": 0.0,
   "lines": [
     { "id": "hook",    "text": "Your kettle has no idea your water is boiling.", "emph": { "no idea": "accent" } },
-    { "id": "part",    "text": "All it has is a small metal disc, made of two metals stuck together.", "emph": { "metal disc": "cold", "two metals": "accent" } },
-    { "id": "problem", "text": "While the water heats up, the disc stays cool, and the switch stays on.", "emph": { "stays cool": "cold", "switch": "accent" } },
-    { "id": "steam",   "text": "At the boil, a little tube carries the steam straight onto the disc.", "emph": { "tube": "air", "steam": "air" } },
-    { "id": "bend",    "text": "One metal stretches more than the other, so the hot disc wants to bend.", "emph": { "stretches more": "hot", "hot disc": "hot" } },
+    { "id": "part",    "text": "All it has is a small metal disk, made of two metals stuck together.", "emph": { "metal disk": "cold", "two metals": "accent" } },
+    { "id": "problem", "text": "While the water heats up, the disk stays cool, and the switch stays on.", "emph": { "stays cool": "cold", "switch": "accent" } },
+    { "id": "steam",   "text": "At the boil, a little tube carries the steam straight onto the disk.", "emph": { "tube": "air", "steam": "air" } },
+    { "id": "bend",    "text": "One metal stretches more than the other, so the hot disk wants to bend.", "emph": { "stretches more": "hot", "hot disk": "hot" } },
     { "id": "snap",    "text": "Then, all at once, it pops inside out, like a jar lid.", "emph": { "pops inside out": "accent" } },
     { "id": "payoff",  "text": "Click. The switch flips off.", "emph": { "flips off": "accent" } },
     { "id": "twist",   "text": "Leave the lid open, and the steam escapes. Many kettles then keep boiling.", "emph": { "lid open": "accent", "keep boiling": "stop" } },
-    { "id": "loop",    "text": "So until the steam finds that disc,", "gap_after": 0.0 }
+    { "id": "loop",    "text": "So until the steam finds that disk,", "gap_after": 0.0 }
   ]
 }

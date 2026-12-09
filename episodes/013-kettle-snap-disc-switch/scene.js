@@ -1,11 +1,11 @@
-// Episode 013 — the kettle's steam switch: a two-metal (bimetal) snap disc.
+// Episode 013 — the kettle's steam switch: a two-metal (bimetal) snap disk.
 // Two "sets" share the stage and are cut between with whip-pans:
 //   kettle  — the whole kettle, sliced through the handle line (plane z = 0): the body's back half solid steel, the
 //             front half glass; water (blue), the heating element, bubbles; the lid, the handle (glass) with the steam
-//             tube inside, the control at the foot of the handle with the disc and the switch.
+//             tube inside, the control at the foot of the handle with the disk and the switch.
 //   control — close-up of the control, sliced lengthwise (back half solid, front half glass): the steam tube from
-//             above, the disc (two layers) on its seat, the push rod under it, the rocker switch with its contacts.
-// One mechanical state drives the control: the disc's dome height hc(t). The rod rides the disc's underside; the
+//             above, the disk (two layers) on its seat, the push rod under it, the rocker switch with its contacts.
+// One mechanical state drives the control: the disk's dome height hc(t). The rod rides the disk's underside; the
 // rocker turns only when the rod has crossed its small gap, so the switch flips at the snap and not before.
 // Everything is a pure function of time; narration cues come from build/timings.json via cue().
 import * as THREE from 'three';
@@ -40,16 +40,16 @@ export default {
     const tBoilH = cue('hook:boiling');
     const tMetal = cue('part:metal'), tTwo = cue('part:two'), tStuck = cue('part:stuck');
     const tHeats = cue('problem:heats'), tCool = cue('problem:stays'), tSwitch = cue('problem:switch');
-    const tBoil = cue('steam:boil'), tTube = cue('steam:tube'), tCarries = cue('steam:carries'), tDiscS = cue('steam:disc');
-    const tStretch = cue('bend:stretches'), tHotDisc = cue('bend:hot'), tWants = cue('bend:wants'), tBendW = cue('bend:bend');
+    const tBoil = cue('steam:boil'), tTube = cue('steam:tube'), tCarries = cue('steam:carries'), tDiskS = cue('steam:disk');
+    const tStretch = cue('bend:stretches'), tHotDisk = cue('bend:hot'), tWants = cue('bend:wants'), tBendW = cue('bend:bend');
     const tOnce = cue('snap:once'), tPops = cue('snap:pops'), tJar = cue('snap:jar');
     const tClick = cue('payoff:click'), tOff = cue('payoff:off');
     const tLid = cue('twist:lid'), tSteamT = cue('twist:steam'), tEsc = cue('twist:escapes'), tKeep = cue('twist:keep');
     const tSnap = tPops + 0.06;
 
     // ------------------------------------------------------------------ control dimensions (control units)
-    const DX = -0.2;                         // disc centre x (the disc sits at y = 0 at its rim)
-    const R = 0.6, H = 0.12, TH = 0.03;      // disc radius, dome height (centre above the rim), layer thickness
+    const DX = -0.2;                         // disk centre x (the disk sits at y = 0 at its rim)
+    const R = 0.6, H = 0.12, TH = 0.03;      // disk radius, dome height (centre above the rim), layer thickness
     const ROD_L = 0.42, ROD_R = 0.05, GAP = 0.05;
     const yR0 = H - TH - ROD_L - GAP;        // rocker top under the rod, switch on
     const PV = [0.6, yR0 - 0.05];            // rocker pivot
@@ -66,7 +66,7 @@ export default {
       return lerp(pre, -H, ease.bounce(clamp((t - tSnap) / 0.11)));
     };
     const sepAt = (t) => (t >= W1 && t < W2 ? 0.2 * Math.min(ramp(t, tTwo - 0.05, tTwo + 0.3, 'outCubic'), 1 - ramp(t, tStuck - 0.05, tStuck + 0.15, 'inQuad')) : 0);
-    const tempC = (t) => (t < W3 ? 0 : ramp(t, W3 + 0.25, tHotDisc + 0.3, 'inOut'));
+    const tempC = (t) => (t < W3 ? 0 : ramp(t, W3 + 0.25, tHotDisk + 0.3, 'inOut'));
     const rockerAng = (t) => Math.asin(clamp((H - hcAt(t) - GAP) / LRK, 0, 0.5));
     const steamC = (t) => (t >= W3 && t < W4 ? 1 : 0);
 
@@ -87,7 +87,7 @@ export default {
       return 0;
     };
     const steamTube = (t) => {
-      if (t >= T.steam && t < W4) return ramp(t, tCarries - 0.1, tDiscS + 0.1, 'linear');
+      if (t >= T.steam && t < W4) return ramp(t, tCarries - 0.1, tDiskS + 0.1, 'linear');
       if (t >= W4 && t < W5) return 1 - ramp(t, tClick + 0.3, tOff + 0.9);
       return 0;
     };
@@ -103,9 +103,9 @@ export default {
     };
     const lidShut = (T.loop + 1.0);
     const knobOff = (t) => (t >= W4 && t < W5 ? 1 : 0);
-    // the disc's temperature in the kettle set (0 cool, 1 hot)
+    // the disk's temperature in the kettle set (0 cool, 1 hot)
     const tempK = (t) => {
-      if (t >= T.steam && t < W4) return ramp(t, tDiscS - 0.05, tDiscS + 0.4);
+      if (t >= T.steam && t < W4) return ramp(t, tDiskS - 0.05, tDiskS + 0.4);
       if (t >= W4 && t < W5) return 1;
       return 0;
     };
@@ -169,16 +169,16 @@ export default {
       K.handleSolid = mat.plastic('#262b35', 0.5, { transparent: true }); fronts.push(K.handleSolid);
       const hs = P.extrude(ho, 0.22, K.handleSolid, { holes: [hh], bevel: 0.02 }); ket.add(hs);
       ket.add(noShadow(P.extrude(ho, 0.22, ghost(), { holes: [hh], bevel: 0.02 })));
-      // the control at the foot of the handle: a small box (glass after the glass move), the disc inside, the switch
+      // the control at the foot of the handle: a small box (glass after the glass move), the disk inside, the switch
       K.boxSolid = mat.plastic('#2b303b', 0.5, { transparent: true }); fronts.push(K.boxSolid);
       const bx = P.box(0.6, 0.2, 0.3, K.boxSolid, 0.04); bx.position.set(-1.13, -0.9, 0); ket.add(bx);
       const bxg = P.box(0.6, 0.2, 0.3, ghost(), 0.04); bxg.position.copy(bx.position); ket.add(noShadow(bxg));
-      K.discMat = mat.signal(C.cold, 0.35);
-      K.disc = P.cylinder(0.09, 0.025, K.discMat); K.disc.position.set(-1.12, -0.93, 0); ket.add(K.disc);
+      K.diskMat = mat.signal(C.cold, 0.35);
+      K.disk = P.cylinder(0.09, 0.025, K.diskMat); K.disk.position.set(-1.12, -0.93, 0); ket.add(K.disk);
       K.knob = new THREE.Group(); K.knob.position.set(-1.42, -0.88, 0); ket.add(K.knob);
       K.knobMat = mat.plastic('#d5d9e0', 0.45); K.knobMat.emissive = col(C.accent); K.knobMat.emissiveIntensity = 0;
       const kb = P.box(0.22, 0.07, 0.16, K.knobMat, 0.03); kb.position.set(-0.09, 0, 0); K.knob.add(kb);
-      // the steam tube: from just under the lid, through the handle, down to the disc
+      // the steam tube: from just under the lid, through the handle, down to the disk
       const tubePts = [[-0.5, 0.84, 0], [-0.7, 0.86, 0], [-1.05, 0.86, 0], [-1.33, 0.76, 0], [-1.35, 0.4, 0], [-1.35, -0.45, 0], [-1.3, -0.68, 0], [-1.16, -0.78, 0], [-1.12, -0.86, 0]];
       const tb = P.tube(tubePts, 0.045, mat.glass('#d8ecff', 0.32), { segments: 160 }); tb.renderOrder = 3; ket.add(noShadow(tb));
       K.tubeCurve = tb.userData.curve;
@@ -227,7 +227,7 @@ export default {
       walls.forEach(([x0, y0, x1, y1]) => ctl.add(boxAt(x0, y0, -0.8, x1, y1, 0, hm, 0.01)));
       ctl.add(P.cutFace(walls, mat.cut(HOUS_CUT), 0.002));
       const glass = boxAt(X0, Y0, 0, X1, Y1, 0.8, mat.ghost(C.ghost, 0.03, 0.4), 0.04); ctl.add(noShadow(glass));
-      // the disc's seat: a ring on the shelf (back half solid + cut face, front half glass)
+      // the disk's seat: a ring on the shelf (back half solid + cut face, front half glass)
       const seatP = [[0.5, -0.11], [0.66, -0.11], [0.66, -0.035], [0.5, -0.035]];
       const seatM = withClip(mat.plastic('#3a404c', 0.5), planes.back);
       const sb = P.mesh(new THREE.LatheGeometry(v2([...seatP, seatP[0]]), 96, Math.PI / 2, Math.PI), seatM); sb.position.x = DX; ctl.add(sb);
@@ -237,7 +237,7 @@ export default {
       const tubeG = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.15, 1.6, 48, 1, true), mat.ghost(C.ghost, 0.06, 0.55)); tubeG.position.set(DX, 1.25, 0); ctl.add(noShadow(tubeG));
       const tubeB = withClip(mat.metal('#9aa2ae', 0.35), planes.back); tubeB.side = THREE.DoubleSide;
       const tubeS = P.mesh(new THREE.CylinderGeometry(0.15, 0.15, 1.6, 48, 1, true), tubeB); tubeS.position.copy(tubeG.position); ctl.add(tubeS);
-      // the disc: two layers, rebuilt each frame from the dome height (vertex y = dome(r) + layer offset)
+      // the disk: two layers, rebuilt each frame from the dome height (vertex y = dome(r) + layer offset)
       S.layers = [];
       const mkLayer = (o0, o1, color) => {
         const N = 18, pr = [];
@@ -260,7 +260,7 @@ export default {
       };
       S.top = mkLayer(0.002, TH, '#b9c1cc');     // low-stretch metal (steel-grey)
       S.bot = mkLayer(-TH, -0.002, '#d4a24c');   // high-stretch metal (brass)
-      // push rod (rides the disc's underside) and its guide
+      // push rod (rides the disk's underside) and its guide
       S.rodMat = mat.steel(); S.rodMat.emissive = col(C.accent); S.rodMat.emissiveIntensity = 0;
       S.rod = P.pin(ROD_R, ROD_L, S.rodMat); S.rod.position.x = DX; ctl.add(S.rod);
       // the rocker switch: one lever on a pivot, the knob outside the housing, a contact under it
@@ -286,7 +286,7 @@ export default {
       S.shortA = [P.arrow(S.shortMat, { shaft: 0.02, head: 0.05, headLength: 0.1 }), P.arrow(S.shortMat, { shaft: 0.02, head: 0.05, headLength: 0.1 })];
       S.down = P.arrow(S.downMat, { shaft: 0.03, head: 0.075, headLength: 0.15 });
       [...S.longA, ...S.shortA, S.down].forEach((a) => { a.renderOrder = 12; ctl.add(a); });
-      // steam: down the tube, then spreading over the disc
+      // steam: down the tube, then spreading over the disk
       const mk = (pts, o = {}) => { const f = P.flow(new THREE.CatmullRomCurve3(pts.map((p) => V3(...p))), { count: o.count || 10, size: o.size || 0.03, color: C.air, intensity: 2.1 }); f.renderOrder = 12; ctl.add(f); return f; };
       S.tubeFlow = mk([[DX, 2.0, 0], [DX + 0.03, 1.3, 0.02], [DX - 0.02, 0.8, -0.02], [DX, 0.42, 0]], { count: 18, size: 0.034 });
       S.spread = [0, 1, 2, 3, 4, 5].map((k) => {
@@ -299,10 +299,10 @@ export default {
     const hookLines = [['WHAT FLIPS'], ['THE ', ['SWITCH?', 'accent']]];
     overlay.card({ lines: hookLines, from: 0, to: 2.55, size: 100, instant: true });
     overlay.card({ lines: hookLines, from: T.end - 0.34, to: T.end + 5, size: 100 });
-    overlay.label({ text: 'Metal disc', color: C.cold, anchor: () => V3(DX - 0.42, 0.06, 0.4), at: [250, 1080], from: tMetal - 0.1, to: W2 - 0.12 });
+    overlay.label({ text: 'Metal disk', color: C.cold, anchor: () => V3(DX - 0.42, 0.06, 0.4), at: [250, 1080], from: tMetal - 0.1, to: W2 - 0.12 });
     overlay.label({ text: 'Two metals', color: C.accent, anchor: () => V3(DX + 0.52, 0.03 + sepAt(cue('part:stuck') - 0.4) * 0.5, 0.25), at: [800, 470], from: tTwo - 0.1, to: W2 - 0.12 });
     overlay.label({ text: 'Switch', color: C.accent, anchor: () => K.knob.localToWorld(V3(-0.17, 0.02, 0.06)), at: [300, 1070], from: tSwitch - 0.1, to: T.steam - 0.15 });
-    overlay.label({ text: 'Steam tube', color: C.air, anchor: () => V3(-1.35, 0.25, 0.04), at: [260, 640], from: tTube - 0.1, to: tDiscS - 0.2 });
+    overlay.label({ text: 'Steam tube', color: C.air, anchor: () => V3(-1.35, 0.25, 0.04), at: [260, 640], from: tTube - 0.1, to: tDiskS - 0.2 });
 
     // ------------------------------------------------------------------ camera
     const M0 = { center: [-0.28, 0.02, 0], width: 3.45, az: -24, el: 12 };
@@ -319,7 +319,7 @@ export default {
       [tCool - 0.2, { center: [-0.45, -0.3, 0], width: 2.85, az: -28, el: 15 }, 'inOut'],
       [T.steam - 0.1, { center: [-0.55, -0.4, 0], width: 2.6, az: -22, el: 15 }, 'linear'],
       [tTube - 0.1, { center: [-0.5, 0.42, 0], width: 2.55, az: -26, el: 17 }, 'inOut'],
-      [tDiscS - 0.05, { center: [-0.95, -0.45, 0], width: 2.2, az: -32, el: 14 }, 'inOut'],
+      [tDiskS - 0.05, { center: [-0.95, -0.45, 0], width: 2.2, az: -32, el: 14 }, 'inOut'],
       ...whipOut(W3, { center: [-1.0, -0.55, 0], width: 2.05, az: -34, el: 14 }, -40),
       ...whipIn(W3, { center: [0.28, 0.08, 0], width: 3.95, az: 14, el: 11 }, 45),
       [tWants, { center: [0.25, 0.05, 0], width: 3.8, az: 6, el: 10 }, 'inOut'],
@@ -389,13 +389,13 @@ export default {
         const se = steamEsc(t);
         K.esc.forEach((f, i) => f.update(t, { speed: 0.5 + 0.06 * i, amount: se, phase: i * 0.27 }));
         // tube glow: on "tube" and while the steam runs down it
-        const tga = (t >= T.steam && t < W4 ? 0.4 * window01(t, tTube - 0.1, tDiscS + 0.3, 0.15, 0.3) : 0);
+        const tga = (t >= T.steam && t < W4 ? 0.4 * window01(t, tTube - 0.1, tDiskS + 0.3, 0.15, 0.3) : 0);
         K.tubeGlowMat.color.copy(AIR).multiplyScalar(1.3 * (1 + 0.5 * pulse(t, tTube + 0.15, 0.4)));
         show(K.tubeGlow, tga);
-        // the disc (small) and the switch
+        // the disk (small) and the switch
         const tk = tempK(t);
         tmpC.copy(COLD).lerp(HOT, tk);
-        K.discMat.color.copy(tmpC); K.discMat.emissive.copy(tmpC); K.discMat.emissiveIntensity = 0.35 + 0.5 * pulse(t, tDiscS + 0.2, 0.5);
+        K.diskMat.color.copy(tmpC); K.diskMat.emissive.copy(tmpC); K.diskMat.emissiveIntensity = 0.35 + 0.5 * pulse(t, tDiskS + 0.2, 0.5);
         const knobUp = knobOff(t);
         K.knob.rotation.z = knobUp ? -14 * DEG : 16 * DEG;
         K.knobMat.emissiveIntensity = 0.5 * (t >= T.problem && t < T.steam ? window01(t, tSwitch - 0.1, T.steam - 0.1, 0.12, 0.25) : 0) + 0.6 * knobUp * (pulse(t, tClick + 0.1, 0.45) + pulse(t, tOff + 0.05, 0.45));
@@ -403,12 +403,12 @@ export default {
         let ca = 0, cc = ACC, core = 0;
         if (t >= T.part && t < W1) ca = window01(t, T.part + 0.15, W1, 0.2, 0.05);
         else if (t >= W2 && t < T.steam) { ca = window01(t, tCool - 0.1, T.steam - 0.1, 0.15, 0.25); cc = COLD; }
-        else if (t >= T.steam && t < W3) { ca = window01(t, tDiscS - 0.05, W3 + 0.1, 0.12, 0.05); cc = HOT; }
+        else if (t >= T.steam && t < W3) { ca = window01(t, tDiskS - 0.05, W3 + 0.1, 0.12, 0.05); cc = HOT; }
         else if (t >= W5 && t < W6) {
           const blue = window01(t, tEsc - 0.1, tKeep - 0.05, 0.15, 0.05), red = window01(t, tKeep - 0.05, W6 + 0.1, 0.08, 0.05);
           if (red > 0.01) { ca = red; cc = RED; core = red; } else { ca = blue; cc = COLD; }
         }
-        K.ctlRing.material.color.copy(cc).multiplyScalar(2.1 * (1 + 0.5 * pulse(t, tCool + 0.1, 0.4) + 0.6 * pulse(t, tDiscS + 0.15, 0.4) + 0.6 * pulse(t, tKeep + 0.1, 0.4)));
+        K.ctlRing.material.color.copy(cc).multiplyScalar(2.1 * (1 + 0.5 * pulse(t, tCool + 0.1, 0.4) + 0.6 * pulse(t, tDiskS + 0.15, 0.4) + 0.6 * pulse(t, tKeep + 0.1, 0.4)));
         const big = t >= W5 && t < W6 ? 1.5 : 1; K.ctlRing.scale.setScalar(big); K.ctlCore.scale.setScalar(big);
         show(K.ctlRing, 0.9 * ca);
         K.ctlCore.material.color.copy(WHITE); show(K.ctlCore, 0.85 * core);
@@ -430,7 +430,7 @@ export default {
           L.m.emissiveIntensity = 0.22 + 0.25 * u + 0.45 * pulse(t, tMetal + 0.12, 0.5) + tension + 0.6 * snapFlash;
         });
         S.top.m.emissiveIntensity += 0.4 * pulse(t, tTwo + 0.15, 0.5);
-        S.bot.m.emissiveIntensity += 0.4 * pulse(t, tTwo + 0.35, 0.5) + 0.35 * window01(t, tStretch - 0.05, tHotDisc, 0.2, 0.3);
+        S.bot.m.emissiveIntensity += 0.4 * pulse(t, tTwo + 0.35, 0.5) + 0.35 * window01(t, tStretch - 0.05, tHotDisk, 0.2, 0.3);
         // rod and rocker
         S.rod.position.y = hc - TH - ROD_L / 2;
         const ang = rockerAng(t);
@@ -481,8 +481,8 @@ export default {
     SND(tSwitch - 0.1, 'pop', -12);
     for (let i = 0; i < 5; i++) SND(tBoil + 0.05 + i * 0.16, 'tick', -20, { pitch: 1.5 + 0.1 * i });
     SND(tTube - 0.1, 'pop', -12);
-    SND(tCarries, 'slide', -17, { dur: Math.max(0.4, tDiscS - tCarries) });
-    SND(tDiscS + 0.25, 'tick', -12, { pitch: 1.2 });
+    SND(tCarries, 'slide', -17, { dur: Math.max(0.4, tDiskS - tCarries) });
+    SND(tDiskS + 0.25, 'tick', -12, { pitch: 1.2 });
     SND(W3 + 0.2, 'slide', -19, { dur: 0.8 });
     for (let i = 0; i < 6; i++) SND(tWants + i * 0.14, 'tick', -17, { pitch: 0.9 + i * 0.08 });
     SND(tSnap, 'click', -4, { pitch: 0.9 });
