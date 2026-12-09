@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "Your car's Park setting isn't a brake at all.",
+  "heard": "Your car's Park setting isn't a brake at all.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Inside the gearbox, a toothed wheel turns every time your wheels turn.",
+  "heard": "Inside the gearbox, a toothed wheel turns every time your wheels turn.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "In Neutral, nothing holds it, so the car rolls freely.",
+  "heard": "In Neutral, nothing holds it, so the car rolls freely.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "pawl",
+  "script": "Shift into Park, and you push a small metal finger: the parking pawl.",
+  "heard": "Shift into Park, and you push a small metal finger, the parking pawl.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "drop",
+  "script": "It drops into a gap between two teeth.",
+  "heard": "It drops into a gap between two teeth.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "The wheel is trapped. Your car can't roll.",
+  "heard": "The wheel is trapped. Your car can't roll.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "If the pawl hits a tooth instead, a spring keeps it pressing.",
+  "heard": "If the pawl hits a tooth instead, a spring keeps it pressing.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "snap",
+  "script": "The car rolls a little, and it snaps into the next gap.",
+  "heard": "The car rolls a little, and it snaps into the next gap.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "clunk",
+  "script": "That's the clunk you sometimes feel.",
+  "heard": "That's the clunk you sometimes feel.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So every time you shift into Park,",
+  "heard": "So every time you shift into Park,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

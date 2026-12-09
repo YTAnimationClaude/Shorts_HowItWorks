@@ -1,0 +1,793 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "car's",
+    "start": 0.16,
+    "end": 0.52
+   },
+   {
+    "text": "Park",
+    "start": 0.52,
+    "end": 0.76
+   }
+  ],
+  "start": 0.0,
+  "end": 0.76
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "setting",
+    "start": 0.76,
+    "end": 1.08
+   }
+  ],
+  "start": 0.76,
+  "end": 1.08
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "isn't",
+    "start": 1.08,
+    "end": 1.54,
+    "emph": "accent"
+   },
+   {
+    "text": "a",
+    "start": 1.54,
+    "end": 1.66,
+    "emph": "accent"
+   },
+   {
+    "text": "brake",
+    "start": 1.66,
+    "end": 1.86,
+    "emph": "accent"
+   }
+  ],
+  "start": 1.08,
+  "end": 1.86
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "at",
+    "start": 1.86,
+    "end": 2.02
+   },
+   {
+    "text": "all",
+    "start": 2.02,
+    "end": 2.28
+   }
+  ],
+  "start": 1.86,
+  "end": 2.6
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Inside",
+    "start": 2.6,
+    "end": 2.92
+   },
+   {
+    "text": "the",
+    "start": 2.92,
+    "end": 3.12
+   }
+  ],
+  "start": 2.6,
+  "end": 3.12
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "gearbox",
+    "start": 3.12,
+    "end": 3.62
+   }
+  ],
+  "start": 3.12,
+  "end": 3.88
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "a",
+    "start": 3.88,
+    "end": 3.98
+   },
+   {
+    "text": "toothed",
+    "start": 3.98,
+    "end": 4.44,
+    "emph": "cold"
+   },
+   {
+    "text": "wheel",
+    "start": 4.44,
+    "end": 4.62,
+    "emph": "cold"
+   }
+  ],
+  "start": 3.88,
+  "end": 4.62
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "turns",
+    "start": 4.62,
+    "end": 5.1
+   },
+   {
+    "text": "every",
+    "start": 5.1,
+    "end": 5.5
+   },
+   {
+    "text": "time",
+    "start": 5.5,
+    "end": 5.76
+   }
+  ],
+  "start": 4.62,
+  "end": 5.76
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "your",
+    "start": 5.76,
+    "end": 5.96
+   },
+   {
+    "text": "wheels",
+    "start": 5.96,
+    "end": 6.24
+   },
+   {
+    "text": "turn",
+    "start": 6.24,
+    "end": 6.6
+   }
+  ],
+  "start": 5.76,
+  "end": 6.92
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "In",
+    "start": 6.92,
+    "end": 7.04
+   },
+   {
+    "text": "Neutral",
+    "start": 7.04,
+    "end": 7.38
+   }
+  ],
+  "start": 6.92,
+  "end": 7.78
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "nothing",
+    "start": 7.78,
+    "end": 7.92
+   },
+   {
+    "text": "holds",
+    "start": 7.92,
+    "end": 8.26
+   },
+   {
+    "text": "it",
+    "start": 8.26,
+    "end": 8.52
+   }
+  ],
+  "start": 7.78,
+  "end": 8.66
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "so",
+    "start": 8.66,
+    "end": 8.84
+   },
+   {
+    "text": "the",
+    "start": 8.84,
+    "end": 8.96
+   },
+   {
+    "text": "car",
+    "start": 8.96,
+    "end": 9.2
+   }
+  ],
+  "start": 8.66,
+  "end": 9.2
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "rolls",
+    "start": 9.2,
+    "end": 9.5,
+    "emph": "go"
+   },
+   {
+    "text": "freely",
+    "start": 9.5,
+    "end": 9.82,
+    "emph": "go"
+   }
+  ],
+  "start": 9.2,
+  "end": 10.26
+ },
+ {
+  "line": "pawl",
+  "words": [
+   {
+    "text": "Shift",
+    "start": 10.26,
+    "end": 10.58
+   },
+   {
+    "text": "into",
+    "start": 10.58,
+    "end": 11.04
+   },
+   {
+    "text": "Park",
+    "start": 11.04,
+    "end": 11.3
+   }
+  ],
+  "start": 10.26,
+  "end": 11.6
+ },
+ {
+  "line": "pawl",
+  "words": [
+   {
+    "text": "and",
+    "start": 11.6,
+    "end": 11.66
+   },
+   {
+    "text": "you",
+    "start": 11.66,
+    "end": 11.78
+   },
+   {
+    "text": "push",
+    "start": 11.78,
+    "end": 11.98
+   }
+  ],
+  "start": 11.6,
+  "end": 11.98
+ },
+ {
+  "line": "pawl",
+  "words": [
+   {
+    "text": "a",
+    "start": 11.98,
+    "end": 12.18
+   },
+   {
+    "text": "small",
+    "start": 12.18,
+    "end": 12.58
+   }
+  ],
+  "start": 11.98,
+  "end": 12.58
+ },
+ {
+  "line": "pawl",
+  "words": [
+   {
+    "text": "metal",
+    "start": 12.58,
+    "end": 12.96,
+    "emph": "hot"
+   },
+   {
+    "text": "finger",
+    "start": 12.96,
+    "end": 13.36,
+    "emph": "hot"
+   }
+  ],
+  "start": 12.58,
+  "end": 13.6
+ },
+ {
+  "line": "pawl",
+  "words": [
+   {
+    "text": "the",
+    "start": 13.6,
+    "end": 13.7
+   },
+   {
+    "text": "parking",
+    "start": 13.7,
+    "end": 13.98,
+    "emph": "hot"
+   },
+   {
+    "text": "pawl",
+    "start": 13.98,
+    "end": 14.24,
+    "emph": "hot"
+   }
+  ],
+  "start": 13.6,
+  "end": 14.57
+ },
+ {
+  "line": "drop",
+  "words": [
+   {
+    "text": "It",
+    "start": 14.57,
+    "end": 14.71
+   },
+   {
+    "text": "drops",
+    "start": 14.71,
+    "end": 14.97
+   },
+   {
+    "text": "into",
+    "start": 14.97,
+    "end": 15.25
+   }
+  ],
+  "start": 14.57,
+  "end": 15.25
+ },
+ {
+  "line": "drop",
+  "words": [
+   {
+    "text": "a",
+    "start": 15.25,
+    "end": 15.39
+   },
+   {
+    "text": "gap",
+    "start": 15.39,
+    "end": 15.65,
+    "emph": "accent"
+   },
+   {
+    "text": "between",
+    "start": 15.65,
+    "end": 15.97
+   }
+  ],
+  "start": 15.25,
+  "end": 15.97
+ },
+ {
+  "line": "drop",
+  "words": [
+   {
+    "text": "two",
+    "start": 15.97,
+    "end": 16.25
+   },
+   {
+    "text": "teeth",
+    "start": 16.25,
+    "end": 16.51
+   }
+  ],
+  "start": 15.97,
+  "end": 16.84
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "The",
+    "start": 16.84,
+    "end": 16.94
+   },
+   {
+    "text": "wheel",
+    "start": 16.94,
+    "end": 17.1
+   },
+   {
+    "text": "is",
+    "start": 17.1,
+    "end": 17.28
+   }
+  ],
+  "start": 16.84,
+  "end": 17.28
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "trapped",
+    "start": 17.28,
+    "end": 17.66,
+    "emph": "stop"
+   }
+  ],
+  "start": 17.28,
+  "end": 18.0
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Your",
+    "start": 18.0,
+    "end": 18.1
+   },
+   {
+    "text": "car",
+    "start": 18.1,
+    "end": 18.32
+   }
+  ],
+  "start": 18.0,
+  "end": 18.32
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "can't",
+    "start": 18.32,
+    "end": 18.58,
+    "emph": "stop"
+   },
+   {
+    "text": "roll",
+    "start": 18.58,
+    "end": 18.82,
+    "emph": "stop"
+   }
+  ],
+  "start": 18.32,
+  "end": 19.15
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "If",
+    "start": 19.15,
+    "end": 19.27
+   },
+   {
+    "text": "the",
+    "start": 19.27,
+    "end": 19.39
+   },
+   {
+    "text": "pawl",
+    "start": 19.39,
+    "end": 19.73
+   }
+  ],
+  "start": 19.15,
+  "end": 19.73
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "hits",
+    "start": 19.73,
+    "end": 19.85
+   },
+   {
+    "text": "a",
+    "start": 19.85,
+    "end": 20.03
+   },
+   {
+    "text": "tooth",
+    "start": 20.03,
+    "end": 20.23,
+    "emph": "accent"
+   }
+  ],
+  "start": 19.73,
+  "end": 20.23
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "instead",
+    "start": 20.23,
+    "end": 20.63
+   }
+  ],
+  "start": 20.23,
+  "end": 20.99
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "a",
+    "start": 20.99,
+    "end": 21.07
+   },
+   {
+    "text": "spring",
+    "start": 21.07,
+    "end": 21.43,
+    "emph": "air"
+   },
+   {
+    "text": "keeps",
+    "start": 21.43,
+    "end": 21.81
+   }
+  ],
+  "start": 20.99,
+  "end": 21.81
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "it",
+    "start": 21.81,
+    "end": 22.03
+   },
+   {
+    "text": "pressing",
+    "start": 22.03,
+    "end": 22.21
+   }
+  ],
+  "start": 21.81,
+  "end": 22.66
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "The",
+    "start": 22.66,
+    "end": 22.78
+   },
+   {
+    "text": "car",
+    "start": 22.78,
+    "end": 23.0
+   },
+   {
+    "text": "rolls",
+    "start": 23.0,
+    "end": 23.3
+   }
+  ],
+  "start": 22.66,
+  "end": 23.3
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "a",
+    "start": 23.3,
+    "end": 23.44
+   },
+   {
+    "text": "little",
+    "start": 23.44,
+    "end": 23.64
+   }
+  ],
+  "start": 23.3,
+  "end": 23.98
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "and",
+    "start": 23.98,
+    "end": 24.12
+   },
+   {
+    "text": "it",
+    "start": 24.12,
+    "end": 24.2
+   },
+   {
+    "text": "snaps",
+    "start": 24.2,
+    "end": 24.54,
+    "emph": "accent"
+   }
+  ],
+  "start": 23.98,
+  "end": 24.54
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "into",
+    "start": 24.54,
+    "end": 24.88
+   },
+   {
+    "text": "the",
+    "start": 24.88,
+    "end": 25.02
+   },
+   {
+    "text": "next",
+    "start": 25.02,
+    "end": 25.24
+   }
+  ],
+  "start": 24.54,
+  "end": 25.24
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "gap",
+    "start": 25.24,
+    "end": 25.52
+   }
+  ],
+  "start": 25.24,
+  "end": 25.89
+ },
+ {
+  "line": "clunk",
+  "words": [
+   {
+    "text": "That's",
+    "start": 25.89,
+    "end": 26.17
+   },
+   {
+    "text": "the",
+    "start": 26.17,
+    "end": 26.31
+   },
+   {
+    "text": "clunk",
+    "start": 26.31,
+    "end": 26.61,
+    "emph": "accent"
+   }
+  ],
+  "start": 25.89,
+  "end": 26.61
+ },
+ {
+  "line": "clunk",
+  "words": [
+   {
+    "text": "you",
+    "start": 26.61,
+    "end": 26.79
+   },
+   {
+    "text": "sometimes",
+    "start": 26.79,
+    "end": 27.15
+   }
+  ],
+  "start": 26.61,
+  "end": 27.15
+ },
+ {
+  "line": "clunk",
+  "words": [
+   {
+    "text": "feel",
+    "start": 27.15,
+    "end": 27.49
+   }
+  ],
+  "start": 27.15,
+  "end": 27.82
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 27.82,
+    "end": 28.14
+   },
+   {
+    "text": "every",
+    "start": 28.14,
+    "end": 28.62
+   },
+   {
+    "text": "time",
+    "start": 28.62,
+    "end": 28.82
+   }
+  ],
+  "start": 27.82,
+  "end": 28.82
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you",
+    "start": 28.82,
+    "end": 29.0
+   },
+   {
+    "text": "shift",
+    "start": 29.0,
+    "end": 29.2
+   },
+   {
+    "text": "into",
+    "start": 29.2,
+    "end": 29.44
+   }
+  ],
+  "start": 28.82,
+  "end": 29.44
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "Park",
+    "start": 29.44,
+    "end": 29.68
+   }
+  ],
+  "start": 29.44,
+  "end": 29.93
+ }
+]

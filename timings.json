@@ -1,0 +1,725 @@
+{
+ "episode": "013-automatic-parking-pawl",
+ "fps": 30,
+ "frames": 894,
+ "duration": 29.8,
+ "words": 97,
+ "wpm": 195.3,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.3,
+  "hook:your": 0.0,
+  "hook:car's": 0.16,
+  "hook:park": 0.52,
+  "hook:setting": 0.76,
+  "hook:isn't": 1.08,
+  "hook:a": 1.54,
+  "hook:brake": 1.66,
+  "hook:at": 1.86,
+  "hook:all": 2.02,
+  "part": 2.6,
+  "part.end": 6.62,
+  "part:inside": 2.6,
+  "part:the": 2.92,
+  "part:gearbox": 3.12,
+  "part:a": 3.88,
+  "part:toothed": 3.98,
+  "part:wheel": 4.44,
+  "part:turns": 4.62,
+  "part:every": 5.1,
+  "part:time": 5.5,
+  "part:your": 5.76,
+  "part:wheels": 5.96,
+  "part:turn": 6.24,
+  "problem": 6.92,
+  "problem.end": 9.96,
+  "problem:in": 6.92,
+  "problem:neutral": 7.04,
+  "problem:nothing": 7.78,
+  "problem:holds": 7.92,
+  "problem:it": 8.26,
+  "problem:so": 8.66,
+  "problem:the": 8.84,
+  "problem:car": 8.96,
+  "problem:rolls": 9.2,
+  "problem:freely": 9.5,
+  "pawl": 10.26,
+  "pawl.end": 14.27,
+  "pawl:shift": 10.26,
+  "pawl:into": 10.58,
+  "pawl:park": 11.04,
+  "pawl:and": 11.6,
+  "pawl:you": 11.66,
+  "pawl:push": 11.78,
+  "pawl:a": 11.98,
+  "pawl:small": 12.18,
+  "pawl:metal": 12.58,
+  "pawl:finger": 12.96,
+  "pawl:the": 13.6,
+  "pawl:parking": 13.7,
+  "pawl:pawl": 13.98,
+  "drop": 14.57,
+  "drop.end": 16.54,
+  "drop:it": 14.57,
+  "drop:drops": 14.71,
+  "drop:into": 14.97,
+  "drop:a": 15.25,
+  "drop:gap": 15.39,
+  "drop:between": 15.65,
+  "drop:two": 15.97,
+  "drop:teeth": 16.25,
+  "payoff": 16.84,
+  "payoff.end": 18.85,
+  "payoff:the": 16.84,
+  "payoff:wheel": 16.94,
+  "payoff:is": 17.1,
+  "payoff:trapped": 17.28,
+  "payoff:your": 18.0,
+  "payoff:car": 18.1,
+  "payoff:can't": 18.32,
+  "payoff:roll": 18.58,
+  "twist": 19.15,
+  "twist.end": 22.36,
+  "twist:if": 19.15,
+  "twist:the": 19.27,
+  "twist:pawl": 19.39,
+  "twist:hits": 19.73,
+  "twist:a": 19.85,
+  "twist:tooth": 20.03,
+  "twist:instead": 20.23,
+  "twist:a#2": 20.99,
+  "twist:spring": 21.07,
+  "twist:keeps": 21.43,
+  "twist:it": 21.81,
+  "twist:pressing": 22.03,
+  "snap": 22.66,
+  "snap.end": 25.59,
+  "snap:the": 22.66,
+  "snap:car": 22.78,
+  "snap:rolls": 23.0,
+  "snap:a": 23.3,
+  "snap:little": 23.44,
+  "snap:and": 23.98,
+  "snap:it": 24.12,
+  "snap:snaps": 24.2,
+  "snap:into": 24.54,
+  "snap:the#2": 24.88,
+  "snap:next": 25.02,
+  "snap:gap": 25.24,
+  "clunk": 25.89,
+  "clunk.end": 27.52,
+  "clunk:that's": 25.89,
+  "clunk:the": 26.17,
+  "clunk:clunk": 26.31,
+  "clunk:you": 26.61,
+  "clunk:sometimes": 26.79,
+  "clunk:feel": 27.15,
+  "loop": 27.82,
+  "loop.end": 29.78,
+  "loop:so": 27.82,
+  "loop:every": 28.14,
+  "loop:time": 28.62,
+  "loop:you": 28.82,
+  "loop:shift": 29.0,
+  "loop:into": 29.2,
+  "loop:park": 29.44
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your car's Park setting isn't a brake at all.",
+   "start": 0.0,
+   "end": 2.3,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "text": "car's",
+     "start": 0.16,
+     "end": 0.52
+    },
+    {
+     "text": "Park",
+     "start": 0.52,
+     "end": 0.76
+    },
+    {
+     "text": "setting",
+     "start": 0.76,
+     "end": 1.08
+    },
+    {
+     "text": "isn't",
+     "start": 1.08,
+     "end": 1.54
+    },
+    {
+     "text": "a",
+     "start": 1.54,
+     "end": 1.66
+    },
+    {
+     "text": "brake",
+     "start": 1.66,
+     "end": 1.86
+    },
+    {
+     "text": "at",
+     "start": 1.86,
+     "end": 2.02
+    },
+    {
+     "text": "all.",
+     "start": 2.02,
+     "end": 2.28
+    }
+   ],
+   "emph": {
+    "isn't a brake": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Inside the gearbox, a toothed wheel turns every time your wheels turn.",
+   "start": 2.6,
+   "end": 6.62,
+   "words": [
+    {
+     "text": "Inside",
+     "start": 2.6,
+     "end": 2.92
+    },
+    {
+     "text": "the",
+     "start": 2.92,
+     "end": 3.12
+    },
+    {
+     "text": "gearbox,",
+     "start": 3.12,
+     "end": 3.62
+    },
+    {
+     "text": "a",
+     "start": 3.88,
+     "end": 3.98
+    },
+    {
+     "text": "toothed",
+     "start": 3.98,
+     "end": 4.44
+    },
+    {
+     "text": "wheel",
+     "start": 4.44,
+     "end": 4.62
+    },
+    {
+     "text": "turns",
+     "start": 4.62,
+     "end": 5.1
+    },
+    {
+     "text": "every",
+     "start": 5.1,
+     "end": 5.5
+    },
+    {
+     "text": "time",
+     "start": 5.5,
+     "end": 5.76
+    },
+    {
+     "text": "your",
+     "start": 5.76,
+     "end": 5.96
+    },
+    {
+     "text": "wheels",
+     "start": 5.96,
+     "end": 6.24
+    },
+    {
+     "text": "turn.",
+     "start": 6.24,
+     "end": 6.6
+    }
+   ],
+   "emph": {
+    "toothed wheel": "cold"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "In Neutral, nothing holds it, so the car rolls freely.",
+   "start": 6.92,
+   "end": 9.96,
+   "words": [
+    {
+     "text": "In",
+     "start": 6.92,
+     "end": 7.04
+    },
+    {
+     "text": "Neutral,",
+     "start": 7.04,
+     "end": 7.38
+    },
+    {
+     "text": "nothing",
+     "start": 7.78,
+     "end": 7.92
+    },
+    {
+     "text": "holds",
+     "start": 7.92,
+     "end": 8.26
+    },
+    {
+     "text": "it,",
+     "start": 8.26,
+     "end": 8.52
+    },
+    {
+     "text": "so",
+     "start": 8.66,
+     "end": 8.84
+    },
+    {
+     "text": "the",
+     "start": 8.84,
+     "end": 8.96
+    },
+    {
+     "text": "car",
+     "start": 8.96,
+     "end": 9.2
+    },
+    {
+     "text": "rolls",
+     "start": 9.2,
+     "end": 9.5
+    },
+    {
+     "text": "freely.",
+     "start": 9.5,
+     "end": 9.82
+    }
+   ],
+   "emph": {
+    "rolls freely": "go"
+   }
+  },
+  {
+   "id": "pawl",
+   "text": "Shift into Park, and you push a small metal finger: the parking pawl.",
+   "start": 10.26,
+   "end": 14.27,
+   "words": [
+    {
+     "text": "Shift",
+     "start": 10.26,
+     "end": 10.58
+    },
+    {
+     "text": "into",
+     "start": 10.58,
+     "end": 11.04
+    },
+    {
+     "text": "Park,",
+     "start": 11.04,
+     "end": 11.3
+    },
+    {
+     "text": "and",
+     "start": 11.6,
+     "end": 11.66
+    },
+    {
+     "text": "you",
+     "start": 11.66,
+     "end": 11.78
+    },
+    {
+     "text": "push",
+     "start": 11.78,
+     "end": 11.98
+    },
+    {
+     "text": "a",
+     "start": 11.98,
+     "end": 12.18
+    },
+    {
+     "text": "small",
+     "start": 12.18,
+     "end": 12.58
+    },
+    {
+     "text": "metal",
+     "start": 12.58,
+     "end": 12.96
+    },
+    {
+     "text": "finger:",
+     "start": 12.96,
+     "end": 13.36
+    },
+    {
+     "text": "the",
+     "start": 13.6,
+     "end": 13.7
+    },
+    {
+     "text": "parking",
+     "start": 13.7,
+     "end": 13.98
+    },
+    {
+     "text": "pawl.",
+     "start": 13.98,
+     "end": 14.24
+    }
+   ],
+   "emph": {
+    "metal finger": "hot",
+    "parking pawl": "hot"
+   }
+  },
+  {
+   "id": "drop",
+   "text": "It drops into a gap between two teeth.",
+   "start": 14.57,
+   "end": 16.54,
+   "words": [
+    {
+     "text": "It",
+     "start": 14.57,
+     "end": 14.71
+    },
+    {
+     "text": "drops",
+     "start": 14.71,
+     "end": 14.97
+    },
+    {
+     "text": "into",
+     "start": 14.97,
+     "end": 15.25
+    },
+    {
+     "text": "a",
+     "start": 15.25,
+     "end": 15.39
+    },
+    {
+     "text": "gap",
+     "start": 15.39,
+     "end": 15.65
+    },
+    {
+     "text": "between",
+     "start": 15.65,
+     "end": 15.97
+    },
+    {
+     "text": "two",
+     "start": 15.97,
+     "end": 16.25
+    },
+    {
+     "text": "teeth.",
+     "start": 16.25,
+     "end": 16.51
+    }
+   ],
+   "emph": {
+    "gap": "accent"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "The wheel is trapped. Your car can't roll.",
+   "start": 16.84,
+   "end": 18.85,
+   "words": [
+    {
+     "text": "The",
+     "start": 16.84,
+     "end": 16.94
+    },
+    {
+     "text": "wheel",
+     "start": 16.94,
+     "end": 17.1
+    },
+    {
+     "text": "is",
+     "start": 17.1,
+     "end": 17.28
+    },
+    {
+     "text": "trapped.",
+     "start": 17.28,
+     "end": 17.66
+    },
+    {
+     "text": "Your",
+     "start": 18.0,
+     "end": 18.1
+    },
+    {
+     "text": "car",
+     "start": 18.1,
+     "end": 18.32
+    },
+    {
+     "text": "can't",
+     "start": 18.32,
+     "end": 18.58
+    },
+    {
+     "text": "roll.",
+     "start": 18.58,
+     "end": 18.82
+    }
+   ],
+   "emph": {
+    "trapped": "stop",
+    "can't roll": "stop"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "If the pawl hits a tooth instead, a spring keeps it pressing.",
+   "start": 19.15,
+   "end": 22.36,
+   "words": [
+    {
+     "text": "If",
+     "start": 19.15,
+     "end": 19.27
+    },
+    {
+     "text": "the",
+     "start": 19.27,
+     "end": 19.39
+    },
+    {
+     "text": "pawl",
+     "start": 19.39,
+     "end": 19.73
+    },
+    {
+     "text": "hits",
+     "start": 19.73,
+     "end": 19.85
+    },
+    {
+     "text": "a",
+     "start": 19.85,
+     "end": 20.03
+    },
+    {
+     "text": "tooth",
+     "start": 20.03,
+     "end": 20.23
+    },
+    {
+     "text": "instead,",
+     "start": 20.23,
+     "end": 20.63
+    },
+    {
+     "text": "a",
+     "start": 20.99,
+     "end": 21.07
+    },
+    {
+     "text": "spring",
+     "start": 21.07,
+     "end": 21.43
+    },
+    {
+     "text": "keeps",
+     "start": 21.43,
+     "end": 21.81
+    },
+    {
+     "text": "it",
+     "start": 21.81,
+     "end": 22.03
+    },
+    {
+     "text": "pressing.",
+     "start": 22.03,
+     "end": 22.21
+    }
+   ],
+   "emph": {
+    "tooth": "accent",
+    "spring": "air"
+   }
+  },
+  {
+   "id": "snap",
+   "text": "The car rolls a little, and it snaps into the next gap.",
+   "start": 22.66,
+   "end": 25.59,
+   "words": [
+    {
+     "text": "The",
+     "start": 22.66,
+     "end": 22.78
+    },
+    {
+     "text": "car",
+     "start": 22.78,
+     "end": 23.0
+    },
+    {
+     "text": "rolls",
+     "start": 23.0,
+     "end": 23.3
+    },
+    {
+     "text": "a",
+     "start": 23.3,
+     "end": 23.44
+    },
+    {
+     "text": "little,",
+     "start": 23.44,
+     "end": 23.64
+    },
+    {
+     "text": "and",
+     "start": 23.98,
+     "end": 24.12
+    },
+    {
+     "text": "it",
+     "start": 24.12,
+     "end": 24.2
+    },
+    {
+     "text": "snaps",
+     "start": 24.2,
+     "end": 24.54
+    },
+    {
+     "text": "into",
+     "start": 24.54,
+     "end": 24.88
+    },
+    {
+     "text": "the",
+     "start": 24.88,
+     "end": 25.02
+    },
+    {
+     "text": "next",
+     "start": 25.02,
+     "end": 25.24
+    },
+    {
+     "text": "gap.",
+     "start": 25.24,
+     "end": 25.52
+    }
+   ],
+   "emph": {
+    "snaps": "accent"
+   }
+  },
+  {
+   "id": "clunk",
+   "text": "That's the clunk you sometimes feel.",
+   "start": 25.89,
+   "end": 27.52,
+   "words": [
+    {
+     "text": "That's",
+     "start": 25.89,
+     "end": 26.17
+    },
+    {
+     "text": "the",
+     "start": 26.17,
+     "end": 26.31
+    },
+    {
+     "text": "clunk",
+     "start": 26.31,
+     "end": 26.61
+    },
+    {
+     "text": "you",
+     "start": 26.61,
+     "end": 26.79
+    },
+    {
+     "text": "sometimes",
+     "start": 26.79,
+     "end": 27.15
+    },
+    {
+     "text": "feel.",
+     "start": 27.15,
+     "end": 27.49
+    }
+   ],
+   "emph": {
+    "clunk": "accent"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So every time you shift into Park,",
+   "start": 27.82,
+   "end": 29.78,
+   "words": [
+    {
+     "text": "So",
+     "start": 27.82,
+     "end": 28.14
+    },
+    {
+     "text": "every",
+     "start": 28.14,
+     "end": 28.62
+    },
+    {
+     "text": "time",
+     "start": 28.62,
+     "end": 28.82
+    },
+    {
+     "text": "you",
+     "start": 28.82,
+     "end": 29.0
+    },
+    {
+     "text": "shift",
+     "start": 29.0,
+     "end": 29.2
+    },
+    {
+     "text": "into",
+     "start": 29.2,
+     "end": 29.44
+    },
+    {
+     "text": "Park,",
+     "start": 29.44,
+     "end": 29.68
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
