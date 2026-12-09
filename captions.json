@@ -1,0 +1,846 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "kettle",
+    "start": 0.14,
+    "end": 0.36
+   },
+   {
+    "text": "has",
+    "start": 0.36,
+    "end": 0.6
+   }
+  ],
+  "start": 0.0,
+  "end": 0.6
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "no",
+    "start": 0.6,
+    "end": 0.84,
+    "emph": "accent"
+   },
+   {
+    "text": "idea",
+    "start": 0.84,
+    "end": 1.24,
+    "emph": "accent"
+   },
+   {
+    "text": "your",
+    "start": 1.24,
+    "end": 1.54
+   }
+  ],
+  "start": 0.6,
+  "end": 1.54
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "water",
+    "start": 1.54,
+    "end": 1.8
+   },
+   {
+    "text": "is",
+    "start": 1.8,
+    "end": 2.0
+   },
+   {
+    "text": "boiling",
+    "start": 2.0,
+    "end": 2.22
+   }
+  ],
+  "start": 1.54,
+  "end": 2.42
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "All",
+    "start": 2.86,
+    "end": 3.02
+   },
+   {
+    "text": "it",
+    "start": 3.02,
+    "end": 3.16
+   },
+   {
+    "text": "has",
+    "start": 3.16,
+    "end": 3.44
+   }
+  ],
+  "start": 2.86,
+  "end": 3.44
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "is",
+    "start": 3.44,
+    "end": 3.7
+   },
+   {
+    "text": "a",
+    "start": 3.7,
+    "end": 3.88
+   },
+   {
+    "text": "small",
+    "start": 3.88,
+    "end": 4.2
+   }
+  ],
+  "start": 3.44,
+  "end": 4.2
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "metal",
+    "start": 4.2,
+    "end": 4.5,
+    "emph": "cold"
+   },
+   {
+    "text": "disk",
+    "start": 4.5,
+    "end": 4.96,
+    "emph": "cold"
+   }
+  ],
+  "start": 4.2,
+  "end": 5.08
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "made",
+    "start": 5.08,
+    "end": 5.24
+   },
+   {
+    "text": "of",
+    "start": 5.24,
+    "end": 5.42
+   }
+  ],
+  "start": 5.08,
+  "end": 5.42
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "two",
+    "start": 5.42,
+    "end": 5.64,
+    "emph": "accent"
+   },
+   {
+    "text": "metals",
+    "start": 5.64,
+    "end": 6.04,
+    "emph": "accent"
+   },
+   {
+    "text": "stuck",
+    "start": 6.04,
+    "end": 6.32
+   }
+  ],
+  "start": 5.42,
+  "end": 6.32
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "together",
+    "start": 6.32,
+    "end": 6.7
+   }
+  ],
+  "start": 6.32,
+  "end": 6.9
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "While",
+    "start": 7.28,
+    "end": 7.42
+   },
+   {
+    "text": "the",
+    "start": 7.42,
+    "end": 7.54
+   },
+   {
+    "text": "water",
+    "start": 7.54,
+    "end": 7.76
+   }
+  ],
+  "start": 7.28,
+  "end": 7.76
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "heats",
+    "start": 7.76,
+    "end": 7.98
+   },
+   {
+    "text": "up",
+    "start": 7.98,
+    "end": 8.28
+   }
+  ],
+  "start": 7.76,
+  "end": 8.54
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "the",
+    "start": 8.54,
+    "end": 8.58
+   },
+   {
+    "text": "disk",
+    "start": 8.58,
+    "end": 8.84
+   }
+  ],
+  "start": 8.54,
+  "end": 8.84
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "stays",
+    "start": 8.84,
+    "end": 9.26,
+    "emph": "cold"
+   },
+   {
+    "text": "cool",
+    "start": 9.26,
+    "end": 9.64,
+    "emph": "cold"
+   }
+  ],
+  "start": 8.84,
+  "end": 10.0
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "and",
+    "start": 10.0,
+    "end": 10.08
+   },
+   {
+    "text": "the",
+    "start": 10.08,
+    "end": 10.18
+   },
+   {
+    "text": "switch",
+    "start": 10.18,
+    "end": 10.42,
+    "emph": "accent"
+   }
+  ],
+  "start": 10.0,
+  "end": 10.42
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "stays",
+    "start": 10.42,
+    "end": 10.84
+   },
+   {
+    "text": "on",
+    "start": 10.84,
+    "end": 11.16
+   }
+  ],
+  "start": 10.42,
+  "end": 11.36
+ },
+ {
+  "line": "steam",
+  "words": [
+   {
+    "text": "At",
+    "start": 11.63,
+    "end": 11.81
+   },
+   {
+    "text": "the",
+    "start": 11.81,
+    "end": 11.91
+   },
+   {
+    "text": "boil",
+    "start": 11.91,
+    "end": 12.19
+   }
+  ],
+  "start": 11.63,
+  "end": 12.45
+ },
+ {
+  "line": "steam",
+  "words": [
+   {
+    "text": "a",
+    "start": 12.45,
+    "end": 12.49
+   },
+   {
+    "text": "little",
+    "start": 12.49,
+    "end": 12.65
+   },
+   {
+    "text": "tube",
+    "start": 12.65,
+    "end": 13.03,
+    "emph": "air"
+   }
+  ],
+  "start": 12.45,
+  "end": 13.03
+ },
+ {
+  "line": "steam",
+  "words": [
+   {
+    "text": "carries",
+    "start": 13.03,
+    "end": 13.41
+   },
+   {
+    "text": "the",
+    "start": 13.41,
+    "end": 13.65
+   }
+  ],
+  "start": 13.03,
+  "end": 13.65
+ },
+ {
+  "line": "steam",
+  "words": [
+   {
+    "text": "steam",
+    "start": 13.65,
+    "end": 14.01,
+    "emph": "air"
+   },
+   {
+    "text": "straight",
+    "start": 14.01,
+    "end": 14.57
+   }
+  ],
+  "start": 13.65,
+  "end": 14.57
+ },
+ {
+  "line": "steam",
+  "words": [
+   {
+    "text": "onto",
+    "start": 14.57,
+    "end": 14.95
+   },
+   {
+    "text": "the",
+    "start": 14.95,
+    "end": 15.21
+   },
+   {
+    "text": "disk",
+    "start": 15.21,
+    "end": 15.41
+   }
+  ],
+  "start": 14.57,
+  "end": 15.61
+ },
+ {
+  "line": "bend",
+  "words": [
+   {
+    "text": "One",
+    "start": 16.04,
+    "end": 16.26
+   },
+   {
+    "text": "metal",
+    "start": 16.26,
+    "end": 16.52
+   }
+  ],
+  "start": 16.04,
+  "end": 16.52
+ },
+ {
+  "line": "bend",
+  "words": [
+   {
+    "text": "stretches",
+    "start": 16.52,
+    "end": 16.98,
+    "emph": "hot"
+   },
+   {
+    "text": "more",
+    "start": 16.98,
+    "end": 17.38,
+    "emph": "hot"
+   }
+  ],
+  "start": 16.52,
+  "end": 17.38
+ },
+ {
+  "line": "bend",
+  "words": [
+   {
+    "text": "than",
+    "start": 17.38,
+    "end": 17.56
+   },
+   {
+    "text": "the",
+    "start": 17.56,
+    "end": 17.7
+   },
+   {
+    "text": "other",
+    "start": 17.7,
+    "end": 17.92
+   }
+  ],
+  "start": 17.38,
+  "end": 18.04
+ },
+ {
+  "line": "bend",
+  "words": [
+   {
+    "text": "so",
+    "start": 18.04,
+    "end": 18.22
+   },
+   {
+    "text": "the",
+    "start": 18.22,
+    "end": 18.38
+   }
+  ],
+  "start": 18.04,
+  "end": 18.38
+ },
+ {
+  "line": "bend",
+  "words": [
+   {
+    "text": "hot",
+    "start": 18.38,
+    "end": 18.58,
+    "emph": "hot"
+   },
+   {
+    "text": "disk",
+    "start": 18.58,
+    "end": 18.9,
+    "emph": "hot"
+   },
+   {
+    "text": "wants",
+    "start": 18.9,
+    "end": 19.14
+   }
+  ],
+  "start": 18.38,
+  "end": 19.14
+ },
+ {
+  "line": "bend",
+  "words": [
+   {
+    "text": "to",
+    "start": 19.14,
+    "end": 19.38
+   },
+   {
+    "text": "bend",
+    "start": 19.38,
+    "end": 19.56
+   }
+  ],
+  "start": 19.14,
+  "end": 19.76
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "Then",
+    "start": 20.09,
+    "end": 20.29
+   }
+  ],
+  "start": 20.09,
+  "end": 20.35
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "all",
+    "start": 20.35,
+    "end": 20.63
+   },
+   {
+    "text": "at",
+    "start": 20.63,
+    "end": 20.77
+   },
+   {
+    "text": "once",
+    "start": 20.77,
+    "end": 21.05
+   }
+  ],
+  "start": 20.35,
+  "end": 21.17
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "it",
+    "start": 21.17,
+    "end": 21.31
+   }
+  ],
+  "start": 21.17,
+  "end": 21.31
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "pops",
+    "start": 21.31,
+    "end": 21.57,
+    "emph": "accent"
+   },
+   {
+    "text": "inside",
+    "start": 21.57,
+    "end": 21.95,
+    "emph": "accent"
+   },
+   {
+    "text": "out",
+    "start": 21.95,
+    "end": 22.25,
+    "emph": "accent"
+   }
+  ],
+  "start": 21.31,
+  "end": 22.37
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "like",
+    "start": 22.37,
+    "end": 22.49
+   },
+   {
+    "text": "a",
+    "start": 22.49,
+    "end": 22.65
+   },
+   {
+    "text": "jar",
+    "start": 22.65,
+    "end": 22.89
+   }
+  ],
+  "start": 22.37,
+  "end": 22.89
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "lid",
+    "start": 22.89,
+    "end": 23.13
+   }
+  ],
+  "start": 22.89,
+  "end": 23.33
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Click",
+    "start": 23.6,
+    "end": 23.8
+   }
+  ],
+  "start": 23.6,
+  "end": 24.0
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "The",
+    "start": 24.38,
+    "end": 24.56
+   },
+   {
+    "text": "switch",
+    "start": 24.56,
+    "end": 24.9
+   }
+  ],
+  "start": 24.38,
+  "end": 24.9
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "flips",
+    "start": 24.9,
+    "end": 25.3,
+    "emph": "accent"
+   },
+   {
+    "text": "off",
+    "start": 25.3,
+    "end": 25.62,
+    "emph": "accent"
+   }
+  ],
+  "start": 24.9,
+  "end": 25.82
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Leave",
+    "start": 26.1,
+    "end": 26.28
+   },
+   {
+    "text": "the",
+    "start": 26.28,
+    "end": 26.44
+   }
+  ],
+  "start": 26.1,
+  "end": 26.44
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "lid",
+    "start": 26.44,
+    "end": 26.56,
+    "emph": "accent"
+   },
+   {
+    "text": "open",
+    "start": 26.56,
+    "end": 26.84,
+    "emph": "accent"
+   }
+  ],
+  "start": 26.44,
+  "end": 27.2
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "and",
+    "start": 27.2,
+    "end": 27.24
+   },
+   {
+    "text": "the",
+    "start": 27.24,
+    "end": 27.36
+   },
+   {
+    "text": "steam",
+    "start": 27.36,
+    "end": 27.58
+   }
+  ],
+  "start": 27.2,
+  "end": 27.58
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "escapes",
+    "start": 27.58,
+    "end": 27.98
+   }
+  ],
+  "start": 27.58,
+  "end": 28.18
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Many",
+    "start": 28.5,
+    "end": 28.72
+   },
+   {
+    "text": "kettles",
+    "start": 28.72,
+    "end": 29.14
+   }
+  ],
+  "start": 28.5,
+  "end": 29.14
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "then",
+    "start": 29.14,
+    "end": 29.34
+   },
+   {
+    "text": "keep",
+    "start": 29.34,
+    "end": 29.58,
+    "emph": "stop"
+   }
+  ],
+  "start": 29.14,
+  "end": 29.58
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "boiling",
+    "start": 29.58,
+    "end": 29.86,
+    "emph": "stop"
+   }
+  ],
+  "start": 29.58,
+  "end": 30.06
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 30.44,
+    "end": 30.72
+   },
+   {
+    "text": "until",
+    "start": 30.72,
+    "end": 31.12
+   },
+   {
+    "text": "the",
+    "start": 31.12,
+    "end": 31.28
+   }
+  ],
+  "start": 30.44,
+  "end": 31.28
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "steam",
+    "start": 31.28,
+    "end": 31.52
+   },
+   {
+    "text": "finds",
+    "start": 31.52,
+    "end": 31.9
+   },
+   {
+    "text": "that",
+    "start": 31.9,
+    "end": 32.14
+   }
+  ],
+  "start": 31.28,
+  "end": 32.14
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "disk",
+    "start": 32.14,
+    "end": 32.4
+   }
+  ],
+  "start": 32.14,
+  "end": 32.65
+ }
+]

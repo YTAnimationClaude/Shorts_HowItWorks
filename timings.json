@@ -1,0 +1,738 @@
+{
+ "episode": "013-kettle-snap-disc-switch",
+ "fps": 30,
+ "frames": 976,
+ "duration": 32.53333333333333,
+ "words": 101,
+ "wpm": 186.3,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.41,
+  "hook:your": 0.0,
+  "hook:kettle": 0.14,
+  "hook:has": 0.36,
+  "hook:no": 0.6,
+  "hook:idea": 0.84,
+  "hook:your#2": 1.24,
+  "hook:water": 1.54,
+  "hook:is": 1.8,
+  "hook:boiling": 2.0,
+  "part": 2.86,
+  "part.end": 6.83,
+  "part:all": 2.86,
+  "part:it": 3.02,
+  "part:has": 3.16,
+  "part:is": 3.44,
+  "part:a": 3.7,
+  "part:small": 3.88,
+  "part:metal": 4.2,
+  "part:disk": 4.5,
+  "part:made": 5.08,
+  "part:of": 5.24,
+  "part:two": 5.42,
+  "part:metals": 5.64,
+  "part:stuck": 6.04,
+  "part:together": 6.32,
+  "problem": 7.28,
+  "problem.end": 11.18,
+  "problem:while": 7.28,
+  "problem:the": 7.42,
+  "problem:water": 7.54,
+  "problem:heats": 7.76,
+  "problem:up": 7.98,
+  "problem:the#2": 8.54,
+  "problem:disk": 8.58,
+  "problem:stays": 8.84,
+  "problem:cool": 9.26,
+  "problem:and": 10.0,
+  "problem:the#3": 10.08,
+  "problem:switch": 10.18,
+  "problem:stays#2": 10.42,
+  "problem:on": 10.84,
+  "steam": 11.63,
+  "steam.end": 15.59,
+  "steam:at": 11.63,
+  "steam:the": 11.81,
+  "steam:boil": 11.91,
+  "steam:a": 12.45,
+  "steam:little": 12.49,
+  "steam:tube": 12.65,
+  "steam:carries": 13.03,
+  "steam:the#2": 13.41,
+  "steam:steam": 13.65,
+  "steam:straight": 14.01,
+  "steam:onto": 14.57,
+  "steam:the#3": 14.95,
+  "steam:disk": 15.21,
+  "bend": 16.04,
+  "bend.end": 19.64,
+  "bend:one": 16.04,
+  "bend:metal": 16.26,
+  "bend:stretches": 16.52,
+  "bend:more": 16.98,
+  "bend:than": 17.38,
+  "bend:the": 17.56,
+  "bend:other": 17.7,
+  "bend:so": 18.04,
+  "bend:the#2": 18.22,
+  "bend:hot": 18.38,
+  "bend:disk": 18.58,
+  "bend:wants": 18.9,
+  "bend:to": 19.14,
+  "bend:bend": 19.38,
+  "snap": 20.09,
+  "snap.end": 23.15,
+  "snap:then": 20.09,
+  "snap:all": 20.35,
+  "snap:at": 20.63,
+  "snap:once": 20.77,
+  "snap:it": 21.17,
+  "snap:pops": 21.31,
+  "snap:inside": 21.57,
+  "snap:out": 21.95,
+  "snap:like": 22.37,
+  "snap:a": 22.49,
+  "snap:jar": 22.65,
+  "snap:lid": 22.89,
+  "payoff": 23.6,
+  "payoff.end": 25.65,
+  "payoff:click": 23.6,
+  "payoff:the": 24.38,
+  "payoff:switch": 24.56,
+  "payoff:flips": 24.9,
+  "payoff:off": 25.3,
+  "twist": 26.1,
+  "twist.end": 29.99,
+  "twist:leave": 26.1,
+  "twist:the": 26.28,
+  "twist:lid": 26.44,
+  "twist:open": 26.56,
+  "twist:and": 27.2,
+  "twist:the#2": 27.24,
+  "twist:steam": 27.36,
+  "twist:escapes": 27.58,
+  "twist:many": 28.5,
+  "twist:kettles": 28.72,
+  "twist:then": 29.14,
+  "twist:keep": 29.34,
+  "twist:boiling": 29.58,
+  "loop": 30.44,
+  "loop.end": 32.52,
+  "loop:so": 30.44,
+  "loop:until": 30.72,
+  "loop:the": 31.12,
+  "loop:steam": 31.28,
+  "loop:finds": 31.52,
+  "loop:that": 31.9,
+  "loop:disk": 32.14
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your kettle has no idea your water is boiling.",
+   "start": 0.0,
+   "end": 2.41,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "text": "kettle",
+     "start": 0.14,
+     "end": 0.36
+    },
+    {
+     "text": "has",
+     "start": 0.36,
+     "end": 0.6
+    },
+    {
+     "text": "no",
+     "start": 0.6,
+     "end": 0.84
+    },
+    {
+     "text": "idea",
+     "start": 0.84,
+     "end": 1.24
+    },
+    {
+     "text": "your",
+     "start": 1.24,
+     "end": 1.54
+    },
+    {
+     "text": "water",
+     "start": 1.54,
+     "end": 1.8
+    },
+    {
+     "text": "is",
+     "start": 1.8,
+     "end": 2.0
+    },
+    {
+     "text": "boiling.",
+     "start": 2.0,
+     "end": 2.22
+    }
+   ],
+   "emph": {
+    "no idea": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "All it has is a small metal disk, made of two metals stuck together.",
+   "start": 2.86,
+   "end": 6.83,
+   "words": [
+    {
+     "text": "All",
+     "start": 2.86,
+     "end": 3.02
+    },
+    {
+     "text": "it",
+     "start": 3.02,
+     "end": 3.16
+    },
+    {
+     "text": "has",
+     "start": 3.16,
+     "end": 3.44
+    },
+    {
+     "text": "is",
+     "start": 3.44,
+     "end": 3.7
+    },
+    {
+     "text": "a",
+     "start": 3.7,
+     "end": 3.88
+    },
+    {
+     "text": "small",
+     "start": 3.88,
+     "end": 4.2
+    },
+    {
+     "text": "metal",
+     "start": 4.2,
+     "end": 4.5
+    },
+    {
+     "text": "disk,",
+     "start": 4.5,
+     "end": 4.96
+    },
+    {
+     "text": "made",
+     "start": 5.08,
+     "end": 5.24
+    },
+    {
+     "text": "of",
+     "start": 5.24,
+     "end": 5.42
+    },
+    {
+     "text": "two",
+     "start": 5.42,
+     "end": 5.64
+    },
+    {
+     "text": "metals",
+     "start": 5.64,
+     "end": 6.04
+    },
+    {
+     "text": "stuck",
+     "start": 6.04,
+     "end": 6.32
+    },
+    {
+     "text": "together.",
+     "start": 6.32,
+     "end": 6.7
+    }
+   ],
+   "emph": {
+    "metal disk": "cold",
+    "two metals": "accent"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "While the water heats up, the disk stays cool, and the switch stays on.",
+   "start": 7.28,
+   "end": 11.18,
+   "words": [
+    {
+     "text": "While",
+     "start": 7.28,
+     "end": 7.42
+    },
+    {
+     "text": "the",
+     "start": 7.42,
+     "end": 7.54
+    },
+    {
+     "text": "water",
+     "start": 7.54,
+     "end": 7.76
+    },
+    {
+     "text": "heats",
+     "start": 7.76,
+     "end": 7.98
+    },
+    {
+     "text": "up,",
+     "start": 7.98,
+     "end": 8.28
+    },
+    {
+     "text": "the",
+     "start": 8.54,
+     "end": 8.58
+    },
+    {
+     "text": "disk",
+     "start": 8.58,
+     "end": 8.84
+    },
+    {
+     "text": "stays",
+     "start": 8.84,
+     "end": 9.26
+    },
+    {
+     "text": "cool,",
+     "start": 9.26,
+     "end": 9.64
+    },
+    {
+     "text": "and",
+     "start": 10.0,
+     "end": 10.08
+    },
+    {
+     "text": "the",
+     "start": 10.08,
+     "end": 10.18
+    },
+    {
+     "text": "switch",
+     "start": 10.18,
+     "end": 10.42
+    },
+    {
+     "text": "stays",
+     "start": 10.42,
+     "end": 10.84
+    },
+    {
+     "text": "on.",
+     "start": 10.84,
+     "end": 11.16
+    }
+   ],
+   "emph": {
+    "stays cool": "cold",
+    "switch": "accent"
+   }
+  },
+  {
+   "id": "steam",
+   "text": "At the boil, a little tube carries the steam straight onto the disk.",
+   "start": 11.63,
+   "end": 15.59,
+   "words": [
+    {
+     "text": "At",
+     "start": 11.63,
+     "end": 11.81
+    },
+    {
+     "text": "the",
+     "start": 11.81,
+     "end": 11.91
+    },
+    {
+     "text": "boil,",
+     "start": 11.91,
+     "end": 12.19
+    },
+    {
+     "text": "a",
+     "start": 12.45,
+     "end": 12.49
+    },
+    {
+     "text": "little",
+     "start": 12.49,
+     "end": 12.65
+    },
+    {
+     "text": "tube",
+     "start": 12.65,
+     "end": 13.03
+    },
+    {
+     "text": "carries",
+     "start": 13.03,
+     "end": 13.41
+    },
+    {
+     "text": "the",
+     "start": 13.41,
+     "end": 13.65
+    },
+    {
+     "text": "steam",
+     "start": 13.65,
+     "end": 14.01
+    },
+    {
+     "text": "straight",
+     "start": 14.01,
+     "end": 14.57
+    },
+    {
+     "text": "onto",
+     "start": 14.57,
+     "end": 14.95
+    },
+    {
+     "text": "the",
+     "start": 14.95,
+     "end": 15.21
+    },
+    {
+     "text": "disk.",
+     "start": 15.21,
+     "end": 15.41
+    }
+   ],
+   "emph": {
+    "tube": "air",
+    "steam": "air"
+   }
+  },
+  {
+   "id": "bend",
+   "text": "One metal stretches more than the other, so the hot disk wants to bend.",
+   "start": 16.04,
+   "end": 19.64,
+   "words": [
+    {
+     "text": "One",
+     "start": 16.04,
+     "end": 16.26
+    },
+    {
+     "text": "metal",
+     "start": 16.26,
+     "end": 16.52
+    },
+    {
+     "text": "stretches",
+     "start": 16.52,
+     "end": 16.98
+    },
+    {
+     "text": "more",
+     "start": 16.98,
+     "end": 17.38
+    },
+    {
+     "text": "than",
+     "start": 17.38,
+     "end": 17.56
+    },
+    {
+     "text": "the",
+     "start": 17.56,
+     "end": 17.7
+    },
+    {
+     "text": "other,",
+     "start": 17.7,
+     "end": 17.92
+    },
+    {
+     "text": "so",
+     "start": 18.04,
+     "end": 18.22
+    },
+    {
+     "text": "the",
+     "start": 18.22,
+     "end": 18.38
+    },
+    {
+     "text": "hot",
+     "start": 18.38,
+     "end": 18.58
+    },
+    {
+     "text": "disk",
+     "start": 18.58,
+     "end": 18.9
+    },
+    {
+     "text": "wants",
+     "start": 18.9,
+     "end": 19.14
+    },
+    {
+     "text": "to",
+     "start": 19.14,
+     "end": 19.38
+    },
+    {
+     "text": "bend.",
+     "start": 19.38,
+     "end": 19.56
+    }
+   ],
+   "emph": {
+    "stretches more": "hot",
+    "hot disk": "hot"
+   }
+  },
+  {
+   "id": "snap",
+   "text": "Then, all at once, it pops inside out, like a jar lid.",
+   "start": 20.09,
+   "end": 23.15,
+   "words": [
+    {
+     "text": "Then,",
+     "start": 20.09,
+     "end": 20.29
+    },
+    {
+     "text": "all",
+     "start": 20.35,
+     "end": 20.63
+    },
+    {
+     "text": "at",
+     "start": 20.63,
+     "end": 20.77
+    },
+    {
+     "text": "once,",
+     "start": 20.77,
+     "end": 21.05
+    },
+    {
+     "text": "it",
+     "start": 21.17,
+     "end": 21.31
+    },
+    {
+     "text": "pops",
+     "start": 21.31,
+     "end": 21.57
+    },
+    {
+     "text": "inside",
+     "start": 21.57,
+     "end": 21.95
+    },
+    {
+     "text": "out,",
+     "start": 21.95,
+     "end": 22.25
+    },
+    {
+     "text": "like",
+     "start": 22.37,
+     "end": 22.49
+    },
+    {
+     "text": "a",
+     "start": 22.49,
+     "end": 22.65
+    },
+    {
+     "text": "jar",
+     "start": 22.65,
+     "end": 22.89
+    },
+    {
+     "text": "lid.",
+     "start": 22.89,
+     "end": 23.13
+    }
+   ],
+   "emph": {
+    "pops inside out": "accent"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Click. The switch flips off.",
+   "start": 23.6,
+   "end": 25.65,
+   "words": [
+    {
+     "text": "Click.",
+     "start": 23.6,
+     "end": 23.8
+    },
+    {
+     "text": "The",
+     "start": 24.38,
+     "end": 24.56
+    },
+    {
+     "text": "switch",
+     "start": 24.56,
+     "end": 24.9
+    },
+    {
+     "text": "flips",
+     "start": 24.9,
+     "end": 25.3
+    },
+    {
+     "text": "off.",
+     "start": 25.3,
+     "end": 25.62
+    }
+   ],
+   "emph": {
+    "flips off": "accent"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Leave the lid open, and the steam escapes. Many kettles then keep boiling.",
+   "start": 26.1,
+   "end": 29.99,
+   "words": [
+    {
+     "text": "Leave",
+     "start": 26.1,
+     "end": 26.28
+    },
+    {
+     "text": "the",
+     "start": 26.28,
+     "end": 26.44
+    },
+    {
+     "text": "lid",
+     "start": 26.44,
+     "end": 26.56
+    },
+    {
+     "text": "open,",
+     "start": 26.56,
+     "end": 26.84
+    },
+    {
+     "text": "and",
+     "start": 27.2,
+     "end": 27.24
+    },
+    {
+     "text": "the",
+     "start": 27.24,
+     "end": 27.36
+    },
+    {
+     "text": "steam",
+     "start": 27.36,
+     "end": 27.58
+    },
+    {
+     "text": "escapes.",
+     "start": 27.58,
+     "end": 27.98
+    },
+    {
+     "text": "Many",
+     "start": 28.5,
+     "end": 28.72
+    },
+    {
+     "text": "kettles",
+     "start": 28.72,
+     "end": 29.14
+    },
+    {
+     "text": "then",
+     "start": 29.14,
+     "end": 29.34
+    },
+    {
+     "text": "keep",
+     "start": 29.34,
+     "end": 29.58
+    },
+    {
+     "text": "boiling.",
+     "start": 29.58,
+     "end": 29.86
+    }
+   ],
+   "emph": {
+    "lid open": "accent",
+    "keep boiling": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So until the steam finds that disk,",
+   "start": 30.44,
+   "end": 32.52,
+   "words": [
+    {
+     "text": "So",
+     "start": 30.44,
+     "end": 30.72
+    },
+    {
+     "text": "until",
+     "start": 30.72,
+     "end": 31.12
+    },
+    {
+     "text": "the",
+     "start": 31.12,
+     "end": 31.28
+    },
+    {
+     "text": "steam",
+     "start": 31.28,
+     "end": 31.52
+    },
+    {
+     "text": "finds",
+     "start": 31.52,
+     "end": 31.9
+    },
+    {
+     "text": "that",
+     "start": 31.9,
+     "end": 32.14
+    },
+    {
+     "text": "disk,",
+     "start": 32.14,
+     "end": 32.4
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

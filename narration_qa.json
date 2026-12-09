@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "Your kettle has no idea your water is boiling.",
+  "heard": "Your kettle has no idea your water is boiling.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "All it has is a small metal disk, made of two metals stuck together.",
+  "heard": "All it has is a small metal disk, made of two metals stuck together.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "While the water heats up, the disk stays cool, and the switch stays on.",
+  "heard": "While the water heats up, the disk stays cool, and the switch stays on.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "steam",
+  "script": "At the boil, a little tube carries the steam straight onto the disk.",
+  "heard": "At the boil, a little tube carries the steam straight onto the disk.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "bend",
+  "script": "One metal stretches more than the other, so the hot disk wants to bend.",
+  "heard": "One metal stretches more than the other, so the hot disk wants to bend.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "snap",
+  "script": "Then, all at once, it pops inside out, like a jar lid.",
+  "heard": "Then, all at once, it pops inside out, like a jar lid.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Click. The switch flips off.",
+  "heard": "Click. The switch flips off.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Leave the lid open, and the steam escapes. Many kettles then keep boiling.",
+  "heard": "Leave the lid open, and the steam escapes. Many kettles then keep boiling.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So until the steam finds that disk,",
+  "heard": "So until the steam finds that disk,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
