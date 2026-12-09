@@ -56,6 +56,8 @@ Named parts in the narration: shackle, latch (and the spring). Labels: SHACKLE, 
 - Proportions are chosen for clarity.
 
 ## QA record
-- Automated checks: (pending)
+- Automated checks (final build, 2026-12-10, ElevenLabs "Tyler", one take, every line heard word-for-word): 30.23 s,
+  192.5 wpm (97 words), -14.3 LUFS / -1.4 dBTP, 39/39 captions in sync, loop, motion, captions safe, speech in mix 100 %:
+  ALL AUTOMATED CHECKS PASSED. The free-voice draft passed the same checks first.
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: (pending)
+- Frames looked at: stills every second of the free-voice build, QA contact sheets of the draft and the final, thumbnail (2026-12-10)
