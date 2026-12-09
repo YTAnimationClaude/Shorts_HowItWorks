@@ -1,0 +1,754 @@
+{
+ "episode": "013-sink-trap-water-seal",
+ "fps": 30,
+ "frames": 925,
+ "duration": 30.833333333333332,
+ "words": 102,
+ "wpm": 198.5,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.02,
+  "hook:your": 0.0,
+  "hook:sink's": 0.16,
+  "hook:bent": 0.54,
+  "hook:pipe": 0.72,
+  "hook:isn't": 1.02,
+  "hook:there": 1.62,
+  "hook:to": 1.8,
+  "hook:catch": 1.96,
+  "hook:lost": 2.2,
+  "hook:rings": 2.44,
+  "part": 3.22,
+  "part.end": 7.04,
+  "part:that": 3.22,
+  "part:ushaped": 3.4,
+  "part:bend": 3.98,
+  "part:is": 4.38,
+  "part:called": 4.64,
+  "part:a": 4.88,
+  "part:trap": 5.08,
+  "part:and": 5.62,
+  "part:it": 5.68,
+  "part:always": 5.82,
+  "part:holds": 6.18,
+  "part:water": 6.6,
+  "problem": 7.24,
+  "problem.end": 11.26,
+  "problem:past": 7.24,
+  "problem:the": 7.46,
+  "problem:bend": 7.66,
+  "problem:the#2": 8.22,
+  "problem:drain": 8.32,
+  "problem:runs": 8.6,
+  "problem:to": 8.92,
+  "problem:the#3": 9.16,
+  "problem:sewer": 9.28,
+  "problem:full": 9.88,
+  "problem:of": 10.08,
+  "problem:smelly": 10.34,
+  "problem:gas": 10.76,
+  "rush": 11.46,
+  "rush.end": 14.34,
+  "rush:empty": 11.46,
+  "rush:the": 11.74,
+  "rush:sink": 11.9,
+  "rush:and": 12.38,
+  "rush:water": 12.58,
+  "rush:rushes": 12.88,
+  "rush:down": 13.32,
+  "rush:through": 13.68,
+  "rush:the#2": 13.92,
+  "rush:bend": 14.08,
+  "stop": 14.54,
+  "stop.end": 17.75,
+  "stop:when": 14.54,
+  "stop:the": 14.68,
+  "stop:flow": 14.78,
+  "stop:stops": 14.98,
+  "stop:the#2": 15.8,
+  "stop:last": 15.88,
+  "stop:water": 16.14,
+  "stop:can't": 16.5,
+  "stop:climb": 17.06,
+  "stop:back": 17.2,
+  "stop:out": 17.44,
+  "settle": 17.95,
+  "settle.end": 19.54,
+  "settle:it": 17.95,
+  "settle:settles": 18.07,
+  "settle:in": 18.39,
+  "settle:the": 18.61,
+  "settle:bottom": 18.71,
+  "settle:of": 18.91,
+  "settle:the#2": 19.11,
+  "settle:bend": 19.21,
+  "cork": 19.74,
+  "cork.end": 22.15,
+  "cork:that": 19.74,
+  "cork:leftover": 19.88,
+  "cork:water": 20.24,
+  "cork:plugs": 20.7,
+  "cork:the": 21.06,
+  "cork:pipe": 21.28,
+  "cork:like": 21.52,
+  "cork:a": 21.74,
+  "cork:cork": 21.92,
+  "payoff": 22.35,
+  "payoff.end": 24.41,
+  "payoff:sewer": 22.35,
+  "payoff:gas": 22.65,
+  "payoff:hits": 22.95,
+  "payoff:the": 23.17,
+  "payoff:water": 23.37,
+  "payoff:and": 23.63,
+  "payoff:stops": 23.87,
+  "twist": 24.61,
+  "twist.end": 29.35,
+  "twist:leave": 24.61,
+  "twist:a": 24.77,
+  "twist:sink": 24.89,
+  "twist:unused": 25.15,
+  "twist:for": 25.69,
+  "twist:weeks": 26.01,
+  "twist:and": 26.55,
+  "twist:that": 26.59,
+  "twist:water": 26.77,
+  "twist:dries": 27.05,
+  "twist:up": 27.41,
+  "twist:then": 28.23,
+  "twist:the": 28.33,
+  "twist:smell": 28.63,
+  "twist:gets": 28.93,
+  "twist:in": 29.15,
+  "loop": 29.55,
+  "loop.end": 30.82,
+  "loop:so": 29.55,
+  "loop:no": 29.69,
+  "loop:matter": 29.97,
+  "loop:what": 30.13,
+  "loop:you've": 30.35,
+  "loop:heard": 30.55
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your sink's bent pipe isn't there to catch lost rings.",
+   "start": 0.0,
+   "end": 3.02,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "text": "sink's",
+     "start": 0.16,
+     "end": 0.54
+    },
+    {
+     "text": "bent",
+     "start": 0.54,
+     "end": 0.72
+    },
+    {
+     "text": "pipe",
+     "start": 0.72,
+     "end": 1.02
+    },
+    {
+     "text": "isn't",
+     "start": 1.02,
+     "end": 1.62
+    },
+    {
+     "text": "there",
+     "start": 1.62,
+     "end": 1.8
+    },
+    {
+     "text": "to",
+     "start": 1.8,
+     "end": 1.96
+    },
+    {
+     "text": "catch",
+     "start": 1.96,
+     "end": 2.2
+    },
+    {
+     "text": "lost",
+     "start": 2.2,
+     "end": 2.44
+    },
+    {
+     "text": "rings.",
+     "start": 2.44,
+     "end": 2.8
+    }
+   ],
+   "emph": {
+    "lost rings": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "That U-shaped bend is called a trap, and it always holds water.",
+   "start": 3.22,
+   "end": 7.04,
+   "words": [
+    {
+     "text": "That",
+     "start": 3.22,
+     "end": 3.4
+    },
+    {
+     "text": "U-shaped",
+     "start": 3.4,
+     "end": 3.98
+    },
+    {
+     "text": "bend",
+     "start": 3.98,
+     "end": 4.38
+    },
+    {
+     "text": "is",
+     "start": 4.38,
+     "end": 4.64
+    },
+    {
+     "text": "called",
+     "start": 4.64,
+     "end": 4.88
+    },
+    {
+     "text": "a",
+     "start": 4.88,
+     "end": 5.08
+    },
+    {
+     "text": "trap,",
+     "start": 5.08,
+     "end": 5.34
+    },
+    {
+     "text": "and",
+     "start": 5.62,
+     "end": 5.68
+    },
+    {
+     "text": "it",
+     "start": 5.68,
+     "end": 5.82
+    },
+    {
+     "text": "always",
+     "start": 5.82,
+     "end": 6.18
+    },
+    {
+     "text": "holds",
+     "start": 6.18,
+     "end": 6.6
+    },
+    {
+     "text": "water.",
+     "start": 6.6,
+     "end": 6.94
+    }
+   ],
+   "emph": {
+    "trap": "accent",
+    "holds water": "cold"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "Past the bend, the drain runs to the sewer, full of smelly gas.",
+   "start": 7.24,
+   "end": 11.26,
+   "words": [
+    {
+     "text": "Past",
+     "start": 7.24,
+     "end": 7.46
+    },
+    {
+     "text": "the",
+     "start": 7.46,
+     "end": 7.66
+    },
+    {
+     "text": "bend,",
+     "start": 7.66,
+     "end": 7.92
+    },
+    {
+     "text": "the",
+     "start": 8.22,
+     "end": 8.32
+    },
+    {
+     "text": "drain",
+     "start": 8.32,
+     "end": 8.6
+    },
+    {
+     "text": "runs",
+     "start": 8.6,
+     "end": 8.92
+    },
+    {
+     "text": "to",
+     "start": 8.92,
+     "end": 9.16
+    },
+    {
+     "text": "the",
+     "start": 9.16,
+     "end": 9.28
+    },
+    {
+     "text": "sewer,",
+     "start": 9.28,
+     "end": 9.62
+    },
+    {
+     "text": "full",
+     "start": 9.88,
+     "end": 10.08
+    },
+    {
+     "text": "of",
+     "start": 10.08,
+     "end": 10.34
+    },
+    {
+     "text": "smelly",
+     "start": 10.34,
+     "end": 10.76
+    },
+    {
+     "text": "gas.",
+     "start": 10.76,
+     "end": 11.08
+    }
+   ],
+   "emph": {
+    "smelly gas": "air"
+   }
+  },
+  {
+   "id": "rush",
+   "text": "Empty the sink, and water rushes down through the bend.",
+   "start": 11.46,
+   "end": 14.34,
+   "words": [
+    {
+     "text": "Empty",
+     "start": 11.46,
+     "end": 11.74
+    },
+    {
+     "text": "the",
+     "start": 11.74,
+     "end": 11.9
+    },
+    {
+     "text": "sink,",
+     "start": 11.9,
+     "end": 12.14
+    },
+    {
+     "text": "and",
+     "start": 12.38,
+     "end": 12.58
+    },
+    {
+     "text": "water",
+     "start": 12.58,
+     "end": 12.88
+    },
+    {
+     "text": "rushes",
+     "start": 12.88,
+     "end": 13.32
+    },
+    {
+     "text": "down",
+     "start": 13.32,
+     "end": 13.68
+    },
+    {
+     "text": "through",
+     "start": 13.68,
+     "end": 13.92
+    },
+    {
+     "text": "the",
+     "start": 13.92,
+     "end": 14.08
+    },
+    {
+     "text": "bend.",
+     "start": 14.08,
+     "end": 14.26
+    }
+   ],
+   "emph": {
+    "rushes": "cold"
+   }
+  },
+  {
+   "id": "stop",
+   "text": "When the flow stops, the last water can't climb back out.",
+   "start": 14.54,
+   "end": 17.75,
+   "words": [
+    {
+     "text": "When",
+     "start": 14.54,
+     "end": 14.68
+    },
+    {
+     "text": "the",
+     "start": 14.68,
+     "end": 14.78
+    },
+    {
+     "text": "flow",
+     "start": 14.78,
+     "end": 14.98
+    },
+    {
+     "text": "stops,",
+     "start": 14.98,
+     "end": 15.38
+    },
+    {
+     "text": "the",
+     "start": 15.8,
+     "end": 15.88
+    },
+    {
+     "text": "last",
+     "start": 15.88,
+     "end": 16.14
+    },
+    {
+     "text": "water",
+     "start": 16.14,
+     "end": 16.5
+    },
+    {
+     "text": "can't",
+     "start": 16.5,
+     "end": 17.06
+    },
+    {
+     "text": "climb",
+     "start": 17.06,
+     "end": 17.2
+    },
+    {
+     "text": "back",
+     "start": 17.2,
+     "end": 17.44
+    },
+    {
+     "text": "out.",
+     "start": 17.44,
+     "end": 17.68
+    }
+   ],
+   "emph": {
+    "can't climb": "accent"
+   }
+  },
+  {
+   "id": "settle",
+   "text": "It settles in the bottom of the bend.",
+   "start": 17.95,
+   "end": 19.54,
+   "words": [
+    {
+     "text": "It",
+     "start": 17.95,
+     "end": 18.07
+    },
+    {
+     "text": "settles",
+     "start": 18.07,
+     "end": 18.39
+    },
+    {
+     "text": "in",
+     "start": 18.39,
+     "end": 18.61
+    },
+    {
+     "text": "the",
+     "start": 18.61,
+     "end": 18.71
+    },
+    {
+     "text": "bottom",
+     "start": 18.71,
+     "end": 18.91
+    },
+    {
+     "text": "of",
+     "start": 18.91,
+     "end": 19.11
+    },
+    {
+     "text": "the",
+     "start": 19.11,
+     "end": 19.21
+    },
+    {
+     "text": "bend.",
+     "start": 19.21,
+     "end": 19.41
+    }
+   ],
+   "emph": {
+    "bottom": "accent"
+   }
+  },
+  {
+   "id": "cork",
+   "text": "That leftover water plugs the pipe like a cork.",
+   "start": 19.74,
+   "end": 22.15,
+   "words": [
+    {
+     "text": "That",
+     "start": 19.74,
+     "end": 19.88
+    },
+    {
+     "text": "leftover",
+     "start": 19.88,
+     "end": 20.24
+    },
+    {
+     "text": "water",
+     "start": 20.24,
+     "end": 20.7
+    },
+    {
+     "text": "plugs",
+     "start": 20.7,
+     "end": 21.06
+    },
+    {
+     "text": "the",
+     "start": 21.06,
+     "end": 21.28
+    },
+    {
+     "text": "pipe",
+     "start": 21.28,
+     "end": 21.52
+    },
+    {
+     "text": "like",
+     "start": 21.52,
+     "end": 21.74
+    },
+    {
+     "text": "a",
+     "start": 21.74,
+     "end": 21.92
+    },
+    {
+     "text": "cork.",
+     "start": 21.92,
+     "end": 22.06
+    }
+   ],
+   "emph": {
+    "like a cork": "cold"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Sewer gas hits the water and stops.",
+   "start": 22.35,
+   "end": 24.41,
+   "words": [
+    {
+     "text": "Sewer",
+     "start": 22.35,
+     "end": 22.65
+    },
+    {
+     "text": "gas",
+     "start": 22.65,
+     "end": 22.95
+    },
+    {
+     "text": "hits",
+     "start": 22.95,
+     "end": 23.17
+    },
+    {
+     "text": "the",
+     "start": 23.17,
+     "end": 23.37
+    },
+    {
+     "text": "water",
+     "start": 23.37,
+     "end": 23.63
+    },
+    {
+     "text": "and",
+     "start": 23.63,
+     "end": 23.87
+    },
+    {
+     "text": "stops.",
+     "start": 23.87,
+     "end": 24.21
+    }
+   ],
+   "emph": {
+    "stops": "stop"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Leave a sink unused for weeks, and that water dries up. Then the smell gets in.",
+   "start": 24.61,
+   "end": 29.35,
+   "words": [
+    {
+     "text": "Leave",
+     "start": 24.61,
+     "end": 24.77
+    },
+    {
+     "text": "a",
+     "start": 24.77,
+     "end": 24.89
+    },
+    {
+     "text": "sink",
+     "start": 24.89,
+     "end": 25.15
+    },
+    {
+     "text": "unused",
+     "start": 25.15,
+     "end": 25.69
+    },
+    {
+     "text": "for",
+     "start": 25.69,
+     "end": 26.01
+    },
+    {
+     "text": "weeks,",
+     "start": 26.01,
+     "end": 26.27
+    },
+    {
+     "text": "and",
+     "start": 26.55,
+     "end": 26.59
+    },
+    {
+     "text": "that",
+     "start": 26.59,
+     "end": 26.77
+    },
+    {
+     "text": "water",
+     "start": 26.77,
+     "end": 27.05
+    },
+    {
+     "text": "dries",
+     "start": 27.05,
+     "end": 27.41
+    },
+    {
+     "text": "up.",
+     "start": 27.41,
+     "end": 27.71
+    },
+    {
+     "text": "Then",
+     "start": 28.23,
+     "end": 28.33
+    },
+    {
+     "text": "the",
+     "start": 28.33,
+     "end": 28.63
+    },
+    {
+     "text": "smell",
+     "start": 28.63,
+     "end": 28.93
+    },
+    {
+     "text": "gets",
+     "start": 28.93,
+     "end": 29.15
+    },
+    {
+     "text": "in.",
+     "start": 29.15,
+     "end": 29.33
+    }
+   ],
+   "emph": {
+    "dries up": "stop",
+    "smell gets in": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So no matter what you've heard,",
+   "start": 29.55,
+   "end": 30.82,
+   "words": [
+    {
+     "text": "So",
+     "start": 29.55,
+     "end": 29.69
+    },
+    {
+     "text": "no",
+     "start": 29.69,
+     "end": 29.97
+    },
+    {
+     "text": "matter",
+     "start": 29.97,
+     "end": 30.13
+    },
+    {
+     "text": "what",
+     "start": 30.13,
+     "end": 30.35
+    },
+    {
+     "text": "you've",
+     "start": 30.35,
+     "end": 30.55
+    },
+    {
+     "text": "heard,",
+     "start": 30.55,
+     "end": 30.69
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

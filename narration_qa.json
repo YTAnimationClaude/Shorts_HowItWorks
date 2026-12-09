@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "Your sink's bent pipe isn't there to catch lost rings.",
+  "heard": "Your sink's bent pipe isn't there to catch lost rings.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "That U-shaped bend is called a trap, and it always holds water.",
+  "heard": "That U-shaped bend is called a trap, and it always holds water.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "Past the bend, the drain runs to the sewer, full of smelly gas.",
+  "heard": "Past the bend, the drain runs to the sewer, full of smelly gas.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "rush",
+  "script": "Empty the sink, and water rushes down through the bend.",
+  "heard": "Empty the sink, and water rushes down through the bend.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "stop",
+  "script": "When the flow stops, the last water can't climb back out.",
+  "heard": "When the flow stops, the last water can't climb back out.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "settle",
+  "script": "It settles in the bottom of the bend.",
+  "heard": "It settles in the bottom of the bend.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "cork",
+  "script": "That leftover water plugs the pipe like a cork.",
+  "heard": "That leftover water plugs the pipe like a cork.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Sewer gas hits the water and stops.",
+  "heard": "Sewer gas hits the water and stops.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Leave a sink unused for weeks, and that water dries up. Then the smell gets in.",
+  "heard": "Leave a sink unused for weeks, and that water dries up. Then the smell gets in.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So no matter what you've heard,",
+  "heard": "So no matter what you've heard,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

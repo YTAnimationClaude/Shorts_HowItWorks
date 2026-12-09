@@ -1,0 +1,826 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "sink's",
+    "start": 0.16,
+    "end": 0.54
+   },
+   {
+    "text": "bent",
+    "start": 0.54,
+    "end": 0.72
+   }
+  ],
+  "start": 0.0,
+  "end": 0.72
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "pipe",
+    "start": 0.72,
+    "end": 1.02
+   },
+   {
+    "text": "isn't",
+    "start": 1.02,
+    "end": 1.62
+   },
+   {
+    "text": "there",
+    "start": 1.62,
+    "end": 1.8
+   }
+  ],
+  "start": 0.72,
+  "end": 1.8
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "to",
+    "start": 1.8,
+    "end": 1.96
+   },
+   {
+    "text": "catch",
+    "start": 1.96,
+    "end": 2.2
+   }
+  ],
+  "start": 1.8,
+  "end": 2.2
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "lost",
+    "start": 2.2,
+    "end": 2.44,
+    "emph": "accent"
+   },
+   {
+    "text": "rings",
+    "start": 2.44,
+    "end": 2.8,
+    "emph": "accent"
+   }
+  ],
+  "start": 2.2,
+  "end": 3.22
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "That",
+    "start": 3.22,
+    "end": 3.4
+   },
+   {
+    "text": "U-shaped",
+    "start": 3.4,
+    "end": 3.98
+   }
+  ],
+  "start": 3.22,
+  "end": 3.98
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "bend",
+    "start": 3.98,
+    "end": 4.38
+   },
+   {
+    "text": "is",
+    "start": 4.38,
+    "end": 4.64
+   },
+   {
+    "text": "called",
+    "start": 4.64,
+    "end": 4.88
+   }
+  ],
+  "start": 3.98,
+  "end": 4.88
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "a",
+    "start": 4.88,
+    "end": 5.08
+   },
+   {
+    "text": "trap",
+    "start": 5.08,
+    "end": 5.34,
+    "emph": "accent"
+   }
+  ],
+  "start": 4.88,
+  "end": 5.62
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "and",
+    "start": 5.62,
+    "end": 5.68
+   },
+   {
+    "text": "it",
+    "start": 5.68,
+    "end": 5.82
+   },
+   {
+    "text": "always",
+    "start": 5.82,
+    "end": 6.18
+   }
+  ],
+  "start": 5.62,
+  "end": 6.18
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "holds",
+    "start": 6.18,
+    "end": 6.6,
+    "emph": "cold"
+   },
+   {
+    "text": "water",
+    "start": 6.6,
+    "end": 6.94,
+    "emph": "cold"
+   }
+  ],
+  "start": 6.18,
+  "end": 7.24
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "Past",
+    "start": 7.24,
+    "end": 7.46
+   },
+   {
+    "text": "the",
+    "start": 7.46,
+    "end": 7.66
+   },
+   {
+    "text": "bend",
+    "start": 7.66,
+    "end": 7.92
+   }
+  ],
+  "start": 7.24,
+  "end": 8.22
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "the",
+    "start": 8.22,
+    "end": 8.32
+   },
+   {
+    "text": "drain",
+    "start": 8.32,
+    "end": 8.6
+   },
+   {
+    "text": "runs",
+    "start": 8.6,
+    "end": 8.92
+   }
+  ],
+  "start": 8.22,
+  "end": 8.92
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "to",
+    "start": 8.92,
+    "end": 9.16
+   },
+   {
+    "text": "the",
+    "start": 9.16,
+    "end": 9.28
+   },
+   {
+    "text": "sewer",
+    "start": 9.28,
+    "end": 9.62
+   }
+  ],
+  "start": 8.92,
+  "end": 9.88
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "full",
+    "start": 9.88,
+    "end": 10.08
+   },
+   {
+    "text": "of",
+    "start": 10.08,
+    "end": 10.34
+   }
+  ],
+  "start": 9.88,
+  "end": 10.34
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "smelly",
+    "start": 10.34,
+    "end": 10.76,
+    "emph": "air"
+   },
+   {
+    "text": "gas",
+    "start": 10.76,
+    "end": 11.08,
+    "emph": "air"
+   }
+  ],
+  "start": 10.34,
+  "end": 11.46
+ },
+ {
+  "line": "rush",
+  "words": [
+   {
+    "text": "Empty",
+    "start": 11.46,
+    "end": 11.74
+   },
+   {
+    "text": "the",
+    "start": 11.74,
+    "end": 11.9
+   },
+   {
+    "text": "sink",
+    "start": 11.9,
+    "end": 12.14
+   }
+  ],
+  "start": 11.46,
+  "end": 12.38
+ },
+ {
+  "line": "rush",
+  "words": [
+   {
+    "text": "and",
+    "start": 12.38,
+    "end": 12.58
+   },
+   {
+    "text": "water",
+    "start": 12.58,
+    "end": 12.88
+   },
+   {
+    "text": "rushes",
+    "start": 12.88,
+    "end": 13.32,
+    "emph": "cold"
+   }
+  ],
+  "start": 12.38,
+  "end": 13.32
+ },
+ {
+  "line": "rush",
+  "words": [
+   {
+    "text": "down",
+    "start": 13.32,
+    "end": 13.68
+   },
+   {
+    "text": "through",
+    "start": 13.68,
+    "end": 13.92
+   },
+   {
+    "text": "the",
+    "start": 13.92,
+    "end": 14.08
+   }
+  ],
+  "start": 13.32,
+  "end": 14.08
+ },
+ {
+  "line": "rush",
+  "words": [
+   {
+    "text": "bend",
+    "start": 14.08,
+    "end": 14.26
+   }
+  ],
+  "start": 14.08,
+  "end": 14.54
+ },
+ {
+  "line": "stop",
+  "words": [
+   {
+    "text": "When",
+    "start": 14.54,
+    "end": 14.68
+   },
+   {
+    "text": "the",
+    "start": 14.68,
+    "end": 14.78
+   },
+   {
+    "text": "flow",
+    "start": 14.78,
+    "end": 14.98
+   }
+  ],
+  "start": 14.54,
+  "end": 14.98
+ },
+ {
+  "line": "stop",
+  "words": [
+   {
+    "text": "stops",
+    "start": 14.98,
+    "end": 15.38
+   }
+  ],
+  "start": 14.98,
+  "end": 15.8
+ },
+ {
+  "line": "stop",
+  "words": [
+   {
+    "text": "the",
+    "start": 15.8,
+    "end": 15.88
+   },
+   {
+    "text": "last",
+    "start": 15.88,
+    "end": 16.14
+   },
+   {
+    "text": "water",
+    "start": 16.14,
+    "end": 16.5
+   }
+  ],
+  "start": 15.8,
+  "end": 16.5
+ },
+ {
+  "line": "stop",
+  "words": [
+   {
+    "text": "can't",
+    "start": 16.5,
+    "end": 17.06,
+    "emph": "accent"
+   },
+   {
+    "text": "climb",
+    "start": 17.06,
+    "end": 17.2,
+    "emph": "accent"
+   },
+   {
+    "text": "back",
+    "start": 17.2,
+    "end": 17.44
+   }
+  ],
+  "start": 16.5,
+  "end": 17.44
+ },
+ {
+  "line": "stop",
+  "words": [
+   {
+    "text": "out",
+    "start": 17.44,
+    "end": 17.68
+   }
+  ],
+  "start": 17.44,
+  "end": 17.95
+ },
+ {
+  "line": "settle",
+  "words": [
+   {
+    "text": "It",
+    "start": 17.95,
+    "end": 18.07
+   },
+   {
+    "text": "settles",
+    "start": 18.07,
+    "end": 18.39
+   },
+   {
+    "text": "in",
+    "start": 18.39,
+    "end": 18.61
+   }
+  ],
+  "start": 17.95,
+  "end": 18.61
+ },
+ {
+  "line": "settle",
+  "words": [
+   {
+    "text": "the",
+    "start": 18.61,
+    "end": 18.71
+   },
+   {
+    "text": "bottom",
+    "start": 18.71,
+    "end": 18.91,
+    "emph": "accent"
+   },
+   {
+    "text": "of",
+    "start": 18.91,
+    "end": 19.11
+   }
+  ],
+  "start": 18.61,
+  "end": 19.11
+ },
+ {
+  "line": "settle",
+  "words": [
+   {
+    "text": "the",
+    "start": 19.11,
+    "end": 19.21
+   },
+   {
+    "text": "bend",
+    "start": 19.21,
+    "end": 19.41
+   }
+  ],
+  "start": 19.11,
+  "end": 19.74
+ },
+ {
+  "line": "cork",
+  "words": [
+   {
+    "text": "That",
+    "start": 19.74,
+    "end": 19.88
+   },
+   {
+    "text": "leftover",
+    "start": 19.88,
+    "end": 20.24
+   }
+  ],
+  "start": 19.74,
+  "end": 20.24
+ },
+ {
+  "line": "cork",
+  "words": [
+   {
+    "text": "water",
+    "start": 20.24,
+    "end": 20.7
+   },
+   {
+    "text": "plugs",
+    "start": 20.7,
+    "end": 21.06
+   },
+   {
+    "text": "the",
+    "start": 21.06,
+    "end": 21.28
+   }
+  ],
+  "start": 20.24,
+  "end": 21.28
+ },
+ {
+  "line": "cork",
+  "words": [
+   {
+    "text": "pipe",
+    "start": 21.28,
+    "end": 21.52
+   }
+  ],
+  "start": 21.28,
+  "end": 21.52
+ },
+ {
+  "line": "cork",
+  "words": [
+   {
+    "text": "like",
+    "start": 21.52,
+    "end": 21.74,
+    "emph": "cold"
+   },
+   {
+    "text": "a",
+    "start": 21.74,
+    "end": 21.92,
+    "emph": "cold"
+   },
+   {
+    "text": "cork",
+    "start": 21.92,
+    "end": 22.06,
+    "emph": "cold"
+   }
+  ],
+  "start": 21.52,
+  "end": 22.35
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Sewer",
+    "start": 22.35,
+    "end": 22.65
+   },
+   {
+    "text": "gas",
+    "start": 22.65,
+    "end": 22.95
+   },
+   {
+    "text": "hits",
+    "start": 22.95,
+    "end": 23.17
+   }
+  ],
+  "start": 22.35,
+  "end": 23.17
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "the",
+    "start": 23.17,
+    "end": 23.37
+   },
+   {
+    "text": "water",
+    "start": 23.37,
+    "end": 23.63
+   },
+   {
+    "text": "and",
+    "start": 23.63,
+    "end": 23.87
+   }
+  ],
+  "start": 23.17,
+  "end": 23.87
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "stops",
+    "start": 23.87,
+    "end": 24.21,
+    "emph": "stop"
+   }
+  ],
+  "start": 23.87,
+  "end": 24.61
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Leave",
+    "start": 24.61,
+    "end": 24.77
+   },
+   {
+    "text": "a",
+    "start": 24.77,
+    "end": 24.89
+   },
+   {
+    "text": "sink",
+    "start": 24.89,
+    "end": 25.15
+   }
+  ],
+  "start": 24.61,
+  "end": 25.15
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "unused",
+    "start": 25.15,
+    "end": 25.69
+   },
+   {
+    "text": "for",
+    "start": 25.69,
+    "end": 26.01
+   },
+   {
+    "text": "weeks",
+    "start": 26.01,
+    "end": 26.27
+   }
+  ],
+  "start": 25.15,
+  "end": 26.55
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "and",
+    "start": 26.55,
+    "end": 26.59
+   },
+   {
+    "text": "that",
+    "start": 26.59,
+    "end": 26.77
+   },
+   {
+    "text": "water",
+    "start": 26.77,
+    "end": 27.05
+   }
+  ],
+  "start": 26.55,
+  "end": 27.05
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "dries",
+    "start": 27.05,
+    "end": 27.41,
+    "emph": "stop"
+   },
+   {
+    "text": "up",
+    "start": 27.41,
+    "end": 27.71,
+    "emph": "stop"
+   }
+  ],
+  "start": 27.05,
+  "end": 27.91
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Then",
+    "start": 28.23,
+    "end": 28.33
+   },
+   {
+    "text": "the",
+    "start": 28.33,
+    "end": 28.63
+   }
+  ],
+  "start": 28.23,
+  "end": 28.63
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "smell",
+    "start": 28.63,
+    "end": 28.93,
+    "emph": "stop"
+   },
+   {
+    "text": "gets",
+    "start": 28.93,
+    "end": 29.15,
+    "emph": "stop"
+   },
+   {
+    "text": "in",
+    "start": 29.15,
+    "end": 29.33,
+    "emph": "stop"
+   }
+  ],
+  "start": 28.63,
+  "end": 29.55
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 29.55,
+    "end": 29.69
+   },
+   {
+    "text": "no",
+    "start": 29.69,
+    "end": 29.97
+   },
+   {
+    "text": "matter",
+    "start": 29.97,
+    "end": 30.13
+   }
+  ],
+  "start": 29.55,
+  "end": 30.13
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "what",
+    "start": 30.13,
+    "end": 30.35
+   },
+   {
+    "text": "you've",
+    "start": 30.35,
+    "end": 30.55
+   }
+  ],
+  "start": 30.13,
+  "end": 30.55
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "heard",
+    "start": 30.55,
+    "end": 30.69
+   }
+  ],
+  "start": 30.55,
+  "end": 30.94
+ }
+]
