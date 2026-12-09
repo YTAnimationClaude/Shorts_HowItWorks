@@ -1,0 +1,13 @@
+{
+  "approved": true,
+  "publish_at": "2026-12-11 06:00",
+  "youtube": {
+    "title": "Your remote's buttons aren't switches",
+    "description": "A TV remote has no switch under each button, just a bump in one rubber sheet. Under each bump is a small pill of carbon-filled rubber: press, and it lands across two copper tracks and joins them, so current flows and the remote knows which button you pressed.\n\n#howitworks #engineering #electronics",
+    "tags": [],
+    "category_id": "28",
+    "made_for_kids": false,
+    "synthetic_media": false,
+    "thumbnail": "thumbnail.jpg"
+  }
+}

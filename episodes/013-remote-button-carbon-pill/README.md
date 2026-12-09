@@ -63,3 +63,7 @@ found by scanning the same travel function.
   get grime on them, and the contact fails.
 
 ## QA record
+- Automated checks: ALL AUTOMATED CHECKS PASSED (final, Tyler): 32.83 s, 177.3 wpm, 97 words, -14.2 LUFS / -0.8 dBTP, 41/41 captions in sync, loop diff 0.23
+- Voice: one ElevenLabs take (Tyler, 536 characters), every line heard word-for-word; take on branch `voice/013-remote-button-carbon-pill`
+- Fact review: none (owner's automatic flow, 2026-12-05)
+- Frames looked at: stills every 0.5 s while building, the draft contact sheets before the paid take, a final contact sheet and the thumbnail
