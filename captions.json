@@ -1,0 +1,817 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "light",
+    "start": 0.12,
+    "end": 0.32
+   }
+  ],
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "switch",
+    "start": 0.32,
+    "end": 0.66
+   },
+   {
+    "text": "isn't",
+    "start": 0.66,
+    "end": 1.16
+   }
+  ],
+  "start": 0.32,
+  "end": 1.16
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "flipped",
+    "start": 1.16,
+    "end": 1.34
+   },
+   {
+    "text": "by",
+    "start": 1.34,
+    "end": 1.64
+   },
+   {
+    "text": "your",
+    "start": 1.64,
+    "end": 1.78
+   }
+  ],
+  "start": 1.16,
+  "end": 1.78
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "finger",
+    "start": 1.78,
+    "end": 2.08
+   }
+  ],
+  "start": 1.78,
+  "end": 2.28
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Not",
+    "start": 2.54,
+    "end": 2.78,
+    "emph": "accent"
+   },
+   {
+    "text": "fully",
+    "start": 2.78,
+    "end": 3.1,
+    "emph": "accent"
+   }
+  ],
+  "start": 2.54,
+  "end": 3.3
+ },
+ {
+  "line": "inside",
+  "words": [
+   {
+    "text": "Inside",
+    "start": 3.64,
+    "end": 4.08
+   }
+  ],
+  "start": 3.64,
+  "end": 4.36
+ },
+ {
+  "line": "inside",
+  "words": [
+   {
+    "text": "a",
+    "start": 4.36,
+    "end": 4.44
+   },
+   {
+    "text": "spring",
+    "start": 4.44,
+    "end": 4.8,
+    "emph": "hot"
+   },
+   {
+    "text": "pushes",
+    "start": 4.8,
+    "end": 5.24
+   }
+  ],
+  "start": 4.36,
+  "end": 5.24
+ },
+ {
+  "line": "inside",
+  "words": [
+   {
+    "text": "on",
+    "start": 5.24,
+    "end": 5.46
+   },
+   {
+    "text": "a",
+    "start": 5.46,
+    "end": 5.58
+   }
+  ],
+  "start": 5.24,
+  "end": 5.58
+ },
+ {
+  "line": "inside",
+  "words": [
+   {
+    "text": "metal",
+    "start": 5.58,
+    "end": 5.76,
+    "emph": "cold"
+   },
+   {
+    "text": "bar",
+    "start": 5.76,
+    "end": 6.06,
+    "emph": "cold"
+   },
+   {
+    "text": "that",
+    "start": 6.06,
+    "end": 6.34
+   }
+  ],
+  "start": 5.58,
+  "end": 6.34
+ },
+ {
+  "line": "inside",
+  "words": [
+   {
+    "text": "can",
+    "start": 6.34,
+    "end": 6.52
+   },
+   {
+    "text": "tip",
+    "start": 6.52,
+    "end": 6.78
+   },
+   {
+    "text": "either",
+    "start": 6.78,
+    "end": 7.1
+   }
+  ],
+  "start": 6.34,
+  "end": 7.1
+ },
+ {
+  "line": "inside",
+  "words": [
+   {
+    "text": "way",
+    "start": 7.1,
+    "end": 7.46
+   }
+  ],
+  "start": 7.1,
+  "end": 7.89
+ },
+ {
+  "line": "spark",
+  "words": [
+   {
+    "text": "If",
+    "start": 7.89,
+    "end": 8.03
+   },
+   {
+    "text": "its",
+    "start": 8.03,
+    "end": 8.17
+   },
+   {
+    "text": "contacts",
+    "start": 8.17,
+    "end": 8.71,
+    "emph": "accent"
+   }
+  ],
+  "start": 7.89,
+  "end": 8.71
+ },
+ {
+  "line": "spark",
+  "words": [
+   {
+    "text": "moved",
+    "start": 8.71,
+    "end": 9.01
+   },
+   {
+    "text": "slowly",
+    "start": 9.01,
+    "end": 9.47
+   }
+  ],
+  "start": 8.71,
+  "end": 9.79
+ },
+ {
+  "line": "spark",
+  "words": [
+   {
+    "text": "they",
+    "start": 9.79,
+    "end": 9.93
+   },
+   {
+    "text": "would",
+    "start": 9.93,
+    "end": 10.09
+   },
+   {
+    "text": "spark",
+    "start": 10.09,
+    "end": 10.41,
+    "emph": "stop"
+   }
+  ],
+  "start": 9.79,
+  "end": 10.41
+ },
+ {
+  "line": "spark",
+  "words": [
+   {
+    "text": "and",
+    "start": 10.41,
+    "end": 10.79
+   },
+   {
+    "text": "burn",
+    "start": 10.79,
+    "end": 10.99
+   },
+   {
+    "text": "away",
+    "start": 10.99,
+    "end": 11.29
+   }
+  ],
+  "start": 10.41,
+  "end": 11.49
+ },
+ {
+  "line": "press",
+  "words": [
+   {
+    "text": "As",
+    "start": 11.77,
+    "end": 11.93
+   },
+   {
+    "text": "you",
+    "start": 11.93,
+    "end": 12.07
+   },
+   {
+    "text": "push",
+    "start": 12.07,
+    "end": 12.35
+   }
+  ],
+  "start": 11.77,
+  "end": 12.73
+ },
+ {
+  "line": "press",
+  "words": [
+   {
+    "text": "the",
+    "start": 12.73,
+    "end": 12.83
+   },
+   {
+    "text": "spring",
+    "start": 12.83,
+    "end": 13.13
+   },
+   {
+    "text": "gets",
+    "start": 13.13,
+    "end": 13.35
+   }
+  ],
+  "start": 12.73,
+  "end": 13.35
+ },
+ {
+  "line": "press",
+  "words": [
+   {
+    "text": "squeezed",
+    "start": 13.35,
+    "end": 13.79,
+    "emph": "hot"
+   },
+   {
+    "text": "shorter",
+    "start": 13.79,
+    "end": 14.15
+   }
+  ],
+  "start": 13.35,
+  "end": 14.15
+ },
+ {
+  "line": "press",
+  "words": [
+   {
+    "text": "and",
+    "start": 14.15,
+    "end": 14.63
+   },
+   {
+    "text": "shorter",
+    "start": 14.63,
+    "end": 14.89
+   }
+  ],
+  "start": 14.15,
+  "end": 15.09
+ },
+ {
+  "line": "back",
+  "words": [
+   {
+    "text": "Until",
+    "start": 15.41,
+    "end": 15.65
+   },
+   {
+    "text": "the",
+    "start": 15.65,
+    "end": 15.83
+   },
+   {
+    "text": "middle",
+    "start": 15.83,
+    "end": 16.05
+   }
+  ],
+  "start": 15.41,
+  "end": 16.49
+ },
+ {
+  "line": "back",
+  "words": [
+   {
+    "text": "it",
+    "start": 16.49,
+    "end": 16.63
+   },
+   {
+    "text": "fights",
+    "start": 16.63,
+    "end": 16.95
+   },
+   {
+    "text": "you",
+    "start": 16.95,
+    "end": 17.27
+   }
+  ],
+  "start": 16.49,
+  "end": 17.49
+ },
+ {
+  "line": "back",
+  "words": [
+   {
+    "text": "pushing",
+    "start": 17.49,
+    "end": 17.73
+   },
+   {
+    "text": "the",
+    "start": 17.73,
+    "end": 17.99
+   }
+  ],
+  "start": 17.49,
+  "end": 17.99
+ },
+ {
+  "line": "back",
+  "words": [
+   {
+    "text": "switch",
+    "start": 17.99,
+    "end": 18.23
+   },
+   {
+    "text": "back",
+    "start": 18.23,
+    "end": 18.61,
+    "emph": "stop"
+   }
+  ],
+  "start": 17.99,
+  "end": 19.03
+ },
+ {
+  "line": "middle",
+  "words": [
+   {
+    "text": "Then",
+    "start": 19.03,
+    "end": 19.15
+   },
+   {
+    "text": "you",
+    "start": 19.15,
+    "end": 19.27
+   },
+   {
+    "text": "pass",
+    "start": 19.27,
+    "end": 19.53
+   }
+  ],
+  "start": 19.03,
+  "end": 19.53
+ },
+ {
+  "line": "middle",
+  "words": [
+   {
+    "text": "the",
+    "start": 19.53,
+    "end": 19.71
+   },
+   {
+    "text": "middle",
+    "start": 19.71,
+    "end": 19.85,
+    "emph": "accent"
+   }
+  ],
+  "start": 19.53,
+  "end": 20.05
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "Now",
+    "start": 20.38,
+    "end": 20.54
+   },
+   {
+    "text": "the",
+    "start": 20.54,
+    "end": 20.72
+   },
+   {
+    "text": "spring",
+    "start": 20.72,
+    "end": 21.0
+   }
+  ],
+  "start": 20.38,
+  "end": 21.0
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "shoves",
+    "start": 21.0,
+    "end": 21.42
+   },
+   {
+    "text": "the",
+    "start": 21.42,
+    "end": 21.6
+   },
+   {
+    "text": "other",
+    "start": 21.6,
+    "end": 21.78
+   }
+  ],
+  "start": 21.0,
+  "end": 21.78
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "way",
+    "start": 21.78,
+    "end": 22.08
+   },
+   {
+    "text": "and",
+    "start": 22.08,
+    "end": 22.42
+   }
+  ],
+  "start": 21.78,
+  "end": 22.42
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "finishes",
+    "start": 22.42,
+    "end": 22.78,
+    "emph": "accent"
+   },
+   {
+    "text": "the",
+    "start": 22.78,
+    "end": 23.12,
+    "emph": "accent"
+   }
+  ],
+  "start": 22.42,
+  "end": 23.12
+ },
+ {
+  "line": "snap",
+  "words": [
+   {
+    "text": "flip",
+    "start": 23.12,
+    "end": 23.36,
+    "emph": "accent"
+   },
+   {
+    "text": "for",
+    "start": 23.36,
+    "end": 23.76
+   },
+   {
+    "text": "you",
+    "start": 23.76,
+    "end": 23.92
+   }
+  ],
+  "start": 23.12,
+  "end": 24.34
+ },
+ {
+  "line": "click",
+  "words": [
+   {
+    "text": "The",
+    "start": 24.34,
+    "end": 24.46
+   },
+   {
+    "text": "contacts",
+    "start": 24.46,
+    "end": 24.92
+   }
+  ],
+  "start": 24.34,
+  "end": 24.92
+ },
+ {
+  "line": "click",
+  "words": [
+   {
+    "text": "meet",
+    "start": 24.92,
+    "end": 25.28,
+    "emph": "go"
+   },
+   {
+    "text": "in",
+    "start": 25.28,
+    "end": 25.9
+   },
+   {
+    "text": "an",
+    "start": 25.9,
+    "end": 26.02
+   }
+  ],
+  "start": 24.92,
+  "end": 26.02
+ },
+ {
+  "line": "click",
+  "words": [
+   {
+    "text": "instant",
+    "start": 26.02,
+    "end": 26.4,
+    "emph": "accent"
+   }
+  ],
+  "start": 26.02,
+  "end": 26.6
+ },
+ {
+  "line": "click",
+  "words": [
+   {
+    "text": "so",
+    "start": 26.6,
+    "end": 26.82
+   },
+   {
+    "text": "the",
+    "start": 26.82,
+    "end": 26.96
+   },
+   {
+    "text": "spark",
+    "start": 26.96,
+    "end": 27.24
+   }
+  ],
+  "start": 26.6,
+  "end": 27.24
+ },
+ {
+  "line": "click",
+  "words": [
+   {
+    "text": "is",
+    "start": 27.24,
+    "end": 27.58
+   },
+   {
+    "text": "tiny",
+    "start": 27.58,
+    "end": 27.82
+   }
+  ],
+  "start": 27.24,
+  "end": 28.02
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Try",
+    "start": 28.3,
+    "end": 28.46
+   },
+   {
+    "text": "to",
+    "start": 28.46,
+    "end": 28.56
+   },
+   {
+    "text": "hold",
+    "start": 28.56,
+    "end": 28.72
+   }
+  ],
+  "start": 28.3,
+  "end": 28.72
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "it",
+    "start": 28.72,
+    "end": 28.86
+   },
+   {
+    "text": "halfway",
+    "start": 28.86,
+    "end": 29.2,
+    "emph": "accent"
+   }
+  ],
+  "start": 28.72,
+  "end": 29.4
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "It",
+    "start": 29.92,
+    "end": 30.02
+   },
+   {
+    "text": "always",
+    "start": 30.02,
+    "end": 30.26
+   },
+   {
+    "text": "falls",
+    "start": 30.26,
+    "end": 30.56
+   }
+  ],
+  "start": 29.92,
+  "end": 30.56
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "to",
+    "start": 30.56,
+    "end": 30.82
+   },
+   {
+    "text": "one",
+    "start": 30.82,
+    "end": 30.98
+   },
+   {
+    "text": "side",
+    "start": 30.98,
+    "end": 31.26
+   }
+  ],
+  "start": 30.56,
+  "end": 31.46
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 31.84,
+    "end": 32.04
+   },
+   {
+    "text": "every",
+    "start": 32.04,
+    "end": 32.6
+   },
+   {
+    "text": "time",
+    "start": 32.6,
+    "end": 32.82
+   }
+  ],
+  "start": 31.84,
+  "end": 32.82
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you",
+    "start": 32.82,
+    "end": 32.98
+   },
+   {
+    "text": "hit",
+    "start": 32.98,
+    "end": 33.1
+   },
+   {
+    "text": "the",
+    "start": 33.1,
+    "end": 33.24
+   }
+  ],
+  "start": 32.82,
+  "end": 33.24
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "lights",
+    "start": 33.24,
+    "end": 33.44
+   }
+  ],
+  "start": 33.24,
+  "end": 33.69
+ }
+]

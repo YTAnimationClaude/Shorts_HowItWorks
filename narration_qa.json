@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "Your light switch isn't flipped by your finger. Not fully.",
+  "heard": "Your light switch isn't flipped by your finger. Not fully.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "inside",
+  "script": "Inside, a spring pushes on a metal bar that can tip either way.",
+  "heard": "Inside, a spring pushes on a metal bar that can tip either way.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "spark",
+  "script": "If its contacts moved slowly, they would spark and burn away.",
+  "heard": "If its contacts moved slowly, they would spark and burn away.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "press",
+  "script": "As you push, the spring gets squeezed shorter and shorter.",
+  "heard": "As you push, the spring gets squeezed shorter and shorter.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "back",
+  "script": "Until the middle, it fights you, pushing the switch back.",
+  "heard": "Until the middle, it fights you, pushing the switch back.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "middle",
+  "script": "Then you pass the middle.",
+  "heard": "Then you pass the middle.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "snap",
+  "script": "Now the spring shoves the other way and finishes the flip for you.",
+  "heard": "Now the spring shoves the other way and finishes the flip for you.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "click",
+  "script": "The contacts meet in an instant, so the spark is tiny.",
+  "heard": "The contacts meet in an instant, so the spark is tiny.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Try to hold it halfway. It always falls to one side.",
+  "heard": "Try to hold it halfway. It always falls to one side.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So every time you hit the lights,",
+  "heard": "so every time you hit the lights,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

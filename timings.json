@@ -1,0 +1,749 @@
+{
+ "episode": "013-light-switch-snap-action",
+ "fps": 30,
+ "frames": 1011,
+ "duration": 33.7,
+ "words": 101,
+ "wpm": 179.8,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.24,
+  "hook:your": 0.0,
+  "hook:light": 0.12,
+  "hook:switch": 0.32,
+  "hook:isn't": 0.66,
+  "hook:flipped": 1.16,
+  "hook:by": 1.34,
+  "hook:your#2": 1.64,
+  "hook:finger": 1.78,
+  "hook:not": 2.54,
+  "hook:fully": 2.78,
+  "inside": 3.64,
+  "inside.end": 7.49,
+  "inside:inside": 3.64,
+  "inside:a": 4.36,
+  "inside:spring": 4.44,
+  "inside:pushes": 4.8,
+  "inside:on": 5.24,
+  "inside:a#2": 5.46,
+  "inside:metal": 5.58,
+  "inside:bar": 5.76,
+  "inside:that": 6.06,
+  "inside:can": 6.34,
+  "inside:tip": 6.52,
+  "inside:either": 6.78,
+  "inside:way": 7.1,
+  "spark": 7.89,
+  "spark.end": 11.37,
+  "spark:if": 7.89,
+  "spark:its": 8.03,
+  "spark:contacts": 8.17,
+  "spark:moved": 8.71,
+  "spark:slowly": 9.01,
+  "spark:they": 9.79,
+  "spark:would": 9.93,
+  "spark:spark": 10.09,
+  "spark:and": 10.41,
+  "spark:burn": 10.79,
+  "spark:away": 10.99,
+  "press": 11.77,
+  "press.end": 15.01,
+  "press:as": 11.77,
+  "press:you": 11.93,
+  "press:push": 12.07,
+  "press:the": 12.73,
+  "press:spring": 12.83,
+  "press:gets": 13.13,
+  "press:squeezed": 13.35,
+  "press:shorter": 13.79,
+  "press:and": 14.15,
+  "press:shorter#2": 14.63,
+  "back": 15.41,
+  "back.end": 18.63,
+  "back:until": 15.41,
+  "back:the": 15.65,
+  "back:middle": 15.83,
+  "back:it": 16.49,
+  "back:fights": 16.63,
+  "back:you": 16.95,
+  "back:pushing": 17.49,
+  "back:the#2": 17.73,
+  "back:switch": 17.99,
+  "back:back": 18.23,
+  "middle": 19.03,
+  "middle.end": 19.98,
+  "middle:then": 19.03,
+  "middle:you": 19.15,
+  "middle:pass": 19.27,
+  "middle:the": 19.53,
+  "middle:middle": 19.71,
+  "snap": 20.38,
+  "snap.end": 23.94,
+  "snap:now": 20.38,
+  "snap:the": 20.54,
+  "snap:spring": 20.72,
+  "snap:shoves": 21.0,
+  "snap:the#2": 21.42,
+  "snap:other": 21.6,
+  "snap:way": 21.78,
+  "snap:and": 22.08,
+  "snap:finishes": 22.42,
+  "snap:the#3": 22.78,
+  "snap:flip": 23.12,
+  "snap:for": 23.36,
+  "snap:you": 23.76,
+  "click": 24.34,
+  "click.end": 27.9,
+  "click:the": 24.34,
+  "click:contacts": 24.46,
+  "click:meet": 24.92,
+  "click:in": 25.28,
+  "click:an": 25.9,
+  "click:instant": 26.02,
+  "click:so": 26.6,
+  "click:the#2": 26.82,
+  "click:spark": 26.96,
+  "click:is": 27.24,
+  "click:tiny": 27.58,
+  "twist": 28.3,
+  "twist.end": 31.44,
+  "twist:try": 28.3,
+  "twist:to": 28.46,
+  "twist:hold": 28.56,
+  "twist:it": 28.72,
+  "twist:halfway": 28.86,
+  "twist:it#2": 29.92,
+  "twist:always": 30.02,
+  "twist:falls": 30.26,
+  "twist:to#2": 30.56,
+  "twist:one": 30.82,
+  "twist:side": 30.98,
+  "loop": 31.84,
+  "loop.end": 33.67,
+  "loop:so": 31.84,
+  "loop:every": 32.04,
+  "loop:time": 32.6,
+  "loop:you": 32.82,
+  "loop:hit": 32.98,
+  "loop:the": 33.1,
+  "loop:lights": 33.24
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your light switch isn't flipped by your finger. Not fully.",
+   "start": 0.0,
+   "end": 3.24,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "text": "light",
+     "start": 0.12,
+     "end": 0.32
+    },
+    {
+     "text": "switch",
+     "start": 0.32,
+     "end": 0.66
+    },
+    {
+     "text": "isn't",
+     "start": 0.66,
+     "end": 1.16
+    },
+    {
+     "text": "flipped",
+     "start": 1.16,
+     "end": 1.34
+    },
+    {
+     "text": "by",
+     "start": 1.34,
+     "end": 1.64
+    },
+    {
+     "text": "your",
+     "start": 1.64,
+     "end": 1.78
+    },
+    {
+     "text": "finger.",
+     "start": 1.78,
+     "end": 2.08
+    },
+    {
+     "text": "Not",
+     "start": 2.54,
+     "end": 2.78
+    },
+    {
+     "text": "fully.",
+     "start": 2.78,
+     "end": 3.1
+    }
+   ],
+   "emph": {
+    "not fully": "accent"
+   }
+  },
+  {
+   "id": "inside",
+   "text": "Inside, a spring pushes on a metal bar that can tip either way.",
+   "start": 3.64,
+   "end": 7.49,
+   "words": [
+    {
+     "text": "Inside,",
+     "start": 3.64,
+     "end": 4.08
+    },
+    {
+     "text": "a",
+     "start": 4.36,
+     "end": 4.44
+    },
+    {
+     "text": "spring",
+     "start": 4.44,
+     "end": 4.8
+    },
+    {
+     "text": "pushes",
+     "start": 4.8,
+     "end": 5.24
+    },
+    {
+     "text": "on",
+     "start": 5.24,
+     "end": 5.46
+    },
+    {
+     "text": "a",
+     "start": 5.46,
+     "end": 5.58
+    },
+    {
+     "text": "metal",
+     "start": 5.58,
+     "end": 5.76
+    },
+    {
+     "text": "bar",
+     "start": 5.76,
+     "end": 6.06
+    },
+    {
+     "text": "that",
+     "start": 6.06,
+     "end": 6.34
+    },
+    {
+     "text": "can",
+     "start": 6.34,
+     "end": 6.52
+    },
+    {
+     "text": "tip",
+     "start": 6.52,
+     "end": 6.78
+    },
+    {
+     "text": "either",
+     "start": 6.78,
+     "end": 7.1
+    },
+    {
+     "text": "way.",
+     "start": 7.1,
+     "end": 7.46
+    }
+   ],
+   "emph": {
+    "spring": "hot",
+    "metal bar": "cold"
+   }
+  },
+  {
+   "id": "spark",
+   "text": "If its contacts moved slowly, they would spark and burn away.",
+   "start": 7.89,
+   "end": 11.37,
+   "words": [
+    {
+     "text": "If",
+     "start": 7.89,
+     "end": 8.03
+    },
+    {
+     "text": "its",
+     "start": 8.03,
+     "end": 8.17
+    },
+    {
+     "text": "contacts",
+     "start": 8.17,
+     "end": 8.71
+    },
+    {
+     "text": "moved",
+     "start": 8.71,
+     "end": 9.01
+    },
+    {
+     "text": "slowly,",
+     "start": 9.01,
+     "end": 9.47
+    },
+    {
+     "text": "they",
+     "start": 9.79,
+     "end": 9.93
+    },
+    {
+     "text": "would",
+     "start": 9.93,
+     "end": 10.09
+    },
+    {
+     "text": "spark",
+     "start": 10.09,
+     "end": 10.41
+    },
+    {
+     "text": "and",
+     "start": 10.41,
+     "end": 10.79
+    },
+    {
+     "text": "burn",
+     "start": 10.79,
+     "end": 10.99
+    },
+    {
+     "text": "away.",
+     "start": 10.99,
+     "end": 11.29
+    }
+   ],
+   "emph": {
+    "contacts": "accent",
+    "spark": "stop"
+   }
+  },
+  {
+   "id": "press",
+   "text": "As you push, the spring gets squeezed shorter and shorter.",
+   "start": 11.77,
+   "end": 15.01,
+   "words": [
+    {
+     "text": "As",
+     "start": 11.77,
+     "end": 11.93
+    },
+    {
+     "text": "you",
+     "start": 11.93,
+     "end": 12.07
+    },
+    {
+     "text": "push,",
+     "start": 12.07,
+     "end": 12.35
+    },
+    {
+     "text": "the",
+     "start": 12.73,
+     "end": 12.83
+    },
+    {
+     "text": "spring",
+     "start": 12.83,
+     "end": 13.13
+    },
+    {
+     "text": "gets",
+     "start": 13.13,
+     "end": 13.35
+    },
+    {
+     "text": "squeezed",
+     "start": 13.35,
+     "end": 13.79
+    },
+    {
+     "text": "shorter",
+     "start": 13.79,
+     "end": 14.15
+    },
+    {
+     "text": "and",
+     "start": 14.15,
+     "end": 14.63
+    },
+    {
+     "text": "shorter.",
+     "start": 14.63,
+     "end": 14.89
+    }
+   ],
+   "emph": {
+    "squeezed": "hot"
+   }
+  },
+  {
+   "id": "back",
+   "text": "Until the middle, it fights you, pushing the switch back.",
+   "start": 15.41,
+   "end": 18.63,
+   "words": [
+    {
+     "text": "Until",
+     "start": 15.41,
+     "end": 15.65
+    },
+    {
+     "text": "the",
+     "start": 15.65,
+     "end": 15.83
+    },
+    {
+     "text": "middle,",
+     "start": 15.83,
+     "end": 16.05
+    },
+    {
+     "text": "it",
+     "start": 16.49,
+     "end": 16.63
+    },
+    {
+     "text": "fights",
+     "start": 16.63,
+     "end": 16.95
+    },
+    {
+     "text": "you,",
+     "start": 16.95,
+     "end": 17.27
+    },
+    {
+     "text": "pushing",
+     "start": 17.49,
+     "end": 17.73
+    },
+    {
+     "text": "the",
+     "start": 17.73,
+     "end": 17.99
+    },
+    {
+     "text": "switch",
+     "start": 17.99,
+     "end": 18.23
+    },
+    {
+     "text": "back.",
+     "start": 18.23,
+     "end": 18.61
+    }
+   ],
+   "emph": {
+    "back": "stop"
+   }
+  },
+  {
+   "id": "middle",
+   "text": "Then you pass the middle.",
+   "start": 19.03,
+   "end": 19.98,
+   "words": [
+    {
+     "text": "Then",
+     "start": 19.03,
+     "end": 19.15
+    },
+    {
+     "text": "you",
+     "start": 19.15,
+     "end": 19.27
+    },
+    {
+     "text": "pass",
+     "start": 19.27,
+     "end": 19.53
+    },
+    {
+     "text": "the",
+     "start": 19.53,
+     "end": 19.71
+    },
+    {
+     "text": "middle.",
+     "start": 19.71,
+     "end": 19.85
+    }
+   ],
+   "emph": {
+    "middle": "accent"
+   }
+  },
+  {
+   "id": "snap",
+   "text": "Now the spring shoves the other way and finishes the flip for you.",
+   "start": 20.38,
+   "end": 23.94,
+   "words": [
+    {
+     "text": "Now",
+     "start": 20.38,
+     "end": 20.54
+    },
+    {
+     "text": "the",
+     "start": 20.54,
+     "end": 20.72
+    },
+    {
+     "text": "spring",
+     "start": 20.72,
+     "end": 21.0
+    },
+    {
+     "text": "shoves",
+     "start": 21.0,
+     "end": 21.42
+    },
+    {
+     "text": "the",
+     "start": 21.42,
+     "end": 21.6
+    },
+    {
+     "text": "other",
+     "start": 21.6,
+     "end": 21.78
+    },
+    {
+     "text": "way",
+     "start": 21.78,
+     "end": 22.08
+    },
+    {
+     "text": "and",
+     "start": 22.08,
+     "end": 22.42
+    },
+    {
+     "text": "finishes",
+     "start": 22.42,
+     "end": 22.78
+    },
+    {
+     "text": "the",
+     "start": 22.78,
+     "end": 23.12
+    },
+    {
+     "text": "flip",
+     "start": 23.12,
+     "end": 23.36
+    },
+    {
+     "text": "for",
+     "start": 23.36,
+     "end": 23.76
+    },
+    {
+     "text": "you.",
+     "start": 23.76,
+     "end": 23.92
+    }
+   ],
+   "emph": {
+    "finishes the flip": "accent"
+   }
+  },
+  {
+   "id": "click",
+   "text": "The contacts meet in an instant, so the spark is tiny.",
+   "start": 24.34,
+   "end": 27.9,
+   "words": [
+    {
+     "text": "The",
+     "start": 24.34,
+     "end": 24.46
+    },
+    {
+     "text": "contacts",
+     "start": 24.46,
+     "end": 24.92
+    },
+    {
+     "text": "meet",
+     "start": 24.92,
+     "end": 25.28
+    },
+    {
+     "text": "in",
+     "start": 25.28,
+     "end": 25.9
+    },
+    {
+     "text": "an",
+     "start": 25.9,
+     "end": 26.02
+    },
+    {
+     "text": "instant,",
+     "start": 26.02,
+     "end": 26.4
+    },
+    {
+     "text": "so",
+     "start": 26.6,
+     "end": 26.82
+    },
+    {
+     "text": "the",
+     "start": 26.82,
+     "end": 26.96
+    },
+    {
+     "text": "spark",
+     "start": 26.96,
+     "end": 27.24
+    },
+    {
+     "text": "is",
+     "start": 27.24,
+     "end": 27.58
+    },
+    {
+     "text": "tiny.",
+     "start": 27.58,
+     "end": 27.82
+    }
+   ],
+   "emph": {
+    "meet": "go",
+    "instant": "accent"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Try to hold it halfway. It always falls to one side.",
+   "start": 28.3,
+   "end": 31.44,
+   "words": [
+    {
+     "text": "Try",
+     "start": 28.3,
+     "end": 28.46
+    },
+    {
+     "text": "to",
+     "start": 28.46,
+     "end": 28.56
+    },
+    {
+     "text": "hold",
+     "start": 28.56,
+     "end": 28.72
+    },
+    {
+     "text": "it",
+     "start": 28.72,
+     "end": 28.86
+    },
+    {
+     "text": "halfway.",
+     "start": 28.86,
+     "end": 29.2
+    },
+    {
+     "text": "It",
+     "start": 29.92,
+     "end": 30.02
+    },
+    {
+     "text": "always",
+     "start": 30.02,
+     "end": 30.26
+    },
+    {
+     "text": "falls",
+     "start": 30.26,
+     "end": 30.56
+    },
+    {
+     "text": "to",
+     "start": 30.56,
+     "end": 30.82
+    },
+    {
+     "text": "one",
+     "start": 30.82,
+     "end": 30.98
+    },
+    {
+     "text": "side.",
+     "start": 30.98,
+     "end": 31.26
+    }
+   ],
+   "emph": {
+    "halfway": "accent"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So every time you hit the lights,",
+   "start": 31.84,
+   "end": 33.67,
+   "words": [
+    {
+     "text": "So",
+     "start": 31.84,
+     "end": 32.04
+    },
+    {
+     "text": "every",
+     "start": 32.04,
+     "end": 32.6
+    },
+    {
+     "text": "time",
+     "start": 32.6,
+     "end": 32.82
+    },
+    {
+     "text": "you",
+     "start": 32.82,
+     "end": 32.98
+    },
+    {
+     "text": "hit",
+     "start": 32.98,
+     "end": 33.1
+    },
+    {
+     "text": "the",
+     "start": 33.1,
+     "end": 33.24
+    },
+    {
+     "text": "lights,",
+     "start": 33.24,
+     "end": 33.44
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
