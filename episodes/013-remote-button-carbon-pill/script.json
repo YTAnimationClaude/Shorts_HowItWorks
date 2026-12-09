@@ -1,0 +1,90 @@
+{
+  "id": "013-remote-button-carbon-pill",
+  "title": "Your remote's buttons aren't switches",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.25,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Your TV remote has no clicky switch under each button.",
+      "emph": {
+        "no": "stop"
+      }
+    },
+    {
+      "id": "part",
+      "text": "Every button is just a soft bump in one sheet of rubber.",
+      "emph": {
+        "bump": "cold",
+        "rubber": "cold"
+      }
+    },
+    {
+      "id": "problem",
+      "text": "But rubber can't carry electricity.",
+      "emph": {
+        "can't": "stop"
+      }
+    },
+    {
+      "id": "pill",
+      "text": "So each bump hides a tiny black pill.",
+      "emph": {
+        "black pill": "accent"
+      }
+    },
+    {
+      "id": "carbon",
+      "text": "It's rubber mixed with carbon, which carries electricity.",
+      "emph": {
+        "carbon": "accent",
+        "carries": "go"
+      }
+    },
+    {
+      "id": "tracks",
+      "text": "Underneath, two copper tracks wait, with a gap between them.",
+      "emph": {
+        "copper tracks": "hot",
+        "gap": "accent"
+      }
+    },
+    {
+      "id": "press",
+      "text": "Press, and the bump squashes down.",
+      "emph": {
+        "squashes": "cold"
+      }
+    },
+    {
+      "id": "bridge",
+      "text": "The pill lands on both tracks, like a plank across a stream.",
+      "emph": {
+        "both": "go",
+        "plank": "accent"
+      }
+    },
+    {
+      "id": "payoff",
+      "text": "Current crosses. The remote knows which button you pressed.",
+      "emph": {
+        "crosses": "go"
+      }
+    },
+    {
+      "id": "twist",
+      "text": "A dead button often means a worn or dirty pill.",
+      "emph": {
+        "worn": "stop",
+        "dirty": "stop"
+      }
+    },
+    {
+      "id": "loop",
+      "text": "So every time you change the channel,",
+      "gap_after": 0.0
+    }
+  ]
+}

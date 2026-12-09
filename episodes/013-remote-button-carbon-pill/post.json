@@ -1,0 +1,11 @@
+{
+  "title": "Your remote's buttons aren't switches",
+  "description": "A TV remote has no switch under each button, just a bump in one rubber sheet. Under each bump is a small pill of carbon-filled rubber: press, and it lands across two copper tracks and joins them, so current flows and the remote knows which button you pressed.",
+  "hashtags": ["#howitworks", "#engineering", "#electronics"],
+  "sources": [
+    "Wikipedia, \"Keyboard technology\" (rubber dome / membrane keypads: a rubber dome with a conductive carbon centre presses on two contacts on the circuit board and closes the circuit) — https://en.wikipedia.org/wiki/Keyboard_technology",
+    "Wikipedia, \"Remote control\" (infrared remotes: a keypad of rubber buttons over contacts on a printed circuit board, scanned by a chip that sends the matching code) — https://en.wikipedia.org/wiki/Remote_control"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Keyboard technology\" (rubber-dome keypads with conductive carbon pills); Wikipedia \"Remote control\". Simplified: the button is drawn far larger and its travel longer than a real one (about a millimeter); real contact pads are usually two interleaved combs of copper, drawn here as two half circles with one gap; the chip scans rows and columns of buttons rather than one loop per button.",
+  "thumbnail": { "cue": "hook:clicky", "offset": 0.0 }
+}
