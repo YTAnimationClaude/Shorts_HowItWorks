@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "Your medicine cap isn't broken. It's spinning on purpose.",
+  "heard": "Your medicine cap isn't broken. It's spinning on purpose.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "It's really two caps. Only the inner cap is screwed onto the bottle.",
+  "heard": "It's really two caps. Only the inner cap is screwed onto the bottle.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "The outer cap, the one you grip, sits on top, free to spin.",
+  "heard": "The outer cap, the one you grip, sits on top, free to spin.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "slip",
+  "script": "Twist it, and the slanted teeth between the caps slide up and over each other.",
+  "heard": "Twist it, and the slanted teeth between the caps slide up and over each other.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "click",
+  "script": "The outer cap lifts, slips, and clicks back down.",
+  "heard": "The outer cap lifts, slips, and clicks back down.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "press",
+  "script": "Press down, and the teeth can't lift anymore. They lock together.",
+  "heard": "Press down, and the teeth can't lift anymore. They lock together.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Now both caps turn as one, and the bottle opens.",
+  "heard": "Now both caps turn as one, and the bottle opens.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "A small child can push, or twist. Doing both at once is the hard part.",
+  "heard": "A small child can push, or twist. Doing both at once is the hard part.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So when your cap just clicks and spins,",
+  "heard": "So when your cap just clicks and spins,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
