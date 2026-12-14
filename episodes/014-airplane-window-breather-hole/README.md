@@ -58,6 +58,11 @@ Made by the automatic Idea Board worker (automatic Keep, 2026-12-14): no reviewe
 - After a crack, the hole lets out only a trickle; the cabin pressure system keeps up with it.
 
 ## QA record
-- Automated checks: (filled in after the final build)
+- Automated checks (final build, 2026-12-14, ElevenLabs "Tyler", one take, every line heard word-for-word): the take came
+  out at 207.5 wpm, over QA's 200 limit, so the same take was re-spaced (line gaps 0.20 -> 0.36 s, no new synthesis).
+  30.47 s, 198.9 wpm (101 words), -14.3 LUFS / -1.8 dBTP, 41/41 captions in sync, loop, motion, captions safe, speech
+  in mix 99.0 %: ALL AUTOMATED CHECKS PASSED.
 - Fact review: none (owner's automatic flow)
-- Frames looked at: (filled in after the final build)
+- Frames looked at: stills while building the scene (one fix round: darker lining, fewer cabin dots in front of the
+  camera, the outer-pane shot from the section side, a closer crack shot); the free-voice draft's contact sheets before
+  the paid take; the final's contact sheet 3; thumbnail (hook moment, no reveal).

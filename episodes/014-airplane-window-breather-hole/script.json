@@ -3,7 +3,7 @@
   "title": "Why plane windows have a tiny hole",
   "voice": "am_michael",
   "speed": 1.0,
-  "gap": 0.2,
+  "gap": 0.36,
   "tail": 0.0,
   "lines": [
     { "id": "hook",    "text": "Your plane window's tiny hole isn't damage. It's on purpose.", "emph": { "on purpose": "accent" } },
