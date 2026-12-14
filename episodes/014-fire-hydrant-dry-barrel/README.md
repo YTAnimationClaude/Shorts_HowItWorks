@@ -62,3 +62,10 @@ Named parts in the narration: valve, rod, drain hole.
   then the picture goes back to the empty barrel.
 
 ## QA record
+- Automated checks (final build, 2026-12-14, ElevenLabs "Tyler", one take): ALL AUTOMATED CHECKS PASSED — 33.17 s,
+  179 wpm (99 words), -14.6 LUFS / -1.9 dBTP, 38/38 captions in sync, speech recogniser 100%; every line heard
+  word-for-word in the take.
+- Fact review: none (owner's automatic flow)
+- Frames looked at: stills while building the scene (one fix round: the frozen water no longer blooms white; an extra
+  camera move and glow in the twist); a draft contact sheet before the paid take; the final's last contact sheet;
+  thumbnail (hook moment, no reveal).
