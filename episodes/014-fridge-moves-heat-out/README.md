@@ -61,4 +61,10 @@ Made by the automatic Idea Board worker (automatic Keep, 2026-12-14): no reviewe
   when cold and orange when hot; heat is drawn as orange dots.
 
 ## QA record
-- (filled in after the final build)
+- Automated checks (final build, 2026-12-14, ElevenLabs "Tyler", one take): ALL AUTOMATED CHECKS PASSED — 31.37 s,
+  198.9 wpm (104 words), -14.2 LUFS / -1.7 dBTP, 41/41 captions in sync, speech recogniser 100%; every line heard
+  word-for-word in the take.
+- Fact review: none (owner's automatic flow)
+- Frames looked at: stills while building the scene (fixes: loop trace timed to "liquid … loop", closer compressor
+  shot, wider soak shot, bigger red bars); the free-voice draft's contact sheets; the final's last contact sheet;
+  thumbnail (hook moment, no reveal).

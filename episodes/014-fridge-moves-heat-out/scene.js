@@ -318,8 +318,8 @@ export default {
     const arrSpill = P.arrow(mat.glow(), { shaft: 0.03, head: 0.09, headLength: 0.2 }); arrSpill.children.forEach((c) => { c.renderOrder = 13; }); rig.add(arrSpill);
     const setArrowCol = (a, c, o) => a.children.forEach((m) => { m.material.color.copy(c); m.material.opacity = o; });
     const bar = (w, h) => { const g = new THREE.Group(); const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.01), mat.glow()); const c = new THREE.Mesh(new THREE.BoxGeometry(w * 0.3, h * 0.85, 0.01), mat.glow()); c.position.z = 0.006; b.renderOrder = 14; c.renderOrder = 15; g.add(b, c); rig.add(g); return g; };
-    const blockOut = bar(0.07, 0.42); blockOut.position.set(XD + 0.12, 0.05, 0.12);
-    const blockSpill = bar(0.07, 0.42); blockSpill.position.set(XF + 0.55, -0.35, 0.3); blockSpill.rotation.z = -0.5;
+    const blockOut = bar(0.09, 0.5); blockOut.position.set(XD + 0.12, 0.05, 0.12);
+    const blockSpill = bar(0.1, 0.55); blockSpill.position.set(XF + 0.55, -0.35, 0.3); blockSpill.rotation.z = -0.5;
     const setBar = (g, o, k = 1) => { g.visible = o > 0.01; g.children[0].material.color.copy(RED).multiplyScalar(k); g.children[0].material.opacity = 0.92 * o; g.children[1].material.color.setScalar(1.6); g.children[1].material.opacity = 0.95 * o; };
     // a yellow ring round the compressor on "pump"
     const ring = new THREE.Mesh(new THREE.RingGeometry(0.175, 0.195, 64), mat.glow()); ring.position.set(XK, YK0 + 0.15, 0.15); ring.renderOrder = 13; rig.add(ring);
