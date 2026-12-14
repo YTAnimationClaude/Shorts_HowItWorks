@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "A fire exit bar doesn't care where you push it.",
+  "heard": "A fire exit bar doesn't care where you push it.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "In a crush, people slam it anywhere, even the end far from the latch.",
+  "heard": "In a crush, people slam it anywhere, even the end far from the latch.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "A bar held at one end would just tip, and the latch stays put.",
+  "heard": "A bar held at one end would just tip, and the latch stays put.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "arms",
+  "script": "So this bar hangs on two arms, like a swing seat on its ropes.",
+  "heard": "So this bar hangs on two arms, like a swing seat on its ropes.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "level",
+  "script": "Push it anywhere, and both arms swing in together, so the bar stays level.",
+  "heard": "Push it anywhere, and both arms swing in together, so the bar stays level.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "pull",
+  "script": "Swinging in, an arm pulls the latch back out of the frame.",
+  "heard": "Swinging in, an arm pulls the latch back out of the frame.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "The door flies open.",
+  "heard": "The door flies open.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "A knob needs a hand and a twist. This needs only a shove.",
+  "heard": "A knob needs a hand and a twist. This needs only a shove.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So however you crash into it,",
+  "heard": "so however you crash into it.",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

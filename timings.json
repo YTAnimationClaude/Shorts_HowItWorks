@@ -1,0 +1,739 @@
+{
+ "episode": "015-panic-bar-exit-latch",
+ "fps": 30,
+ "frames": 956,
+ "duration": 31.866666666666667,
+ "words": 101,
+ "wpm": 190.2,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.61,
+  "hook:a": 0.0,
+  "hook:fire": 0.14,
+  "hook:exit": 0.46,
+  "hook:bar": 0.82,
+  "hook:doesn't": 1.12,
+  "hook:care": 1.62,
+  "hook:where": 1.82,
+  "hook:you": 2.0,
+  "hook:push": 2.12,
+  "hook:it": 2.4,
+  "part": 2.96,
+  "part.end": 7.63,
+  "part:in": 2.96,
+  "part:a": 3.08,
+  "part:crush": 3.24,
+  "part:people": 4.02,
+  "part:slam": 4.2,
+  "part:it": 4.58,
+  "part:anywhere": 4.76,
+  "part:even": 5.86,
+  "part:the": 6.04,
+  "part:end": 6.22,
+  "part:far": 6.52,
+  "part:from": 6.82,
+  "part:the#2": 7.0,
+  "part:latch": 7.16,
+  "problem": 7.98,
+  "problem.end": 11.98,
+  "problem:a": 7.98,
+  "problem:bar": 8.14,
+  "problem:held": 8.42,
+  "problem:at": 8.68,
+  "problem:one": 8.82,
+  "problem:end": 9.04,
+  "problem:would": 9.3,
+  "problem:just": 9.54,
+  "problem:tip": 9.78,
+  "problem:and": 10.52,
+  "problem:the": 10.7,
+  "problem:latch": 10.8,
+  "problem:stays": 11.04,
+  "problem:put": 11.44,
+  "arms": 12.33,
+  "arms.end": 16.35,
+  "arms:so": 12.33,
+  "arms:this": 12.47,
+  "arms:bar": 12.65,
+  "arms:hangs": 12.95,
+  "arms:on": 13.25,
+  "arms:two": 13.47,
+  "arms:arms": 13.71,
+  "arms:like": 14.51,
+  "arms:a": 14.75,
+  "arms:swing": 14.91,
+  "arms:seat": 15.15,
+  "arms:on#2": 15.45,
+  "arms:its": 15.69,
+  "arms:ropes": 15.83,
+  "level": 16.7,
+  "level.end": 20.98,
+  "level:push": 16.7,
+  "level:it": 16.88,
+  "level:anywhere": 17.04,
+  "level:and": 17.88,
+  "level:both": 18.12,
+  "level:arms": 18.34,
+  "level:swing": 18.78,
+  "level:in": 19.14,
+  "level:together": 19.32,
+  "level:so": 19.84,
+  "level:the": 20.0,
+  "level:bar": 20.14,
+  "level:stays": 20.34,
+  "level:level": 20.6,
+  "pull": 21.33,
+  "pull.end": 24.58,
+  "pull:swinging": 21.33,
+  "pull:in": 21.71,
+  "pull:an": 22.33,
+  "pull:arm": 22.51,
+  "pull:pulls": 22.79,
+  "pull:the": 23.05,
+  "pull:latch": 23.25,
+  "pull:back": 23.53,
+  "pull:out": 23.87,
+  "pull:of": 24.13,
+  "pull:the#2": 24.25,
+  "pull:frame": 24.35,
+  "payoff": 24.93,
+  "payoff.end": 25.87,
+  "payoff:the": 24.93,
+  "payoff:door": 25.05,
+  "payoff:flies": 25.21,
+  "payoff:open": 25.53,
+  "twist": 26.22,
+  "twist.end": 29.37,
+  "twist:a": 26.22,
+  "twist:knob": 26.36,
+  "twist:needs": 26.6,
+  "twist:a#2": 26.84,
+  "twist:hand": 27.0,
+  "twist:and": 27.22,
+  "twist:a#3": 27.44,
+  "twist:twist": 27.56,
+  "twist:this": 28.36,
+  "twist:needs#2": 28.52,
+  "twist:only": 28.7,
+  "twist:a#4": 28.94,
+  "twist:shove": 29.1,
+  "loop": 29.72,
+  "loop.end": 31.84,
+  "loop:so": 29.72,
+  "loop:however": 29.98,
+  "loop:you": 30.6,
+  "loop:crash": 30.82,
+  "loop:into": 31.24,
+  "loop:it": 31.64
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "A fire exit bar doesn't care where you push it.",
+   "start": 0.0,
+   "end": 2.61,
+   "words": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "text": "fire",
+     "start": 0.14,
+     "end": 0.46
+    },
+    {
+     "text": "exit",
+     "start": 0.46,
+     "end": 0.82
+    },
+    {
+     "text": "bar",
+     "start": 0.82,
+     "end": 1.12
+    },
+    {
+     "text": "doesn't",
+     "start": 1.12,
+     "end": 1.62
+    },
+    {
+     "text": "care",
+     "start": 1.62,
+     "end": 1.82
+    },
+    {
+     "text": "where",
+     "start": 1.82,
+     "end": 2.0
+    },
+    {
+     "text": "you",
+     "start": 2.0,
+     "end": 2.12
+    },
+    {
+     "text": "push",
+     "start": 2.12,
+     "end": 2.4
+    },
+    {
+     "text": "it.",
+     "start": 2.4,
+     "end": 2.58
+    }
+   ],
+   "emph": {
+    "doesn't care": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "In a crush, people slam it anywhere, even the end far from the latch.",
+   "start": 2.96,
+   "end": 7.63,
+   "words": [
+    {
+     "text": "In",
+     "start": 2.96,
+     "end": 3.08
+    },
+    {
+     "text": "a",
+     "start": 3.08,
+     "end": 3.24
+    },
+    {
+     "text": "crush,",
+     "start": 3.24,
+     "end": 3.54
+    },
+    {
+     "text": "people",
+     "start": 4.02,
+     "end": 4.2
+    },
+    {
+     "text": "slam",
+     "start": 4.2,
+     "end": 4.58
+    },
+    {
+     "text": "it",
+     "start": 4.58,
+     "end": 4.76
+    },
+    {
+     "text": "anywhere,",
+     "start": 4.76,
+     "end": 5.16
+    },
+    {
+     "text": "even",
+     "start": 5.86,
+     "end": 6.04
+    },
+    {
+     "text": "the",
+     "start": 6.04,
+     "end": 6.22
+    },
+    {
+     "text": "end",
+     "start": 6.22,
+     "end": 6.52
+    },
+    {
+     "text": "far",
+     "start": 6.52,
+     "end": 6.82
+    },
+    {
+     "text": "from",
+     "start": 6.82,
+     "end": 7.0
+    },
+    {
+     "text": "the",
+     "start": 7.0,
+     "end": 7.16
+    },
+    {
+     "text": "latch.",
+     "start": 7.16,
+     "end": 7.4
+    }
+   ],
+   "emph": {
+    "anywhere": "accent",
+    "latch": "accent"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "A bar held at one end would just tip, and the latch stays put.",
+   "start": 7.98,
+   "end": 11.98,
+   "words": [
+    {
+     "text": "A",
+     "start": 7.98,
+     "end": 8.14
+    },
+    {
+     "text": "bar",
+     "start": 8.14,
+     "end": 8.42
+    },
+    {
+     "text": "held",
+     "start": 8.42,
+     "end": 8.68
+    },
+    {
+     "text": "at",
+     "start": 8.68,
+     "end": 8.82
+    },
+    {
+     "text": "one",
+     "start": 8.82,
+     "end": 9.04
+    },
+    {
+     "text": "end",
+     "start": 9.04,
+     "end": 9.3
+    },
+    {
+     "text": "would",
+     "start": 9.3,
+     "end": 9.54
+    },
+    {
+     "text": "just",
+     "start": 9.54,
+     "end": 9.78
+    },
+    {
+     "text": "tip,",
+     "start": 9.78,
+     "end": 10.1
+    },
+    {
+     "text": "and",
+     "start": 10.52,
+     "end": 10.7
+    },
+    {
+     "text": "the",
+     "start": 10.7,
+     "end": 10.8
+    },
+    {
+     "text": "latch",
+     "start": 10.8,
+     "end": 11.04
+    },
+    {
+     "text": "stays",
+     "start": 11.04,
+     "end": 11.44
+    },
+    {
+     "text": "put.",
+     "start": 11.44,
+     "end": 11.96
+    }
+   ],
+   "emph": {
+    "tip": "stop",
+    "stays put": "stop"
+   }
+  },
+  {
+   "id": "arms",
+   "text": "So this bar hangs on two arms, like a swing seat on its ropes.",
+   "start": 12.33,
+   "end": 16.35,
+   "words": [
+    {
+     "text": "So",
+     "start": 12.33,
+     "end": 12.47
+    },
+    {
+     "text": "this",
+     "start": 12.47,
+     "end": 12.65
+    },
+    {
+     "text": "bar",
+     "start": 12.65,
+     "end": 12.95
+    },
+    {
+     "text": "hangs",
+     "start": 12.95,
+     "end": 13.25
+    },
+    {
+     "text": "on",
+     "start": 13.25,
+     "end": 13.47
+    },
+    {
+     "text": "two",
+     "start": 13.47,
+     "end": 13.71
+    },
+    {
+     "text": "arms,",
+     "start": 13.71,
+     "end": 14.19
+    },
+    {
+     "text": "like",
+     "start": 14.51,
+     "end": 14.75
+    },
+    {
+     "text": "a",
+     "start": 14.75,
+     "end": 14.91
+    },
+    {
+     "text": "swing",
+     "start": 14.91,
+     "end": 15.15
+    },
+    {
+     "text": "seat",
+     "start": 15.15,
+     "end": 15.45
+    },
+    {
+     "text": "on",
+     "start": 15.45,
+     "end": 15.69
+    },
+    {
+     "text": "its",
+     "start": 15.69,
+     "end": 15.83
+    },
+    {
+     "text": "ropes.",
+     "start": 15.83,
+     "end": 16.11
+    }
+   ],
+   "emph": {
+    "bar": "cold",
+    "two arms": "hot"
+   }
+  },
+  {
+   "id": "level",
+   "text": "Push it anywhere, and both arms swing in together, so the bar stays level.",
+   "start": 16.7,
+   "end": 20.98,
+   "words": [
+    {
+     "text": "Push",
+     "start": 16.7,
+     "end": 16.88
+    },
+    {
+     "text": "it",
+     "start": 16.88,
+     "end": 17.04
+    },
+    {
+     "text": "anywhere,",
+     "start": 17.04,
+     "end": 17.46
+    },
+    {
+     "text": "and",
+     "start": 17.88,
+     "end": 18.12
+    },
+    {
+     "text": "both",
+     "start": 18.12,
+     "end": 18.34
+    },
+    {
+     "text": "arms",
+     "start": 18.34,
+     "end": 18.78
+    },
+    {
+     "text": "swing",
+     "start": 18.78,
+     "end": 19.14
+    },
+    {
+     "text": "in",
+     "start": 19.14,
+     "end": 19.32
+    },
+    {
+     "text": "together,",
+     "start": 19.32,
+     "end": 19.62
+    },
+    {
+     "text": "so",
+     "start": 19.84,
+     "end": 20.0
+    },
+    {
+     "text": "the",
+     "start": 20.0,
+     "end": 20.14
+    },
+    {
+     "text": "bar",
+     "start": 20.14,
+     "end": 20.34
+    },
+    {
+     "text": "stays",
+     "start": 20.34,
+     "end": 20.6
+    },
+    {
+     "text": "level.",
+     "start": 20.6,
+     "end": 20.88
+    }
+   ],
+   "emph": {
+    "together": "hot",
+    "level": "accent"
+   }
+  },
+  {
+   "id": "pull",
+   "text": "Swinging in, an arm pulls the latch back out of the frame.",
+   "start": 21.33,
+   "end": 24.58,
+   "words": [
+    {
+     "text": "Swinging",
+     "start": 21.33,
+     "end": 21.71
+    },
+    {
+     "text": "in,",
+     "start": 21.71,
+     "end": 22.03
+    },
+    {
+     "text": "an",
+     "start": 22.33,
+     "end": 22.51
+    },
+    {
+     "text": "arm",
+     "start": 22.51,
+     "end": 22.79
+    },
+    {
+     "text": "pulls",
+     "start": 22.79,
+     "end": 23.05
+    },
+    {
+     "text": "the",
+     "start": 23.05,
+     "end": 23.25
+    },
+    {
+     "text": "latch",
+     "start": 23.25,
+     "end": 23.53
+    },
+    {
+     "text": "back",
+     "start": 23.53,
+     "end": 23.87
+    },
+    {
+     "text": "out",
+     "start": 23.87,
+     "end": 24.13
+    },
+    {
+     "text": "of",
+     "start": 24.13,
+     "end": 24.25
+    },
+    {
+     "text": "the",
+     "start": 24.25,
+     "end": 24.35
+    },
+    {
+     "text": "frame.",
+     "start": 24.35,
+     "end": 24.55
+    }
+   ],
+   "emph": {
+    "latch": "accent",
+    "out of the frame": "go"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "The door flies open.",
+   "start": 24.93,
+   "end": 25.87,
+   "words": [
+    {
+     "text": "The",
+     "start": 24.93,
+     "end": 25.05
+    },
+    {
+     "text": "door",
+     "start": 25.05,
+     "end": 25.21
+    },
+    {
+     "text": "flies",
+     "start": 25.21,
+     "end": 25.53
+    },
+    {
+     "text": "open.",
+     "start": 25.53,
+     "end": 25.77
+    }
+   ],
+   "emph": {
+    "flies open": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "A knob needs a hand and a twist. This needs only a shove.",
+   "start": 26.22,
+   "end": 29.37,
+   "words": [
+    {
+     "text": "A",
+     "start": 26.22,
+     "end": 26.36
+    },
+    {
+     "text": "knob",
+     "start": 26.36,
+     "end": 26.6
+    },
+    {
+     "text": "needs",
+     "start": 26.6,
+     "end": 26.84
+    },
+    {
+     "text": "a",
+     "start": 26.84,
+     "end": 27.0
+    },
+    {
+     "text": "hand",
+     "start": 27.0,
+     "end": 27.22
+    },
+    {
+     "text": "and",
+     "start": 27.22,
+     "end": 27.44
+    },
+    {
+     "text": "a",
+     "start": 27.44,
+     "end": 27.56
+    },
+    {
+     "text": "twist.",
+     "start": 27.56,
+     "end": 27.82
+    },
+    {
+     "text": "This",
+     "start": 28.36,
+     "end": 28.52
+    },
+    {
+     "text": "needs",
+     "start": 28.52,
+     "end": 28.7
+    },
+    {
+     "text": "only",
+     "start": 28.7,
+     "end": 28.94
+    },
+    {
+     "text": "a",
+     "start": 28.94,
+     "end": 29.1
+    },
+    {
+     "text": "shove.",
+     "start": 29.1,
+     "end": 29.28
+    }
+   ],
+   "emph": {
+    "twist": "stop",
+    "shove": "go"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So however you crash into it,",
+   "start": 29.72,
+   "end": 31.84,
+   "words": [
+    {
+     "text": "So",
+     "start": 29.72,
+     "end": 29.98
+    },
+    {
+     "text": "however",
+     "start": 29.98,
+     "end": 30.6
+    },
+    {
+     "text": "you",
+     "start": 30.6,
+     "end": 30.82
+    },
+    {
+     "text": "crash",
+     "start": 30.82,
+     "end": 31.24
+    },
+    {
+     "text": "into",
+     "start": 31.24,
+     "end": 31.64
+    },
+    {
+     "text": "it,",
+     "start": 31.64,
+     "end": 31.82
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
