@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "Escalator steps don't fold flat at the top.",
+  "heard": "Escalator steps don't fold flat at the top.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Each step is one solid wedge, and it never bends.",
+  "heard": "Each step is one solid wedge, and it never bends.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "Yet at the top, the stairs must become a flat floor.",
+  "heard": "Yet at the top, the stairs must become a flat floor.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "wheels",
+  "script": "Every step rides on two pairs of wheels, each pair on its own track.",
+  "heard": "Every step rides on two pairs of wheels, each pair on its own track.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "level",
+  "script": "Together, the two tracks keep every step's top perfectly level.",
+  "heard": "Together, the two tracks keep every step's top perfectly level.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "stairs",
+  "script": "On the slope, those level steps stack up into stairs.",
+  "heard": "On the slope, those level steps stack up into stairs.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "floor",
+  "script": "Where the slope flattens out, the same level steps slide into a floor.",
+  "heard": "Where the slope flattens out, the same level steps slide into a floor.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Nothing folds. Only the slope changes.",
+  "heard": "Nothing folds. Only the slope changes.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Then each step slips under the landing and rides back down, upside down.",
+  "heard": "Then each step slips under the landing and rides back down, upside down.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So when the stairs seem to melt away,",
+  "heard": "So when the stairs seem to melt away,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

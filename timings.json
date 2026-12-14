@@ -1,0 +1,760 @@
+{
+ "episode": "014-escalator-step-tracks",
+ "fps": 30,
+ "frames": 1085,
+ "duration": 36.166666666666664,
+ "words": 103,
+ "wpm": 170.9,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.55,
+  "hook:escalator": 0.0,
+  "hook:steps": 0.52,
+  "hook:don't": 0.82,
+  "hook:fold": 1.42,
+  "hook:flat": 1.58,
+  "hook:at": 1.94,
+  "hook:the": 2.14,
+  "hook:top": 2.28,
+  "part": 2.8,
+  "part.end": 5.93,
+  "part:each": 2.8,
+  "part:step": 3.0,
+  "part:is": 3.3,
+  "part:one": 3.62,
+  "part:solid": 4.0,
+  "part:wedge": 4.46,
+  "part:and": 5.14,
+  "part:it": 5.22,
+  "part:never": 5.34,
+  "part:bends": 5.58,
+  "problem": 6.18,
+  "problem.end": 9.71,
+  "problem:yet": 6.18,
+  "problem:at": 6.34,
+  "problem:the": 6.58,
+  "problem:top": 6.76,
+  "problem:the#2": 7.34,
+  "problem:stairs": 7.42,
+  "problem:must": 7.76,
+  "problem:become": 8.04,
+  "problem:a": 8.42,
+  "problem:flat": 8.66,
+  "problem:floor": 9.06,
+  "wheels": 9.96,
+  "wheels.end": 14.42,
+  "wheels:every": 9.96,
+  "wheels:step": 10.24,
+  "wheels:rides": 10.56,
+  "wheels:on": 11.06,
+  "wheels:two": 11.38,
+  "wheels:pairs": 11.64,
+  "wheels:of": 11.88,
+  "wheels:wheels": 12.06,
+  "wheels:each": 12.88,
+  "wheels:pair": 13.1,
+  "wheels:on#2": 13.42,
+  "wheels:its": 13.7,
+  "wheels:own": 13.86,
+  "wheels:track": 14.08,
+  "level": 14.67,
+  "level.end": 18.89,
+  "level:together": 14.67,
+  "level:the": 15.21,
+  "level:two": 15.35,
+  "level:tracks": 15.57,
+  "level:keep": 15.97,
+  "level:every": 16.29,
+  "level:step's": 16.85,
+  "level:top": 17.69,
+  "level:perfectly": 17.85,
+  "level:level": 18.49,
+  "stairs": 19.14,
+  "stairs.end": 22.81,
+  "stairs:on": 19.14,
+  "stairs:the": 19.28,
+  "stairs:slope": 19.36,
+  "stairs:those": 20.3,
+  "stairs:level": 20.44,
+  "stairs:steps": 20.7,
+  "stairs:stack": 21.02,
+  "stairs:up": 21.46,
+  "stairs:into": 21.76,
+  "stairs:stairs": 22.26,
+  "floor": 23.06,
+  "floor.end": 27.0,
+  "floor:where": 23.06,
+  "floor:the": 23.2,
+  "floor:slope": 23.36,
+  "floor:flattens": 23.64,
+  "floor:out": 24.16,
+  "floor:the#2": 24.72,
+  "floor:same": 24.78,
+  "floor:level": 25.06,
+  "floor:steps": 25.32,
+  "floor:slide": 25.68,
+  "floor:into": 26.08,
+  "floor:a": 26.42,
+  "floor:floor": 26.6,
+  "payoff": 27.25,
+  "payoff.end": 29.42,
+  "payoff:nothing": 27.25,
+  "payoff:folds": 27.49,
+  "payoff:only": 28.23,
+  "payoff:the": 28.31,
+  "payoff:slope": 28.51,
+  "payoff:changes": 28.79,
+  "twist": 29.67,
+  "twist.end": 34.04,
+  "twist:then": 29.67,
+  "twist:each": 29.85,
+  "twist:step": 30.17,
+  "twist:slips": 30.51,
+  "twist:under": 30.87,
+  "twist:the": 31.15,
+  "twist:landing": 31.29,
+  "twist:and": 31.57,
+  "twist:rides": 31.93,
+  "twist:back": 32.21,
+  "twist:down": 32.51,
+  "twist:upside": 33.37,
+  "twist:down#2": 33.63,
+  "loop": 34.29,
+  "loop.end": 36.14,
+  "loop:so": 34.29,
+  "loop:when": 34.41,
+  "loop:the": 34.55,
+  "loop:stairs": 34.67,
+  "loop:seem": 35.03,
+  "loop:to": 35.25,
+  "loop:melt": 35.43,
+  "loop:away": 35.63
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Escalator steps don't fold flat at the top.",
+   "start": 0.0,
+   "end": 2.55,
+   "words": [
+    {
+     "text": "Escalator",
+     "start": 0.0,
+     "end": 0.52
+    },
+    {
+     "text": "steps",
+     "start": 0.52,
+     "end": 0.82
+    },
+    {
+     "text": "don't",
+     "start": 0.82,
+     "end": 1.42
+    },
+    {
+     "text": "fold",
+     "start": 1.42,
+     "end": 1.58
+    },
+    {
+     "text": "flat",
+     "start": 1.58,
+     "end": 1.94
+    },
+    {
+     "text": "at",
+     "start": 1.94,
+     "end": 2.14
+    },
+    {
+     "text": "the",
+     "start": 2.14,
+     "end": 2.28
+    },
+    {
+     "text": "top.",
+     "start": 2.28,
+     "end": 2.46
+    }
+   ],
+   "emph": {
+    "don't fold": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Each step is one solid wedge, and it never bends.",
+   "start": 2.8,
+   "end": 5.93,
+   "words": [
+    {
+     "text": "Each",
+     "start": 2.8,
+     "end": 3.0
+    },
+    {
+     "text": "step",
+     "start": 3.0,
+     "end": 3.3
+    },
+    {
+     "text": "is",
+     "start": 3.3,
+     "end": 3.62
+    },
+    {
+     "text": "one",
+     "start": 3.62,
+     "end": 4.0
+    },
+    {
+     "text": "solid",
+     "start": 4.0,
+     "end": 4.46
+    },
+    {
+     "text": "wedge,",
+     "start": 4.46,
+     "end": 4.86
+    },
+    {
+     "text": "and",
+     "start": 5.14,
+     "end": 5.22
+    },
+    {
+     "text": "it",
+     "start": 5.22,
+     "end": 5.34
+    },
+    {
+     "text": "never",
+     "start": 5.34,
+     "end": 5.58
+    },
+    {
+     "text": "bends.",
+     "start": 5.58,
+     "end": 5.84
+    }
+   ],
+   "emph": {
+    "solid wedge": "accent"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "Yet at the top, the stairs must become a flat floor.",
+   "start": 6.18,
+   "end": 9.71,
+   "words": [
+    {
+     "text": "Yet",
+     "start": 6.18,
+     "end": 6.34
+    },
+    {
+     "text": "at",
+     "start": 6.34,
+     "end": 6.58
+    },
+    {
+     "text": "the",
+     "start": 6.58,
+     "end": 6.76
+    },
+    {
+     "text": "top,",
+     "start": 6.76,
+     "end": 7.04
+    },
+    {
+     "text": "the",
+     "start": 7.34,
+     "end": 7.42
+    },
+    {
+     "text": "stairs",
+     "start": 7.42,
+     "end": 7.76
+    },
+    {
+     "text": "must",
+     "start": 7.76,
+     "end": 8.04
+    },
+    {
+     "text": "become",
+     "start": 8.04,
+     "end": 8.42
+    },
+    {
+     "text": "a",
+     "start": 8.42,
+     "end": 8.66
+    },
+    {
+     "text": "flat",
+     "start": 8.66,
+     "end": 9.06
+    },
+    {
+     "text": "floor.",
+     "start": 9.06,
+     "end": 9.54
+    }
+   ],
+   "emph": {
+    "flat floor": "accent"
+   }
+  },
+  {
+   "id": "wheels",
+   "text": "Every step rides on two pairs of wheels, each pair on its own track.",
+   "start": 9.96,
+   "end": 14.42,
+   "words": [
+    {
+     "text": "Every",
+     "start": 9.96,
+     "end": 10.24
+    },
+    {
+     "text": "step",
+     "start": 10.24,
+     "end": 10.56
+    },
+    {
+     "text": "rides",
+     "start": 10.56,
+     "end": 11.06
+    },
+    {
+     "text": "on",
+     "start": 11.06,
+     "end": 11.38
+    },
+    {
+     "text": "two",
+     "start": 11.38,
+     "end": 11.64
+    },
+    {
+     "text": "pairs",
+     "start": 11.64,
+     "end": 11.88
+    },
+    {
+     "text": "of",
+     "start": 11.88,
+     "end": 12.06
+    },
+    {
+     "text": "wheels,",
+     "start": 12.06,
+     "end": 12.38
+    },
+    {
+     "text": "each",
+     "start": 12.88,
+     "end": 13.1
+    },
+    {
+     "text": "pair",
+     "start": 13.1,
+     "end": 13.42
+    },
+    {
+     "text": "on",
+     "start": 13.42,
+     "end": 13.7
+    },
+    {
+     "text": "its",
+     "start": 13.7,
+     "end": 13.86
+    },
+    {
+     "text": "own",
+     "start": 13.86,
+     "end": 14.08
+    },
+    {
+     "text": "track.",
+     "start": 14.08,
+     "end": 14.4
+    }
+   ],
+   "emph": {
+    "wheels": "accent",
+    "own track": "accent"
+   }
+  },
+  {
+   "id": "level",
+   "text": "Together, the two tracks keep every step's top perfectly level.",
+   "start": 14.67,
+   "end": 18.89,
+   "words": [
+    {
+     "text": "Together,",
+     "start": 14.67,
+     "end": 15.03
+    },
+    {
+     "text": "the",
+     "start": 15.21,
+     "end": 15.35
+    },
+    {
+     "text": "two",
+     "start": 15.35,
+     "end": 15.57
+    },
+    {
+     "text": "tracks",
+     "start": 15.57,
+     "end": 15.97
+    },
+    {
+     "text": "keep",
+     "start": 15.97,
+     "end": 16.29
+    },
+    {
+     "text": "every",
+     "start": 16.29,
+     "end": 16.85
+    },
+    {
+     "text": "step's",
+     "start": 16.85,
+     "end": 17.69
+    },
+    {
+     "text": "top",
+     "start": 17.69,
+     "end": 17.85
+    },
+    {
+     "text": "perfectly",
+     "start": 17.85,
+     "end": 18.49
+    },
+    {
+     "text": "level.",
+     "start": 18.49,
+     "end": 18.75
+    }
+   ],
+   "emph": {
+    "perfectly level": "go"
+   }
+  },
+  {
+   "id": "stairs",
+   "text": "On the slope, those level steps stack up into stairs.",
+   "start": 19.14,
+   "end": 22.81,
+   "words": [
+    {
+     "text": "On",
+     "start": 19.14,
+     "end": 19.28
+    },
+    {
+     "text": "the",
+     "start": 19.28,
+     "end": 19.36
+    },
+    {
+     "text": "slope,",
+     "start": 19.36,
+     "end": 19.8
+    },
+    {
+     "text": "those",
+     "start": 20.3,
+     "end": 20.44
+    },
+    {
+     "text": "level",
+     "start": 20.44,
+     "end": 20.7
+    },
+    {
+     "text": "steps",
+     "start": 20.7,
+     "end": 21.02
+    },
+    {
+     "text": "stack",
+     "start": 21.02,
+     "end": 21.46
+    },
+    {
+     "text": "up",
+     "start": 21.46,
+     "end": 21.76
+    },
+    {
+     "text": "into",
+     "start": 21.76,
+     "end": 22.26
+    },
+    {
+     "text": "stairs.",
+     "start": 22.26,
+     "end": 22.58
+    }
+   ],
+   "emph": {
+    "stairs": "accent"
+   }
+  },
+  {
+   "id": "floor",
+   "text": "Where the slope flattens out, the same level steps slide into a floor.",
+   "start": 23.06,
+   "end": 27.0,
+   "words": [
+    {
+     "text": "Where",
+     "start": 23.06,
+     "end": 23.2
+    },
+    {
+     "text": "the",
+     "start": 23.2,
+     "end": 23.36
+    },
+    {
+     "text": "slope",
+     "start": 23.36,
+     "end": 23.64
+    },
+    {
+     "text": "flattens",
+     "start": 23.64,
+     "end": 24.16
+    },
+    {
+     "text": "out,",
+     "start": 24.16,
+     "end": 24.44
+    },
+    {
+     "text": "the",
+     "start": 24.72,
+     "end": 24.78
+    },
+    {
+     "text": "same",
+     "start": 24.78,
+     "end": 25.06
+    },
+    {
+     "text": "level",
+     "start": 25.06,
+     "end": 25.32
+    },
+    {
+     "text": "steps",
+     "start": 25.32,
+     "end": 25.68
+    },
+    {
+     "text": "slide",
+     "start": 25.68,
+     "end": 26.08
+    },
+    {
+     "text": "into",
+     "start": 26.08,
+     "end": 26.42
+    },
+    {
+     "text": "a",
+     "start": 26.42,
+     "end": 26.6
+    },
+    {
+     "text": "floor.",
+     "start": 26.6,
+     "end": 26.88
+    }
+   ],
+   "emph": {
+    "into a floor": "accent"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Nothing folds. Only the slope changes.",
+   "start": 27.25,
+   "end": 29.42,
+   "words": [
+    {
+     "text": "Nothing",
+     "start": 27.25,
+     "end": 27.49
+    },
+    {
+     "text": "folds.",
+     "start": 27.49,
+     "end": 27.91
+    },
+    {
+     "text": "Only",
+     "start": 28.23,
+     "end": 28.31
+    },
+    {
+     "text": "the",
+     "start": 28.31,
+     "end": 28.51
+    },
+    {
+     "text": "slope",
+     "start": 28.51,
+     "end": 28.79
+    },
+    {
+     "text": "changes.",
+     "start": 28.79,
+     "end": 29.17
+    }
+   ],
+   "emph": {
+    "Nothing folds": "go",
+    "slope": "accent"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Then each step slips under the landing and rides back down, upside down.",
+   "start": 29.67,
+   "end": 34.04,
+   "words": [
+    {
+     "text": "Then",
+     "start": 29.67,
+     "end": 29.85
+    },
+    {
+     "text": "each",
+     "start": 29.85,
+     "end": 30.17
+    },
+    {
+     "text": "step",
+     "start": 30.17,
+     "end": 30.51
+    },
+    {
+     "text": "slips",
+     "start": 30.51,
+     "end": 30.87
+    },
+    {
+     "text": "under",
+     "start": 30.87,
+     "end": 31.15
+    },
+    {
+     "text": "the",
+     "start": 31.15,
+     "end": 31.29
+    },
+    {
+     "text": "landing",
+     "start": 31.29,
+     "end": 31.57
+    },
+    {
+     "text": "and",
+     "start": 31.57,
+     "end": 31.93
+    },
+    {
+     "text": "rides",
+     "start": 31.93,
+     "end": 32.21
+    },
+    {
+     "text": "back",
+     "start": 32.21,
+     "end": 32.51
+    },
+    {
+     "text": "down,",
+     "start": 32.51,
+     "end": 32.93
+    },
+    {
+     "text": "upside",
+     "start": 33.37,
+     "end": 33.63
+    },
+    {
+     "text": "down.",
+     "start": 33.63,
+     "end": 33.95
+    }
+   ],
+   "emph": {
+    "upside down": "accent"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So when the stairs seem to melt away,",
+   "start": 34.29,
+   "end": 36.14,
+   "words": [
+    {
+     "text": "So",
+     "start": 34.29,
+     "end": 34.41
+    },
+    {
+     "text": "when",
+     "start": 34.41,
+     "end": 34.55
+    },
+    {
+     "text": "the",
+     "start": 34.55,
+     "end": 34.67
+    },
+    {
+     "text": "stairs",
+     "start": 34.67,
+     "end": 35.03
+    },
+    {
+     "text": "seem",
+     "start": 35.03,
+     "end": 35.25
+    },
+    {
+     "text": "to",
+     "start": 35.25,
+     "end": 35.43
+    },
+    {
+     "text": "melt",
+     "start": 35.43,
+     "end": 35.63
+    },
+    {
+     "text": "away,",
+     "start": 35.63,
+     "end": 35.95
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
