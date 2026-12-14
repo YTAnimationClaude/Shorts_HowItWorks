@@ -165,6 +165,7 @@ export default {
 
     // ================================================================== THE KNOB (twist only)
     const knob = new THREE.Group(); knob.position.set(1.42, -0.85, 0); dl.add(knob);
+    const KS = 1.5;
     { const rose = P.cylinder(0.16, 0.04, M.knob); rose.rotation.x = Math.PI / 2; rose.position.z = 0.02; knob.add(rose);
       const neck = P.cylinder(0.05, 0.2, M.knob); neck.rotation.x = Math.PI / 2; neck.position.z = 0.12; knob.add(neck);
       const ball = P.sphere(0.16, M.knob); ball.scale.set(1, 1, 0.7); ball.position.z = 0.3; knob.add(ball); noShadow(knob); }
@@ -205,9 +206,9 @@ export default {
     const B_PROB = { center: [-0.05, 0.15, 0.2], width: 4.2, az: 4, el: 66 };
     const A_ARMS = { center: [-0.4, 0.15, 0.25], width: 3.4, az: -64, el: 12 };
     const B_LEV = { center: [0.0, 0.2, 0.2], width: 4.4, az: 6, el: 64 };
-    const A_PULL = { center: [1.5, 0.62, 0.25], width: 2.05, az: -22, el: 16 };
+    const A_PULL = { center: [1.35, 0.42, 0.25], width: 2.45, az: -22, el: 16 };
     const A_PAY = { center: [0.3, 0.4, -0.6], width: 5.6, az: 16, el: 24 };
-    const A_TW = { center: [0.55, -0.15, 0.25], width: 3.9, az: -24, el: 16 };
+    const A_TW = { center: [0.75, -0.35, 0.25], width: 3.3, az: -24, el: 16 };
     const shots = [
       [0, A_HOOK],
       [T.part - 0.2, { ...A_HOOK, az: -21, width: 4.5 }, 'linear'],
@@ -229,14 +230,14 @@ export default {
       [T.pull - 0.2, { ...B_LEV, az: 0, width: 4.1 }, 'linear'],
       ...whipOut(T.pull, { ...B_LEV, az: 0, width: 4.1 }, -40),
       ...whipIn(T.pull, A_PULL, 45),
-      [tLatchU, { ...A_PULL, az: -16, width: 1.85, center: [1.6, 0.7, 0.25] }, 'inOut'],
-      [T.payoff - 0.2, { ...A_PULL, az: -14, width: 1.8, center: [1.62, 0.72, 0.25] }, 'linear'],
-      ...whipOut(T.payoff, { ...A_PULL, az: -14, width: 1.8, center: [1.62, 0.72, 0.25] }, 40),
+      [tLatchU, { ...A_PULL, az: -16, width: 2.3, center: [1.45, 0.5, 0.25] }, 'inOut'],
+      [T.payoff - 0.2, { ...A_PULL, az: -14, width: 2.25, center: [1.47, 0.52, 0.25] }, 'linear'],
+      ...whipOut(T.payoff, { ...A_PULL, az: -14, width: 2.25, center: [1.47, 0.52, 0.25] }, 40),
       ...whipIn(T.payoff, A_PAY, -45),
       [T.twist - 0.2, { ...A_PAY, az: 20, width: 5.4 }, 'linear'],
       ...whipOut(T.twist, { ...A_PAY, az: 20, width: 5.4 }, -40),
       ...whipIn(T.twist, A_TW, 45),
-      [tThis, { ...A_TW, az: -20, width: 3.6, center: [0.7, -0.25, 0.25] }, 'inOut'],
+      [tThis, { ...A_TW, az: -20, width: 3.5, center: [0.5, -0.2, 0.25] }, 'inOut'],
       [T.loop - 0.16, { ...A_TW, az: -24, width: 4.2, center: [0.4, 0.0, 0.0] }, 'inOut'],
       ...whipOut(T.loop, { ...A_TW, az: -24, width: 4.2, center: [0.4, 0.0, 0.0] }, 40, 0.16),
       ...whipIn(T.loop, { ...A_HOOK, az: -32, width: 4.9 }, -45),
@@ -258,9 +259,9 @@ export default {
       if (t < T.arms) return { x: -1.32, a: window01(t, tTip - 0.4, T.arms - 0.05, 0.12, 0.15), c: t > tStays - 0.1 ? RED : YEL, g: ramp(t, tTip - 0.4, tTip, 'outCubic') };
       if (t < T.level) return { x: 0, a: 0, c: YEL, g: 0 };
       if (t < T.pull) return { x: -0.9, a: window01(t, tAnyL - 0.2, T.pull - 0.05, 0.12, 0.15), c: YEL, g: ramp(t, tAnyL - 0.2, tAnyL + 0.2, 'outCubic') };
-      if (t < T.payoff) return { x: 0.55, a: window01(t, T.pull + 0.05, T.payoff - 0.05, 0.15, 0.15), c: t > tFrame ? GREEN : YEL, g: ramp(t, T.pull + 0.05, tSwinging + 0.4, 'outCubic') };
+      if (t < T.payoff) return { x: 0.88, a: window01(t, T.pull + 0.05, T.payoff - 0.05, 0.15, 0.15), c: t > tFrame ? GREEN : YEL, g: ramp(t, T.pull + 0.05, tSwinging + 0.4, 'outCubic') };
       if (t < T.twist) return { x: 0, a: 0, c: YEL, g: 0 };
-      if (t < T.loop) return { x: -0.35, a: window01(t, tShove - 0.4, T.loop - 0.05, 0.1, 0.2), c: GREEN, g: ramp(t, tShove - 0.4, tShove, 'outCubic') };
+      if (t < T.loop) return { x: -0.35, a: window01(t, tShove - 0.4, T.loop - 0.05, 0.1, 0.2), c: GREEN, g: ramp(t, tShove - 0.4, tShove, 'outCubic'), len: 1.3, big: true };
       return { x: -1.3, a: ramp(t, T.end - 0.45, T.end - 0.3, 'linear'), c: YEL, g: ramp(t - (T.end - 0.45), 0, 0.8, 'outCubic') };
     };
 
@@ -304,7 +305,7 @@ export default {
 
       // knob
       const ka = t >= T.twist && t < T.loop ? Math.min(ramp(t, tKnob - 0.15, tKnob + 0.25, 'outBack'), 1 - ramp(t, tThis - 0.05, tThis + 0.3, 'inOut')) : 0;
-      knob.visible = ka > 0.01; knob.scale.setScalar(Math.max(0.01, ka));
+      knob.visible = ka > 0.01; knob.scale.setScalar(Math.max(0.01, ka) * KS);
       knob.rotation.z = t >= T.twist ? -1.1 * ramp(t, tTwist - 0.15, tTwist + 0.45, 'inOut') * Math.sin(Math.PI * ramp(t, tTwist - 0.15, tThis, 'linear')) : 0;
       M.knob.uniforms.uOpacity.value = 0.16 + 0.12 * pulse(t, tHand + 0.1, 0.45);
       const ta = t >= T.twist && t < T.loop ? window01(t, tTwist - 0.15, tThis + 0.1, 0.15, 0.25) : 0;
@@ -332,8 +333,10 @@ export default {
         barMesh.updateWorldMatrix(true, false);
         const hit = barMesh.localToWorld(V3(pa.x, 0, BAR.r + 0.04));
         const n = barMesh.localToWorld(V3(pa.x, 0, 1)).sub(barMesh.localToWorld(V3(pa.x, 0, 0))).normalize();
-        const from = hit.clone().addScaledVector(n, 0.8);
+        const from = hit.clone().addScaledVector(n, pa.len || 0.8);
+        pushArrow.scale.setScalar(1);
         pushArrow.setFromTo(from, hit, pa.g);
+        if (pa.big) { pushArrow.scale.set(1.8, 1, 1.8); }
       } else pushArrow.visible = false;
       // the two orange arrows on the arms ("both arms swing in together")
       const aa = t >= T.level && t < T.pull ? window01(t, tBoth - 0.1, tLevel - 0.2, 0.15, 0.2) : 0;
