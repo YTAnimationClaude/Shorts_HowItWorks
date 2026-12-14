@@ -1,0 +1,12 @@
+TITLE
+Why plane windows have a tiny hole
+
+DESCRIPTION
+The tiny hole in a plane window is in the middle of three panes, on purpose. It lets cabin air into the gap behind it, so the outer pane carries the whole load and the middle pane waits as a spare.
+
+Sources: Wikipedia, "Aircraft cabin window" / airliner window design (airliner cabin windows have an outer and a middle acrylic pane plus a thin inner scratch pane; a small breather hole in the middle pane equalises pressure so the outer pane carries the cabin pressure load and the middle pane is a fail-safe) — https://en.wikipedia.org/wiki/Cabin_pressurization; Boeing / Airbus cabin window descriptions as reported by Business Insider, "Why airplane windows have tiny holes" (the bleed hole keeps the middle pane unloaded as a backup if the outer pane fails, and lets moisture out so the window does not fog) — https://www.businessinsider.com/why-airplane-windows-have-tiny-holes-2017-1
+
+#howitworks #engineering #aviation
+
+PINNED COMMENT
+Sources: Wikipedia "Cabin pressurization"; Business Insider "Why airplane windows have tiny holes" (citing window makers). Simplified: the wall and window are drawn cut in half and see-through; the hole, the gap and the bowing of the panes are drawn much larger than real; air is drawn as teal dots; the gap is shown filling once, though in flight it always sits at cabin pressure. The hole also lets moisture out so the window stays clear.
