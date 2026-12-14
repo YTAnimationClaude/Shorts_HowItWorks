@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "Your fridge doesn't make cold at all.",
+  "heard": "Your fridge doesn't make cold at all.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "It moves heat, using a liquid in a loop of pipe.",
+  "heard": "It moves heat, using a liquid in a loop of pipe.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "But heat only flows from warm to cold, and your kitchen is warmer.",
+  "heard": "But heat only flows from warm to cold, and your kitchen is warmer.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "boil",
+  "script": "In the fridge, the liquid boils into gas, colder than your food.",
+  "heard": "In the fridge, the liquid boils into gas, colder than your food.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "soak",
+  "script": "Boiling soaks up the food's heat, like drying sweat cools your skin.",
+  "heard": "Boiling soaks up the food's heat, like drying sweat cools your skin.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "squeeze",
+  "script": "Then a pump squeezes the gas, and squeezing makes it hot.",
+  "heard": "Then a pump squeezes the gas, and squeezing makes it hot.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "dump",
+  "script": "Now it's hotter than your kitchen, so the back pipes give the heat away.",
+  "heard": "Now it's hotter than your kitchen, so the back pipes give the heat away.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Cold is just heat that's gone.",
+  "heard": "Cold is just heat that's gone.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Leave the door open to cool your kitchen, and it only gets warmer.",
+  "heard": "Leave the door open to cool your kitchen, and it only gets warmer.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So however cold it feels,",
+  "heard": "so however cold it feels,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

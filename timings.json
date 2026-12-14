@@ -1,0 +1,771 @@
+{
+ "episode": "014-fridge-moves-heat-out",
+ "fps": 30,
+ "frames": 941,
+ "duration": 31.366666666666667,
+ "words": 104,
+ "wpm": 198.9,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 1.72,
+  "hook:your": 0.0,
+  "hook:fridge": 0.12,
+  "hook:doesn't": 0.42,
+  "hook:make": 0.8,
+  "hook:cold": 0.98,
+  "hook:at": 1.3,
+  "hook:all": 1.44,
+  "part": 1.92,
+  "part.end": 4.95,
+  "part:it": 1.92,
+  "part:moves": 2.06,
+  "part:heat": 2.3,
+  "part:using": 3.1,
+  "part:a": 3.34,
+  "part:liquid": 3.52,
+  "part:in": 3.82,
+  "part:a#2": 4.1,
+  "part:loop": 4.22,
+  "part:of": 4.34,
+  "part:pipe": 4.54,
+  "problem": 5.15,
+  "problem.end": 9.03,
+  "problem:but": 5.15,
+  "problem:heat": 5.27,
+  "problem:only": 5.47,
+  "problem:flows": 5.73,
+  "problem:from": 6.05,
+  "problem:warm": 6.39,
+  "problem:to": 6.77,
+  "problem:cold": 7.17,
+  "problem:and": 7.83,
+  "problem:your": 7.95,
+  "problem:kitchen": 8.07,
+  "problem:is": 8.33,
+  "problem:warmer": 8.63,
+  "boil": 9.23,
+  "boil.end": 13.21,
+  "boil:in": 9.23,
+  "boil:the": 9.35,
+  "boil:fridge": 9.45,
+  "boil:the#2": 10.05,
+  "boil:liquid": 10.17,
+  "boil:boils": 10.53,
+  "boil:into": 10.87,
+  "boil:gas": 11.29,
+  "boil:colder": 12.19,
+  "boil:than": 12.47,
+  "boil:your": 12.73,
+  "boil:food": 12.87,
+  "soak": 13.41,
+  "soak.end": 17.69,
+  "soak:boiling": 13.41,
+  "soak:soaks": 13.83,
+  "soak:up": 14.31,
+  "soak:the": 14.45,
+  "soak:food's": 14.65,
+  "soak:heat": 15.03,
+  "soak:like": 15.75,
+  "soak:drying": 15.99,
+  "soak:sweat": 16.33,
+  "soak:cools": 16.73,
+  "soak:your": 17.19,
+  "soak:skin": 17.29,
+  "squeeze": 17.89,
+  "squeeze.end": 20.75,
+  "squeeze:then": 17.89,
+  "squeeze:a": 18.03,
+  "squeeze:pump": 18.21,
+  "squeeze:squeezes": 18.39,
+  "squeeze:the": 18.89,
+  "squeeze:gas": 19.05,
+  "squeeze:and": 19.57,
+  "squeeze:squeezing": 19.63,
+  "squeeze:makes": 19.97,
+  "squeeze:it": 20.27,
+  "squeeze:hot": 20.47,
+  "dump": 20.95,
+  "dump.end": 24.04,
+  "dump:now": 20.95,
+  "dump:it's": 21.13,
+  "dump:hotter": 21.37,
+  "dump:than": 21.55,
+  "dump:your": 21.75,
+  "dump:kitchen": 21.89,
+  "dump:so": 22.37,
+  "dump:the": 22.51,
+  "dump:back": 22.65,
+  "dump:pipes": 22.93,
+  "dump:give": 23.29,
+  "dump:the#2": 23.51,
+  "dump:heat": 23.67,
+  "dump:away": 23.81,
+  "payoff": 24.24,
+  "payoff.end": 25.65,
+  "payoff:cold": 24.24,
+  "payoff:is": 24.46,
+  "payoff:just": 24.68,
+  "payoff:heat": 24.9,
+  "payoff:that's": 25.14,
+  "payoff:gone": 25.42,
+  "twist": 25.85,
+  "twist.end": 29.09,
+  "twist:leave": 25.85,
+  "twist:the": 26.01,
+  "twist:door": 26.17,
+  "twist:open": 26.33,
+  "twist:to": 26.69,
+  "twist:cool": 26.97,
+  "twist:your": 27.15,
+  "twist:kitchen": 27.33,
+  "twist:and": 28.07,
+  "twist:it": 28.15,
+  "twist:only": 28.27,
+  "twist:gets": 28.47,
+  "twist:warmer": 28.77,
+  "loop": 29.29,
+  "loop.end": 31.34,
+  "loop:so": 29.29,
+  "loop:however": 29.57,
+  "loop:cold": 30.29,
+  "loop:it": 30.65,
+  "loop:feels": 30.85
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your fridge doesn't make cold at all.",
+   "start": 0.0,
+   "end": 1.72,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "text": "fridge",
+     "start": 0.12,
+     "end": 0.42
+    },
+    {
+     "text": "doesn't",
+     "start": 0.42,
+     "end": 0.8
+    },
+    {
+     "text": "make",
+     "start": 0.8,
+     "end": 0.98
+    },
+    {
+     "text": "cold",
+     "start": 0.98,
+     "end": 1.3
+    },
+    {
+     "text": "at",
+     "start": 1.3,
+     "end": 1.44
+    },
+    {
+     "text": "all.",
+     "start": 1.44,
+     "end": 1.66
+    }
+   ],
+   "emph": {
+    "make cold": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "It moves heat, using a liquid in a loop of pipe.",
+   "start": 1.92,
+   "end": 4.95,
+   "words": [
+    {
+     "text": "It",
+     "start": 1.92,
+     "end": 2.06
+    },
+    {
+     "text": "moves",
+     "start": 2.06,
+     "end": 2.3
+    },
+    {
+     "text": "heat,",
+     "start": 2.3,
+     "end": 2.66
+    },
+    {
+     "text": "using",
+     "start": 3.1,
+     "end": 3.34
+    },
+    {
+     "text": "a",
+     "start": 3.34,
+     "end": 3.52
+    },
+    {
+     "text": "liquid",
+     "start": 3.52,
+     "end": 3.82
+    },
+    {
+     "text": "in",
+     "start": 3.82,
+     "end": 4.1
+    },
+    {
+     "text": "a",
+     "start": 4.1,
+     "end": 4.22
+    },
+    {
+     "text": "loop",
+     "start": 4.22,
+     "end": 4.34
+    },
+    {
+     "text": "of",
+     "start": 4.34,
+     "end": 4.54
+    },
+    {
+     "text": "pipe.",
+     "start": 4.54,
+     "end": 4.78
+    }
+   ],
+   "emph": {
+    "moves heat": "hot",
+    "liquid": "cold"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "But heat only flows from warm to cold, and your kitchen is warmer.",
+   "start": 5.15,
+   "end": 9.03,
+   "words": [
+    {
+     "text": "But",
+     "start": 5.15,
+     "end": 5.27
+    },
+    {
+     "text": "heat",
+     "start": 5.27,
+     "end": 5.47
+    },
+    {
+     "text": "only",
+     "start": 5.47,
+     "end": 5.73
+    },
+    {
+     "text": "flows",
+     "start": 5.73,
+     "end": 6.05
+    },
+    {
+     "text": "from",
+     "start": 6.05,
+     "end": 6.39
+    },
+    {
+     "text": "warm",
+     "start": 6.39,
+     "end": 6.77
+    },
+    {
+     "text": "to",
+     "start": 6.77,
+     "end": 7.17
+    },
+    {
+     "text": "cold,",
+     "start": 7.17,
+     "end": 7.51
+    },
+    {
+     "text": "and",
+     "start": 7.83,
+     "end": 7.95
+    },
+    {
+     "text": "your",
+     "start": 7.95,
+     "end": 8.07
+    },
+    {
+     "text": "kitchen",
+     "start": 8.07,
+     "end": 8.33
+    },
+    {
+     "text": "is",
+     "start": 8.33,
+     "end": 8.63
+    },
+    {
+     "text": "warmer.",
+     "start": 8.63,
+     "end": 8.91
+    }
+   ],
+   "emph": {
+    "warm to cold": "accent",
+    "warmer": "stop"
+   }
+  },
+  {
+   "id": "boil",
+   "text": "In the fridge, the liquid boils into gas, colder than your food.",
+   "start": 9.23,
+   "end": 13.21,
+   "words": [
+    {
+     "text": "In",
+     "start": 9.23,
+     "end": 9.35
+    },
+    {
+     "text": "the",
+     "start": 9.35,
+     "end": 9.45
+    },
+    {
+     "text": "fridge,",
+     "start": 9.45,
+     "end": 9.79
+    },
+    {
+     "text": "the",
+     "start": 10.05,
+     "end": 10.17
+    },
+    {
+     "text": "liquid",
+     "start": 10.17,
+     "end": 10.53
+    },
+    {
+     "text": "boils",
+     "start": 10.53,
+     "end": 10.87
+    },
+    {
+     "text": "into",
+     "start": 10.87,
+     "end": 11.29
+    },
+    {
+     "text": "gas,",
+     "start": 11.29,
+     "end": 11.81
+    },
+    {
+     "text": "colder",
+     "start": 12.19,
+     "end": 12.47
+    },
+    {
+     "text": "than",
+     "start": 12.47,
+     "end": 12.73
+    },
+    {
+     "text": "your",
+     "start": 12.73,
+     "end": 12.87
+    },
+    {
+     "text": "food.",
+     "start": 12.87,
+     "end": 13.11
+    }
+   ],
+   "emph": {
+    "boils": "cold",
+    "colder": "cold"
+   }
+  },
+  {
+   "id": "soak",
+   "text": "Boiling soaks up the food's heat, like drying sweat cools your skin.",
+   "start": 13.41,
+   "end": 17.69,
+   "words": [
+    {
+     "text": "Boiling",
+     "start": 13.41,
+     "end": 13.83
+    },
+    {
+     "text": "soaks",
+     "start": 13.83,
+     "end": 14.31
+    },
+    {
+     "text": "up",
+     "start": 14.31,
+     "end": 14.45
+    },
+    {
+     "text": "the",
+     "start": 14.45,
+     "end": 14.65
+    },
+    {
+     "text": "food's",
+     "start": 14.65,
+     "end": 15.03
+    },
+    {
+     "text": "heat,",
+     "start": 15.03,
+     "end": 15.25
+    },
+    {
+     "text": "like",
+     "start": 15.75,
+     "end": 15.99
+    },
+    {
+     "text": "drying",
+     "start": 15.99,
+     "end": 16.33
+    },
+    {
+     "text": "sweat",
+     "start": 16.33,
+     "end": 16.73
+    },
+    {
+     "text": "cools",
+     "start": 16.73,
+     "end": 17.19
+    },
+    {
+     "text": "your",
+     "start": 17.19,
+     "end": 17.29
+    },
+    {
+     "text": "skin.",
+     "start": 17.29,
+     "end": 17.61
+    }
+   ],
+   "emph": {
+    "soaks up": "hot",
+    "drying sweat": "accent"
+   }
+  },
+  {
+   "id": "squeeze",
+   "text": "Then a pump squeezes the gas, and squeezing makes it hot.",
+   "start": 17.89,
+   "end": 20.75,
+   "words": [
+    {
+     "text": "Then",
+     "start": 17.89,
+     "end": 18.03
+    },
+    {
+     "text": "a",
+     "start": 18.03,
+     "end": 18.21
+    },
+    {
+     "text": "pump",
+     "start": 18.21,
+     "end": 18.39
+    },
+    {
+     "text": "squeezes",
+     "start": 18.39,
+     "end": 18.89
+    },
+    {
+     "text": "the",
+     "start": 18.89,
+     "end": 19.05
+    },
+    {
+     "text": "gas,",
+     "start": 19.05,
+     "end": 19.33
+    },
+    {
+     "text": "and",
+     "start": 19.57,
+     "end": 19.63
+    },
+    {
+     "text": "squeezing",
+     "start": 19.63,
+     "end": 19.97
+    },
+    {
+     "text": "makes",
+     "start": 19.97,
+     "end": 20.27
+    },
+    {
+     "text": "it",
+     "start": 20.27,
+     "end": 20.47
+    },
+    {
+     "text": "hot.",
+     "start": 20.47,
+     "end": 20.67
+    }
+   ],
+   "emph": {
+    "pump": "accent",
+    "hot": "hot"
+   }
+  },
+  {
+   "id": "dump",
+   "text": "Now it's hotter than your kitchen, so the back pipes give the heat away.",
+   "start": 20.95,
+   "end": 24.04,
+   "words": [
+    {
+     "text": "Now",
+     "start": 20.95,
+     "end": 21.13
+    },
+    {
+     "text": "it's",
+     "start": 21.13,
+     "end": 21.37
+    },
+    {
+     "text": "hotter",
+     "start": 21.37,
+     "end": 21.55
+    },
+    {
+     "text": "than",
+     "start": 21.55,
+     "end": 21.75
+    },
+    {
+     "text": "your",
+     "start": 21.75,
+     "end": 21.89
+    },
+    {
+     "text": "kitchen,",
+     "start": 21.89,
+     "end": 22.17
+    },
+    {
+     "text": "so",
+     "start": 22.37,
+     "end": 22.51
+    },
+    {
+     "text": "the",
+     "start": 22.51,
+     "end": 22.65
+    },
+    {
+     "text": "back",
+     "start": 22.65,
+     "end": 22.93
+    },
+    {
+     "text": "pipes",
+     "start": 22.93,
+     "end": 23.29
+    },
+    {
+     "text": "give",
+     "start": 23.29,
+     "end": 23.51
+    },
+    {
+     "text": "the",
+     "start": 23.51,
+     "end": 23.67
+    },
+    {
+     "text": "heat",
+     "start": 23.67,
+     "end": 23.81
+    },
+    {
+     "text": "away.",
+     "start": 23.81,
+     "end": 24.01
+    }
+   ],
+   "emph": {
+    "back pipes": "hot",
+    "heat away": "hot"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Cold is just heat that's gone.",
+   "start": 24.24,
+   "end": 25.65,
+   "words": [
+    {
+     "text": "Cold",
+     "start": 24.24,
+     "end": 24.46
+    },
+    {
+     "text": "is",
+     "start": 24.46,
+     "end": 24.68
+    },
+    {
+     "text": "just",
+     "start": 24.68,
+     "end": 24.9
+    },
+    {
+     "text": "heat",
+     "start": 24.9,
+     "end": 25.14
+    },
+    {
+     "text": "that's",
+     "start": 25.14,
+     "end": 25.42
+    },
+    {
+     "text": "gone.",
+     "start": 25.42,
+     "end": 25.58
+    }
+   ],
+   "emph": {
+    "heat that's gone": "accent"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Leave the door open to cool your kitchen, and it only gets warmer.",
+   "start": 25.85,
+   "end": 29.09,
+   "words": [
+    {
+     "text": "Leave",
+     "start": 25.85,
+     "end": 26.01
+    },
+    {
+     "text": "the",
+     "start": 26.01,
+     "end": 26.17
+    },
+    {
+     "text": "door",
+     "start": 26.17,
+     "end": 26.33
+    },
+    {
+     "text": "open",
+     "start": 26.33,
+     "end": 26.69
+    },
+    {
+     "text": "to",
+     "start": 26.69,
+     "end": 26.97
+    },
+    {
+     "text": "cool",
+     "start": 26.97,
+     "end": 27.15
+    },
+    {
+     "text": "your",
+     "start": 27.15,
+     "end": 27.33
+    },
+    {
+     "text": "kitchen,",
+     "start": 27.33,
+     "end": 27.69
+    },
+    {
+     "text": "and",
+     "start": 28.07,
+     "end": 28.15
+    },
+    {
+     "text": "it",
+     "start": 28.15,
+     "end": 28.27
+    },
+    {
+     "text": "only",
+     "start": 28.27,
+     "end": 28.47
+    },
+    {
+     "text": "gets",
+     "start": 28.47,
+     "end": 28.77
+    },
+    {
+     "text": "warmer.",
+     "start": 28.77,
+     "end": 29.07
+    }
+   ],
+   "emph": {
+    "door open": "accent",
+    "warmer": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So however cold it feels,",
+   "start": 29.29,
+   "end": 31.34,
+   "words": [
+    {
+     "text": "So",
+     "start": 29.29,
+     "end": 29.57
+    },
+    {
+     "text": "however",
+     "start": 29.57,
+     "end": 30.29
+    },
+    {
+     "text": "cold",
+     "start": 30.29,
+     "end": 30.65
+    },
+    {
+     "text": "it",
+     "start": 30.65,
+     "end": 30.85
+    },
+    {
+     "text": "feels,",
+     "start": 30.85,
+     "end": 31.11
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
