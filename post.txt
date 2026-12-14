@@ -1,0 +1,12 @@
+TITLE
+Why your toilet gurgles at the end
+
+DESCRIPTION
+Many toilets don't push the water away. The flush fills a bent pipe with a hump, and the water falling down its far side sucks the bowl empty: a siphon. The gurgle is air getting in and breaking it.
+
+Sources: Wikipedia, "Flush toilet" (siphonic toilets: the flush fills the trapway, starting a siphon that empties the bowl; the siphon breaks with a gurgle when air enters, and the bowl refills to the trapway's weir) — https://en.wikipedia.org/wiki/Flush_toilet; HowStuffWorks, "How Toilets Work" (the bowl siphon: water rushing in from the tank fills the siphon tube, the siphon sucks the bowl empty, air enters with the familiar gurgling sound) — https://home.howstuffworks.com/toilet.htm
+
+#howitworks #engineering #plumbing
+
+PINNED COMMENT
+Sources: Wikipedia "Flush toilet"; HowStuffWorks "How Toilets Work". Simplified: the toilet is drawn cut in half with the front half see-through; the rim channels and the siphon jet are drawn as one passage from the tank into the bowl; the bowl is drawn round; the siphon is a pressure difference (air pressure on the bowl pushes the water after the falling column), told here as the falling water dragging the rest along.
