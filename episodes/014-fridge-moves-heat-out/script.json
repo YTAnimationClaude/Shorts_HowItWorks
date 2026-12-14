@@ -1,0 +1,20 @@
+{
+  "id": "014-fridge-moves-heat-out",
+  "title": "Your fridge doesn't make cold",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "Your fridge doesn't make cold at all.", "emph": { "make cold": "accent" } },
+    { "id": "part",    "text": "It moves heat, using a liquid in a loop of pipe.", "emph": { "moves heat": "hot", "liquid": "cold" } },
+    { "id": "problem", "text": "But heat only flows from warm to cold, and your kitchen is warmer.", "emph": { "warm to cold": "accent", "warmer": "stop" } },
+    { "id": "boil",    "text": "In the fridge, the liquid boils into gas, colder than your food.", "emph": { "boils": "cold", "colder": "cold" } },
+    { "id": "soak",    "text": "Boiling soaks up the food's heat, like drying sweat cools your skin.", "emph": { "soaks up": "hot", "drying sweat": "accent" } },
+    { "id": "squeeze", "text": "Then a pump squeezes the gas, and squeezing makes it hot.", "emph": { "pump": "accent", "hot": "hot" } },
+    { "id": "dump",    "text": "Now it's hotter than your kitchen, so the back pipes give the heat away.", "emph": { "back pipes": "hot", "heat away": "hot" } },
+    { "id": "payoff",  "text": "Cold is just heat that's gone.", "emph": { "heat that's gone": "accent" } },
+    { "id": "twist",   "text": "Leave the door open to cool your kitchen, and it only gets warmer.", "emph": { "door open": "accent", "warmer": "stop" } },
+    { "id": "loop",    "text": "So however cold it feels,", "gap_after": 0.0 }
+  ]
+}

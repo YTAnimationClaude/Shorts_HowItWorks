@@ -1,0 +1,11 @@
+{
+  "title": "Your fridge doesn't make cold",
+  "description": "A fridge never makes cold. It boils a liquid inside to soak up your food's heat, squeezes that gas until it is hotter than your kitchen, and lets the heat go from the pipes at the back.",
+  "hashtags": ["#howitworks", "#engineering", "#kitchen"],
+  "sources": [
+    "Wikipedia, \"Vapor-compression refrigeration\" (the refrigerant evaporates in the evaporator at low pressure and absorbs heat from the cold space; the compressor raises its pressure and temperature; the condenser rejects that heat to the surroundings; the expansion device lowers the pressure again) — https://en.wikipedia.org/wiki/Vapor-compression_refrigeration",
+    "HowStuffWorks, \"How Refrigerators Work\" (a fridge moves heat from inside to outside; the liquid refrigerant evaporates inside and absorbs heat, the compressor squeezes the gas and makes it hot, the coils on the back dissipate the heat; an open fridge door warms the kitchen) — https://home.howstuffworks.com/refrigerator.htm"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Vapor-compression refrigeration\"; HowStuffWorks \"How Refrigerators Work\". Simplified: the fridge is drawn cut in half with the near side as glass; the cold coil (evaporator) is drawn on the inside wall and the hot coil (condenser) on the back, as on many fridges; the narrow tube that drops the pressure before the cold coil is drawn as a thin pipe; the refrigerant is drawn as beads, blue when cold and orange when hot; the compressor runs much slower than a real one.",
+  "thumbnail": { "cue": "hook:cold", "offset": 0.0 }
+}
