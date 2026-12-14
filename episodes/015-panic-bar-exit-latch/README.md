@@ -60,6 +60,9 @@ scanning that same function.
 - The "held at one end" bar is a what-if, drawn in red; no real exit bar is built that way.
 
 ## QA record
-- Automated checks: (see below)
-- Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: contact sheets of the check render and the final
+- Automated checks (final, Tyler, one ElevenLabs take, 478 characters): ALL AUTOMATED CHECKS PASSED — 31.87 s,
+  101 words, 190 wpm, -14.9 LUFS / -2.5 dBTP, 40/40 caption cards in sync, every line heard word-for-word, loop
+  difference 0.25.
+- Fact review: none (owner's automatic flow, 2026-12-05).
+- Frames looked at: the four contact sheets of the free-voice check render (one fix round: latch close-up reframed so
+  the arm and bar stay in view, knob made larger) and the final's last sheet and thumbnail.
