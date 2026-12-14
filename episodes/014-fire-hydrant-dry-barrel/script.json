@@ -1,0 +1,20 @@
+{
+  "id": "014-fire-hydrant-dry-barrel",
+  "title": "Why fire hydrants don't freeze",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "Fire hydrants in snowy towns aren't full of water.", "emph": { "full of water": "accent" } },
+    { "id": "part",    "text": "Their real valve is buried deep, where the ground never freezes.", "emph": { "valve": "hot", "never freezes": "cold" } },
+    { "id": "problem", "text": "Any water left up top would freeze and crack the hydrant.", "emph": { "freeze": "cold", "crack": "stop" } },
+    { "id": "open",    "text": "Turn the top, and a long rod pushes that valve open.", "emph": { "rod": "accent", "open": "go" } },
+    { "id": "rise",    "text": "Water rushes up the empty hydrant and blasts out the side.", "emph": { "rushes up": "cold" } },
+    { "id": "shut",    "text": "Shut it off, and the same move uncovers a tiny drain hole.", "emph": { "drain hole": "go" } },
+    { "id": "drain",   "text": "The leftover water drains into the soil, like pulling a bath plug.", "emph": { "into the soil": "cold" } },
+    { "id": "payoff",  "text": "Nothing is left to freeze.", "emph": { "nothing": "go" } },
+    { "id": "twist",   "text": "In warm places, many hydrants skip this and stay full all year.", "emph": { "stay full": "cold" } },
+    { "id": "loop",    "text": "That's why, all winter long,", "gap_after": 0.0 }
+  ]
+}

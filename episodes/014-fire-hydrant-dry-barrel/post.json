@@ -1,0 +1,11 @@
+{
+  "title": "Why fire hydrants don't freeze",
+  "description": "In cold towns, a fire hydrant's real valve sits deep underground, where the ground doesn't freeze. Every time it is shut off, a small drain hole lets the leftover water run out into the soil, so nothing is left inside to freeze.",
+  "hashtags": ["#howitworks", "#engineering", "#firehydrant"],
+  "sources": [
+    "Wikipedia, \"Fire hydrant\" (dry-barrel hydrants for cold climates keep the main valve below the frost line, with a long stem from the operating nut; a drain valve empties the barrel when the hydrant is closed; wet-barrel hydrants used in warm climates hold water all the time) — https://en.wikipedia.org/wiki/Fire_hydrant",
+    "AWWA Standard C502, \"Dry-Barrel Fire Hydrants\", and AWWA Manual M17, \"Fire Hydrants: Installation, Field Testing, and Maintenance\" (the main valve closes with the line pressure, the drain valve opens as the main valve closes and shuts as it opens, the barrel drains into a gravel bed round the base) — https://www.awwa.org/"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Fire hydrant\"; AWWA C502 \"Dry-Barrel Fire Hydrants\" and AWWA Manual M17. Simplified: the hydrant and the ground are drawn cut in half; real drain valves are small facings on the valve assembly that slide over drain ports in a bronze seat ring, drawn here as two rubber pads; draining takes minutes, shown in a few seconds; the gravel pocket is drawn as stones on the cut face; hydrants in warm places (wet-barrel) have a valve at each outlet instead, not drawn.",
+  "thumbnail": { "cue": "hook:full", "offset": 0.0 }
+}
