@@ -1,0 +1,55 @@
+{
+  "id": "015-panic-bar-exit-latch",
+  "title": "Why fire exits have a bar, not a handle",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.35,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "A fire exit bar doesn't care where you push it.",
+      "emph": { "doesn't care": "accent" }
+    },
+    {
+      "id": "part",
+      "text": "In a crush, people slam it anywhere, even the end far from the latch.",
+      "emph": { "anywhere": "accent", "latch": "accent" }
+    },
+    {
+      "id": "problem",
+      "text": "A bar held at one end would just tip, and the latch stays put.",
+      "emph": { "tip": "stop", "stays put": "stop" }
+    },
+    {
+      "id": "arms",
+      "text": "So this bar hangs on two arms, like a swing seat on its ropes.",
+      "emph": { "bar": "cold", "two arms": "hot" }
+    },
+    {
+      "id": "level",
+      "text": "Push it anywhere, and both arms swing in together, so the bar stays level.",
+      "emph": { "together": "hot", "level": "accent" }
+    },
+    {
+      "id": "pull",
+      "text": "Swinging in, an arm pulls the latch back out of the frame.",
+      "emph": { "latch": "accent", "out of the frame": "go" }
+    },
+    {
+      "id": "payoff",
+      "text": "The door flies open.",
+      "emph": { "flies open": "go" }
+    },
+    {
+      "id": "twist",
+      "text": "A knob needs a hand and a twist. This needs only a shove.",
+      "emph": { "twist": "stop", "shove": "go" }
+    },
+    {
+      "id": "loop",
+      "text": "So however you crash into it,",
+      "gap_after": 0.0
+    }
+  ]
+}

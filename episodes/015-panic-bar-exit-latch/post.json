@@ -1,0 +1,11 @@
+{
+  "title": "Why fire exits have a bar, not a handle",
+  "description": "A fire exit bar hangs on two arms that swing in together, so a push anywhere along it moves the whole bar in level, and an arm pulls the latch out of the frame.",
+  "hashtags": ["#howitworks", "#engineering", "#firesafety"],
+  "sources": [
+    "Wikipedia, \"Crash bar\": a crash bar (panic bar, push bar, panic exit device) is a horizontal bar across an outward-opening door; pushing it anywhere along its length retracts the latch so the door opens; it was invented after crowds were crushed against inward-opening or latched doors (Victoria Hall, Sunderland, 1883) — https://en.wikipedia.org/wiki/Crash_bar",
+    "EN 1125 / UL 305 (panic hardware) and manufacturer documentation for crossbar rim exit devices (e.g. Von Duprin, Briton, Dorma): the crossbar is carried by levers at the active and the dummy end cases so it operates evenly when pushed anywhere along its effective length; moving the bar retracts the latch bolt from the strike through a linkage in the active case — https://en.wikipedia.org/wiki/Panic_hardware"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Crash bar\"; EN 1125 / UL 305 panic hardware and makers' crossbar exit devices (Von Duprin, Briton, Dorma). Simplified: the levers inside the latch case are drawn as one finger and one lever; the springs that push the bar and latch back out are left out; the strike and frame are simplified; many newer doors use a flat push pad instead of a round bar, linked at both ends to the same effect.",
+  "thumbnail": { "cue": "hook:care", "offset": 0.1 }
+}
