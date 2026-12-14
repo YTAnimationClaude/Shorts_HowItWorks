@@ -3,7 +3,7 @@
   "title": "Why your toilet gurgles at the end",
   "voice": "am_michael",
   "speed": 1.0,
-  "gap": 0.35,
+  "gap": 0.65,
   "tail": 0.0,
   "lines": [
     { "id": "hook",    "text": "Many toilets don't push the water away when you flush.", "emph": { "push": "accent" } },

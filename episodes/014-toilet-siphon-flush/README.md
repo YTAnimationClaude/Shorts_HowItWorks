@@ -61,7 +61,11 @@ Made by the automatic Idea Board worker (automatic Keep, 2026-12-14): no reviewe
 - The chain is drawn as a straight rod.
 
 ## QA record
-- Automated checks: (pending)
+- Automated checks (final build, 2026-12-14, ElevenLabs "Tyler", one take, every line heard word-for-word): the take
+  came out at 212 wpm, over QA's 200 limit, so the same take was re-spaced (line gaps 0.35 -> 0.65 s, no new synthesis;
+  the raw take is on branch `voice/014-toilet-siphon-flush`). 33.00 s, 194.5 wpm (107 words), -14.3 LUFS / -1.7 dBTP,
+  42/42 captions in sync, loop, motion, captions safe, speech in mix 99.1 %: ALL AUTOMATED CHECKS PASSED.
 - Fact review: none (owner's automatic flow)
 - Frames looked at: stills every half second while building the scene (one fix round: camera centres lowered so the
-  bottom of the pipe stays clear of the captions).
+  bottom of the pipe stays clear of the captions); the draft's contact sheets before the paid take; the final's
+  last contact sheet; thumbnail (hook moment, no reveal).
