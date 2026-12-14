@@ -59,5 +59,10 @@ one is the step tracks.
 - "Upside down": on the return run the steps hang tread-down, as in real escalators.
 
 ## QA record
-- Automated checks: …
-- Frames looked at: stills every 0.5 s while building; draft contact sheet (no reviewer: automatic flow).
+- Automated checks (final, ElevenLabs Tyler, one take, every line heard word-for-word in the clean take): ALL
+  AUTOMATED CHECKS PASSED — 35.70 s, 103 words, 173 wpm, -14.2 LUFS / -1.8 dBTP, 41/41 caption cards in sync,
+  speech in mix 98.1 % (the recogniser heard "bends" as "bent" under the thunk that lands just after it).
+  The take came out at 36.17 s with the script's 0.25 s gap; the same saved take was re-timed with the pilot's 0.2 s
+  gap (35.70 s); nothing was generated twice. Both versions are on branch `voice/014-escalator-step-tracks`.
+- Frames looked at: stills every 0.5 s while building; draft and final contact sheets and the thumbnail (no
+  reviewer: automatic flow).
