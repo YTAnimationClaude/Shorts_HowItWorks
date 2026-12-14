@@ -1,0 +1,826 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "plane",
+    "start": 0.14,
+    "end": 0.36
+   }
+  ],
+  "start": 0.0,
+  "end": 0.36
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "window's",
+    "start": 0.36,
+    "end": 0.78
+   },
+   {
+    "text": "tiny",
+    "start": 0.78,
+    "end": 0.96
+   }
+  ],
+  "start": 0.36,
+  "end": 0.96
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "hole",
+    "start": 0.96,
+    "end": 1.28
+   },
+   {
+    "text": "isn't",
+    "start": 1.28,
+    "end": 1.68
+   }
+  ],
+  "start": 0.96,
+  "end": 1.68
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "damage",
+    "start": 1.68,
+    "end": 2.0
+   }
+  ],
+  "start": 1.68,
+  "end": 2.36
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "It's",
+    "start": 2.36,
+    "end": 2.5
+   },
+   {
+    "text": "on",
+    "start": 2.5,
+    "end": 2.6,
+    "emph": "accent"
+   },
+   {
+    "text": "purpose",
+    "start": 2.6,
+    "end": 2.82,
+    "emph": "accent"
+   }
+  ],
+  "start": 2.36,
+  "end": 3.02
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "The",
+    "start": 3.31,
+    "end": 3.41
+   },
+   {
+    "text": "window",
+    "start": 3.41,
+    "end": 3.65
+   },
+   {
+    "text": "is",
+    "start": 3.65,
+    "end": 4.05
+   }
+  ],
+  "start": 3.31,
+  "end": 4.05
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "really",
+    "start": 4.05,
+    "end": 4.37
+   },
+   {
+    "text": "three",
+    "start": 4.37,
+    "end": 4.65,
+    "emph": "accent"
+   }
+  ],
+  "start": 4.05,
+  "end": 4.65
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "panes",
+    "start": 4.65,
+    "end": 5.09,
+    "emph": "accent"
+   }
+  ],
+  "start": 4.65,
+  "end": 5.23
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "The",
+    "start": 5.23,
+    "end": 5.31
+   },
+   {
+    "text": "hole",
+    "start": 5.31,
+    "end": 5.53
+   },
+   {
+    "text": "is",
+    "start": 5.53,
+    "end": 5.77
+   }
+  ],
+  "start": 5.23,
+  "end": 5.77
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "in",
+    "start": 5.77,
+    "end": 5.89
+   },
+   {
+    "text": "the",
+    "start": 5.89,
+    "end": 5.99
+   }
+  ],
+  "start": 5.77,
+  "end": 5.99
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "middle",
+    "start": 5.99,
+    "end": 6.21,
+    "emph": "cold"
+   },
+   {
+    "text": "pane",
+    "start": 6.21,
+    "end": 6.47,
+    "emph": "cold"
+   }
+  ],
+  "start": 5.99,
+  "end": 6.69
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "At",
+    "start": 6.69,
+    "end": 6.87
+   },
+   {
+    "text": "cruising",
+    "start": 6.87,
+    "end": 7.19
+   }
+  ],
+  "start": 6.69,
+  "end": 7.19
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "height",
+    "start": 7.19,
+    "end": 7.51
+   }
+  ],
+  "start": 7.19,
+  "end": 7.69
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "the",
+    "start": 7.69,
+    "end": 7.73
+   },
+   {
+    "text": "air",
+    "start": 7.73,
+    "end": 7.97,
+    "emph": "air"
+   },
+   {
+    "text": "inside",
+    "start": 7.97,
+    "end": 8.35
+   }
+  ],
+  "start": 7.69,
+  "end": 8.35
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "the",
+    "start": 8.35,
+    "end": 8.57
+   },
+   {
+    "text": "cabin",
+    "start": 8.57,
+    "end": 8.87
+   }
+  ],
+  "start": 8.35,
+  "end": 8.87
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "pushes",
+    "start": 8.87,
+    "end": 9.25,
+    "emph": "air"
+   },
+   {
+    "text": "out",
+    "start": 9.25,
+    "end": 9.55,
+    "emph": "air"
+   },
+   {
+    "text": "on",
+    "start": 9.55,
+    "end": 9.83
+   }
+  ],
+  "start": 8.87,
+  "end": 9.83
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "every",
+    "start": 9.83,
+    "end": 10.19
+   },
+   {
+    "text": "window",
+    "start": 10.19,
+    "end": 10.57
+   }
+  ],
+  "start": 9.83,
+  "end": 10.81
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "hard",
+    "start": 10.81,
+    "end": 11.11
+   }
+  ],
+  "start": 10.81,
+  "end": 11.42
+ },
+ {
+  "line": "fill",
+  "words": [
+   {
+    "text": "The",
+    "start": 11.42,
+    "end": 11.52
+   },
+   {
+    "text": "hole",
+    "start": 11.52,
+    "end": 11.8,
+    "emph": "accent"
+   },
+   {
+    "text": "lets",
+    "start": 11.8,
+    "end": 12.02
+   }
+  ],
+  "start": 11.42,
+  "end": 12.02
+ },
+ {
+  "line": "fill",
+  "words": [
+   {
+    "text": "that",
+    "start": 12.02,
+    "end": 12.26
+   },
+   {
+    "text": "cabin",
+    "start": 12.26,
+    "end": 12.58
+   },
+   {
+    "text": "air",
+    "start": 12.58,
+    "end": 12.88
+   }
+  ],
+  "start": 12.02,
+  "end": 12.88
+ },
+ {
+  "line": "fill",
+  "words": [
+   {
+    "text": "into",
+    "start": 12.88,
+    "end": 13.08
+   },
+   {
+    "text": "the",
+    "start": 13.08,
+    "end": 13.26,
+    "emph": "air"
+   },
+   {
+    "text": "gap",
+    "start": 13.26,
+    "end": 13.5,
+    "emph": "air"
+   }
+  ],
+  "start": 12.88,
+  "end": 13.5
+ },
+ {
+  "line": "fill",
+  "words": [
+   {
+    "text": "behind",
+    "start": 13.5,
+    "end": 13.78
+   },
+   {
+    "text": "the",
+    "start": 13.78,
+    "end": 13.94
+   }
+  ],
+  "start": 13.5,
+  "end": 13.94
+ },
+ {
+  "line": "fill",
+  "words": [
+   {
+    "text": "middle",
+    "start": 13.94,
+    "end": 14.14
+   },
+   {
+    "text": "pane",
+    "start": 14.14,
+    "end": 14.4
+   }
+  ],
+  "start": 13.94,
+  "end": 14.69
+ },
+ {
+  "line": "equal",
+  "words": [
+   {
+    "text": "So",
+    "start": 14.69,
+    "end": 14.81
+   },
+   {
+    "text": "the",
+    "start": 14.81,
+    "end": 14.95
+   },
+   {
+    "text": "middle",
+    "start": 14.95,
+    "end": 15.15
+   }
+  ],
+  "start": 14.69,
+  "end": 15.15
+ },
+ {
+  "line": "equal",
+  "words": [
+   {
+    "text": "pane",
+    "start": 15.15,
+    "end": 15.45
+   },
+   {
+    "text": "gets",
+    "start": 15.45,
+    "end": 15.81
+   },
+   {
+    "text": "the",
+    "start": 15.81,
+    "end": 16.03
+   }
+  ],
+  "start": 15.15,
+  "end": 16.03
+ },
+ {
+  "line": "equal",
+  "words": [
+   {
+    "text": "same",
+    "start": 16.03,
+    "end": 16.25,
+    "emph": "go"
+   },
+   {
+    "text": "push",
+    "start": 16.25,
+    "end": 16.55,
+    "emph": "go"
+   },
+   {
+    "text": "from",
+    "start": 16.55,
+    "end": 16.83
+   }
+  ],
+  "start": 16.03,
+  "end": 16.83
+ },
+ {
+  "line": "equal",
+  "words": [
+   {
+    "text": "both",
+    "start": 16.83,
+    "end": 17.07,
+    "emph": "go"
+   },
+   {
+    "text": "sides",
+    "start": 17.07,
+    "end": 17.39,
+    "emph": "go"
+   }
+  ],
+  "start": 16.83,
+  "end": 17.84
+ },
+ {
+  "line": "outer",
+  "words": [
+   {
+    "text": "The",
+    "start": 17.84,
+    "end": 17.96
+   },
+   {
+    "text": "outer",
+    "start": 17.96,
+    "end": 18.24,
+    "emph": "hot"
+   },
+   {
+    "text": "pane",
+    "start": 18.24,
+    "end": 18.56,
+    "emph": "hot"
+   }
+  ],
+  "start": 17.84,
+  "end": 18.56
+ },
+ {
+  "line": "outer",
+  "words": [
+   {
+    "text": "takes",
+    "start": 18.56,
+    "end": 18.86
+   },
+   {
+    "text": "that",
+    "start": 18.86,
+    "end": 19.1
+   }
+  ],
+  "start": 18.56,
+  "end": 19.1
+ },
+ {
+  "line": "outer",
+  "words": [
+   {
+    "text": "whole",
+    "start": 19.1,
+    "end": 19.36,
+    "emph": "hot"
+   },
+   {
+    "text": "load",
+    "start": 19.36,
+    "end": 19.7,
+    "emph": "hot"
+   },
+   {
+    "text": "all",
+    "start": 19.7,
+    "end": 19.96
+   }
+  ],
+  "start": 19.1,
+  "end": 19.96
+ },
+ {
+  "line": "outer",
+  "words": [
+   {
+    "text": "by",
+    "start": 19.96,
+    "end": 20.14
+   },
+   {
+    "text": "itself",
+    "start": 20.14,
+    "end": 20.38
+   }
+  ],
+  "start": 19.96,
+  "end": 20.76
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "The",
+    "start": 20.76,
+    "end": 20.86
+   },
+   {
+    "text": "middle",
+    "start": 20.86,
+    "end": 21.08
+   },
+   {
+    "text": "pane",
+    "start": 21.08,
+    "end": 21.36
+   }
+  ],
+  "start": 20.76,
+  "end": 21.36
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "just",
+    "start": 21.36,
+    "end": 21.56
+   },
+   {
+    "text": "waits",
+    "start": 21.56,
+    "end": 21.9
+   }
+  ],
+  "start": 21.36,
+  "end": 22.1
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "as",
+    "start": 22.38,
+    "end": 22.62
+   },
+   {
+    "text": "a",
+    "start": 22.62,
+    "end": 22.74
+   },
+   {
+    "text": "spare",
+    "start": 22.74,
+    "end": 22.98,
+    "emph": "cold"
+   }
+  ],
+  "start": 22.38,
+  "end": 23.2
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "If",
+    "start": 23.2,
+    "end": 23.34
+   },
+   {
+    "text": "the",
+    "start": 23.34,
+    "end": 23.48
+   },
+   {
+    "text": "outer",
+    "start": 23.48,
+    "end": 23.7
+   }
+  ],
+  "start": 23.2,
+  "end": 23.7
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "pane",
+    "start": 23.7,
+    "end": 24.04
+   },
+   {
+    "text": "ever",
+    "start": 24.04,
+    "end": 24.34
+   },
+   {
+    "text": "cracks",
+    "start": 24.34,
+    "end": 24.78,
+    "emph": "stop"
+   }
+  ],
+  "start": 23.7,
+  "end": 24.98
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "the",
+    "start": 25.42,
+    "end": 25.46
+   },
+   {
+    "text": "middle",
+    "start": 25.46,
+    "end": 25.64
+   },
+   {
+    "text": "one",
+    "start": 25.64,
+    "end": 25.84
+   }
+  ],
+  "start": 25.42,
+  "end": 25.84
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "is",
+    "start": 25.84,
+    "end": 25.98
+   },
+   {
+    "text": "fresh",
+    "start": 25.98,
+    "end": 26.26
+   },
+   {
+    "text": "and",
+    "start": 26.26,
+    "end": 26.58
+   }
+  ],
+  "start": 25.84,
+  "end": 26.58
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "takes",
+    "start": 26.58,
+    "end": 26.78,
+    "emph": "cold"
+   },
+   {
+    "text": "the",
+    "start": 26.78,
+    "end": 27.02,
+    "emph": "cold"
+   },
+   {
+    "text": "load",
+    "start": 27.02,
+    "end": 27.24,
+    "emph": "cold"
+   }
+  ],
+  "start": 26.58,
+  "end": 27.47
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 27.47,
+    "end": 27.69
+   },
+   {
+    "text": "next",
+    "start": 27.69,
+    "end": 28.09
+   },
+   {
+    "text": "time",
+    "start": 28.09,
+    "end": 28.31
+   }
+  ],
+  "start": 27.47,
+  "end": 28.31
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you're",
+    "start": 28.31,
+    "end": 28.49
+   },
+   {
+    "text": "by",
+    "start": 28.49,
+    "end": 28.57
+   },
+   {
+    "text": "the",
+    "start": 28.57,
+    "end": 28.71
+   }
+  ],
+  "start": 28.31,
+  "end": 28.71
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "window",
+    "start": 28.71,
+    "end": 28.95
+   }
+  ],
+  "start": 28.71,
+  "end": 29.2
+ }
+]

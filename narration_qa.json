@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "Your plane window's tiny hole isn't damage. It's on purpose.",
+  "heard": "Your plane window's tiny hole isn't damage. It's on purpose.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "The window is really three panes. The hole is in the middle pane.",
+  "heard": "The window is really three panes. The hole is in the middle pane.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "At cruising height, the air inside the cabin pushes out on every window, hard.",
+  "heard": "At cruising height, the air inside the cabin pushes out on every window, hard.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "fill",
+  "script": "The hole lets that cabin air into the gap behind the middle pane.",
+  "heard": "The hole lets that cabin air into the gap behind the middle pane.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "equal",
+  "script": "So the middle pane gets the same push from both sides.",
+  "heard": "So the middle pane gets the same push from both sides.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "outer",
+  "script": "The outer pane takes that whole load all by itself.",
+  "heard": "The outer pane takes that whole load all by itself.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "The middle pane just waits, as a spare.",
+  "heard": "The middle pane just waits, as a spare.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "If the outer pane ever cracks, the middle one is fresh and takes the load.",
+  "heard": "If the outer pane ever cracks, the middle one is fresh and takes the load.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So next time you're by the window,",
+  "heard": "so next time you're by the window.",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
