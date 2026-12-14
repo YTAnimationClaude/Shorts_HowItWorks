@@ -1,10 +1,10 @@
 {
  "episode": "014-airplane-window-breather-hole",
  "fps": 30,
- "frames": 876,
- "duration": 29.2,
+ "frames": 914,
+ "duration": 30.466666666666665,
  "words": 101,
- "wpm": 207.5,
+ "wpm": 198.9,
  "cues": {
   "hook": 0.0,
   "hook.end": 3.11,
@@ -18,113 +18,113 @@
   "hook:it's": 2.36,
   "hook:on": 2.5,
   "hook:purpose": 2.6,
-  "part": 3.31,
-  "part.end": 6.49,
-  "part:the": 3.31,
-  "part:window": 3.41,
-  "part:is": 3.65,
-  "part:really": 4.05,
-  "part:three": 4.37,
-  "part:panes": 4.65,
-  "part:the#2": 5.23,
-  "part:hole": 5.31,
-  "part:is#2": 5.53,
-  "part:in": 5.77,
-  "part:the#3": 5.89,
-  "part:middle": 5.99,
-  "part:pane": 6.21,
-  "problem": 6.69,
-  "problem.end": 11.22,
-  "problem:at": 6.69,
-  "problem:cruising": 6.87,
-  "problem:height": 7.19,
-  "problem:the": 7.69,
-  "problem:air": 7.73,
-  "problem:inside": 7.97,
-  "problem:the#2": 8.35,
-  "problem:cabin": 8.57,
-  "problem:pushes": 8.87,
-  "problem:out": 9.25,
-  "problem:on": 9.55,
-  "problem:every": 9.83,
-  "problem:window": 10.19,
-  "problem:hard": 10.81,
-  "fill": 11.42,
-  "fill.end": 14.49,
-  "fill:the": 11.42,
-  "fill:hole": 11.52,
-  "fill:lets": 11.8,
-  "fill:that": 12.02,
-  "fill:cabin": 12.26,
-  "fill:air": 12.58,
-  "fill:into": 12.88,
-  "fill:the#2": 13.08,
-  "fill:gap": 13.26,
-  "fill:behind": 13.5,
-  "fill:the#3": 13.78,
-  "fill:middle": 13.94,
-  "fill:pane": 14.14,
-  "equal": 14.69,
-  "equal.end": 17.64,
-  "equal:so": 14.69,
-  "equal:the": 14.81,
-  "equal:middle": 14.95,
-  "equal:pane": 15.15,
-  "equal:gets": 15.45,
-  "equal:the#2": 15.81,
-  "equal:same": 16.03,
-  "equal:push": 16.25,
-  "equal:from": 16.55,
-  "equal:both": 16.83,
-  "equal:sides": 17.07,
-  "outer": 17.84,
-  "outer.end": 20.56,
-  "outer:the": 17.84,
-  "outer:outer": 17.96,
-  "outer:pane": 18.24,
-  "outer:takes": 18.56,
-  "outer:that": 18.86,
-  "outer:whole": 19.1,
-  "outer:load": 19.36,
-  "outer:all": 19.7,
-  "outer:by": 19.96,
-  "outer:itself": 20.14,
-  "payoff": 20.76,
-  "payoff.end": 23.0,
-  "payoff:the": 20.76,
-  "payoff:middle": 20.86,
-  "payoff:pane": 21.08,
-  "payoff:just": 21.36,
-  "payoff:waits": 21.56,
-  "payoff:as": 22.38,
-  "payoff:a": 22.62,
-  "payoff:spare": 22.74,
-  "twist": 23.2,
-  "twist.end": 27.27,
-  "twist:if": 23.2,
-  "twist:the": 23.34,
-  "twist:outer": 23.48,
-  "twist:pane": 23.7,
-  "twist:ever": 24.04,
-  "twist:cracks": 24.34,
-  "twist:the#2": 25.42,
-  "twist:middle": 25.46,
-  "twist:one": 25.64,
-  "twist:is": 25.84,
-  "twist:fresh": 25.98,
-  "twist:and": 26.26,
-  "twist:takes": 26.58,
-  "twist:the#3": 26.78,
-  "twist:load": 27.02,
-  "loop": 27.47,
-  "loop.end": 29.18,
-  "loop:so": 27.47,
-  "loop:next": 27.69,
-  "loop:time": 28.09,
-  "loop:you're": 28.31,
-  "loop:by": 28.49,
-  "loop:the": 28.57,
-  "loop:window": 28.71
+  "part": 3.47,
+  "part.end": 6.65,
+  "part:the": 3.47,
+  "part:window": 3.57,
+  "part:is": 3.81,
+  "part:really": 4.21,
+  "part:three": 4.53,
+  "part:panes": 4.81,
+  "part:the#2": 5.39,
+  "part:hole": 5.47,
+  "part:is#2": 5.69,
+  "part:in": 5.93,
+  "part:the#3": 6.05,
+  "part:middle": 6.15,
+  "part:pane": 6.37,
+  "problem": 7.01,
+  "problem.end": 11.54,
+  "problem:at": 7.01,
+  "problem:cruising": 7.19,
+  "problem:height": 7.51,
+  "problem:the": 8.01,
+  "problem:air": 8.05,
+  "problem:inside": 8.29,
+  "problem:the#2": 8.67,
+  "problem:cabin": 8.89,
+  "problem:pushes": 9.19,
+  "problem:out": 9.57,
+  "problem:on": 9.87,
+  "problem:every": 10.15,
+  "problem:window": 10.51,
+  "problem:hard": 11.13,
+  "fill": 11.9,
+  "fill.end": 14.97,
+  "fill:the": 11.9,
+  "fill:hole": 12.0,
+  "fill:lets": 12.28,
+  "fill:that": 12.5,
+  "fill:cabin": 12.74,
+  "fill:air": 13.06,
+  "fill:into": 13.36,
+  "fill:the#2": 13.56,
+  "fill:gap": 13.74,
+  "fill:behind": 13.98,
+  "fill:the#3": 14.26,
+  "fill:middle": 14.42,
+  "fill:pane": 14.62,
+  "equal": 15.33,
+  "equal.end": 18.28,
+  "equal:so": 15.33,
+  "equal:the": 15.45,
+  "equal:middle": 15.59,
+  "equal:pane": 15.79,
+  "equal:gets": 16.09,
+  "equal:the#2": 16.45,
+  "equal:same": 16.67,
+  "equal:push": 16.89,
+  "equal:from": 17.19,
+  "equal:both": 17.47,
+  "equal:sides": 17.71,
+  "outer": 18.64,
+  "outer.end": 21.36,
+  "outer:the": 18.64,
+  "outer:outer": 18.76,
+  "outer:pane": 19.04,
+  "outer:takes": 19.36,
+  "outer:that": 19.66,
+  "outer:whole": 19.9,
+  "outer:load": 20.16,
+  "outer:all": 20.5,
+  "outer:by": 20.76,
+  "outer:itself": 20.94,
+  "payoff": 21.72,
+  "payoff.end": 23.96,
+  "payoff:the": 21.72,
+  "payoff:middle": 21.82,
+  "payoff:pane": 22.04,
+  "payoff:just": 22.32,
+  "payoff:waits": 22.52,
+  "payoff:as": 23.34,
+  "payoff:a": 23.58,
+  "payoff:spare": 23.7,
+  "twist": 24.32,
+  "twist.end": 28.39,
+  "twist:if": 24.32,
+  "twist:the": 24.46,
+  "twist:outer": 24.6,
+  "twist:pane": 24.82,
+  "twist:ever": 25.16,
+  "twist:cracks": 25.46,
+  "twist:the#2": 26.54,
+  "twist:middle": 26.58,
+  "twist:one": 26.76,
+  "twist:is": 26.96,
+  "twist:fresh": 27.1,
+  "twist:and": 27.38,
+  "twist:takes": 27.7,
+  "twist:the#3": 27.9,
+  "twist:load": 28.14,
+  "loop": 28.75,
+  "loop.end": 30.46,
+  "loop:so": 28.75,
+  "loop:next": 28.97,
+  "loop:time": 29.37,
+  "loop:you're": 29.59,
+  "loop:by": 29.77,
+  "loop:the": 29.85,
+  "loop:window": 29.99
  },
  "lines": [
   {
@@ -191,73 +191,73 @@
   {
    "id": "part",
    "text": "The window is really three panes. The hole is in the middle pane.",
-   "start": 3.31,
-   "end": 6.49,
+   "start": 3.47,
+   "end": 6.65,
    "words": [
     {
      "text": "The",
-     "start": 3.31,
-     "end": 3.41
+     "start": 3.47,
+     "end": 3.57
     },
     {
      "text": "window",
-     "start": 3.41,
-     "end": 3.65
+     "start": 3.57,
+     "end": 3.81
     },
     {
      "text": "is",
-     "start": 3.65,
-     "end": 4.05
+     "start": 3.81,
+     "end": 4.21
     },
     {
      "text": "really",
-     "start": 4.05,
-     "end": 4.37
+     "start": 4.21,
+     "end": 4.53
     },
     {
      "text": "three",
-     "start": 4.37,
-     "end": 4.65
+     "start": 4.53,
+     "end": 4.81
     },
     {
      "text": "panes.",
-     "start": 4.65,
-     "end": 5.09
+     "start": 4.81,
+     "end": 5.25
     },
     {
      "text": "The",
-     "start": 5.23,
-     "end": 5.31
+     "start": 5.39,
+     "end": 5.47
     },
     {
      "text": "hole",
-     "start": 5.31,
-     "end": 5.53
+     "start": 5.47,
+     "end": 5.69
     },
     {
      "text": "is",
-     "start": 5.53,
-     "end": 5.77
+     "start": 5.69,
+     "end": 5.93
     },
     {
      "text": "in",
-     "start": 5.77,
-     "end": 5.89
+     "start": 5.93,
+     "end": 6.05
     },
     {
      "text": "the",
-     "start": 5.89,
-     "end": 5.99
+     "start": 6.05,
+     "end": 6.15
     },
     {
      "text": "middle",
-     "start": 5.99,
-     "end": 6.21
+     "start": 6.15,
+     "end": 6.37
     },
     {
      "text": "pane.",
-     "start": 6.21,
-     "end": 6.47
+     "start": 6.37,
+     "end": 6.63
     }
    ],
    "emph": {
@@ -268,78 +268,78 @@
   {
    "id": "problem",
    "text": "At cruising height, the air inside the cabin pushes out on every window, hard.",
-   "start": 6.69,
-   "end": 11.22,
+   "start": 7.01,
+   "end": 11.54,
    "words": [
     {
      "text": "At",
-     "start": 6.69,
-     "end": 6.87
-    },
-    {
-     "text": "cruising",
-     "start": 6.87,
+     "start": 7.01,
      "end": 7.19
     },
     {
-     "text": "height,",
+     "text": "cruising",
      "start": 7.19,
      "end": 7.51
     },
     {
+     "text": "height,",
+     "start": 7.51,
+     "end": 7.83
+    },
+    {
      "text": "the",
-     "start": 7.69,
-     "end": 7.73
+     "start": 8.01,
+     "end": 8.05
     },
     {
      "text": "air",
-     "start": 7.73,
-     "end": 7.97
+     "start": 8.05,
+     "end": 8.29
     },
     {
      "text": "inside",
-     "start": 7.97,
-     "end": 8.35
+     "start": 8.29,
+     "end": 8.67
     },
     {
      "text": "the",
-     "start": 8.35,
-     "end": 8.57
+     "start": 8.67,
+     "end": 8.89
     },
     {
      "text": "cabin",
-     "start": 8.57,
-     "end": 8.87
+     "start": 8.89,
+     "end": 9.19
     },
     {
      "text": "pushes",
-     "start": 8.87,
-     "end": 9.25
+     "start": 9.19,
+     "end": 9.57
     },
     {
      "text": "out",
-     "start": 9.25,
-     "end": 9.55
+     "start": 9.57,
+     "end": 9.87
     },
     {
      "text": "on",
-     "start": 9.55,
-     "end": 9.83
+     "start": 9.87,
+     "end": 10.15
     },
     {
      "text": "every",
-     "start": 9.83,
-     "end": 10.19
+     "start": 10.15,
+     "end": 10.51
     },
     {
      "text": "window,",
-     "start": 10.19,
-     "end": 10.57
+     "start": 10.51,
+     "end": 10.89
     },
     {
      "text": "hard.",
-     "start": 10.81,
-     "end": 11.11
+     "start": 11.13,
+     "end": 11.43
     }
    ],
    "emph": {
@@ -350,73 +350,73 @@
   {
    "id": "fill",
    "text": "The hole lets that cabin air into the gap behind the middle pane.",
-   "start": 11.42,
-   "end": 14.49,
+   "start": 11.9,
+   "end": 14.97,
    "words": [
     {
      "text": "The",
-     "start": 11.42,
-     "end": 11.52
+     "start": 11.9,
+     "end": 12.0
     },
     {
      "text": "hole",
-     "start": 11.52,
-     "end": 11.8
+     "start": 12.0,
+     "end": 12.28
     },
     {
      "text": "lets",
-     "start": 11.8,
-     "end": 12.02
+     "start": 12.28,
+     "end": 12.5
     },
     {
      "text": "that",
-     "start": 12.02,
-     "end": 12.26
+     "start": 12.5,
+     "end": 12.74
     },
     {
      "text": "cabin",
-     "start": 12.26,
-     "end": 12.58
+     "start": 12.74,
+     "end": 13.06
     },
     {
      "text": "air",
-     "start": 12.58,
-     "end": 12.88
+     "start": 13.06,
+     "end": 13.36
     },
     {
      "text": "into",
-     "start": 12.88,
-     "end": 13.08
+     "start": 13.36,
+     "end": 13.56
     },
     {
      "text": "the",
-     "start": 13.08,
-     "end": 13.26
+     "start": 13.56,
+     "end": 13.74
     },
     {
      "text": "gap",
-     "start": 13.26,
-     "end": 13.5
+     "start": 13.74,
+     "end": 13.98
     },
     {
      "text": "behind",
-     "start": 13.5,
-     "end": 13.78
+     "start": 13.98,
+     "end": 14.26
     },
     {
      "text": "the",
-     "start": 13.78,
-     "end": 13.94
+     "start": 14.26,
+     "end": 14.42
     },
     {
      "text": "middle",
-     "start": 13.94,
-     "end": 14.14
+     "start": 14.42,
+     "end": 14.62
     },
     {
      "text": "pane.",
-     "start": 14.14,
-     "end": 14.4
+     "start": 14.62,
+     "end": 14.88
     }
    ],
    "emph": {
@@ -427,63 +427,63 @@
   {
    "id": "equal",
    "text": "So the middle pane gets the same push from both sides.",
-   "start": 14.69,
-   "end": 17.64,
+   "start": 15.33,
+   "end": 18.28,
    "words": [
     {
      "text": "So",
-     "start": 14.69,
-     "end": 14.81
-    },
-    {
-     "text": "the",
-     "start": 14.81,
-     "end": 14.95
-    },
-    {
-     "text": "middle",
-     "start": 14.95,
-     "end": 15.15
-    },
-    {
-     "text": "pane",
-     "start": 15.15,
+     "start": 15.33,
      "end": 15.45
     },
     {
-     "text": "gets",
+     "text": "the",
      "start": 15.45,
-     "end": 15.81
+     "end": 15.59
+    },
+    {
+     "text": "middle",
+     "start": 15.59,
+     "end": 15.79
+    },
+    {
+     "text": "pane",
+     "start": 15.79,
+     "end": 16.09
+    },
+    {
+     "text": "gets",
+     "start": 16.09,
+     "end": 16.45
     },
     {
      "text": "the",
-     "start": 15.81,
-     "end": 16.03
+     "start": 16.45,
+     "end": 16.67
     },
     {
      "text": "same",
-     "start": 16.03,
-     "end": 16.25
+     "start": 16.67,
+     "end": 16.89
     },
     {
      "text": "push",
-     "start": 16.25,
-     "end": 16.55
+     "start": 16.89,
+     "end": 17.19
     },
     {
      "text": "from",
-     "start": 16.55,
-     "end": 16.83
+     "start": 17.19,
+     "end": 17.47
     },
     {
      "text": "both",
-     "start": 16.83,
-     "end": 17.07
+     "start": 17.47,
+     "end": 17.71
     },
     {
      "text": "sides.",
-     "start": 17.07,
-     "end": 17.39
+     "start": 17.71,
+     "end": 18.03
     }
    ],
    "emph": {
@@ -494,58 +494,58 @@
   {
    "id": "outer",
    "text": "The outer pane takes that whole load all by itself.",
-   "start": 17.84,
-   "end": 20.56,
+   "start": 18.64,
+   "end": 21.36,
    "words": [
     {
      "text": "The",
-     "start": 17.84,
-     "end": 17.96
+     "start": 18.64,
+     "end": 18.76
     },
     {
      "text": "outer",
-     "start": 17.96,
-     "end": 18.24
+     "start": 18.76,
+     "end": 19.04
     },
     {
      "text": "pane",
-     "start": 18.24,
-     "end": 18.56
-    },
-    {
-     "text": "takes",
-     "start": 18.56,
-     "end": 18.86
-    },
-    {
-     "text": "that",
-     "start": 18.86,
-     "end": 19.1
-    },
-    {
-     "text": "whole",
-     "start": 19.1,
+     "start": 19.04,
      "end": 19.36
     },
     {
-     "text": "load",
+     "text": "takes",
      "start": 19.36,
-     "end": 19.7
+     "end": 19.66
+    },
+    {
+     "text": "that",
+     "start": 19.66,
+     "end": 19.9
+    },
+    {
+     "text": "whole",
+     "start": 19.9,
+     "end": 20.16
+    },
+    {
+     "text": "load",
+     "start": 20.16,
+     "end": 20.5
     },
     {
      "text": "all",
-     "start": 19.7,
-     "end": 19.96
+     "start": 20.5,
+     "end": 20.76
     },
     {
      "text": "by",
-     "start": 19.96,
-     "end": 20.14
+     "start": 20.76,
+     "end": 20.94
     },
     {
      "text": "itself.",
-     "start": 20.14,
-     "end": 20.38
+     "start": 20.94,
+     "end": 21.18
     }
    ],
    "emph": {
@@ -556,48 +556,48 @@
   {
    "id": "payoff",
    "text": "The middle pane just waits, as a spare.",
-   "start": 20.76,
-   "end": 23.0,
+   "start": 21.72,
+   "end": 23.96,
    "words": [
     {
      "text": "The",
-     "start": 20.76,
-     "end": 20.86
+     "start": 21.72,
+     "end": 21.82
     },
     {
      "text": "middle",
-     "start": 20.86,
-     "end": 21.08
+     "start": 21.82,
+     "end": 22.04
     },
     {
      "text": "pane",
-     "start": 21.08,
-     "end": 21.36
+     "start": 22.04,
+     "end": 22.32
     },
     {
      "text": "just",
-     "start": 21.36,
-     "end": 21.56
+     "start": 22.32,
+     "end": 22.52
     },
     {
      "text": "waits,",
-     "start": 21.56,
-     "end": 21.9
+     "start": 22.52,
+     "end": 22.86
     },
     {
      "text": "as",
-     "start": 22.38,
-     "end": 22.62
+     "start": 23.34,
+     "end": 23.58
     },
     {
      "text": "a",
-     "start": 22.62,
-     "end": 22.74
+     "start": 23.58,
+     "end": 23.7
     },
     {
      "text": "spare.",
-     "start": 22.74,
-     "end": 22.98
+     "start": 23.7,
+     "end": 23.94
     }
    ],
    "emph": {
@@ -607,83 +607,83 @@
   {
    "id": "twist",
    "text": "If the outer pane ever cracks, the middle one is fresh and takes the load.",
-   "start": 23.2,
-   "end": 27.27,
+   "start": 24.32,
+   "end": 28.39,
    "words": [
     {
      "text": "If",
-     "start": 23.2,
-     "end": 23.34
+     "start": 24.32,
+     "end": 24.46
     },
     {
      "text": "the",
-     "start": 23.34,
-     "end": 23.48
+     "start": 24.46,
+     "end": 24.6
     },
     {
      "text": "outer",
-     "start": 23.48,
-     "end": 23.7
+     "start": 24.6,
+     "end": 24.82
     },
     {
      "text": "pane",
-     "start": 23.7,
-     "end": 24.04
+     "start": 24.82,
+     "end": 25.16
     },
     {
      "text": "ever",
-     "start": 24.04,
-     "end": 24.34
-    },
-    {
-     "text": "cracks,",
-     "start": 24.34,
-     "end": 24.78
-    },
-    {
-     "text": "the",
-     "start": 25.42,
+     "start": 25.16,
      "end": 25.46
     },
     {
-     "text": "middle",
+     "text": "cracks,",
      "start": 25.46,
-     "end": 25.64
-    },
-    {
-     "text": "one",
-     "start": 25.64,
-     "end": 25.84
-    },
-    {
-     "text": "is",
-     "start": 25.84,
-     "end": 25.98
-    },
-    {
-     "text": "fresh",
-     "start": 25.98,
-     "end": 26.26
-    },
-    {
-     "text": "and",
-     "start": 26.26,
-     "end": 26.58
-    },
-    {
-     "text": "takes",
-     "start": 26.58,
-     "end": 26.78
+     "end": 25.9
     },
     {
      "text": "the",
-     "start": 26.78,
-     "end": 27.02
+     "start": 26.54,
+     "end": 26.58
+    },
+    {
+     "text": "middle",
+     "start": 26.58,
+     "end": 26.76
+    },
+    {
+     "text": "one",
+     "start": 26.76,
+     "end": 26.96
+    },
+    {
+     "text": "is",
+     "start": 26.96,
+     "end": 27.1
+    },
+    {
+     "text": "fresh",
+     "start": 27.1,
+     "end": 27.38
+    },
+    {
+     "text": "and",
+     "start": 27.38,
+     "end": 27.7
+    },
+    {
+     "text": "takes",
+     "start": 27.7,
+     "end": 27.9
+    },
+    {
+     "text": "the",
+     "start": 27.9,
+     "end": 28.14
     },
     {
      "text": "load.",
-     "start": 27.02,
-     "end": 27.24
+     "start": 28.14,
+     "end": 28.36
     }
    ],
    "emph": {
@@ -694,43 +694,43 @@
   {
    "id": "loop",
    "text": "So next time you're by the window,",
-   "start": 27.47,
-   "end": 29.18,
+   "start": 28.75,
+   "end": 30.46,
    "words": [
     {
      "text": "So",
-     "start": 27.47,
-     "end": 27.69
+     "start": 28.75,
+     "end": 28.97
     },
     {
      "text": "next",
-     "start": 27.69,
-     "end": 28.09
+     "start": 28.97,
+     "end": 29.37
     },
     {
      "text": "time",
-     "start": 28.09,
-     "end": 28.31
+     "start": 29.37,
+     "end": 29.59
     },
     {
      "text": "you're",
-     "start": 28.31,
-     "end": 28.49
+     "start": 29.59,
+     "end": 29.77
     },
     {
      "text": "by",
-     "start": 28.49,
-     "end": 28.57
+     "start": 29.77,
+     "end": 29.85
     },
     {
      "text": "the",
-     "start": 28.57,
-     "end": 28.71
+     "start": 29.85,
+     "end": 29.99
     },
     {
      "text": "window,",
-     "start": 28.71,
-     "end": 28.95
+     "start": 29.99,
+     "end": 30.23
     }
    ],
    "emph": null
