@@ -1,0 +1,790 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Fire",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "hydrants",
+    "start": 0.24,
+    "end": 0.78
+   },
+   {
+    "text": "in",
+    "start": 0.78,
+    "end": 1.06
+   }
+  ],
+  "start": 0.0,
+  "end": 1.06
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "snowy",
+    "start": 1.06,
+    "end": 1.42
+   },
+   {
+    "text": "towns",
+    "start": 1.42,
+    "end": 1.94
+   }
+  ],
+  "start": 1.06,
+  "end": 1.94
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "aren't",
+    "start": 1.94,
+    "end": 2.42
+   }
+  ],
+  "start": 1.94,
+  "end": 2.42
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "full",
+    "start": 2.42,
+    "end": 2.68,
+    "emph": "accent"
+   },
+   {
+    "text": "of",
+    "start": 2.68,
+    "end": 2.86,
+    "emph": "accent"
+   },
+   {
+    "text": "water",
+    "start": 2.86,
+    "end": 3.2,
+    "emph": "accent"
+   }
+  ],
+  "start": 2.42,
+  "end": 3.5
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Their",
+    "start": 3.5,
+    "end": 3.62
+   },
+   {
+    "text": "real",
+    "start": 3.62,
+    "end": 3.9
+   },
+   {
+    "text": "valve",
+    "start": 3.9,
+    "end": 4.3,
+    "emph": "hot"
+   }
+  ],
+  "start": 3.5,
+  "end": 4.3
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "is",
+    "start": 4.3,
+    "end": 4.6
+   },
+   {
+    "text": "buried",
+    "start": 4.6,
+    "end": 4.96
+   },
+   {
+    "text": "deep",
+    "start": 4.96,
+    "end": 5.36
+   }
+  ],
+  "start": 4.3,
+  "end": 5.5
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "where",
+    "start": 5.5,
+    "end": 5.96
+   },
+   {
+    "text": "the",
+    "start": 5.96,
+    "end": 6.08
+   },
+   {
+    "text": "ground",
+    "start": 6.08,
+    "end": 6.46
+   }
+  ],
+  "start": 5.5,
+  "end": 6.46
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "never",
+    "start": 6.46,
+    "end": 6.96,
+    "emph": "cold"
+   },
+   {
+    "text": "freezes",
+    "start": 6.96,
+    "end": 7.34,
+    "emph": "cold"
+   }
+  ],
+  "start": 6.46,
+  "end": 7.54
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "Any",
+    "start": 7.82,
+    "end": 8.02
+   },
+   {
+    "text": "water",
+    "start": 8.02,
+    "end": 8.34
+   },
+   {
+    "text": "left",
+    "start": 8.34,
+    "end": 8.62
+   }
+  ],
+  "start": 7.82,
+  "end": 8.62
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "up",
+    "start": 8.62,
+    "end": 8.9
+   },
+   {
+    "text": "top",
+    "start": 8.9,
+    "end": 9.16
+   },
+   {
+    "text": "would",
+    "start": 9.16,
+    "end": 9.38
+   }
+  ],
+  "start": 8.62,
+  "end": 9.38
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "freeze",
+    "start": 9.38,
+    "end": 9.72,
+    "emph": "cold"
+   },
+   {
+    "text": "and",
+    "start": 9.72,
+    "end": 10.04
+   },
+   {
+    "text": "crack",
+    "start": 10.04,
+    "end": 10.34,
+    "emph": "stop"
+   }
+  ],
+  "start": 9.38,
+  "end": 10.34
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "the",
+    "start": 10.34,
+    "end": 10.54
+   },
+   {
+    "text": "hydrant",
+    "start": 10.54,
+    "end": 10.86
+   }
+  ],
+  "start": 10.34,
+  "end": 11.08
+ },
+ {
+  "line": "open",
+  "words": [
+   {
+    "text": "Turn",
+    "start": 11.08,
+    "end": 11.3
+   },
+   {
+    "text": "the",
+    "start": 11.3,
+    "end": 11.46
+   },
+   {
+    "text": "top",
+    "start": 11.46,
+    "end": 11.74
+   }
+  ],
+  "start": 11.08,
+  "end": 11.94
+ },
+ {
+  "line": "open",
+  "words": [
+   {
+    "text": "and",
+    "start": 12.3,
+    "end": 12.4
+   },
+   {
+    "text": "a",
+    "start": 12.4,
+    "end": 12.52
+   },
+   {
+    "text": "long",
+    "start": 12.52,
+    "end": 12.78
+   }
+  ],
+  "start": 12.3,
+  "end": 12.78
+ },
+ {
+  "line": "open",
+  "words": [
+   {
+    "text": "rod",
+    "start": 12.78,
+    "end": 13.14,
+    "emph": "accent"
+   },
+   {
+    "text": "pushes",
+    "start": 13.14,
+    "end": 13.54
+   },
+   {
+    "text": "that",
+    "start": 13.54,
+    "end": 13.82
+   }
+  ],
+  "start": 12.78,
+  "end": 13.82
+ },
+ {
+  "line": "open",
+  "words": [
+   {
+    "text": "valve",
+    "start": 13.82,
+    "end": 14.1
+   },
+   {
+    "text": "open",
+    "start": 14.1,
+    "end": 14.3,
+    "emph": "go"
+   }
+  ],
+  "start": 13.82,
+  "end": 14.52
+ },
+ {
+  "line": "rise",
+  "words": [
+   {
+    "text": "Water",
+    "start": 14.52,
+    "end": 14.82
+   },
+   {
+    "text": "rushes",
+    "start": 14.82,
+    "end": 15.3,
+    "emph": "cold"
+   },
+   {
+    "text": "up",
+    "start": 15.3,
+    "end": 15.64,
+    "emph": "cold"
+   }
+  ],
+  "start": 14.52,
+  "end": 15.64
+ },
+ {
+  "line": "rise",
+  "words": [
+   {
+    "text": "the",
+    "start": 15.64,
+    "end": 15.8
+   },
+   {
+    "text": "empty",
+    "start": 15.8,
+    "end": 16.1
+   }
+  ],
+  "start": 15.64,
+  "end": 16.1
+ },
+ {
+  "line": "rise",
+  "words": [
+   {
+    "text": "hydrant",
+    "start": 16.1,
+    "end": 16.58
+   },
+   {
+    "text": "and",
+    "start": 16.58,
+    "end": 16.82
+   }
+  ],
+  "start": 16.1,
+  "end": 16.82
+ },
+ {
+  "line": "rise",
+  "words": [
+   {
+    "text": "blasts",
+    "start": 16.82,
+    "end": 17.12
+   },
+   {
+    "text": "out",
+    "start": 17.12,
+    "end": 17.34
+   },
+   {
+    "text": "the",
+    "start": 17.34,
+    "end": 17.54
+   }
+  ],
+  "start": 16.82,
+  "end": 17.54
+ },
+ {
+  "line": "rise",
+  "words": [
+   {
+    "text": "side",
+    "start": 17.54,
+    "end": 17.76
+   }
+  ],
+  "start": 17.54,
+  "end": 18.05
+ },
+ {
+  "line": "shut",
+  "words": [
+   {
+    "text": "Shut",
+    "start": 18.05,
+    "end": 18.25
+   },
+   {
+    "text": "it",
+    "start": 18.25,
+    "end": 18.35
+   },
+   {
+    "text": "off",
+    "start": 18.35,
+    "end": 18.55
+   }
+  ],
+  "start": 18.05,
+  "end": 18.77
+ },
+ {
+  "line": "shut",
+  "words": [
+   {
+    "text": "and",
+    "start": 18.77,
+    "end": 18.83
+   },
+   {
+    "text": "the",
+    "start": 18.83,
+    "end": 18.95
+   },
+   {
+    "text": "same",
+    "start": 18.95,
+    "end": 19.17
+   }
+  ],
+  "start": 18.77,
+  "end": 19.17
+ },
+ {
+  "line": "shut",
+  "words": [
+   {
+    "text": "move",
+    "start": 19.17,
+    "end": 19.49
+   },
+   {
+    "text": "uncovers",
+    "start": 19.49,
+    "end": 20.17
+   },
+   {
+    "text": "a",
+    "start": 20.17,
+    "end": 20.39
+   }
+  ],
+  "start": 19.17,
+  "end": 20.39
+ },
+ {
+  "line": "shut",
+  "words": [
+   {
+    "text": "tiny",
+    "start": 20.39,
+    "end": 20.75
+   },
+   {
+    "text": "drain",
+    "start": 20.75,
+    "end": 21.09,
+    "emph": "go"
+   },
+   {
+    "text": "hole",
+    "start": 21.09,
+    "end": 21.29,
+    "emph": "go"
+   }
+  ],
+  "start": 20.39,
+  "end": 21.52
+ },
+ {
+  "line": "drain",
+  "words": [
+   {
+    "text": "The",
+    "start": 21.52,
+    "end": 21.62
+   },
+   {
+    "text": "leftover",
+    "start": 21.62,
+    "end": 21.94
+   }
+  ],
+  "start": 21.52,
+  "end": 21.94
+ },
+ {
+  "line": "drain",
+  "words": [
+   {
+    "text": "water",
+    "start": 21.94,
+    "end": 22.4
+   },
+   {
+    "text": "drains",
+    "start": 22.4,
+    "end": 22.82
+   }
+  ],
+  "start": 21.94,
+  "end": 22.82
+ },
+ {
+  "line": "drain",
+  "words": [
+   {
+    "text": "into",
+    "start": 22.82,
+    "end": 23.22,
+    "emph": "cold"
+   },
+   {
+    "text": "the",
+    "start": 23.22,
+    "end": 23.38,
+    "emph": "cold"
+   },
+   {
+    "text": "soil",
+    "start": 23.38,
+    "end": 23.72,
+    "emph": "cold"
+   }
+  ],
+  "start": 22.82,
+  "end": 23.98
+ },
+ {
+  "line": "drain",
+  "words": [
+   {
+    "text": "like",
+    "start": 23.98,
+    "end": 24.08
+   },
+   {
+    "text": "pulling",
+    "start": 24.08,
+    "end": 24.4
+   },
+   {
+    "text": "a",
+    "start": 24.4,
+    "end": 24.58
+   }
+  ],
+  "start": 23.98,
+  "end": 24.58
+ },
+ {
+  "line": "drain",
+  "words": [
+   {
+    "text": "bath",
+    "start": 24.58,
+    "end": 24.84
+   },
+   {
+    "text": "plug",
+    "start": 24.84,
+    "end": 25.14
+   }
+  ],
+  "start": 24.58,
+  "end": 25.37
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Nothing",
+    "start": 25.37,
+    "end": 25.63,
+    "emph": "go"
+   },
+   {
+    "text": "is",
+    "start": 25.63,
+    "end": 25.79
+   },
+   {
+    "text": "left",
+    "start": 25.79,
+    "end": 25.99
+   }
+  ],
+  "start": 25.37,
+  "end": 25.99
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "to",
+    "start": 25.99,
+    "end": 26.19
+   },
+   {
+    "text": "freeze",
+    "start": 26.19,
+    "end": 26.55
+   }
+  ],
+  "start": 25.99,
+  "end": 26.75
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "In",
+    "start": 27.02,
+    "end": 27.14
+   },
+   {
+    "text": "warm",
+    "start": 27.14,
+    "end": 27.48
+   },
+   {
+    "text": "places",
+    "start": 27.48,
+    "end": 28.02
+   }
+  ],
+  "start": 27.02,
+  "end": 28.22
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "many",
+    "start": 28.58,
+    "end": 28.86
+   },
+   {
+    "text": "hydrants",
+    "start": 28.86,
+    "end": 29.42
+   }
+  ],
+  "start": 28.58,
+  "end": 29.42
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "skip",
+    "start": 29.42,
+    "end": 29.84
+   },
+   {
+    "text": "this",
+    "start": 29.84,
+    "end": 30.14
+   },
+   {
+    "text": "and",
+    "start": 30.14,
+    "end": 30.32
+   }
+  ],
+  "start": 29.42,
+  "end": 30.32
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "stay",
+    "start": 30.32,
+    "end": 30.58,
+    "emph": "cold"
+   },
+   {
+    "text": "full",
+    "start": 30.58,
+    "end": 30.88,
+    "emph": "cold"
+   },
+   {
+    "text": "all",
+    "start": 30.88,
+    "end": 31.18
+   }
+  ],
+  "start": 30.32,
+  "end": 31.18
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "year",
+    "start": 31.18,
+    "end": 31.44
+   }
+  ],
+  "start": 31.18,
+  "end": 31.66
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "That's",
+    "start": 31.66,
+    "end": 31.88
+   },
+   {
+    "text": "why",
+    "start": 31.88,
+    "end": 32.1
+   }
+  ],
+  "start": 31.66,
+  "end": 32.26
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "all",
+    "start": 32.26,
+    "end": 32.42
+   },
+   {
+    "text": "winter",
+    "start": 32.42,
+    "end": 32.68
+   },
+   {
+    "text": "long",
+    "start": 32.68,
+    "end": 32.98
+   }
+  ],
+  "start": 32.26,
+  "end": 33.23
+ }
+]

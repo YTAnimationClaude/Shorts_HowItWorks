@@ -1,0 +1,737 @@
+{
+ "episode": "014-fire-hydrant-dry-barrel",
+ "fps": 30,
+ "frames": 995,
+ "duration": 33.166666666666664,
+ "words": 99,
+ "wpm": 179.1,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.3,
+  "hook:fire": 0.0,
+  "hook:hydrants": 0.24,
+  "hook:in": 0.78,
+  "hook:snowy": 1.06,
+  "hook:towns": 1.42,
+  "hook:aren't": 1.94,
+  "hook:full": 2.42,
+  "hook:of": 2.68,
+  "hook:water": 2.86,
+  "part": 3.5,
+  "part.end": 7.62,
+  "part:their": 3.5,
+  "part:real": 3.62,
+  "part:valve": 3.9,
+  "part:is": 4.3,
+  "part:buried": 4.6,
+  "part:deep": 4.96,
+  "part:where": 5.5,
+  "part:the": 5.96,
+  "part:ground": 6.08,
+  "part:never": 6.46,
+  "part:freezes": 6.96,
+  "problem": 7.82,
+  "problem.end": 10.88,
+  "problem:any": 7.82,
+  "problem:water": 8.02,
+  "problem:left": 8.34,
+  "problem:up": 8.62,
+  "problem:top": 8.9,
+  "problem:would": 9.16,
+  "problem:freeze": 9.38,
+  "problem:and": 9.72,
+  "problem:crack": 10.04,
+  "problem:the": 10.34,
+  "problem:hydrant": 10.54,
+  "open": 11.08,
+  "open.end": 14.32,
+  "open:turn": 11.08,
+  "open:the": 11.3,
+  "open:top": 11.46,
+  "open:and": 12.3,
+  "open:a": 12.4,
+  "open:long": 12.52,
+  "open:rod": 12.78,
+  "open:pushes": 13.14,
+  "open:that": 13.54,
+  "open:valve": 13.82,
+  "open:open": 14.1,
+  "rise": 14.52,
+  "rise.end": 17.85,
+  "rise:water": 14.52,
+  "rise:rushes": 14.82,
+  "rise:up": 15.3,
+  "rise:the": 15.64,
+  "rise:empty": 15.8,
+  "rise:hydrant": 16.1,
+  "rise:and": 16.58,
+  "rise:blasts": 16.82,
+  "rise:out": 17.12,
+  "rise:the#2": 17.34,
+  "rise:side": 17.54,
+  "shut": 18.05,
+  "shut.end": 21.32,
+  "shut:shut": 18.05,
+  "shut:it": 18.25,
+  "shut:off": 18.35,
+  "shut:and": 18.77,
+  "shut:the": 18.83,
+  "shut:same": 18.95,
+  "shut:move": 19.17,
+  "shut:uncovers": 19.49,
+  "shut:a": 20.17,
+  "shut:tiny": 20.39,
+  "shut:drain": 20.75,
+  "shut:hole": 21.09,
+  "drain": 21.52,
+  "drain.end": 25.17,
+  "drain:the": 21.52,
+  "drain:leftover": 21.62,
+  "drain:water": 21.94,
+  "drain:drains": 22.4,
+  "drain:into": 22.82,
+  "drain:the#2": 23.22,
+  "drain:soil": 23.38,
+  "drain:like": 23.98,
+  "drain:pulling": 24.08,
+  "drain:a": 24.4,
+  "drain:bath": 24.58,
+  "drain:plug": 24.84,
+  "payoff": 25.37,
+  "payoff.end": 26.82,
+  "payoff:nothing": 25.37,
+  "payoff:is": 25.63,
+  "payoff:left": 25.79,
+  "payoff:to": 25.99,
+  "payoff:freeze": 26.19,
+  "twist": 27.02,
+  "twist.end": 31.46,
+  "twist:in": 27.02,
+  "twist:warm": 27.14,
+  "twist:places": 27.48,
+  "twist:many": 28.58,
+  "twist:hydrants": 28.86,
+  "twist:skip": 29.42,
+  "twist:this": 29.84,
+  "twist:and": 30.14,
+  "twist:stay": 30.32,
+  "twist:full": 30.58,
+  "twist:all": 30.88,
+  "twist:year": 31.18,
+  "loop": 31.66,
+  "loop.end": 33.16,
+  "loop:that's": 31.66,
+  "loop:why": 31.88,
+  "loop:all": 32.26,
+  "loop:winter": 32.42,
+  "loop:long": 32.68
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Fire hydrants in snowy towns aren't full of water.",
+   "start": 0.0,
+   "end": 3.3,
+   "words": [
+    {
+     "text": "Fire",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "text": "hydrants",
+     "start": 0.24,
+     "end": 0.78
+    },
+    {
+     "text": "in",
+     "start": 0.78,
+     "end": 1.06
+    },
+    {
+     "text": "snowy",
+     "start": 1.06,
+     "end": 1.42
+    },
+    {
+     "text": "towns",
+     "start": 1.42,
+     "end": 1.94
+    },
+    {
+     "text": "aren't",
+     "start": 1.94,
+     "end": 2.42
+    },
+    {
+     "text": "full",
+     "start": 2.42,
+     "end": 2.68
+    },
+    {
+     "text": "of",
+     "start": 2.68,
+     "end": 2.86
+    },
+    {
+     "text": "water.",
+     "start": 2.86,
+     "end": 3.2
+    }
+   ],
+   "emph": {
+    "full of water": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Their real valve is buried deep, where the ground never freezes.",
+   "start": 3.5,
+   "end": 7.62,
+   "words": [
+    {
+     "text": "Their",
+     "start": 3.5,
+     "end": 3.62
+    },
+    {
+     "text": "real",
+     "start": 3.62,
+     "end": 3.9
+    },
+    {
+     "text": "valve",
+     "start": 3.9,
+     "end": 4.3
+    },
+    {
+     "text": "is",
+     "start": 4.3,
+     "end": 4.6
+    },
+    {
+     "text": "buried",
+     "start": 4.6,
+     "end": 4.96
+    },
+    {
+     "text": "deep,",
+     "start": 4.96,
+     "end": 5.36
+    },
+    {
+     "text": "where",
+     "start": 5.5,
+     "end": 5.96
+    },
+    {
+     "text": "the",
+     "start": 5.96,
+     "end": 6.08
+    },
+    {
+     "text": "ground",
+     "start": 6.08,
+     "end": 6.46
+    },
+    {
+     "text": "never",
+     "start": 6.46,
+     "end": 6.96
+    },
+    {
+     "text": "freezes.",
+     "start": 6.96,
+     "end": 7.34
+    }
+   ],
+   "emph": {
+    "valve": "hot",
+    "never freezes": "cold"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "Any water left up top would freeze and crack the hydrant.",
+   "start": 7.82,
+   "end": 10.88,
+   "words": [
+    {
+     "text": "Any",
+     "start": 7.82,
+     "end": 8.02
+    },
+    {
+     "text": "water",
+     "start": 8.02,
+     "end": 8.34
+    },
+    {
+     "text": "left",
+     "start": 8.34,
+     "end": 8.62
+    },
+    {
+     "text": "up",
+     "start": 8.62,
+     "end": 8.9
+    },
+    {
+     "text": "top",
+     "start": 8.9,
+     "end": 9.16
+    },
+    {
+     "text": "would",
+     "start": 9.16,
+     "end": 9.38
+    },
+    {
+     "text": "freeze",
+     "start": 9.38,
+     "end": 9.72
+    },
+    {
+     "text": "and",
+     "start": 9.72,
+     "end": 10.04
+    },
+    {
+     "text": "crack",
+     "start": 10.04,
+     "end": 10.34
+    },
+    {
+     "text": "the",
+     "start": 10.34,
+     "end": 10.54
+    },
+    {
+     "text": "hydrant.",
+     "start": 10.54,
+     "end": 10.86
+    }
+   ],
+   "emph": {
+    "freeze": "cold",
+    "crack": "stop"
+   }
+  },
+  {
+   "id": "open",
+   "text": "Turn the top, and a long rod pushes that valve open.",
+   "start": 11.08,
+   "end": 14.32,
+   "words": [
+    {
+     "text": "Turn",
+     "start": 11.08,
+     "end": 11.3
+    },
+    {
+     "text": "the",
+     "start": 11.3,
+     "end": 11.46
+    },
+    {
+     "text": "top,",
+     "start": 11.46,
+     "end": 11.74
+    },
+    {
+     "text": "and",
+     "start": 12.3,
+     "end": 12.4
+    },
+    {
+     "text": "a",
+     "start": 12.4,
+     "end": 12.52
+    },
+    {
+     "text": "long",
+     "start": 12.52,
+     "end": 12.78
+    },
+    {
+     "text": "rod",
+     "start": 12.78,
+     "end": 13.14
+    },
+    {
+     "text": "pushes",
+     "start": 13.14,
+     "end": 13.54
+    },
+    {
+     "text": "that",
+     "start": 13.54,
+     "end": 13.82
+    },
+    {
+     "text": "valve",
+     "start": 13.82,
+     "end": 14.1
+    },
+    {
+     "text": "open.",
+     "start": 14.1,
+     "end": 14.3
+    }
+   ],
+   "emph": {
+    "rod": "accent",
+    "open": "go"
+   }
+  },
+  {
+   "id": "rise",
+   "text": "Water rushes up the empty hydrant and blasts out the side.",
+   "start": 14.52,
+   "end": 17.85,
+   "words": [
+    {
+     "text": "Water",
+     "start": 14.52,
+     "end": 14.82
+    },
+    {
+     "text": "rushes",
+     "start": 14.82,
+     "end": 15.3
+    },
+    {
+     "text": "up",
+     "start": 15.3,
+     "end": 15.64
+    },
+    {
+     "text": "the",
+     "start": 15.64,
+     "end": 15.8
+    },
+    {
+     "text": "empty",
+     "start": 15.8,
+     "end": 16.1
+    },
+    {
+     "text": "hydrant",
+     "start": 16.1,
+     "end": 16.58
+    },
+    {
+     "text": "and",
+     "start": 16.58,
+     "end": 16.82
+    },
+    {
+     "text": "blasts",
+     "start": 16.82,
+     "end": 17.12
+    },
+    {
+     "text": "out",
+     "start": 17.12,
+     "end": 17.34
+    },
+    {
+     "text": "the",
+     "start": 17.34,
+     "end": 17.54
+    },
+    {
+     "text": "side.",
+     "start": 17.54,
+     "end": 17.76
+    }
+   ],
+   "emph": {
+    "rushes up": "cold"
+   }
+  },
+  {
+   "id": "shut",
+   "text": "Shut it off, and the same move uncovers a tiny drain hole.",
+   "start": 18.05,
+   "end": 21.32,
+   "words": [
+    {
+     "text": "Shut",
+     "start": 18.05,
+     "end": 18.25
+    },
+    {
+     "text": "it",
+     "start": 18.25,
+     "end": 18.35
+    },
+    {
+     "text": "off,",
+     "start": 18.35,
+     "end": 18.55
+    },
+    {
+     "text": "and",
+     "start": 18.77,
+     "end": 18.83
+    },
+    {
+     "text": "the",
+     "start": 18.83,
+     "end": 18.95
+    },
+    {
+     "text": "same",
+     "start": 18.95,
+     "end": 19.17
+    },
+    {
+     "text": "move",
+     "start": 19.17,
+     "end": 19.49
+    },
+    {
+     "text": "uncovers",
+     "start": 19.49,
+     "end": 20.17
+    },
+    {
+     "text": "a",
+     "start": 20.17,
+     "end": 20.39
+    },
+    {
+     "text": "tiny",
+     "start": 20.39,
+     "end": 20.75
+    },
+    {
+     "text": "drain",
+     "start": 20.75,
+     "end": 21.09
+    },
+    {
+     "text": "hole.",
+     "start": 21.09,
+     "end": 21.29
+    }
+   ],
+   "emph": {
+    "drain hole": "go"
+   }
+  },
+  {
+   "id": "drain",
+   "text": "The leftover water drains into the soil, like pulling a bath plug.",
+   "start": 21.52,
+   "end": 25.17,
+   "words": [
+    {
+     "text": "The",
+     "start": 21.52,
+     "end": 21.62
+    },
+    {
+     "text": "leftover",
+     "start": 21.62,
+     "end": 21.94
+    },
+    {
+     "text": "water",
+     "start": 21.94,
+     "end": 22.4
+    },
+    {
+     "text": "drains",
+     "start": 22.4,
+     "end": 22.82
+    },
+    {
+     "text": "into",
+     "start": 22.82,
+     "end": 23.22
+    },
+    {
+     "text": "the",
+     "start": 23.22,
+     "end": 23.38
+    },
+    {
+     "text": "soil,",
+     "start": 23.38,
+     "end": 23.72
+    },
+    {
+     "text": "like",
+     "start": 23.98,
+     "end": 24.08
+    },
+    {
+     "text": "pulling",
+     "start": 24.08,
+     "end": 24.4
+    },
+    {
+     "text": "a",
+     "start": 24.4,
+     "end": 24.58
+    },
+    {
+     "text": "bath",
+     "start": 24.58,
+     "end": 24.84
+    },
+    {
+     "text": "plug.",
+     "start": 24.84,
+     "end": 25.14
+    }
+   ],
+   "emph": {
+    "into the soil": "cold"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Nothing is left to freeze.",
+   "start": 25.37,
+   "end": 26.82,
+   "words": [
+    {
+     "text": "Nothing",
+     "start": 25.37,
+     "end": 25.63
+    },
+    {
+     "text": "is",
+     "start": 25.63,
+     "end": 25.79
+    },
+    {
+     "text": "left",
+     "start": 25.79,
+     "end": 25.99
+    },
+    {
+     "text": "to",
+     "start": 25.99,
+     "end": 26.19
+    },
+    {
+     "text": "freeze.",
+     "start": 26.19,
+     "end": 26.55
+    }
+   ],
+   "emph": {
+    "nothing": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "In warm places, many hydrants skip this and stay full all year.",
+   "start": 27.02,
+   "end": 31.46,
+   "words": [
+    {
+     "text": "In",
+     "start": 27.02,
+     "end": 27.14
+    },
+    {
+     "text": "warm",
+     "start": 27.14,
+     "end": 27.48
+    },
+    {
+     "text": "places,",
+     "start": 27.48,
+     "end": 28.02
+    },
+    {
+     "text": "many",
+     "start": 28.58,
+     "end": 28.86
+    },
+    {
+     "text": "hydrants",
+     "start": 28.86,
+     "end": 29.42
+    },
+    {
+     "text": "skip",
+     "start": 29.42,
+     "end": 29.84
+    },
+    {
+     "text": "this",
+     "start": 29.84,
+     "end": 30.14
+    },
+    {
+     "text": "and",
+     "start": 30.14,
+     "end": 30.32
+    },
+    {
+     "text": "stay",
+     "start": 30.32,
+     "end": 30.58
+    },
+    {
+     "text": "full",
+     "start": 30.58,
+     "end": 30.88
+    },
+    {
+     "text": "all",
+     "start": 30.88,
+     "end": 31.18
+    },
+    {
+     "text": "year.",
+     "start": 31.18,
+     "end": 31.44
+    }
+   ],
+   "emph": {
+    "stay full": "cold"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "That's why, all winter long,",
+   "start": 31.66,
+   "end": 33.16,
+   "words": [
+    {
+     "text": "That's",
+     "start": 31.66,
+     "end": 31.88
+    },
+    {
+     "text": "why,",
+     "start": 31.88,
+     "end": 32.1
+    },
+    {
+     "text": "all",
+     "start": 32.26,
+     "end": 32.42
+    },
+    {
+     "text": "winter",
+     "start": 32.42,
+     "end": 32.68
+    },
+    {
+     "text": "long,",
+     "start": 32.68,
+     "end": 32.98
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

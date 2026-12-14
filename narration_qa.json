@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "Fire hydrants in snowy towns aren't full of water.",
+  "heard": "Fire hydrants in snowy towns aren't full of water.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Their real valve is buried deep, where the ground never freezes.",
+  "heard": "Their real valve is buried deep, where the ground never freezes.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "Any water left up top would freeze and crack the hydrant.",
+  "heard": "Any water left up top would freeze and crack the hydrant.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "open",
+  "script": "Turn the top, and a long rod pushes that valve open.",
+  "heard": "Turn the top, and a long rod pushes that valve open.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "rise",
+  "script": "Water rushes up the empty hydrant and blasts out the side.",
+  "heard": "Water rushes up the empty hydrant and blasts out the side.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "shut",
+  "script": "Shut it off, and the same move uncovers a tiny drain hole.",
+  "heard": "Shut it off, and the same move uncovers a tiny drain hole.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "drain",
+  "script": "The leftover water drains into the soil, like pulling a bath plug.",
+  "heard": "The leftover water drains into the soil, like pulling a bath plug.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Nothing is left to freeze.",
+  "heard": "Nothing is left to freeze.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "In warm places, many hydrants skip this and stay full all year.",
+  "heard": "In warm places, many hydrants skip this and stay full all year.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "That's why, all winter long,",
+  "heard": "That's why, all winter long,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
