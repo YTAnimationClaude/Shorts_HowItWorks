@@ -1,0 +1,12 @@
+TITLE
+Why bridges have metal teeth
+
+DESCRIPTION
+A bridge's steel deck grows in summer heat and shrinks in winter cold. The metal teeth at its end mesh like fingers, so they slide in and out and your tires never meet an open gap.
+
+Sources: Wikipedia, "Expansion joint": bridges need expansion joints because the deck lengthens and shortens with temperature; finger (tooth) joints, two interlocking steel combs, take the large movements of long bridges while giving a continuous riding surface — https://en.wikipedia.org/wiki/Expansion_joint; AASHTO LRFD Bridge Design Specifications, Section 14 (Joints and Bearings) / FHWA Steel Bridge Design Handbook: thermal movement = coefficient of expansion (about 12 millionths per degree C for steel) x length x temperature range; finger plate joints for large movements; the expansion end of the deck rests on sliding or elastomeric bearings — https://www.fhwa.dot.gov/bridge/steel/pubs/hif16002/
+
+#howitworks #engineering #bridges
+
+PINNED COMMENT
+Sources: Wikipedia "Expansion joint"; AASHTO LRFD Bridge Design Specifications, Section 14 (joints and bearings); FHWA Steel Bridge Design Handbook. Simplified: the movement is exaggerated so it can be seen (a 100 m steel deck moves about 5 to 7 cm between winter and summer; the longest bridges move half a meter or more); the deck's bearing is drawn as one sliding block; real finger joints have a drainage trough under the gap; the weld in the twist is a what-if, not a real repair.
