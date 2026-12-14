@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "Many toilets don't push the water away when you flush.",
+  "heard": "Many toilets don't push the water away when you flush.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "The bowl drains through a bent pipe with a hump in it.",
+  "heard": "The bowl drains through a bent pipe with a hump in it.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "Still water can't get over that hump, so it just sits there.",
+  "heard": "Still water can't get over that hump, so it just sits there.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "flush",
+  "script": "Flush, and the tank dumps its water into the bowl.",
+  "heard": "Flush, and the tank dumps its water into the bowl.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "spill",
+  "script": "The water spills over the hump and fills the pipe to the brim.",
+  "heard": "The water spills over the hump and fills the pipe to the brim.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "drag",
+  "script": "Now the falling water drags the rest of the bowl along behind it.",
+  "heard": "Now the falling water drags the rest of the bowl along behind it.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "The bowl gets sucked empty.",
+  "heard": "The bowl gets sucked empty.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "siphon",
+  "script": "That's a siphon, like a hose emptying a fish tank.",
+  "heard": "That's a siphon, like a hose emptying a fish tank.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Then air sneaks into the pipe, breaks the pull, and you hear the gurgle.",
+  "heard": "Then air sneaks into the pipe, breaks the pull, and you hear the gurgle.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So next time you hear that gurgle, remember,",
+  "heard": "So next time you hear that gurgle, remember,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

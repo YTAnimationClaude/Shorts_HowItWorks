@@ -1,0 +1,787 @@
+{
+ "episode": "014-toilet-siphon-flush",
+ "fps": 30,
+ "frames": 909,
+ "duration": 30.3,
+ "words": 107,
+ "wpm": 211.9,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.52,
+  "hook:many": 0.0,
+  "hook:toilets": 0.2,
+  "hook:don't": 0.58,
+  "hook:push": 0.92,
+  "hook:the": 1.06,
+  "hook:water": 1.22,
+  "hook:away": 1.44,
+  "hook:when": 1.72,
+  "hook:you": 1.94,
+  "hook:flush": 2.06,
+  "part": 2.87,
+  "part.end": 5.61,
+  "part:the": 2.87,
+  "part:bowl": 2.99,
+  "part:drains": 3.25,
+  "part:through": 3.69,
+  "part:a": 4.11,
+  "part:bent": 4.27,
+  "part:pipe": 4.45,
+  "part:with": 4.75,
+  "part:a#2": 5.05,
+  "part:hump": 5.19,
+  "part:in": 5.39,
+  "part:it": 5.59,
+  "problem": 5.96,
+  "problem.end": 8.54,
+  "problem:still": 5.96,
+  "problem:water": 6.18,
+  "problem:can't": 6.44,
+  "problem:get": 6.76,
+  "problem:over": 6.84,
+  "problem:that": 6.98,
+  "problem:hump": 7.14,
+  "problem:so": 7.5,
+  "problem:it": 7.58,
+  "problem:just": 7.7,
+  "problem:sits": 7.84,
+  "problem:there": 8.24,
+  "flush": 8.89,
+  "flush.end": 11.55,
+  "flush:flush": 8.89,
+  "flush:and": 9.55,
+  "flush:the": 9.65,
+  "flush:tank": 9.75,
+  "flush:dumps": 9.97,
+  "flush:its": 10.33,
+  "flush:water": 10.49,
+  "flush:into": 10.77,
+  "flush:the#2": 11.17,
+  "flush:bowl": 11.35,
+  "spill": 11.9,
+  "spill.end": 15.39,
+  "spill:the": 11.9,
+  "spill:water": 12.02,
+  "spill:spills": 12.3,
+  "spill:over": 12.72,
+  "spill:the#2": 13.26,
+  "spill:hump": 13.44,
+  "spill:and": 13.7,
+  "spill:fills": 14.02,
+  "spill:the#3": 14.32,
+  "spill:pipe": 14.6,
+  "spill:to": 14.8,
+  "spill:the#4": 15.02,
+  "spill:brim": 15.14,
+  "drag": 15.74,
+  "drag.end": 19.21,
+  "drag:now": 15.74,
+  "drag:the": 15.98,
+  "drag:falling": 16.18,
+  "drag:water": 16.44,
+  "drag:drags": 16.82,
+  "drag:the#2": 17.36,
+  "drag:rest": 17.5,
+  "drag:of": 17.68,
+  "drag:the#3": 17.86,
+  "drag:bowl": 17.96,
+  "drag:along": 18.26,
+  "drag:behind": 18.72,
+  "drag:it": 19.04,
+  "payoff": 19.56,
+  "payoff.end": 20.83,
+  "payoff:the": 19.56,
+  "payoff:bowl": 19.68,
+  "payoff:gets": 19.86,
+  "payoff:sucked": 20.1,
+  "payoff:empty": 20.44,
+  "siphon": 21.18,
+  "siphon.end": 23.86,
+  "siphon:that's": 21.18,
+  "siphon:a": 21.4,
+  "siphon:siphon": 21.5,
+  "siphon:like": 22.26,
+  "siphon:a#2": 22.46,
+  "siphon:hose": 22.6,
+  "siphon:emptying": 22.88,
+  "siphon:a#3": 23.34,
+  "siphon:fish": 23.46,
+  "siphon:tank": 23.6,
+  "twist": 24.21,
+  "twist.end": 28.15,
+  "twist:then": 24.21,
+  "twist:air": 24.41,
+  "twist:sneaks": 24.75,
+  "twist:into": 25.13,
+  "twist:the": 25.29,
+  "twist:pipe": 25.43,
+  "twist:breaks": 26.05,
+  "twist:the#2": 26.35,
+  "twist:pull": 26.57,
+  "twist:and": 27.23,
+  "twist:you": 27.35,
+  "twist:hear": 27.45,
+  "twist:the#3": 27.63,
+  "twist:gurgle": 27.79,
+  "loop": 28.5,
+  "loop.end": 30.3,
+  "loop:so": 28.5,
+  "loop:next": 28.64,
+  "loop:time": 28.82,
+  "loop:you": 29.0,
+  "loop:hear": 29.12,
+  "loop:that": 29.24,
+  "loop:gurgle": 29.44,
+  "loop:remember": 29.96
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Many toilets don't push the water away when you flush.",
+   "start": 0.0,
+   "end": 2.52,
+   "words": [
+    {
+     "text": "Many",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "text": "toilets",
+     "start": 0.2,
+     "end": 0.58
+    },
+    {
+     "text": "don't",
+     "start": 0.58,
+     "end": 0.92
+    },
+    {
+     "text": "push",
+     "start": 0.92,
+     "end": 1.06
+    },
+    {
+     "text": "the",
+     "start": 1.06,
+     "end": 1.22
+    },
+    {
+     "text": "water",
+     "start": 1.22,
+     "end": 1.44
+    },
+    {
+     "text": "away",
+     "start": 1.44,
+     "end": 1.72
+    },
+    {
+     "text": "when",
+     "start": 1.72,
+     "end": 1.94
+    },
+    {
+     "text": "you",
+     "start": 1.94,
+     "end": 2.06
+    },
+    {
+     "text": "flush.",
+     "start": 2.06,
+     "end": 2.32
+    }
+   ],
+   "emph": {
+    "push": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "The bowl drains through a bent pipe with a hump in it.",
+   "start": 2.87,
+   "end": 5.61,
+   "words": [
+    {
+     "text": "The",
+     "start": 2.87,
+     "end": 2.99
+    },
+    {
+     "text": "bowl",
+     "start": 2.99,
+     "end": 3.25
+    },
+    {
+     "text": "drains",
+     "start": 3.25,
+     "end": 3.69
+    },
+    {
+     "text": "through",
+     "start": 3.69,
+     "end": 4.11
+    },
+    {
+     "text": "a",
+     "start": 4.11,
+     "end": 4.27
+    },
+    {
+     "text": "bent",
+     "start": 4.27,
+     "end": 4.45
+    },
+    {
+     "text": "pipe",
+     "start": 4.45,
+     "end": 4.75
+    },
+    {
+     "text": "with",
+     "start": 4.75,
+     "end": 5.05
+    },
+    {
+     "text": "a",
+     "start": 5.05,
+     "end": 5.19
+    },
+    {
+     "text": "hump",
+     "start": 5.19,
+     "end": 5.39
+    },
+    {
+     "text": "in",
+     "start": 5.39,
+     "end": 5.59
+    },
+    {
+     "text": "it.",
+     "start": 5.59,
+     "end": 5.61
+    }
+   ],
+   "emph": {
+    "bent pipe": "accent",
+    "hump": "accent"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "Still water can't get over that hump, so it just sits there.",
+   "start": 5.96,
+   "end": 8.54,
+   "words": [
+    {
+     "text": "Still",
+     "start": 5.96,
+     "end": 6.18
+    },
+    {
+     "text": "water",
+     "start": 6.18,
+     "end": 6.44
+    },
+    {
+     "text": "can't",
+     "start": 6.44,
+     "end": 6.76
+    },
+    {
+     "text": "get",
+     "start": 6.76,
+     "end": 6.84
+    },
+    {
+     "text": "over",
+     "start": 6.84,
+     "end": 6.98
+    },
+    {
+     "text": "that",
+     "start": 6.98,
+     "end": 7.14
+    },
+    {
+     "text": "hump,",
+     "start": 7.14,
+     "end": 7.34
+    },
+    {
+     "text": "so",
+     "start": 7.5,
+     "end": 7.58
+    },
+    {
+     "text": "it",
+     "start": 7.58,
+     "end": 7.7
+    },
+    {
+     "text": "just",
+     "start": 7.7,
+     "end": 7.84
+    },
+    {
+     "text": "sits",
+     "start": 7.84,
+     "end": 8.24
+    },
+    {
+     "text": "there.",
+     "start": 8.24,
+     "end": 8.52
+    }
+   ],
+   "emph": {
+    "can't get over": "accent"
+   }
+  },
+  {
+   "id": "flush",
+   "text": "Flush, and the tank dumps its water into the bowl.",
+   "start": 8.89,
+   "end": 11.55,
+   "words": [
+    {
+     "text": "Flush,",
+     "start": 8.89,
+     "end": 9.23
+    },
+    {
+     "text": "and",
+     "start": 9.55,
+     "end": 9.65
+    },
+    {
+     "text": "the",
+     "start": 9.65,
+     "end": 9.75
+    },
+    {
+     "text": "tank",
+     "start": 9.75,
+     "end": 9.97
+    },
+    {
+     "text": "dumps",
+     "start": 9.97,
+     "end": 10.33
+    },
+    {
+     "text": "its",
+     "start": 10.33,
+     "end": 10.49
+    },
+    {
+     "text": "water",
+     "start": 10.49,
+     "end": 10.77
+    },
+    {
+     "text": "into",
+     "start": 10.77,
+     "end": 11.17
+    },
+    {
+     "text": "the",
+     "start": 11.17,
+     "end": 11.35
+    },
+    {
+     "text": "bowl.",
+     "start": 11.35,
+     "end": 11.53
+    }
+   ],
+   "emph": {
+    "tank": "cold",
+    "dumps": "cold"
+   }
+  },
+  {
+   "id": "spill",
+   "text": "The water spills over the hump and fills the pipe to the brim.",
+   "start": 11.9,
+   "end": 15.39,
+   "words": [
+    {
+     "text": "The",
+     "start": 11.9,
+     "end": 12.02
+    },
+    {
+     "text": "water",
+     "start": 12.02,
+     "end": 12.3
+    },
+    {
+     "text": "spills",
+     "start": 12.3,
+     "end": 12.72
+    },
+    {
+     "text": "over",
+     "start": 12.72,
+     "end": 13.26
+    },
+    {
+     "text": "the",
+     "start": 13.26,
+     "end": 13.44
+    },
+    {
+     "text": "hump",
+     "start": 13.44,
+     "end": 13.7
+    },
+    {
+     "text": "and",
+     "start": 13.7,
+     "end": 14.02
+    },
+    {
+     "text": "fills",
+     "start": 14.02,
+     "end": 14.32
+    },
+    {
+     "text": "the",
+     "start": 14.32,
+     "end": 14.6
+    },
+    {
+     "text": "pipe",
+     "start": 14.6,
+     "end": 14.8
+    },
+    {
+     "text": "to",
+     "start": 14.8,
+     "end": 15.02
+    },
+    {
+     "text": "the",
+     "start": 15.02,
+     "end": 15.14
+    },
+    {
+     "text": "brim.",
+     "start": 15.14,
+     "end": 15.32
+    }
+   ],
+   "emph": {
+    "spills over": "cold",
+    "to the brim": "cold"
+   }
+  },
+  {
+   "id": "drag",
+   "text": "Now the falling water drags the rest of the bowl along behind it.",
+   "start": 15.74,
+   "end": 19.21,
+   "words": [
+    {
+     "text": "Now",
+     "start": 15.74,
+     "end": 15.98
+    },
+    {
+     "text": "the",
+     "start": 15.98,
+     "end": 16.18
+    },
+    {
+     "text": "falling",
+     "start": 16.18,
+     "end": 16.44
+    },
+    {
+     "text": "water",
+     "start": 16.44,
+     "end": 16.82
+    },
+    {
+     "text": "drags",
+     "start": 16.82,
+     "end": 17.36
+    },
+    {
+     "text": "the",
+     "start": 17.36,
+     "end": 17.5
+    },
+    {
+     "text": "rest",
+     "start": 17.5,
+     "end": 17.68
+    },
+    {
+     "text": "of",
+     "start": 17.68,
+     "end": 17.86
+    },
+    {
+     "text": "the",
+     "start": 17.86,
+     "end": 17.96
+    },
+    {
+     "text": "bowl",
+     "start": 17.96,
+     "end": 18.26
+    },
+    {
+     "text": "along",
+     "start": 18.26,
+     "end": 18.72
+    },
+    {
+     "text": "behind",
+     "start": 18.72,
+     "end": 19.04
+    },
+    {
+     "text": "it.",
+     "start": 19.04,
+     "end": 19.18
+    }
+   ],
+   "emph": {
+    "drags": "accent"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "The bowl gets sucked empty.",
+   "start": 19.56,
+   "end": 20.83,
+   "words": [
+    {
+     "text": "The",
+     "start": 19.56,
+     "end": 19.68
+    },
+    {
+     "text": "bowl",
+     "start": 19.68,
+     "end": 19.86
+    },
+    {
+     "text": "gets",
+     "start": 19.86,
+     "end": 20.1
+    },
+    {
+     "text": "sucked",
+     "start": 20.1,
+     "end": 20.44
+    },
+    {
+     "text": "empty.",
+     "start": 20.44,
+     "end": 20.68
+    }
+   ],
+   "emph": {
+    "sucked empty": "accent"
+   }
+  },
+  {
+   "id": "siphon",
+   "text": "That's a siphon, like a hose emptying a fish tank.",
+   "start": 21.18,
+   "end": 23.86,
+   "words": [
+    {
+     "text": "That's",
+     "start": 21.18,
+     "end": 21.4
+    },
+    {
+     "text": "a",
+     "start": 21.4,
+     "end": 21.5
+    },
+    {
+     "text": "siphon,",
+     "start": 21.5,
+     "end": 21.98
+    },
+    {
+     "text": "like",
+     "start": 22.26,
+     "end": 22.46
+    },
+    {
+     "text": "a",
+     "start": 22.46,
+     "end": 22.6
+    },
+    {
+     "text": "hose",
+     "start": 22.6,
+     "end": 22.88
+    },
+    {
+     "text": "emptying",
+     "start": 22.88,
+     "end": 23.34
+    },
+    {
+     "text": "a",
+     "start": 23.34,
+     "end": 23.46
+    },
+    {
+     "text": "fish",
+     "start": 23.46,
+     "end": 23.6
+    },
+    {
+     "text": "tank.",
+     "start": 23.6,
+     "end": 23.84
+    }
+   ],
+   "emph": {
+    "siphon": "accent"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Then air sneaks into the pipe, breaks the pull, and you hear the gurgle.",
+   "start": 24.21,
+   "end": 28.15,
+   "words": [
+    {
+     "text": "Then",
+     "start": 24.21,
+     "end": 24.41
+    },
+    {
+     "text": "air",
+     "start": 24.41,
+     "end": 24.75
+    },
+    {
+     "text": "sneaks",
+     "start": 24.75,
+     "end": 25.13
+    },
+    {
+     "text": "into",
+     "start": 25.13,
+     "end": 25.29
+    },
+    {
+     "text": "the",
+     "start": 25.29,
+     "end": 25.43
+    },
+    {
+     "text": "pipe,",
+     "start": 25.43,
+     "end": 25.73
+    },
+    {
+     "text": "breaks",
+     "start": 26.05,
+     "end": 26.35
+    },
+    {
+     "text": "the",
+     "start": 26.35,
+     "end": 26.57
+    },
+    {
+     "text": "pull,",
+     "start": 26.57,
+     "end": 26.83
+    },
+    {
+     "text": "and",
+     "start": 27.23,
+     "end": 27.35
+    },
+    {
+     "text": "you",
+     "start": 27.35,
+     "end": 27.45
+    },
+    {
+     "text": "hear",
+     "start": 27.45,
+     "end": 27.63
+    },
+    {
+     "text": "the",
+     "start": 27.63,
+     "end": 27.79
+    },
+    {
+     "text": "gurgle.",
+     "start": 27.79,
+     "end": 28.13
+    }
+   ],
+   "emph": {
+    "air": "air",
+    "breaks the pull": "stop",
+    "gurgle": "air"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So next time you hear that gurgle, remember,",
+   "start": 28.5,
+   "end": 30.3,
+   "words": [
+    {
+     "text": "So",
+     "start": 28.5,
+     "end": 28.64
+    },
+    {
+     "text": "next",
+     "start": 28.64,
+     "end": 28.82
+    },
+    {
+     "text": "time",
+     "start": 28.82,
+     "end": 29.0
+    },
+    {
+     "text": "you",
+     "start": 29.0,
+     "end": 29.12
+    },
+    {
+     "text": "hear",
+     "start": 29.12,
+     "end": 29.24
+    },
+    {
+     "text": "that",
+     "start": 29.24,
+     "end": 29.44
+    },
+    {
+     "text": "gurgle,",
+     "start": 29.44,
+     "end": 29.82
+    },
+    {
+     "text": "remember,",
+     "start": 29.96,
+     "end": 30.06
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

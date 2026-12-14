@@ -1,0 +1,861 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Many",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "text": "toilets",
+    "start": 0.2,
+    "end": 0.58
+   }
+  ],
+  "start": 0.0,
+  "end": 0.58
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "don't",
+    "start": 0.58,
+    "end": 0.92
+   },
+   {
+    "text": "push",
+    "start": 0.92,
+    "end": 1.06,
+    "emph": "accent"
+   },
+   {
+    "text": "the",
+    "start": 1.06,
+    "end": 1.22
+   }
+  ],
+  "start": 0.58,
+  "end": 1.22
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "water",
+    "start": 1.22,
+    "end": 1.44
+   },
+   {
+    "text": "away",
+    "start": 1.44,
+    "end": 1.72
+   },
+   {
+    "text": "when",
+    "start": 1.72,
+    "end": 1.94
+   }
+  ],
+  "start": 1.22,
+  "end": 1.94
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "you",
+    "start": 1.94,
+    "end": 2.06
+   },
+   {
+    "text": "flush",
+    "start": 2.06,
+    "end": 2.32
+   }
+  ],
+  "start": 1.94,
+  "end": 2.52
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "The",
+    "start": 2.87,
+    "end": 2.99
+   },
+   {
+    "text": "bowl",
+    "start": 2.99,
+    "end": 3.25
+   },
+   {
+    "text": "drains",
+    "start": 3.25,
+    "end": 3.69
+   }
+  ],
+  "start": 2.87,
+  "end": 3.69
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "through",
+    "start": 3.69,
+    "end": 4.11
+   },
+   {
+    "text": "a",
+    "start": 4.11,
+    "end": 4.27
+   }
+  ],
+  "start": 3.69,
+  "end": 4.27
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "bent",
+    "start": 4.27,
+    "end": 4.45,
+    "emph": "accent"
+   },
+   {
+    "text": "pipe",
+    "start": 4.45,
+    "end": 4.75,
+    "emph": "accent"
+   },
+   {
+    "text": "with",
+    "start": 4.75,
+    "end": 5.05
+   }
+  ],
+  "start": 4.27,
+  "end": 5.05
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "a",
+    "start": 5.05,
+    "end": 5.19
+   },
+   {
+    "text": "hump",
+    "start": 5.19,
+    "end": 5.39,
+    "emph": "accent"
+   },
+   {
+    "text": "in",
+    "start": 5.39,
+    "end": 5.59
+   }
+  ],
+  "start": 5.05,
+  "end": 5.59
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "it",
+    "start": 5.59,
+    "end": 5.61
+   }
+  ],
+  "start": 5.59,
+  "end": 5.96
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "Still",
+    "start": 5.96,
+    "end": 6.18
+   },
+   {
+    "text": "water",
+    "start": 6.18,
+    "end": 6.44
+   }
+  ],
+  "start": 5.96,
+  "end": 6.44
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "can't",
+    "start": 6.44,
+    "end": 6.76,
+    "emph": "accent"
+   },
+   {
+    "text": "get",
+    "start": 6.76,
+    "end": 6.84,
+    "emph": "accent"
+   },
+   {
+    "text": "over",
+    "start": 6.84,
+    "end": 6.98,
+    "emph": "accent"
+   }
+  ],
+  "start": 6.44,
+  "end": 6.98
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "that",
+    "start": 6.98,
+    "end": 7.14
+   },
+   {
+    "text": "hump",
+    "start": 7.14,
+    "end": 7.34
+   }
+  ],
+  "start": 6.98,
+  "end": 7.5
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "so",
+    "start": 7.5,
+    "end": 7.58
+   },
+   {
+    "text": "it",
+    "start": 7.58,
+    "end": 7.7
+   },
+   {
+    "text": "just",
+    "start": 7.7,
+    "end": 7.84
+   }
+  ],
+  "start": 7.5,
+  "end": 7.84
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "sits",
+    "start": 7.84,
+    "end": 8.24
+   },
+   {
+    "text": "there",
+    "start": 8.24,
+    "end": 8.52
+   }
+  ],
+  "start": 7.84,
+  "end": 8.89
+ },
+ {
+  "line": "flush",
+  "words": [
+   {
+    "text": "Flush",
+    "start": 8.89,
+    "end": 9.23
+   }
+  ],
+  "start": 8.89,
+  "end": 9.55
+ },
+ {
+  "line": "flush",
+  "words": [
+   {
+    "text": "and",
+    "start": 9.55,
+    "end": 9.65
+   },
+   {
+    "text": "the",
+    "start": 9.65,
+    "end": 9.75
+   },
+   {
+    "text": "tank",
+    "start": 9.75,
+    "end": 9.97,
+    "emph": "cold"
+   }
+  ],
+  "start": 9.55,
+  "end": 9.97
+ },
+ {
+  "line": "flush",
+  "words": [
+   {
+    "text": "dumps",
+    "start": 9.97,
+    "end": 10.33,
+    "emph": "cold"
+   },
+   {
+    "text": "its",
+    "start": 10.33,
+    "end": 10.49
+   },
+   {
+    "text": "water",
+    "start": 10.49,
+    "end": 10.77
+   }
+  ],
+  "start": 9.97,
+  "end": 10.77
+ },
+ {
+  "line": "flush",
+  "words": [
+   {
+    "text": "into",
+    "start": 10.77,
+    "end": 11.17
+   },
+   {
+    "text": "the",
+    "start": 11.17,
+    "end": 11.35
+   },
+   {
+    "text": "bowl",
+    "start": 11.35,
+    "end": 11.53
+   }
+  ],
+  "start": 10.77,
+  "end": 11.9
+ },
+ {
+  "line": "spill",
+  "words": [
+   {
+    "text": "The",
+    "start": 11.9,
+    "end": 12.02
+   },
+   {
+    "text": "water",
+    "start": 12.02,
+    "end": 12.3
+   }
+  ],
+  "start": 11.9,
+  "end": 12.3
+ },
+ {
+  "line": "spill",
+  "words": [
+   {
+    "text": "spills",
+    "start": 12.3,
+    "end": 12.72,
+    "emph": "cold"
+   },
+   {
+    "text": "over",
+    "start": 12.72,
+    "end": 13.26,
+    "emph": "cold"
+   },
+   {
+    "text": "the",
+    "start": 13.26,
+    "end": 13.44
+   }
+  ],
+  "start": 12.3,
+  "end": 13.44
+ },
+ {
+  "line": "spill",
+  "words": [
+   {
+    "text": "hump",
+    "start": 13.44,
+    "end": 13.7
+   },
+   {
+    "text": "and",
+    "start": 13.7,
+    "end": 14.02
+   },
+   {
+    "text": "fills",
+    "start": 14.02,
+    "end": 14.32
+   }
+  ],
+  "start": 13.44,
+  "end": 14.32
+ },
+ {
+  "line": "spill",
+  "words": [
+   {
+    "text": "the",
+    "start": 14.32,
+    "end": 14.6
+   },
+   {
+    "text": "pipe",
+    "start": 14.6,
+    "end": 14.8
+   }
+  ],
+  "start": 14.32,
+  "end": 14.8
+ },
+ {
+  "line": "spill",
+  "words": [
+   {
+    "text": "to",
+    "start": 14.8,
+    "end": 15.02,
+    "emph": "cold"
+   },
+   {
+    "text": "the",
+    "start": 15.02,
+    "end": 15.14,
+    "emph": "cold"
+   },
+   {
+    "text": "brim",
+    "start": 15.14,
+    "end": 15.32,
+    "emph": "cold"
+   }
+  ],
+  "start": 14.8,
+  "end": 15.74
+ },
+ {
+  "line": "drag",
+  "words": [
+   {
+    "text": "Now",
+    "start": 15.74,
+    "end": 15.98
+   },
+   {
+    "text": "the",
+    "start": 15.98,
+    "end": 16.18
+   },
+   {
+    "text": "falling",
+    "start": 16.18,
+    "end": 16.44
+   }
+  ],
+  "start": 15.74,
+  "end": 16.44
+ },
+ {
+  "line": "drag",
+  "words": [
+   {
+    "text": "water",
+    "start": 16.44,
+    "end": 16.82
+   },
+   {
+    "text": "drags",
+    "start": 16.82,
+    "end": 17.36,
+    "emph": "accent"
+   },
+   {
+    "text": "the",
+    "start": 17.36,
+    "end": 17.5
+   }
+  ],
+  "start": 16.44,
+  "end": 17.5
+ },
+ {
+  "line": "drag",
+  "words": [
+   {
+    "text": "rest",
+    "start": 17.5,
+    "end": 17.68
+   },
+   {
+    "text": "of",
+    "start": 17.68,
+    "end": 17.86
+   },
+   {
+    "text": "the",
+    "start": 17.86,
+    "end": 17.96
+   }
+  ],
+  "start": 17.5,
+  "end": 17.96
+ },
+ {
+  "line": "drag",
+  "words": [
+   {
+    "text": "bowl",
+    "start": 17.96,
+    "end": 18.26
+   },
+   {
+    "text": "along",
+    "start": 18.26,
+    "end": 18.72
+   }
+  ],
+  "start": 17.96,
+  "end": 18.72
+ },
+ {
+  "line": "drag",
+  "words": [
+   {
+    "text": "behind",
+    "start": 18.72,
+    "end": 19.04
+   },
+   {
+    "text": "it",
+    "start": 19.04,
+    "end": 19.18
+   }
+  ],
+  "start": 18.72,
+  "end": 19.56
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "The",
+    "start": 19.56,
+    "end": 19.68
+   },
+   {
+    "text": "bowl",
+    "start": 19.68,
+    "end": 19.86
+   },
+   {
+    "text": "gets",
+    "start": 19.86,
+    "end": 20.1
+   }
+  ],
+  "start": 19.56,
+  "end": 20.1
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "sucked",
+    "start": 20.1,
+    "end": 20.44,
+    "emph": "accent"
+   },
+   {
+    "text": "empty",
+    "start": 20.44,
+    "end": 20.68,
+    "emph": "accent"
+   }
+  ],
+  "start": 20.1,
+  "end": 20.88
+ },
+ {
+  "line": "siphon",
+  "words": [
+   {
+    "text": "That's",
+    "start": 21.18,
+    "end": 21.4
+   },
+   {
+    "text": "a",
+    "start": 21.4,
+    "end": 21.5
+   },
+   {
+    "text": "siphon",
+    "start": 21.5,
+    "end": 21.98,
+    "emph": "accent"
+   }
+  ],
+  "start": 21.18,
+  "end": 22.26
+ },
+ {
+  "line": "siphon",
+  "words": [
+   {
+    "text": "like",
+    "start": 22.26,
+    "end": 22.46
+   },
+   {
+    "text": "a",
+    "start": 22.46,
+    "end": 22.6
+   },
+   {
+    "text": "hose",
+    "start": 22.6,
+    "end": 22.88
+   }
+  ],
+  "start": 22.26,
+  "end": 22.88
+ },
+ {
+  "line": "siphon",
+  "words": [
+   {
+    "text": "emptying",
+    "start": 22.88,
+    "end": 23.34
+   },
+   {
+    "text": "a",
+    "start": 23.34,
+    "end": 23.46
+   },
+   {
+    "text": "fish",
+    "start": 23.46,
+    "end": 23.6
+   }
+  ],
+  "start": 22.88,
+  "end": 23.6
+ },
+ {
+  "line": "siphon",
+  "words": [
+   {
+    "text": "tank",
+    "start": 23.6,
+    "end": 23.84
+   }
+  ],
+  "start": 23.6,
+  "end": 24.21
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Then",
+    "start": 24.21,
+    "end": 24.41
+   },
+   {
+    "text": "air",
+    "start": 24.41,
+    "end": 24.75,
+    "emph": "air"
+   },
+   {
+    "text": "sneaks",
+    "start": 24.75,
+    "end": 25.13
+   }
+  ],
+  "start": 24.21,
+  "end": 25.13
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "into",
+    "start": 25.13,
+    "end": 25.29
+   },
+   {
+    "text": "the",
+    "start": 25.29,
+    "end": 25.43
+   },
+   {
+    "text": "pipe",
+    "start": 25.43,
+    "end": 25.73
+   }
+  ],
+  "start": 25.13,
+  "end": 26.05
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "breaks",
+    "start": 26.05,
+    "end": 26.35,
+    "emph": "stop"
+   },
+   {
+    "text": "the",
+    "start": 26.35,
+    "end": 26.57,
+    "emph": "stop"
+   },
+   {
+    "text": "pull",
+    "start": 26.57,
+    "end": 26.83,
+    "emph": "stop"
+   }
+  ],
+  "start": 26.05,
+  "end": 27.23
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "and",
+    "start": 27.23,
+    "end": 27.35
+   },
+   {
+    "text": "you",
+    "start": 27.35,
+    "end": 27.45
+   },
+   {
+    "text": "hear",
+    "start": 27.45,
+    "end": 27.63
+   }
+  ],
+  "start": 27.23,
+  "end": 27.63
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "the",
+    "start": 27.63,
+    "end": 27.79
+   },
+   {
+    "text": "gurgle",
+    "start": 27.79,
+    "end": 28.13,
+    "emph": "air"
+   }
+  ],
+  "start": 27.63,
+  "end": 28.5
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 28.5,
+    "end": 28.64
+   },
+   {
+    "text": "next",
+    "start": 28.64,
+    "end": 28.82
+   },
+   {
+    "text": "time",
+    "start": 28.82,
+    "end": 29.0
+   }
+  ],
+  "start": 28.5,
+  "end": 29.0
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you",
+    "start": 29.0,
+    "end": 29.12
+   },
+   {
+    "text": "hear",
+    "start": 29.12,
+    "end": 29.24
+   },
+   {
+    "text": "that",
+    "start": 29.24,
+    "end": 29.44
+   }
+  ],
+  "start": 29.0,
+  "end": 29.44
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "gurgle",
+    "start": 29.44,
+    "end": 29.82
+   }
+  ],
+  "start": 29.44,
+  "end": 29.96
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "remember",
+    "start": 29.96,
+    "end": 30.06
+   }
+  ],
+  "start": 29.96,
+  "end": 30.31
+ }
+]
