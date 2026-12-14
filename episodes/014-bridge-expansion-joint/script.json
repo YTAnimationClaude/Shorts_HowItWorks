@@ -1,0 +1,20 @@
+{
+  "id": "014-bridge-expansion-joint",
+  "title": "Why bridges have metal teeth",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.35,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "That bridge isn't the same length in summer and winter.", "emph": { "same length": "accent" } },
+    { "id": "part",    "text": "Its steel deck grows longer in the heat and shorter in the cold.", "emph": { "steel deck": "accent", "longer": "hot", "shorter": "cold" } },
+    { "id": "problem", "text": "On a long bridge, the end moves more than a hand's width.", "emph": { "hand's width": "accent" } },
+    { "id": "gap",     "text": "Leave a plain gap, and in winter your tires drop into it.", "emph": { "plain gap": "accent", "winter": "cold", "drop into it": "stop" } },
+    { "id": "teeth",   "text": "So both sides get steel teeth, meshed like the fingers of two hands.", "emph": { "steel teeth": "air", "meshed": "accent" } },
+    { "id": "summer",  "text": "When it's hot, the deck pushes its teeth in deep.", "emph": { "hot": "hot", "in deep": "accent" } },
+    { "id": "winter",  "text": "When it's cold, they slide back out, but still overlap.", "emph": { "cold": "cold", "still overlap": "go" } },
+    { "id": "payoff",  "text": "Your tires never drop into a gap.", "emph": { "never": "go" } },
+    { "id": "twist",   "text": "Weld the gap shut, and summer heat would crack the road.", "emph": { "weld": "stop", "crack": "stop" } },
+    { "id": "loop",    "text": "So the next time you bump over those teeth,", "gap_after": 0.0 }
+  ]
+}
