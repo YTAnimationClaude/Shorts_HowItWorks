@@ -1,0 +1,11 @@
+{
+  "title": "Your receipt was printed without ink",
+  "description": "A shop receipt is printed with no ink at all. The paper has a coating that turns black where it gets hot, and a row of tiny heaters in the printer flicks on for an instant under each dot as a rubber roller pulls the paper past.",
+  "hashtags": ["#howitworks", "#engineering", "#printer"],
+  "sources": [
+    "Wikipedia, \"Thermal paper\" (paper coated with a leuco dye and a developer; heating above a threshold melts them together and the dye turns dark; heat or friction can darken it) — https://en.wikipedia.org/wiki/Thermal_paper",
+    "Wikipedia, \"Thermal printing\" (direct thermal printers: a print head with a line of small resistive heating elements; a rubber platen roller presses the paper against the head and feeds it; each element heats briefly to darken one dot) — https://en.wikipedia.org/wiki/Thermal_printing"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Thermal paper\" and \"Thermal printing\". Simplified: a real receipt printer has a few hundred heaters across the paper (often 8 per millimeter), drawn here as 40 large ones; the paper is drawn far thicker than real; the heater line sits on a ceramic strip pressed against the paper by springs, and its timing is set by a chip, not shown.",
+  "thumbnail": { "cue": "hook:printed", "offset": 0.0 }
+}

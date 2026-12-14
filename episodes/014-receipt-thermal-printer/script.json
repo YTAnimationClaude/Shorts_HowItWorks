@@ -1,0 +1,86 @@
+{
+  "id": "014-receipt-thermal-printer",
+  "title": "Your receipt was printed without ink",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.25,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Your shop receipt wasn't printed with any ink.",
+      "emph": {
+        "wasn't": "stop",
+        "ink": "accent"
+      }
+    },
+    {
+      "id": "part",
+      "text": "The paper has a thin coating that turns black when it gets hot.",
+      "emph": {
+        "coating": "accent",
+        "black": "accent",
+        "hot": "hot"
+      }
+    },
+    {
+      "id": "problem",
+      "text": "But the rest of the paper has to stay white.",
+      "emph": {
+        "white": "go"
+      }
+    },
+    {
+      "id": "heaters",
+      "text": "So the printer has a row of tiny heaters, hundreds of them.",
+      "emph": {
+        "heaters": "hot",
+        "hundreds": "accent"
+      }
+    },
+    {
+      "id": "roller",
+      "text": "A rubber roller presses the paper onto them and pulls it along.",
+      "emph": {
+        "roller": "accent",
+        "pulls": "go"
+      }
+    },
+    {
+      "id": "flick",
+      "text": "Each heater flicks on for an instant, and one dot turns black.",
+      "emph": {
+        "flicks": "hot",
+        "dot": "accent"
+      }
+    },
+    {
+      "id": "lines",
+      "text": "Line by line, the dots build your letters.",
+      "emph": {
+        "letters": "accent"
+      }
+    },
+    {
+      "id": "payoff",
+      "text": "No ink. Just heat.",
+      "emph": {
+        "no": "stop",
+        "heat": "hot"
+      }
+    },
+    {
+      "id": "twist",
+      "text": "That's why a scratch or a hot car turns the paper black too.",
+      "emph": {
+        "scratch": "accent",
+        "hot car": "hot"
+      }
+    },
+    {
+      "id": "loop",
+      "text": "So every time you pay at the checkout,",
+      "gap_after": 0.0
+    }
+  ]
+}
