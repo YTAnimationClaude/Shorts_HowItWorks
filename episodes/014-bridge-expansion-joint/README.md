@@ -58,7 +58,9 @@ Made by the automatic Idea Board worker (automatic keep, 2026-12-14): no reviewe
   in the heat. (Some short "integral" bridges are built without joints on purpose; they are designed to flex.)
 
 ## QA record
+- Final (ElevenLabs Tyler, one take, every line heard word-for-word): ALL AUTOMATED CHECKS PASSED — 33.73 s, 107 words,
+  190 wpm, -14.8 LUFS / -2.2 dBTP, 44/44 caption cards in sync, speech in mix 100 %.
 - Draft (free voice): ALL AUTOMATED CHECKS PASSED — 33.63 s, 107 words, 191 wpm, -14.0 LUFS / -2.0 dBTP, 44/44
   caption cards in sync, speech in mix 99.1 %.
-- Frames looked at: stills every 0.5 s while building, plus re-checks of the gap, overlap and loop shots (no reviewer:
-  automatic flow).
+- Frames looked at: stills every 0.5 s while building, plus re-checks of the gap, overlap and loop shots; draft and final contact
+  sheets and the thumbnail (no reviewer: automatic flow).
