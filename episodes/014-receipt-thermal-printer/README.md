@@ -68,7 +68,7 @@ seamless.
 - The hot-car darkening is shown as one patch; in a hot car the whole receipt greys.
 
 ## QA record
-- Automated checks: …
-- Voice: …
+- Automated checks: ALL AUTOMATED CHECKS PASSED (final, Tyler): 30.47 s, 196.9 wpm, 100 words, -14.2 LUFS / -1.8 dBTP, 39/39 captions in sync, loop diff 0.94, speech heard 100%
+- Voice: one ElevenLabs take (Tyler, 495 characters), every line heard word-for-word; take on branch `voice/014-receipt-thermal-printer`
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: …
+- Frames looked at: stills while building, the draft contact sheets before the paid take (one fix round: hot-car glow lighter, opening shot wider), a final contact sheet (one frame a second) and the thumbnail

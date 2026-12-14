@@ -369,7 +369,7 @@ export default {
     overlay.label({ text: 'Roller', anchor: () => v3(CUT_X, -0.11, ZR - 0.05), at: [790, 1080], from: cue('roller:roller') - 0.1, to: T.front2 - 0.12 });
 
     // ------------------------------------------------------------------ camera
-    const O0 = { center: [0, 0.12, -0.25], width: 3.75, az: -26, el: 13 };
+    const O0 = { center: [0, 0.16, -0.25], width: 4.0, az: -26, el: 13 };
     const STRIP = { center: [0, 0.98, -0.05], width: 2.05, az: -14, el: 7 };
     const sd = (cy, cz, w, az, el) => ({ center: [CUT_X, cy, cz], width: w, az, el });
     const shots = [
@@ -516,7 +516,7 @@ export default {
         nailMat.opacity = na; nail.visible = na > 0.01;
         const wa = over ? window01(t, cue('twist:hot') - 0.1, cue('twist:black') + 0.35, 0.2, 0.35) : 0;
         wash.position.set(xPatch, S - qPatch, PT + 0.005);
-        washMat.opacity = 0.42 * wa; wash.visible = wa > 0.01;
+        washMat.opacity = 0.3 * wa; wash.visible = wa > 0.01;
         washMat.color.copy(col(C.hot).multiplyScalar(1.6 * (1 + 0.4 * pulse(t, cue('twist:car') + 0.12, 0.45)))); }
     }
 
