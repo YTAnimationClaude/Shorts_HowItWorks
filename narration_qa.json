@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "That bridge isn't the same length in summer and winter.",
+  "heard": "That bridge isn't the same length in summer and winter.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Its steel deck grows longer in the heat and shorter in the cold.",
+  "heard": "Its steel deck grows longer in the heat and shorter in the cold.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "On a long bridge, the end moves more than a hand's width.",
+  "heard": "On a long bridge, the end moves more than a hand's width.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "gap",
+  "script": "Leave a plain gap, and in winter your tires drop into it.",
+  "heard": "Leave a plain gap, and in winter your tires drop into it.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "teeth",
+  "script": "So both sides get steel teeth, meshed like the fingers of two hands.",
+  "heard": "So both sides get steel teeth, meshed like the fingers of two hands.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "summer",
+  "script": "When it's hot, the deck pushes its teeth in deep.",
+  "heard": "When it's hot, the deck pushes its teeth in deep.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "winter",
+  "script": "When it's cold, they slide back out, but still overlap.",
+  "heard": "When it's cold, they slide back out, but still overlap.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Your tires never drop into a gap.",
+  "heard": "Your tires never drop into a gap.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Weld the gap shut, and summer heat would crack the road.",
+  "heard": "Weld the gap shut, and summer heat would crack the road.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So the next time you bump over those teeth,",
+  "heard": "So the next time you bump over those teeth,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

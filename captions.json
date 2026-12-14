@@ -1,0 +1,878 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "That",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "text": "bridge",
+    "start": 0.18,
+    "end": 0.46
+   }
+  ],
+  "start": 0.0,
+  "end": 0.46
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "isn't",
+    "start": 0.46,
+    "end": 0.92
+   },
+   {
+    "text": "the",
+    "start": 0.92,
+    "end": 1.06
+   }
+  ],
+  "start": 0.46,
+  "end": 1.06
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "same",
+    "start": 1.06,
+    "end": 1.3,
+    "emph": "accent"
+   },
+   {
+    "text": "length",
+    "start": 1.3,
+    "end": 1.62,
+    "emph": "accent"
+   },
+   {
+    "text": "in",
+    "start": 1.62,
+    "end": 1.94
+   }
+  ],
+  "start": 1.06,
+  "end": 1.94
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "summer",
+    "start": 1.94,
+    "end": 2.18
+   },
+   {
+    "text": "and",
+    "start": 2.18,
+    "end": 2.38
+   }
+  ],
+  "start": 1.94,
+  "end": 2.38
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "winter",
+    "start": 2.38,
+    "end": 2.58
+   }
+  ],
+  "start": 2.38,
+  "end": 2.78
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Its",
+    "start": 3.14,
+    "end": 3.32
+   },
+   {
+    "text": "steel",
+    "start": 3.32,
+    "end": 3.62,
+    "emph": "accent"
+   },
+   {
+    "text": "deck",
+    "start": 3.62,
+    "end": 3.88,
+    "emph": "accent"
+   }
+  ],
+  "start": 3.14,
+  "end": 3.88
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "grows",
+    "start": 3.88,
+    "end": 4.12
+   },
+   {
+    "text": "longer",
+    "start": 4.12,
+    "end": 4.42,
+    "emph": "hot"
+   },
+   {
+    "text": "in",
+    "start": 4.42,
+    "end": 4.66
+   }
+  ],
+  "start": 3.88,
+  "end": 4.66
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "the",
+    "start": 4.66,
+    "end": 4.76
+   },
+   {
+    "text": "heat",
+    "start": 4.76,
+    "end": 5.04
+   },
+   {
+    "text": "and",
+    "start": 5.04,
+    "end": 5.64
+   }
+  ],
+  "start": 4.66,
+  "end": 5.64
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "shorter",
+    "start": 5.64,
+    "end": 5.88,
+    "emph": "cold"
+   },
+   {
+    "text": "in",
+    "start": 5.88,
+    "end": 6.1
+   },
+   {
+    "text": "the",
+    "start": 6.1,
+    "end": 6.22
+   }
+  ],
+  "start": 5.64,
+  "end": 6.22
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "cold",
+    "start": 6.22,
+    "end": 6.42
+   }
+  ],
+  "start": 6.22,
+  "end": 6.83
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "On",
+    "start": 6.83,
+    "end": 6.95
+   },
+   {
+    "text": "a",
+    "start": 6.95,
+    "end": 7.07
+   },
+   {
+    "text": "long",
+    "start": 7.07,
+    "end": 7.25
+   }
+  ],
+  "start": 6.83,
+  "end": 7.25
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "bridge",
+    "start": 7.25,
+    "end": 7.63
+   }
+  ],
+  "start": 7.25,
+  "end": 8.05
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "the",
+    "start": 8.05,
+    "end": 8.13
+   },
+   {
+    "text": "end",
+    "start": 8.13,
+    "end": 8.53
+   },
+   {
+    "text": "moves",
+    "start": 8.53,
+    "end": 8.89
+   }
+  ],
+  "start": 8.05,
+  "end": 8.89
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "more",
+    "start": 8.89,
+    "end": 9.23
+   },
+   {
+    "text": "than",
+    "start": 9.23,
+    "end": 9.51
+   },
+   {
+    "text": "a",
+    "start": 9.51,
+    "end": 9.65
+   }
+  ],
+  "start": 8.89,
+  "end": 9.65
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "hand's",
+    "start": 9.65,
+    "end": 10.05,
+    "emph": "accent"
+   },
+   {
+    "text": "width",
+    "start": 10.05,
+    "end": 10.23,
+    "emph": "accent"
+   }
+  ],
+  "start": 9.65,
+  "end": 10.6
+ },
+ {
+  "line": "gap",
+  "words": [
+   {
+    "text": "Leave",
+    "start": 10.6,
+    "end": 10.76
+   },
+   {
+    "text": "a",
+    "start": 10.76,
+    "end": 10.9
+   }
+  ],
+  "start": 10.6,
+  "end": 10.9
+ },
+ {
+  "line": "gap",
+  "words": [
+   {
+    "text": "plain",
+    "start": 10.9,
+    "end": 11.14,
+    "emph": "accent"
+   },
+   {
+    "text": "gap",
+    "start": 11.14,
+    "end": 11.52,
+    "emph": "accent"
+   }
+  ],
+  "start": 10.9,
+  "end": 11.84
+ },
+ {
+  "line": "gap",
+  "words": [
+   {
+    "text": "and",
+    "start": 11.84,
+    "end": 12.0
+   },
+   {
+    "text": "in",
+    "start": 12.0,
+    "end": 12.12
+   },
+   {
+    "text": "winter",
+    "start": 12.12,
+    "end": 12.48,
+    "emph": "cold"
+   }
+  ],
+  "start": 11.84,
+  "end": 12.48
+ },
+ {
+  "line": "gap",
+  "words": [
+   {
+    "text": "your",
+    "start": 12.48,
+    "end": 12.84
+   },
+   {
+    "text": "tires",
+    "start": 12.84,
+    "end": 13.24
+   }
+  ],
+  "start": 12.48,
+  "end": 13.24
+ },
+ {
+  "line": "gap",
+  "words": [
+   {
+    "text": "drop",
+    "start": 13.24,
+    "end": 13.54,
+    "emph": "stop"
+   },
+   {
+    "text": "into",
+    "start": 13.54,
+    "end": 13.8,
+    "emph": "stop"
+   },
+   {
+    "text": "it",
+    "start": 13.8,
+    "end": 13.88,
+    "emph": "stop"
+   }
+  ],
+  "start": 13.24,
+  "end": 14.26
+ },
+ {
+  "line": "teeth",
+  "words": [
+   {
+    "text": "So",
+    "start": 14.26,
+    "end": 14.42
+   },
+   {
+    "text": "both",
+    "start": 14.42,
+    "end": 14.68
+   },
+   {
+    "text": "sides",
+    "start": 14.68,
+    "end": 15.02
+   }
+  ],
+  "start": 14.26,
+  "end": 15.02
+ },
+ {
+  "line": "teeth",
+  "words": [
+   {
+    "text": "get",
+    "start": 15.02,
+    "end": 15.26
+   },
+   {
+    "text": "steel",
+    "start": 15.26,
+    "end": 15.64,
+    "emph": "air"
+   },
+   {
+    "text": "teeth",
+    "start": 15.64,
+    "end": 16.06,
+    "emph": "air"
+   }
+  ],
+  "start": 15.02,
+  "end": 16.48
+ },
+ {
+  "line": "teeth",
+  "words": [
+   {
+    "text": "meshed",
+    "start": 16.48,
+    "end": 16.96,
+    "emph": "accent"
+   },
+   {
+    "text": "like",
+    "start": 16.96,
+    "end": 17.06
+   },
+   {
+    "text": "the",
+    "start": 17.06,
+    "end": 17.22
+   }
+  ],
+  "start": 16.48,
+  "end": 17.22
+ },
+ {
+  "line": "teeth",
+  "words": [
+   {
+    "text": "fingers",
+    "start": 17.22,
+    "end": 17.52
+   },
+   {
+    "text": "of",
+    "start": 17.52,
+    "end": 17.78
+   },
+   {
+    "text": "two",
+    "start": 17.78,
+    "end": 18.1
+   }
+  ],
+  "start": 17.22,
+  "end": 18.1
+ },
+ {
+  "line": "teeth",
+  "words": [
+   {
+    "text": "hands",
+    "start": 18.1,
+    "end": 18.48
+   }
+  ],
+  "start": 18.1,
+  "end": 18.68
+ },
+ {
+  "line": "summer",
+  "words": [
+   {
+    "text": "When",
+    "start": 19.03,
+    "end": 19.15
+   },
+   {
+    "text": "it's",
+    "start": 19.15,
+    "end": 19.37
+   },
+   {
+    "text": "hot",
+    "start": 19.37,
+    "end": 19.55,
+    "emph": "hot"
+   }
+  ],
+  "start": 19.03,
+  "end": 19.75
+ },
+ {
+  "line": "summer",
+  "words": [
+   {
+    "text": "the",
+    "start": 20.05,
+    "end": 20.15
+   },
+   {
+    "text": "deck",
+    "start": 20.15,
+    "end": 20.39
+   },
+   {
+    "text": "pushes",
+    "start": 20.39,
+    "end": 20.87
+   }
+  ],
+  "start": 20.05,
+  "end": 20.87
+ },
+ {
+  "line": "summer",
+  "words": [
+   {
+    "text": "its",
+    "start": 20.87,
+    "end": 21.11
+   },
+   {
+    "text": "teeth",
+    "start": 21.11,
+    "end": 21.37
+   }
+  ],
+  "start": 20.87,
+  "end": 21.37
+ },
+ {
+  "line": "summer",
+  "words": [
+   {
+    "text": "in",
+    "start": 21.37,
+    "end": 21.73,
+    "emph": "accent"
+   },
+   {
+    "text": "deep",
+    "start": 21.73,
+    "end": 22.11,
+    "emph": "accent"
+   }
+  ],
+  "start": 21.37,
+  "end": 22.31
+ },
+ {
+  "line": "winter",
+  "words": [
+   {
+    "text": "When",
+    "start": 22.61,
+    "end": 22.73
+   },
+   {
+    "text": "it's",
+    "start": 22.73,
+    "end": 22.97
+   },
+   {
+    "text": "cold",
+    "start": 22.97,
+    "end": 23.21,
+    "emph": "cold"
+   }
+  ],
+  "start": 22.61,
+  "end": 23.39
+ },
+ {
+  "line": "winter",
+  "words": [
+   {
+    "text": "they",
+    "start": 23.39,
+    "end": 23.49
+   },
+   {
+    "text": "slide",
+    "start": 23.49,
+    "end": 23.81
+   },
+   {
+    "text": "back",
+    "start": 23.81,
+    "end": 24.05
+   }
+  ],
+  "start": 23.39,
+  "end": 24.05
+ },
+ {
+  "line": "winter",
+  "words": [
+   {
+    "text": "out",
+    "start": 24.05,
+    "end": 24.43
+   }
+  ],
+  "start": 24.05,
+  "end": 24.75
+ },
+ {
+  "line": "winter",
+  "words": [
+   {
+    "text": "but",
+    "start": 24.75,
+    "end": 24.97
+   },
+   {
+    "text": "still",
+    "start": 24.97,
+    "end": 25.21,
+    "emph": "go"
+   }
+  ],
+  "start": 24.75,
+  "end": 25.21
+ },
+ {
+  "line": "winter",
+  "words": [
+   {
+    "text": "overlap",
+    "start": 25.21,
+    "end": 25.57,
+    "emph": "go"
+   }
+  ],
+  "start": 25.21,
+  "end": 25.77
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Your",
+    "start": 26.09,
+    "end": 26.21
+   },
+   {
+    "text": "tires",
+    "start": 26.21,
+    "end": 26.53
+   },
+   {
+    "text": "never",
+    "start": 26.53,
+    "end": 26.85,
+    "emph": "go"
+   }
+  ],
+  "start": 26.09,
+  "end": 26.85
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "drop",
+    "start": 26.85,
+    "end": 27.17
+   },
+   {
+    "text": "into",
+    "start": 27.17,
+    "end": 27.51
+   },
+   {
+    "text": "a",
+    "start": 27.51,
+    "end": 27.69
+   }
+  ],
+  "start": 26.85,
+  "end": 27.69
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "gap",
+    "start": 27.69,
+    "end": 27.91
+   }
+  ],
+  "start": 27.69,
+  "end": 28.32
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Weld",
+    "start": 28.32,
+    "end": 28.5,
+    "emph": "stop"
+   },
+   {
+    "text": "the",
+    "start": 28.5,
+    "end": 28.66
+   },
+   {
+    "text": "gap",
+    "start": 28.66,
+    "end": 28.86
+   }
+  ],
+  "start": 28.32,
+  "end": 28.86
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "shut",
+    "start": 28.86,
+    "end": 29.26
+   }
+  ],
+  "start": 28.86,
+  "end": 29.6
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "and",
+    "start": 29.6,
+    "end": 29.68
+   },
+   {
+    "text": "summer",
+    "start": 29.68,
+    "end": 30.0
+   },
+   {
+    "text": "heat",
+    "start": 30.0,
+    "end": 30.26
+   }
+  ],
+  "start": 29.6,
+  "end": 30.26
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "would",
+    "start": 30.26,
+    "end": 30.46
+   },
+   {
+    "text": "crack",
+    "start": 30.46,
+    "end": 30.76,
+    "emph": "stop"
+   },
+   {
+    "text": "the",
+    "start": 30.76,
+    "end": 30.96
+   }
+  ],
+  "start": 30.26,
+  "end": 30.96
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "road",
+    "start": 30.96,
+    "end": 31.16
+   }
+  ],
+  "start": 30.96,
+  "end": 31.59
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 31.59,
+    "end": 31.87
+   },
+   {
+    "text": "the",
+    "start": 31.87,
+    "end": 32.21
+   },
+   {
+    "text": "next",
+    "start": 32.21,
+    "end": 32.37
+   }
+  ],
+  "start": 31.59,
+  "end": 32.37
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "time",
+    "start": 32.37,
+    "end": 32.55
+   },
+   {
+    "text": "you",
+    "start": 32.55,
+    "end": 32.75
+   },
+   {
+    "text": "bump",
+    "start": 32.75,
+    "end": 32.93
+   }
+  ],
+  "start": 32.37,
+  "end": 32.93
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "over",
+    "start": 32.93,
+    "end": 33.17
+   },
+   {
+    "text": "those",
+    "start": 33.17,
+    "end": 33.41
+   },
+   {
+    "text": "teeth",
+    "start": 33.41,
+    "end": 33.65
+   }
+  ],
+  "start": 32.93,
+  "end": 33.9
+ }
+]

@@ -1,0 +1,790 @@
+{
+ "episode": "014-bridge-expansion-joint",
+ "fps": 30,
+ "frames": 1012,
+ "duration": 33.733333333333334,
+ "words": 107,
+ "wpm": 190.3,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.79,
+  "hook:that": 0.0,
+  "hook:bridge": 0.18,
+  "hook:isn't": 0.46,
+  "hook:the": 0.92,
+  "hook:same": 1.06,
+  "hook:length": 1.3,
+  "hook:in": 1.62,
+  "hook:summer": 1.94,
+  "hook:and": 2.18,
+  "hook:winter": 2.38,
+  "part": 3.14,
+  "part.end": 6.48,
+  "part:its": 3.14,
+  "part:steel": 3.32,
+  "part:deck": 3.62,
+  "part:grows": 3.88,
+  "part:longer": 4.12,
+  "part:in": 4.42,
+  "part:the": 4.66,
+  "part:heat": 4.76,
+  "part:and": 5.04,
+  "part:shorter": 5.64,
+  "part:in#2": 5.88,
+  "part:the#2": 6.1,
+  "part:cold": 6.22,
+  "problem": 6.83,
+  "problem.end": 10.25,
+  "problem:on": 6.83,
+  "problem:a": 6.95,
+  "problem:long": 7.07,
+  "problem:bridge": 7.25,
+  "problem:the": 8.05,
+  "problem:end": 8.13,
+  "problem:moves": 8.53,
+  "problem:more": 8.89,
+  "problem:than": 9.23,
+  "problem:a#2": 9.51,
+  "problem:hand's": 9.65,
+  "problem:width": 10.05,
+  "gap": 10.6,
+  "gap.end": 13.91,
+  "gap:leave": 10.6,
+  "gap:a": 10.76,
+  "gap:plain": 10.9,
+  "gap:gap": 11.14,
+  "gap:and": 11.84,
+  "gap:in": 12.0,
+  "gap:winter": 12.12,
+  "gap:your": 12.48,
+  "gap:tires": 12.84,
+  "gap:drop": 13.24,
+  "gap:into": 13.54,
+  "gap:it": 13.8,
+  "teeth": 14.26,
+  "teeth.end": 18.68,
+  "teeth:so": 14.26,
+  "teeth:both": 14.42,
+  "teeth:sides": 14.68,
+  "teeth:get": 15.02,
+  "teeth:steel": 15.26,
+  "teeth:teeth": 15.64,
+  "teeth:meshed": 16.48,
+  "teeth:like": 16.96,
+  "teeth:the": 17.06,
+  "teeth:fingers": 17.22,
+  "teeth:of": 17.52,
+  "teeth:two": 17.78,
+  "teeth:hands": 18.1,
+  "summer": 19.03,
+  "summer.end": 22.26,
+  "summer:when": 19.03,
+  "summer:it's": 19.15,
+  "summer:hot": 19.37,
+  "summer:the": 20.05,
+  "summer:deck": 20.15,
+  "summer:pushes": 20.39,
+  "summer:its": 20.87,
+  "summer:teeth": 21.11,
+  "summer:in": 21.37,
+  "summer:deep": 21.73,
+  "winter": 22.61,
+  "winter.end": 25.74,
+  "winter:when": 22.61,
+  "winter:it's": 22.73,
+  "winter:cold": 22.97,
+  "winter:they": 23.39,
+  "winter:slide": 23.49,
+  "winter:back": 23.81,
+  "winter:out": 24.05,
+  "winter:but": 24.75,
+  "winter:still": 24.97,
+  "winter:overlap": 25.21,
+  "payoff": 26.09,
+  "payoff.end": 27.97,
+  "payoff:your": 26.09,
+  "payoff:tires": 26.21,
+  "payoff:never": 26.53,
+  "payoff:drop": 26.85,
+  "payoff:into": 27.17,
+  "payoff:a": 27.51,
+  "payoff:gap": 27.69,
+  "twist": 28.32,
+  "twist.end": 31.24,
+  "twist:weld": 28.32,
+  "twist:the": 28.5,
+  "twist:gap": 28.66,
+  "twist:shut": 28.86,
+  "twist:and": 29.6,
+  "twist:summer": 29.68,
+  "twist:heat": 30.0,
+  "twist:would": 30.26,
+  "twist:crack": 30.46,
+  "twist:the#2": 30.76,
+  "twist:road": 30.96,
+  "loop": 31.59,
+  "loop.end": 33.73,
+  "loop:so": 31.59,
+  "loop:the": 31.87,
+  "loop:next": 32.21,
+  "loop:time": 32.37,
+  "loop:you": 32.55,
+  "loop:bump": 32.75,
+  "loop:over": 32.93,
+  "loop:those": 33.17,
+  "loop:teeth": 33.41
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "That bridge isn't the same length in summer and winter.",
+   "start": 0.0,
+   "end": 2.79,
+   "words": [
+    {
+     "text": "That",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "text": "bridge",
+     "start": 0.18,
+     "end": 0.46
+    },
+    {
+     "text": "isn't",
+     "start": 0.46,
+     "end": 0.92
+    },
+    {
+     "text": "the",
+     "start": 0.92,
+     "end": 1.06
+    },
+    {
+     "text": "same",
+     "start": 1.06,
+     "end": 1.3
+    },
+    {
+     "text": "length",
+     "start": 1.3,
+     "end": 1.62
+    },
+    {
+     "text": "in",
+     "start": 1.62,
+     "end": 1.94
+    },
+    {
+     "text": "summer",
+     "start": 1.94,
+     "end": 2.18
+    },
+    {
+     "text": "and",
+     "start": 2.18,
+     "end": 2.38
+    },
+    {
+     "text": "winter.",
+     "start": 2.38,
+     "end": 2.58
+    }
+   ],
+   "emph": {
+    "same length": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Its steel deck grows longer in the heat and shorter in the cold.",
+   "start": 3.14,
+   "end": 6.48,
+   "words": [
+    {
+     "text": "Its",
+     "start": 3.14,
+     "end": 3.32
+    },
+    {
+     "text": "steel",
+     "start": 3.32,
+     "end": 3.62
+    },
+    {
+     "text": "deck",
+     "start": 3.62,
+     "end": 3.88
+    },
+    {
+     "text": "grows",
+     "start": 3.88,
+     "end": 4.12
+    },
+    {
+     "text": "longer",
+     "start": 4.12,
+     "end": 4.42
+    },
+    {
+     "text": "in",
+     "start": 4.42,
+     "end": 4.66
+    },
+    {
+     "text": "the",
+     "start": 4.66,
+     "end": 4.76
+    },
+    {
+     "text": "heat",
+     "start": 4.76,
+     "end": 5.04
+    },
+    {
+     "text": "and",
+     "start": 5.04,
+     "end": 5.64
+    },
+    {
+     "text": "shorter",
+     "start": 5.64,
+     "end": 5.88
+    },
+    {
+     "text": "in",
+     "start": 5.88,
+     "end": 6.1
+    },
+    {
+     "text": "the",
+     "start": 6.1,
+     "end": 6.22
+    },
+    {
+     "text": "cold.",
+     "start": 6.22,
+     "end": 6.42
+    }
+   ],
+   "emph": {
+    "steel deck": "accent",
+    "longer": "hot",
+    "shorter": "cold"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "On a long bridge, the end moves more than a hand's width.",
+   "start": 6.83,
+   "end": 10.25,
+   "words": [
+    {
+     "text": "On",
+     "start": 6.83,
+     "end": 6.95
+    },
+    {
+     "text": "a",
+     "start": 6.95,
+     "end": 7.07
+    },
+    {
+     "text": "long",
+     "start": 7.07,
+     "end": 7.25
+    },
+    {
+     "text": "bridge,",
+     "start": 7.25,
+     "end": 7.63
+    },
+    {
+     "text": "the",
+     "start": 8.05,
+     "end": 8.13
+    },
+    {
+     "text": "end",
+     "start": 8.13,
+     "end": 8.53
+    },
+    {
+     "text": "moves",
+     "start": 8.53,
+     "end": 8.89
+    },
+    {
+     "text": "more",
+     "start": 8.89,
+     "end": 9.23
+    },
+    {
+     "text": "than",
+     "start": 9.23,
+     "end": 9.51
+    },
+    {
+     "text": "a",
+     "start": 9.51,
+     "end": 9.65
+    },
+    {
+     "text": "hand's",
+     "start": 9.65,
+     "end": 10.05
+    },
+    {
+     "text": "width.",
+     "start": 10.05,
+     "end": 10.23
+    }
+   ],
+   "emph": {
+    "hand's width": "accent"
+   }
+  },
+  {
+   "id": "gap",
+   "text": "Leave a plain gap, and in winter your tires drop into it.",
+   "start": 10.6,
+   "end": 13.91,
+   "words": [
+    {
+     "text": "Leave",
+     "start": 10.6,
+     "end": 10.76
+    },
+    {
+     "text": "a",
+     "start": 10.76,
+     "end": 10.9
+    },
+    {
+     "text": "plain",
+     "start": 10.9,
+     "end": 11.14
+    },
+    {
+     "text": "gap,",
+     "start": 11.14,
+     "end": 11.52
+    },
+    {
+     "text": "and",
+     "start": 11.84,
+     "end": 12.0
+    },
+    {
+     "text": "in",
+     "start": 12.0,
+     "end": 12.12
+    },
+    {
+     "text": "winter",
+     "start": 12.12,
+     "end": 12.48
+    },
+    {
+     "text": "your",
+     "start": 12.48,
+     "end": 12.84
+    },
+    {
+     "text": "tires",
+     "start": 12.84,
+     "end": 13.24
+    },
+    {
+     "text": "drop",
+     "start": 13.24,
+     "end": 13.54
+    },
+    {
+     "text": "into",
+     "start": 13.54,
+     "end": 13.8
+    },
+    {
+     "text": "it.",
+     "start": 13.8,
+     "end": 13.88
+    }
+   ],
+   "emph": {
+    "plain gap": "accent",
+    "winter": "cold",
+    "drop into it": "stop"
+   }
+  },
+  {
+   "id": "teeth",
+   "text": "So both sides get steel teeth, meshed like the fingers of two hands.",
+   "start": 14.26,
+   "end": 18.68,
+   "words": [
+    {
+     "text": "So",
+     "start": 14.26,
+     "end": 14.42
+    },
+    {
+     "text": "both",
+     "start": 14.42,
+     "end": 14.68
+    },
+    {
+     "text": "sides",
+     "start": 14.68,
+     "end": 15.02
+    },
+    {
+     "text": "get",
+     "start": 15.02,
+     "end": 15.26
+    },
+    {
+     "text": "steel",
+     "start": 15.26,
+     "end": 15.64
+    },
+    {
+     "text": "teeth,",
+     "start": 15.64,
+     "end": 16.06
+    },
+    {
+     "text": "meshed",
+     "start": 16.48,
+     "end": 16.96
+    },
+    {
+     "text": "like",
+     "start": 16.96,
+     "end": 17.06
+    },
+    {
+     "text": "the",
+     "start": 17.06,
+     "end": 17.22
+    },
+    {
+     "text": "fingers",
+     "start": 17.22,
+     "end": 17.52
+    },
+    {
+     "text": "of",
+     "start": 17.52,
+     "end": 17.78
+    },
+    {
+     "text": "two",
+     "start": 17.78,
+     "end": 18.1
+    },
+    {
+     "text": "hands.",
+     "start": 18.1,
+     "end": 18.48
+    }
+   ],
+   "emph": {
+    "steel teeth": "air",
+    "meshed": "accent"
+   }
+  },
+  {
+   "id": "summer",
+   "text": "When it's hot, the deck pushes its teeth in deep.",
+   "start": 19.03,
+   "end": 22.26,
+   "words": [
+    {
+     "text": "When",
+     "start": 19.03,
+     "end": 19.15
+    },
+    {
+     "text": "it's",
+     "start": 19.15,
+     "end": 19.37
+    },
+    {
+     "text": "hot,",
+     "start": 19.37,
+     "end": 19.55
+    },
+    {
+     "text": "the",
+     "start": 20.05,
+     "end": 20.15
+    },
+    {
+     "text": "deck",
+     "start": 20.15,
+     "end": 20.39
+    },
+    {
+     "text": "pushes",
+     "start": 20.39,
+     "end": 20.87
+    },
+    {
+     "text": "its",
+     "start": 20.87,
+     "end": 21.11
+    },
+    {
+     "text": "teeth",
+     "start": 21.11,
+     "end": 21.37
+    },
+    {
+     "text": "in",
+     "start": 21.37,
+     "end": 21.73
+    },
+    {
+     "text": "deep.",
+     "start": 21.73,
+     "end": 22.11
+    }
+   ],
+   "emph": {
+    "hot": "hot",
+    "in deep": "accent"
+   }
+  },
+  {
+   "id": "winter",
+   "text": "When it's cold, they slide back out, but still overlap.",
+   "start": 22.61,
+   "end": 25.74,
+   "words": [
+    {
+     "text": "When",
+     "start": 22.61,
+     "end": 22.73
+    },
+    {
+     "text": "it's",
+     "start": 22.73,
+     "end": 22.97
+    },
+    {
+     "text": "cold,",
+     "start": 22.97,
+     "end": 23.21
+    },
+    {
+     "text": "they",
+     "start": 23.39,
+     "end": 23.49
+    },
+    {
+     "text": "slide",
+     "start": 23.49,
+     "end": 23.81
+    },
+    {
+     "text": "back",
+     "start": 23.81,
+     "end": 24.05
+    },
+    {
+     "text": "out,",
+     "start": 24.05,
+     "end": 24.43
+    },
+    {
+     "text": "but",
+     "start": 24.75,
+     "end": 24.97
+    },
+    {
+     "text": "still",
+     "start": 24.97,
+     "end": 25.21
+    },
+    {
+     "text": "overlap.",
+     "start": 25.21,
+     "end": 25.57
+    }
+   ],
+   "emph": {
+    "cold": "cold",
+    "still overlap": "go"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Your tires never drop into a gap.",
+   "start": 26.09,
+   "end": 27.97,
+   "words": [
+    {
+     "text": "Your",
+     "start": 26.09,
+     "end": 26.21
+    },
+    {
+     "text": "tires",
+     "start": 26.21,
+     "end": 26.53
+    },
+    {
+     "text": "never",
+     "start": 26.53,
+     "end": 26.85
+    },
+    {
+     "text": "drop",
+     "start": 26.85,
+     "end": 27.17
+    },
+    {
+     "text": "into",
+     "start": 27.17,
+     "end": 27.51
+    },
+    {
+     "text": "a",
+     "start": 27.51,
+     "end": 27.69
+    },
+    {
+     "text": "gap.",
+     "start": 27.69,
+     "end": 27.91
+    }
+   ],
+   "emph": {
+    "never": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Weld the gap shut, and summer heat would crack the road.",
+   "start": 28.32,
+   "end": 31.24,
+   "words": [
+    {
+     "text": "Weld",
+     "start": 28.32,
+     "end": 28.5
+    },
+    {
+     "text": "the",
+     "start": 28.5,
+     "end": 28.66
+    },
+    {
+     "text": "gap",
+     "start": 28.66,
+     "end": 28.86
+    },
+    {
+     "text": "shut,",
+     "start": 28.86,
+     "end": 29.26
+    },
+    {
+     "text": "and",
+     "start": 29.6,
+     "end": 29.68
+    },
+    {
+     "text": "summer",
+     "start": 29.68,
+     "end": 30.0
+    },
+    {
+     "text": "heat",
+     "start": 30.0,
+     "end": 30.26
+    },
+    {
+     "text": "would",
+     "start": 30.26,
+     "end": 30.46
+    },
+    {
+     "text": "crack",
+     "start": 30.46,
+     "end": 30.76
+    },
+    {
+     "text": "the",
+     "start": 30.76,
+     "end": 30.96
+    },
+    {
+     "text": "road.",
+     "start": 30.96,
+     "end": 31.16
+    }
+   ],
+   "emph": {
+    "weld": "stop",
+    "crack": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So the next time you bump over those teeth,",
+   "start": 31.59,
+   "end": 33.73,
+   "words": [
+    {
+     "text": "So",
+     "start": 31.59,
+     "end": 31.87
+    },
+    {
+     "text": "the",
+     "start": 31.87,
+     "end": 32.21
+    },
+    {
+     "text": "next",
+     "start": 32.21,
+     "end": 32.37
+    },
+    {
+     "text": "time",
+     "start": 32.37,
+     "end": 32.55
+    },
+    {
+     "text": "you",
+     "start": 32.55,
+     "end": 32.75
+    },
+    {
+     "text": "bump",
+     "start": 32.75,
+     "end": 32.93
+    },
+    {
+     "text": "over",
+     "start": 32.93,
+     "end": 33.17
+    },
+    {
+     "text": "those",
+     "start": 33.17,
+     "end": 33.41
+    },
+    {
+     "text": "teeth,",
+     "start": 33.41,
+     "end": 33.65
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
