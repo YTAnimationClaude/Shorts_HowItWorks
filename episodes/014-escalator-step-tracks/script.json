@@ -1,0 +1,80 @@
+{
+  "id": "014-escalator-step-tracks",
+  "title": "Where escalator stairs disappear to",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.25,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Escalator steps don't fold flat at the top.",
+      "emph": {
+        "don't fold": "accent"
+      }
+    },
+    {
+      "id": "part",
+      "text": "Each step is one solid wedge, and it never bends.",
+      "emph": {
+        "solid wedge": "accent"
+      }
+    },
+    {
+      "id": "problem",
+      "text": "Yet at the top, the stairs must become a flat floor.",
+      "emph": {
+        "flat floor": "accent"
+      }
+    },
+    {
+      "id": "wheels",
+      "text": "Every step rides on two pairs of wheels, each pair on its own track.",
+      "emph": {
+        "wheels": "accent",
+        "own track": "accent"
+      }
+    },
+    {
+      "id": "level",
+      "text": "Together, the two tracks keep every step's top perfectly level.",
+      "emph": {
+        "perfectly level": "go"
+      }
+    },
+    {
+      "id": "stairs",
+      "text": "On the slope, those level steps stack up into stairs.",
+      "emph": {
+        "stairs": "accent"
+      }
+    },
+    {
+      "id": "floor",
+      "text": "Where the slope flattens out, the same level steps slide into a floor.",
+      "emph": {
+        "into a floor": "accent"
+      }
+    },
+    {
+      "id": "payoff",
+      "text": "Nothing folds. Only the slope changes.",
+      "emph": {
+        "Nothing folds": "go",
+        "slope": "accent"
+      }
+    },
+    {
+      "id": "twist",
+      "text": "Then each step slips under the landing and rides back down, upside down.",
+      "emph": {
+        "upside down": "accent"
+      }
+    },
+    {
+      "id": "loop",
+      "text": "So when the stairs seem to melt away,",
+      "gap_after": 0.0
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Where escalator stairs disappear to",
+  "description": "Escalator steps never fold. Each step is a rigid wedge on two pairs of wheels running on two tracks that keep its top level, so the steps form stairs on the slope, a flat floor at the top, and then ride back underneath upside down.",
+  "hashtags": ["#howitworks", "#engineering", "#escalator"],
+  "sources": [
+    "HowStuffWorks, \"How Escalators Work\": each step has two sets of wheels on two separate tracks; the upper wheels are connected to the rotating chain and the other set follows on its own track; the tracks are spaced so each step always stays level, and at the top and bottom they level off so the steps flatten out — https://science.howstuffworks.com/transport/engines-equipment/escalator.htm",
+    "Wikipedia, \"Escalator\": the steps are linked by a continuous chain driven by gears at the top; each step has wheels running in tracks that keep the step tread horizontal; at the landings the steps flatten and pass under the comb plate, then turn round and return underneath — https://en.wikipedia.org/wiki/Escalator"
+  ],
+  "pinned_comment": "Sources: HowStuffWorks, \"How Escalators Work\"; Wikipedia, \"Escalator\". Simplified: the escalator is drawn shorter than a real one, with fewer steps on the flat and a smaller turnaround; the step chain, the drive and the handrail drive are drawn simply; the gap between step and comb is exaggerated; the back track's guide round the turnaround is drawn as a plain channel.",
+  "thumbnail": { "cue": "stairs:stairs", "offset": 0.3 }
+}
