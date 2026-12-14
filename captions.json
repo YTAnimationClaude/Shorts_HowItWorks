@@ -1,0 +1,800 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "text": "shop",
+    "start": 0.18,
+    "end": 0.46
+   }
+  ],
+  "start": 0.0,
+  "end": 0.46
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "receipt",
+    "start": 0.46,
+    "end": 0.86
+   },
+   {
+    "text": "wasn't",
+    "start": 0.86,
+    "end": 1.26,
+    "emph": "stop"
+   }
+  ],
+  "start": 0.46,
+  "end": 1.26
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "printed",
+    "start": 1.26,
+    "end": 1.56
+   },
+   {
+    "text": "with",
+    "start": 1.56,
+    "end": 1.78
+   },
+   {
+    "text": "any",
+    "start": 1.78,
+    "end": 2.0
+   }
+  ],
+  "start": 1.26,
+  "end": 2.0
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "ink",
+    "start": 2.0,
+    "end": 2.26,
+    "emph": "accent"
+   }
+  ],
+  "start": 2.0,
+  "end": 2.54
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "The",
+    "start": 2.54,
+    "end": 2.66
+   },
+   {
+    "text": "paper",
+    "start": 2.66,
+    "end": 2.96
+   },
+   {
+    "text": "has",
+    "start": 2.96,
+    "end": 3.22
+   }
+  ],
+  "start": 2.54,
+  "end": 3.22
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "a",
+    "start": 3.22,
+    "end": 3.38
+   },
+   {
+    "text": "thin",
+    "start": 3.38,
+    "end": 3.58
+   },
+   {
+    "text": "coating",
+    "start": 3.58,
+    "end": 3.98,
+    "emph": "accent"
+   }
+  ],
+  "start": 3.22,
+  "end": 3.98
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "that",
+    "start": 3.98,
+    "end": 4.32
+   },
+   {
+    "text": "turns",
+    "start": 4.32,
+    "end": 4.6
+   },
+   {
+    "text": "black",
+    "start": 4.6,
+    "end": 4.94,
+    "emph": "accent"
+   }
+  ],
+  "start": 3.98,
+  "end": 4.94
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "when",
+    "start": 4.94,
+    "end": 5.14
+   },
+   {
+    "text": "it",
+    "start": 5.14,
+    "end": 5.26
+   },
+   {
+    "text": "gets",
+    "start": 5.26,
+    "end": 5.42
+   }
+  ],
+  "start": 4.94,
+  "end": 5.42
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "hot",
+    "start": 5.42,
+    "end": 5.68,
+    "emph": "hot"
+   }
+  ],
+  "start": 5.42,
+  "end": 5.96
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "But",
+    "start": 5.96,
+    "end": 6.08
+   },
+   {
+    "text": "the",
+    "start": 6.08,
+    "end": 6.2
+   },
+   {
+    "text": "rest",
+    "start": 6.2,
+    "end": 6.34
+   }
+  ],
+  "start": 5.96,
+  "end": 6.34
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "of",
+    "start": 6.34,
+    "end": 6.48
+   },
+   {
+    "text": "the",
+    "start": 6.48,
+    "end": 6.58
+   },
+   {
+    "text": "paper",
+    "start": 6.58,
+    "end": 6.92
+   }
+  ],
+  "start": 6.34,
+  "end": 6.92
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "has",
+    "start": 6.92,
+    "end": 7.4
+   },
+   {
+    "text": "to",
+    "start": 7.4,
+    "end": 7.6
+   },
+   {
+    "text": "stay",
+    "start": 7.6,
+    "end": 7.82
+   }
+  ],
+  "start": 6.92,
+  "end": 7.82
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "white",
+    "start": 7.82,
+    "end": 8.0,
+    "emph": "go"
+   }
+  ],
+  "start": 7.82,
+  "end": 8.27
+ },
+ {
+  "line": "heaters",
+  "words": [
+   {
+    "text": "So",
+    "start": 8.27,
+    "end": 8.55
+   },
+   {
+    "text": "the",
+    "start": 8.55,
+    "end": 8.97
+   },
+   {
+    "text": "printer",
+    "start": 8.97,
+    "end": 9.21
+   }
+  ],
+  "start": 8.27,
+  "end": 9.21
+ },
+ {
+  "line": "heaters",
+  "words": [
+   {
+    "text": "has",
+    "start": 9.21,
+    "end": 9.45
+   },
+   {
+    "text": "a",
+    "start": 9.45,
+    "end": 9.61
+   },
+   {
+    "text": "row",
+    "start": 9.61,
+    "end": 9.85
+   }
+  ],
+  "start": 9.21,
+  "end": 9.85
+ },
+ {
+  "line": "heaters",
+  "words": [
+   {
+    "text": "of",
+    "start": 9.85,
+    "end": 10.11
+   },
+   {
+    "text": "tiny",
+    "start": 10.11,
+    "end": 10.45
+   },
+   {
+    "text": "heaters",
+    "start": 10.45,
+    "end": 11.13,
+    "emph": "hot"
+   }
+  ],
+  "start": 9.85,
+  "end": 11.57
+ },
+ {
+  "line": "heaters",
+  "words": [
+   {
+    "text": "hundreds",
+    "start": 11.57,
+    "end": 11.79,
+    "emph": "accent"
+   },
+   {
+    "text": "of",
+    "start": 11.79,
+    "end": 11.99
+   },
+   {
+    "text": "them",
+    "start": 11.99,
+    "end": 12.17
+   }
+  ],
+  "start": 11.57,
+  "end": 12.44
+ },
+ {
+  "line": "roller",
+  "words": [
+   {
+    "text": "A",
+    "start": 12.44,
+    "end": 12.58
+   },
+   {
+    "text": "rubber",
+    "start": 12.58,
+    "end": 12.86
+   },
+   {
+    "text": "roller",
+    "start": 12.86,
+    "end": 13.26,
+    "emph": "accent"
+   }
+  ],
+  "start": 12.44,
+  "end": 13.26
+ },
+ {
+  "line": "roller",
+  "words": [
+   {
+    "text": "presses",
+    "start": 13.26,
+    "end": 13.7
+   },
+   {
+    "text": "the",
+    "start": 13.7,
+    "end": 13.96
+   }
+  ],
+  "start": 13.26,
+  "end": 13.96
+ },
+ {
+  "line": "roller",
+  "words": [
+   {
+    "text": "paper",
+    "start": 13.96,
+    "end": 14.22
+   },
+   {
+    "text": "onto",
+    "start": 14.22,
+    "end": 14.54
+   },
+   {
+    "text": "them",
+    "start": 14.54,
+    "end": 14.84
+   }
+  ],
+  "start": 13.96,
+  "end": 14.84
+ },
+ {
+  "line": "roller",
+  "words": [
+   {
+    "text": "and",
+    "start": 14.84,
+    "end": 15.16
+   },
+   {
+    "text": "pulls",
+    "start": 15.16,
+    "end": 15.4,
+    "emph": "go"
+   },
+   {
+    "text": "it",
+    "start": 15.4,
+    "end": 15.56
+   }
+  ],
+  "start": 14.84,
+  "end": 15.56
+ },
+ {
+  "line": "roller",
+  "words": [
+   {
+    "text": "along",
+    "start": 15.56,
+    "end": 15.84
+   }
+  ],
+  "start": 15.56,
+  "end": 16.18
+ },
+ {
+  "line": "flick",
+  "words": [
+   {
+    "text": "Each",
+    "start": 16.18,
+    "end": 16.4
+   },
+   {
+    "text": "heater",
+    "start": 16.4,
+    "end": 16.7
+   }
+  ],
+  "start": 16.18,
+  "end": 16.7
+ },
+ {
+  "line": "flick",
+  "words": [
+   {
+    "text": "flicks",
+    "start": 16.7,
+    "end": 17.2,
+    "emph": "hot"
+   },
+   {
+    "text": "on",
+    "start": 17.2,
+    "end": 17.44
+   },
+   {
+    "text": "for",
+    "start": 17.44,
+    "end": 17.68
+   }
+  ],
+  "start": 16.7,
+  "end": 17.68
+ },
+ {
+  "line": "flick",
+  "words": [
+   {
+    "text": "an",
+    "start": 17.68,
+    "end": 17.8
+   },
+   {
+    "text": "instant",
+    "start": 17.8,
+    "end": 18.16
+   }
+  ],
+  "start": 17.68,
+  "end": 18.36
+ },
+ {
+  "line": "flick",
+  "words": [
+   {
+    "text": "and",
+    "start": 18.64,
+    "end": 18.88
+   },
+   {
+    "text": "one",
+    "start": 18.88,
+    "end": 19.14
+   },
+   {
+    "text": "dot",
+    "start": 19.14,
+    "end": 19.5,
+    "emph": "accent"
+   }
+  ],
+  "start": 18.64,
+  "end": 19.5
+ },
+ {
+  "line": "flick",
+  "words": [
+   {
+    "text": "turns",
+    "start": 19.5,
+    "end": 19.96
+   },
+   {
+    "text": "black",
+    "start": 19.96,
+    "end": 20.26
+   }
+  ],
+  "start": 19.5,
+  "end": 20.54
+ },
+ {
+  "line": "lines",
+  "words": [
+   {
+    "text": "Line",
+    "start": 20.54,
+    "end": 20.82
+   },
+   {
+    "text": "by",
+    "start": 20.82,
+    "end": 21.02
+   },
+   {
+    "text": "line",
+    "start": 21.02,
+    "end": 21.42
+   }
+  ],
+  "start": 20.54,
+  "end": 21.78
+ },
+ {
+  "line": "lines",
+  "words": [
+   {
+    "text": "the",
+    "start": 21.78,
+    "end": 21.92
+   },
+   {
+    "text": "dots",
+    "start": 21.92,
+    "end": 22.22
+   },
+   {
+    "text": "build",
+    "start": 22.22,
+    "end": 22.56
+   }
+  ],
+  "start": 21.78,
+  "end": 22.56
+ },
+ {
+  "line": "lines",
+  "words": [
+   {
+    "text": "your",
+    "start": 22.56,
+    "end": 22.76
+   },
+   {
+    "text": "letters",
+    "start": 22.76,
+    "end": 23.02,
+    "emph": "accent"
+   }
+  ],
+  "start": 22.56,
+  "end": 23.22
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "No",
+    "start": 23.51,
+    "end": 23.67,
+    "emph": "stop"
+   },
+   {
+    "text": "ink",
+    "start": 23.67,
+    "end": 23.91
+   }
+  ],
+  "start": 23.51,
+  "end": 24.11
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Just",
+    "start": 24.45,
+    "end": 24.51
+   },
+   {
+    "text": "heat",
+    "start": 24.51,
+    "end": 24.75,
+    "emph": "hot"
+   }
+  ],
+  "start": 24.45,
+  "end": 25.06
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "That's",
+    "start": 25.06,
+    "end": 25.24
+   },
+   {
+    "text": "why",
+    "start": 25.24,
+    "end": 25.36
+   },
+   {
+    "text": "a",
+    "start": 25.36,
+    "end": 25.44
+   }
+  ],
+  "start": 25.06,
+  "end": 25.44
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "scratch",
+    "start": 25.44,
+    "end": 25.78,
+    "emph": "accent"
+   },
+   {
+    "text": "or",
+    "start": 25.78,
+    "end": 26.12
+   },
+   {
+    "text": "a",
+    "start": 26.12,
+    "end": 26.22
+   }
+  ],
+  "start": 25.44,
+  "end": 26.22
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "hot",
+    "start": 26.22,
+    "end": 26.4,
+    "emph": "hot"
+   },
+   {
+    "text": "car",
+    "start": 26.4,
+    "end": 26.74,
+    "emph": "hot"
+   },
+   {
+    "text": "turns",
+    "start": 26.74,
+    "end": 27.14
+   }
+  ],
+  "start": 26.22,
+  "end": 27.14
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "the",
+    "start": 27.14,
+    "end": 27.38
+   },
+   {
+    "text": "paper",
+    "start": 27.38,
+    "end": 27.62
+   },
+   {
+    "text": "black",
+    "start": 27.62,
+    "end": 27.92
+   }
+  ],
+  "start": 27.14,
+  "end": 27.92
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "too",
+    "start": 27.92,
+    "end": 28.22
+   }
+  ],
+  "start": 27.92,
+  "end": 28.5
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 28.5,
+    "end": 28.74
+   },
+   {
+    "text": "every",
+    "start": 28.74,
+    "end": 29.18
+   },
+   {
+    "text": "time",
+    "start": 29.18,
+    "end": 29.38
+   }
+  ],
+  "start": 28.5,
+  "end": 29.38
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you",
+    "start": 29.38,
+    "end": 29.54
+   },
+   {
+    "text": "pay",
+    "start": 29.54,
+    "end": 29.74
+   },
+   {
+    "text": "at",
+    "start": 29.74,
+    "end": 29.86
+   }
+  ],
+  "start": 29.38,
+  "end": 29.86
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "the",
+    "start": 29.86,
+    "end": 29.98
+   },
+   {
+    "text": "checkout",
+    "start": 29.98,
+    "end": 30.24
+   }
+  ],
+  "start": 29.86,
+  "end": 30.49
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "Your shop receipt wasn't printed with any ink.",
+  "heard": "Your shop receipt wasn't printed with any ink.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "The paper has a thin coating that turns black when it gets hot.",
+  "heard": "The paper has a thin coating that turns black when it gets hot.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "But the rest of the paper has to stay white.",
+  "heard": "But the rest of the paper has to stay white.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "heaters",
+  "script": "So the printer has a row of tiny heaters, hundreds of them.",
+  "heard": "So the printer has a row of tiny heaters, hundreds of them.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "roller",
+  "script": "A rubber roller presses the paper onto them and pulls it along.",
+  "heard": "A rubber roller presses the paper onto them and pulls it along.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "flick",
+  "script": "Each heater flicks on for an instant, and one dot turns black.",
+  "heard": "Each heater flicks on for an instant, and one dot turns black.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "lines",
+  "script": "Line by line, the dots build your letters.",
+  "heard": "Line by line, the dots build your letters.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "No ink. Just heat.",
+  "heard": "No ink. Just heat.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "That's why a scratch or a hot car turns the paper black too.",
+  "heard": "That's why a scratch or a hot car turns the paper black too.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So every time you pay at the checkout,",
+  "heard": "So every time you pay at the checkout,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

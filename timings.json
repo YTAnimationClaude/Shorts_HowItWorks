@@ -1,0 +1,748 @@
+{
+ "episode": "014-receipt-thermal-printer",
+ "fps": 30,
+ "frames": 914,
+ "duration": 30.466666666666665,
+ "words": 100,
+ "wpm": 196.9,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.29,
+  "hook:your": 0.0,
+  "hook:shop": 0.18,
+  "hook:receipt": 0.46,
+  "hook:wasn't": 0.86,
+  "hook:printed": 1.26,
+  "hook:with": 1.56,
+  "hook:any": 1.78,
+  "hook:ink": 2.0,
+  "part": 2.54,
+  "part.end": 5.71,
+  "part:the": 2.54,
+  "part:paper": 2.66,
+  "part:has": 2.96,
+  "part:a": 3.22,
+  "part:thin": 3.38,
+  "part:coating": 3.58,
+  "part:that": 3.98,
+  "part:turns": 4.32,
+  "part:black": 4.6,
+  "part:when": 4.94,
+  "part:it": 5.14,
+  "part:gets": 5.26,
+  "part:hot": 5.42,
+  "problem": 5.96,
+  "problem.end": 8.02,
+  "problem:but": 5.96,
+  "problem:the": 6.08,
+  "problem:rest": 6.2,
+  "problem:of": 6.34,
+  "problem:the#2": 6.48,
+  "problem:paper": 6.58,
+  "problem:has": 6.92,
+  "problem:to": 7.4,
+  "problem:stay": 7.6,
+  "problem:white": 7.82,
+  "heaters": 8.27,
+  "heaters.end": 12.19,
+  "heaters:so": 8.27,
+  "heaters:the": 8.55,
+  "heaters:printer": 8.97,
+  "heaters:has": 9.21,
+  "heaters:a": 9.45,
+  "heaters:row": 9.61,
+  "heaters:of": 9.85,
+  "heaters:tiny": 10.11,
+  "heaters:heaters": 10.45,
+  "heaters:hundreds": 11.57,
+  "heaters:of#2": 11.79,
+  "heaters:them": 11.99,
+  "roller": 12.44,
+  "roller.end": 15.93,
+  "roller:a": 12.44,
+  "roller:rubber": 12.58,
+  "roller:roller": 12.86,
+  "roller:presses": 13.26,
+  "roller:the": 13.7,
+  "roller:paper": 13.96,
+  "roller:onto": 14.22,
+  "roller:them": 14.54,
+  "roller:and": 14.84,
+  "roller:pulls": 15.16,
+  "roller:it": 15.4,
+  "roller:along": 15.56,
+  "flick": 16.18,
+  "flick.end": 20.29,
+  "flick:each": 16.18,
+  "flick:heater": 16.4,
+  "flick:flicks": 16.7,
+  "flick:on": 17.2,
+  "flick:for": 17.44,
+  "flick:an": 17.68,
+  "flick:instant": 17.8,
+  "flick:and": 18.64,
+  "flick:one": 18.88,
+  "flick:dot": 19.14,
+  "flick:turns": 19.5,
+  "flick:black": 19.96,
+  "lines": 20.54,
+  "lines.end": 23.26,
+  "lines:line": 20.54,
+  "lines:by": 20.82,
+  "lines:line#2": 21.02,
+  "lines:the": 21.78,
+  "lines:dots": 21.92,
+  "lines:build": 22.22,
+  "lines:your": 22.56,
+  "lines:letters": 22.76,
+  "payoff": 23.51,
+  "payoff.end": 24.81,
+  "payoff:no": 23.51,
+  "payoff:ink": 23.67,
+  "payoff:just": 24.45,
+  "payoff:heat": 24.51,
+  "twist": 25.06,
+  "twist.end": 28.25,
+  "twist:that's": 25.06,
+  "twist:why": 25.24,
+  "twist:a": 25.36,
+  "twist:scratch": 25.44,
+  "twist:or": 25.78,
+  "twist:a#2": 26.12,
+  "twist:hot": 26.22,
+  "twist:car": 26.4,
+  "twist:turns": 26.74,
+  "twist:the": 27.14,
+  "twist:paper": 27.38,
+  "twist:black": 27.62,
+  "twist:too": 27.92,
+  "loop": 28.5,
+  "loop.end": 30.45,
+  "loop:so": 28.5,
+  "loop:every": 28.74,
+  "loop:time": 29.18,
+  "loop:you": 29.38,
+  "loop:pay": 29.54,
+  "loop:at": 29.74,
+  "loop:the": 29.86,
+  "loop:checkout": 29.98
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your shop receipt wasn't printed with any ink.",
+   "start": 0.0,
+   "end": 2.29,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "text": "shop",
+     "start": 0.18,
+     "end": 0.46
+    },
+    {
+     "text": "receipt",
+     "start": 0.46,
+     "end": 0.86
+    },
+    {
+     "text": "wasn't",
+     "start": 0.86,
+     "end": 1.26
+    },
+    {
+     "text": "printed",
+     "start": 1.26,
+     "end": 1.56
+    },
+    {
+     "text": "with",
+     "start": 1.56,
+     "end": 1.78
+    },
+    {
+     "text": "any",
+     "start": 1.78,
+     "end": 2.0
+    },
+    {
+     "text": "ink.",
+     "start": 2.0,
+     "end": 2.26
+    }
+   ],
+   "emph": {
+    "wasn't": "stop",
+    "ink": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "The paper has a thin coating that turns black when it gets hot.",
+   "start": 2.54,
+   "end": 5.71,
+   "words": [
+    {
+     "text": "The",
+     "start": 2.54,
+     "end": 2.66
+    },
+    {
+     "text": "paper",
+     "start": 2.66,
+     "end": 2.96
+    },
+    {
+     "text": "has",
+     "start": 2.96,
+     "end": 3.22
+    },
+    {
+     "text": "a",
+     "start": 3.22,
+     "end": 3.38
+    },
+    {
+     "text": "thin",
+     "start": 3.38,
+     "end": 3.58
+    },
+    {
+     "text": "coating",
+     "start": 3.58,
+     "end": 3.98
+    },
+    {
+     "text": "that",
+     "start": 3.98,
+     "end": 4.32
+    },
+    {
+     "text": "turns",
+     "start": 4.32,
+     "end": 4.6
+    },
+    {
+     "text": "black",
+     "start": 4.6,
+     "end": 4.94
+    },
+    {
+     "text": "when",
+     "start": 4.94,
+     "end": 5.14
+    },
+    {
+     "text": "it",
+     "start": 5.14,
+     "end": 5.26
+    },
+    {
+     "text": "gets",
+     "start": 5.26,
+     "end": 5.42
+    },
+    {
+     "text": "hot.",
+     "start": 5.42,
+     "end": 5.68
+    }
+   ],
+   "emph": {
+    "coating": "accent",
+    "black": "accent",
+    "hot": "hot"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "But the rest of the paper has to stay white.",
+   "start": 5.96,
+   "end": 8.02,
+   "words": [
+    {
+     "text": "But",
+     "start": 5.96,
+     "end": 6.08
+    },
+    {
+     "text": "the",
+     "start": 6.08,
+     "end": 6.2
+    },
+    {
+     "text": "rest",
+     "start": 6.2,
+     "end": 6.34
+    },
+    {
+     "text": "of",
+     "start": 6.34,
+     "end": 6.48
+    },
+    {
+     "text": "the",
+     "start": 6.48,
+     "end": 6.58
+    },
+    {
+     "text": "paper",
+     "start": 6.58,
+     "end": 6.92
+    },
+    {
+     "text": "has",
+     "start": 6.92,
+     "end": 7.4
+    },
+    {
+     "text": "to",
+     "start": 7.4,
+     "end": 7.6
+    },
+    {
+     "text": "stay",
+     "start": 7.6,
+     "end": 7.82
+    },
+    {
+     "text": "white.",
+     "start": 7.82,
+     "end": 8.0
+    }
+   ],
+   "emph": {
+    "white": "go"
+   }
+  },
+  {
+   "id": "heaters",
+   "text": "So the printer has a row of tiny heaters, hundreds of them.",
+   "start": 8.27,
+   "end": 12.19,
+   "words": [
+    {
+     "text": "So",
+     "start": 8.27,
+     "end": 8.55
+    },
+    {
+     "text": "the",
+     "start": 8.55,
+     "end": 8.97
+    },
+    {
+     "text": "printer",
+     "start": 8.97,
+     "end": 9.21
+    },
+    {
+     "text": "has",
+     "start": 9.21,
+     "end": 9.45
+    },
+    {
+     "text": "a",
+     "start": 9.45,
+     "end": 9.61
+    },
+    {
+     "text": "row",
+     "start": 9.61,
+     "end": 9.85
+    },
+    {
+     "text": "of",
+     "start": 9.85,
+     "end": 10.11
+    },
+    {
+     "text": "tiny",
+     "start": 10.11,
+     "end": 10.45
+    },
+    {
+     "text": "heaters,",
+     "start": 10.45,
+     "end": 11.13
+    },
+    {
+     "text": "hundreds",
+     "start": 11.57,
+     "end": 11.79
+    },
+    {
+     "text": "of",
+     "start": 11.79,
+     "end": 11.99
+    },
+    {
+     "text": "them.",
+     "start": 11.99,
+     "end": 12.17
+    }
+   ],
+   "emph": {
+    "heaters": "hot",
+    "hundreds": "accent"
+   }
+  },
+  {
+   "id": "roller",
+   "text": "A rubber roller presses the paper onto them and pulls it along.",
+   "start": 12.44,
+   "end": 15.93,
+   "words": [
+    {
+     "text": "A",
+     "start": 12.44,
+     "end": 12.58
+    },
+    {
+     "text": "rubber",
+     "start": 12.58,
+     "end": 12.86
+    },
+    {
+     "text": "roller",
+     "start": 12.86,
+     "end": 13.26
+    },
+    {
+     "text": "presses",
+     "start": 13.26,
+     "end": 13.7
+    },
+    {
+     "text": "the",
+     "start": 13.7,
+     "end": 13.96
+    },
+    {
+     "text": "paper",
+     "start": 13.96,
+     "end": 14.22
+    },
+    {
+     "text": "onto",
+     "start": 14.22,
+     "end": 14.54
+    },
+    {
+     "text": "them",
+     "start": 14.54,
+     "end": 14.84
+    },
+    {
+     "text": "and",
+     "start": 14.84,
+     "end": 15.16
+    },
+    {
+     "text": "pulls",
+     "start": 15.16,
+     "end": 15.4
+    },
+    {
+     "text": "it",
+     "start": 15.4,
+     "end": 15.56
+    },
+    {
+     "text": "along.",
+     "start": 15.56,
+     "end": 15.84
+    }
+   ],
+   "emph": {
+    "roller": "accent",
+    "pulls": "go"
+   }
+  },
+  {
+   "id": "flick",
+   "text": "Each heater flicks on for an instant, and one dot turns black.",
+   "start": 16.18,
+   "end": 20.29,
+   "words": [
+    {
+     "text": "Each",
+     "start": 16.18,
+     "end": 16.4
+    },
+    {
+     "text": "heater",
+     "start": 16.4,
+     "end": 16.7
+    },
+    {
+     "text": "flicks",
+     "start": 16.7,
+     "end": 17.2
+    },
+    {
+     "text": "on",
+     "start": 17.2,
+     "end": 17.44
+    },
+    {
+     "text": "for",
+     "start": 17.44,
+     "end": 17.68
+    },
+    {
+     "text": "an",
+     "start": 17.68,
+     "end": 17.8
+    },
+    {
+     "text": "instant,",
+     "start": 17.8,
+     "end": 18.16
+    },
+    {
+     "text": "and",
+     "start": 18.64,
+     "end": 18.88
+    },
+    {
+     "text": "one",
+     "start": 18.88,
+     "end": 19.14
+    },
+    {
+     "text": "dot",
+     "start": 19.14,
+     "end": 19.5
+    },
+    {
+     "text": "turns",
+     "start": 19.5,
+     "end": 19.96
+    },
+    {
+     "text": "black.",
+     "start": 19.96,
+     "end": 20.26
+    }
+   ],
+   "emph": {
+    "flicks": "hot",
+    "dot": "accent"
+   }
+  },
+  {
+   "id": "lines",
+   "text": "Line by line, the dots build your letters.",
+   "start": 20.54,
+   "end": 23.26,
+   "words": [
+    {
+     "text": "Line",
+     "start": 20.54,
+     "end": 20.82
+    },
+    {
+     "text": "by",
+     "start": 20.82,
+     "end": 21.02
+    },
+    {
+     "text": "line,",
+     "start": 21.02,
+     "end": 21.42
+    },
+    {
+     "text": "the",
+     "start": 21.78,
+     "end": 21.92
+    },
+    {
+     "text": "dots",
+     "start": 21.92,
+     "end": 22.22
+    },
+    {
+     "text": "build",
+     "start": 22.22,
+     "end": 22.56
+    },
+    {
+     "text": "your",
+     "start": 22.56,
+     "end": 22.76
+    },
+    {
+     "text": "letters.",
+     "start": 22.76,
+     "end": 23.02
+    }
+   ],
+   "emph": {
+    "letters": "accent"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "No ink. Just heat.",
+   "start": 23.51,
+   "end": 24.81,
+   "words": [
+    {
+     "text": "No",
+     "start": 23.51,
+     "end": 23.67
+    },
+    {
+     "text": "ink.",
+     "start": 23.67,
+     "end": 23.91
+    },
+    {
+     "text": "Just",
+     "start": 24.45,
+     "end": 24.51
+    },
+    {
+     "text": "heat.",
+     "start": 24.51,
+     "end": 24.75
+    }
+   ],
+   "emph": {
+    "no": "stop",
+    "heat": "hot"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "That's why a scratch or a hot car turns the paper black too.",
+   "start": 25.06,
+   "end": 28.25,
+   "words": [
+    {
+     "text": "That's",
+     "start": 25.06,
+     "end": 25.24
+    },
+    {
+     "text": "why",
+     "start": 25.24,
+     "end": 25.36
+    },
+    {
+     "text": "a",
+     "start": 25.36,
+     "end": 25.44
+    },
+    {
+     "text": "scratch",
+     "start": 25.44,
+     "end": 25.78
+    },
+    {
+     "text": "or",
+     "start": 25.78,
+     "end": 26.12
+    },
+    {
+     "text": "a",
+     "start": 26.12,
+     "end": 26.22
+    },
+    {
+     "text": "hot",
+     "start": 26.22,
+     "end": 26.4
+    },
+    {
+     "text": "car",
+     "start": 26.4,
+     "end": 26.74
+    },
+    {
+     "text": "turns",
+     "start": 26.74,
+     "end": 27.14
+    },
+    {
+     "text": "the",
+     "start": 27.14,
+     "end": 27.38
+    },
+    {
+     "text": "paper",
+     "start": 27.38,
+     "end": 27.62
+    },
+    {
+     "text": "black",
+     "start": 27.62,
+     "end": 27.92
+    },
+    {
+     "text": "too.",
+     "start": 27.92,
+     "end": 28.22
+    }
+   ],
+   "emph": {
+    "scratch": "accent",
+    "hot car": "hot"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So every time you pay at the checkout,",
+   "start": 28.5,
+   "end": 30.45,
+   "words": [
+    {
+     "text": "So",
+     "start": 28.5,
+     "end": 28.74
+    },
+    {
+     "text": "every",
+     "start": 28.74,
+     "end": 29.18
+    },
+    {
+     "text": "time",
+     "start": 29.18,
+     "end": 29.38
+    },
+    {
+     "text": "you",
+     "start": 29.38,
+     "end": 29.54
+    },
+    {
+     "text": "pay",
+     "start": 29.54,
+     "end": 29.74
+    },
+    {
+     "text": "at",
+     "start": 29.74,
+     "end": 29.86
+    },
+    {
+     "text": "the",
+     "start": 29.86,
+     "end": 29.98
+    },
+    {
+     "text": "checkout,",
+     "start": 29.98,
+     "end": 30.24
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
