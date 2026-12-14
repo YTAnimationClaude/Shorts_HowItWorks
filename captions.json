@@ -60,772 +60,772 @@
    }
   ],
   "start": 1.94,
-  "end": 2.8
+  "end": 2.75
  },
  {
   "line": "part",
   "words": [
    {
     "text": "Each",
-    "start": 2.8,
-    "end": 3.0
+    "start": 2.75,
+    "end": 2.95
    },
    {
     "text": "step",
-    "start": 3.0,
-    "end": 3.3
+    "start": 2.95,
+    "end": 3.25
    },
    {
     "text": "is",
-    "start": 3.3,
-    "end": 3.62
+    "start": 3.25,
+    "end": 3.57
    }
   ],
-  "start": 2.8,
-  "end": 3.62
+  "start": 2.75,
+  "end": 3.57
  },
  {
   "line": "part",
   "words": [
    {
     "text": "one",
-    "start": 3.62,
-    "end": 4.0
+    "start": 3.57,
+    "end": 3.95
    },
    {
     "text": "solid",
-    "start": 4.0,
-    "end": 4.46,
+    "start": 3.95,
+    "end": 4.41,
     "emph": "accent"
    },
    {
     "text": "wedge",
-    "start": 4.46,
-    "end": 4.86,
+    "start": 4.41,
+    "end": 4.81,
     "emph": "accent"
    }
   ],
-  "start": 3.62,
-  "end": 5.14
+  "start": 3.57,
+  "end": 5.09
  },
  {
   "line": "part",
   "words": [
    {
     "text": "and",
-    "start": 5.14,
-    "end": 5.22
+    "start": 5.09,
+    "end": 5.17
    },
    {
     "text": "it",
-    "start": 5.22,
-    "end": 5.34
+    "start": 5.17,
+    "end": 5.29
    },
    {
     "text": "never",
-    "start": 5.34,
-    "end": 5.58
+    "start": 5.29,
+    "end": 5.53
    }
   ],
-  "start": 5.14,
-  "end": 5.58
+  "start": 5.09,
+  "end": 5.53
  },
  {
   "line": "part",
   "words": [
    {
     "text": "bends",
-    "start": 5.58,
-    "end": 5.84
+    "start": 5.53,
+    "end": 5.79
    }
   ],
-  "start": 5.58,
-  "end": 6.18
+  "start": 5.53,
+  "end": 6.08
  },
  {
   "line": "problem",
   "words": [
    {
     "text": "Yet",
-    "start": 6.18,
-    "end": 6.34
+    "start": 6.08,
+    "end": 6.24
    },
    {
     "text": "at",
-    "start": 6.34,
-    "end": 6.58
+    "start": 6.24,
+    "end": 6.48
    },
    {
     "text": "the",
-    "start": 6.58,
-    "end": 6.76
+    "start": 6.48,
+    "end": 6.66
    }
   ],
-  "start": 6.18,
-  "end": 6.76
+  "start": 6.08,
+  "end": 6.66
  },
  {
   "line": "problem",
   "words": [
    {
     "text": "top",
-    "start": 6.76,
-    "end": 7.04
+    "start": 6.66,
+    "end": 6.94
    }
   ],
-  "start": 6.76,
-  "end": 7.34
+  "start": 6.66,
+  "end": 7.24
  },
  {
   "line": "problem",
   "words": [
    {
     "text": "the",
-    "start": 7.34,
-    "end": 7.42
+    "start": 7.24,
+    "end": 7.32
    },
    {
     "text": "stairs",
-    "start": 7.42,
-    "end": 7.76
+    "start": 7.32,
+    "end": 7.66
    },
    {
     "text": "must",
-    "start": 7.76,
-    "end": 8.04
+    "start": 7.66,
+    "end": 7.94
    }
   ],
-  "start": 7.34,
-  "end": 8.04
+  "start": 7.24,
+  "end": 7.94
  },
  {
   "line": "problem",
   "words": [
    {
     "text": "become",
-    "start": 8.04,
-    "end": 8.42
+    "start": 7.94,
+    "end": 8.32
    },
    {
     "text": "a",
-    "start": 8.42,
-    "end": 8.66
+    "start": 8.32,
+    "end": 8.56
    }
   ],
-  "start": 8.04,
-  "end": 8.66
+  "start": 7.94,
+  "end": 8.56
  },
  {
   "line": "problem",
   "words": [
    {
     "text": "flat",
-    "start": 8.66,
-    "end": 9.06,
+    "start": 8.56,
+    "end": 8.96,
     "emph": "accent"
    },
    {
     "text": "floor",
-    "start": 9.06,
-    "end": 9.54,
+    "start": 8.96,
+    "end": 9.44,
     "emph": "accent"
    }
   ],
-  "start": 8.66,
-  "end": 9.96
+  "start": 8.56,
+  "end": 9.81
  },
  {
   "line": "wheels",
   "words": [
    {
     "text": "Every",
-    "start": 9.96,
-    "end": 10.24
+    "start": 9.81,
+    "end": 10.09
    },
    {
     "text": "step",
-    "start": 10.24,
-    "end": 10.56
+    "start": 10.09,
+    "end": 10.41
    },
    {
     "text": "rides",
-    "start": 10.56,
-    "end": 11.06
+    "start": 10.41,
+    "end": 10.91
    }
   ],
-  "start": 9.96,
-  "end": 11.06
+  "start": 9.81,
+  "end": 10.91
  },
  {
   "line": "wheels",
   "words": [
    {
     "text": "on",
-    "start": 11.06,
-    "end": 11.38
+    "start": 10.91,
+    "end": 11.23
    },
    {
     "text": "two",
-    "start": 11.38,
-    "end": 11.64
+    "start": 11.23,
+    "end": 11.49
    },
    {
     "text": "pairs",
-    "start": 11.64,
-    "end": 11.88
+    "start": 11.49,
+    "end": 11.73
    }
   ],
-  "start": 11.06,
-  "end": 11.88
+  "start": 10.91,
+  "end": 11.73
  },
  {
   "line": "wheels",
   "words": [
    {
     "text": "of",
-    "start": 11.88,
-    "end": 12.06
+    "start": 11.73,
+    "end": 11.91
    },
    {
     "text": "wheels",
-    "start": 12.06,
-    "end": 12.38,
+    "start": 11.91,
+    "end": 12.23,
     "emph": "accent"
    }
   ],
-  "start": 11.88,
-  "end": 12.58
+  "start": 11.73,
+  "end": 12.43
  },
  {
   "line": "wheels",
   "words": [
    {
     "text": "each",
-    "start": 12.88,
-    "end": 13.1
+    "start": 12.73,
+    "end": 12.95
    },
    {
     "text": "pair",
-    "start": 13.1,
-    "end": 13.42
+    "start": 12.95,
+    "end": 13.27
    },
    {
     "text": "on",
-    "start": 13.42,
-    "end": 13.7
+    "start": 13.27,
+    "end": 13.55
    }
   ],
-  "start": 12.88,
-  "end": 13.7
+  "start": 12.73,
+  "end": 13.55
  },
  {
   "line": "wheels",
   "words": [
    {
     "text": "its",
-    "start": 13.7,
-    "end": 13.86
+    "start": 13.55,
+    "end": 13.71
    },
    {
     "text": "own",
-    "start": 13.86,
-    "end": 14.08,
+    "start": 13.71,
+    "end": 13.93,
     "emph": "accent"
    },
    {
     "text": "track",
-    "start": 14.08,
-    "end": 14.4,
+    "start": 13.93,
+    "end": 14.25,
     "emph": "accent"
    }
   ],
-  "start": 13.7,
-  "end": 14.67
+  "start": 13.55,
+  "end": 14.47
  },
  {
   "line": "level",
   "words": [
    {
     "text": "Together",
-    "start": 14.67,
-    "end": 15.03
+    "start": 14.47,
+    "end": 14.83
    }
   ],
-  "start": 14.67,
-  "end": 15.21
+  "start": 14.47,
+  "end": 15.01
  },
  {
   "line": "level",
   "words": [
    {
     "text": "the",
-    "start": 15.21,
-    "end": 15.35
+    "start": 15.01,
+    "end": 15.15
    },
    {
     "text": "two",
-    "start": 15.35,
-    "end": 15.57
+    "start": 15.15,
+    "end": 15.37
    },
    {
     "text": "tracks",
-    "start": 15.57,
-    "end": 15.97
+    "start": 15.37,
+    "end": 15.77
    }
   ],
-  "start": 15.21,
-  "end": 15.97
+  "start": 15.01,
+  "end": 15.77
  },
  {
   "line": "level",
   "words": [
    {
     "text": "keep",
-    "start": 15.97,
-    "end": 16.29
+    "start": 15.77,
+    "end": 16.09
    },
    {
     "text": "every",
-    "start": 16.29,
-    "end": 16.85
+    "start": 16.09,
+    "end": 16.65
    }
   ],
-  "start": 15.97,
-  "end": 16.85
+  "start": 15.77,
+  "end": 16.65
  },
  {
   "line": "level",
   "words": [
    {
     "text": "step's",
-    "start": 16.85,
-    "end": 17.69
+    "start": 16.65,
+    "end": 17.49
    },
    {
     "text": "top",
-    "start": 17.69,
-    "end": 17.85
+    "start": 17.49,
+    "end": 17.65
    }
   ],
-  "start": 16.85,
-  "end": 17.85
+  "start": 16.65,
+  "end": 17.65
  },
  {
   "line": "level",
   "words": [
    {
     "text": "perfectly",
-    "start": 17.85,
-    "end": 18.49,
+    "start": 17.65,
+    "end": 18.29,
     "emph": "go"
    },
    {
     "text": "level",
-    "start": 18.49,
-    "end": 18.75,
+    "start": 18.29,
+    "end": 18.55,
     "emph": "go"
    }
   ],
-  "start": 17.85,
-  "end": 19.14
+  "start": 17.65,
+  "end": 18.89
  },
  {
   "line": "stairs",
   "words": [
    {
     "text": "On",
-    "start": 19.14,
-    "end": 19.28
+    "start": 18.89,
+    "end": 19.03
    },
    {
     "text": "the",
-    "start": 19.28,
-    "end": 19.36
+    "start": 19.03,
+    "end": 19.11
    },
    {
     "text": "slope",
-    "start": 19.36,
-    "end": 19.8
+    "start": 19.11,
+    "end": 19.55
    }
   ],
-  "start": 19.14,
-  "end": 20.0
+  "start": 18.89,
+  "end": 19.75
  },
  {
   "line": "stairs",
   "words": [
    {
     "text": "those",
-    "start": 20.3,
-    "end": 20.44
+    "start": 20.05,
+    "end": 20.19
    },
    {
     "text": "level",
-    "start": 20.44,
-    "end": 20.7
+    "start": 20.19,
+    "end": 20.45
    }
   ],
-  "start": 20.3,
-  "end": 20.7
+  "start": 20.05,
+  "end": 20.45
  },
  {
   "line": "stairs",
   "words": [
    {
     "text": "steps",
-    "start": 20.7,
-    "end": 21.02
+    "start": 20.45,
+    "end": 20.77
    },
    {
     "text": "stack",
-    "start": 21.02,
-    "end": 21.46
+    "start": 20.77,
+    "end": 21.21
    },
    {
     "text": "up",
-    "start": 21.46,
-    "end": 21.76
+    "start": 21.21,
+    "end": 21.51
    }
   ],
-  "start": 20.7,
-  "end": 21.76
+  "start": 20.45,
+  "end": 21.51
  },
  {
   "line": "stairs",
   "words": [
    {
     "text": "into",
-    "start": 21.76,
-    "end": 22.26
+    "start": 21.51,
+    "end": 22.01
    },
    {
     "text": "stairs",
-    "start": 22.26,
-    "end": 22.58,
+    "start": 22.01,
+    "end": 22.33,
     "emph": "accent"
    }
   ],
-  "start": 21.76,
-  "end": 22.78
+  "start": 21.51,
+  "end": 22.76
  },
  {
   "line": "floor",
   "words": [
    {
     "text": "Where",
-    "start": 23.06,
-    "end": 23.2
+    "start": 22.76,
+    "end": 22.9
    },
    {
     "text": "the",
-    "start": 23.2,
-    "end": 23.36
+    "start": 22.9,
+    "end": 23.06
    },
    {
     "text": "slope",
-    "start": 23.36,
-    "end": 23.64
+    "start": 23.06,
+    "end": 23.34
    }
   ],
-  "start": 23.06,
-  "end": 23.64
+  "start": 22.76,
+  "end": 23.34
  },
  {
   "line": "floor",
   "words": [
    {
     "text": "flattens",
-    "start": 23.64,
-    "end": 24.16
+    "start": 23.34,
+    "end": 23.86
    },
    {
     "text": "out",
-    "start": 24.16,
-    "end": 24.44
+    "start": 23.86,
+    "end": 24.14
    }
   ],
-  "start": 23.64,
-  "end": 24.72
+  "start": 23.34,
+  "end": 24.42
  },
  {
   "line": "floor",
   "words": [
    {
     "text": "the",
-    "start": 24.72,
-    "end": 24.78
+    "start": 24.42,
+    "end": 24.48
    },
    {
     "text": "same",
-    "start": 24.78,
-    "end": 25.06
+    "start": 24.48,
+    "end": 24.76
    },
    {
     "text": "level",
-    "start": 25.06,
-    "end": 25.32
+    "start": 24.76,
+    "end": 25.02
    }
   ],
-  "start": 24.72,
-  "end": 25.32
+  "start": 24.42,
+  "end": 25.02
  },
  {
   "line": "floor",
   "words": [
    {
     "text": "steps",
-    "start": 25.32,
-    "end": 25.68
+    "start": 25.02,
+    "end": 25.38
    },
    {
     "text": "slide",
-    "start": 25.68,
-    "end": 26.08
+    "start": 25.38,
+    "end": 25.78
    }
   ],
-  "start": 25.32,
-  "end": 26.08
+  "start": 25.02,
+  "end": 25.78
  },
  {
   "line": "floor",
   "words": [
    {
     "text": "into",
-    "start": 26.08,
-    "end": 26.42,
+    "start": 25.78,
+    "end": 26.12,
     "emph": "accent"
    },
    {
     "text": "a",
-    "start": 26.42,
-    "end": 26.6,
+    "start": 26.12,
+    "end": 26.3,
     "emph": "accent"
    },
    {
     "text": "floor",
-    "start": 26.6,
-    "end": 26.88,
+    "start": 26.3,
+    "end": 26.58,
     "emph": "accent"
    }
   ],
-  "start": 26.08,
-  "end": 27.25
+  "start": 25.78,
+  "end": 26.9
  },
  {
   "line": "payoff",
   "words": [
    {
     "text": "Nothing",
-    "start": 27.25,
-    "end": 27.49,
+    "start": 26.9,
+    "end": 27.14,
     "emph": "go"
    },
    {
     "text": "folds",
-    "start": 27.49,
-    "end": 27.91,
+    "start": 27.14,
+    "end": 27.56,
     "emph": "go"
    }
   ],
-  "start": 27.25,
-  "end": 28.23
+  "start": 26.9,
+  "end": 27.88
  },
  {
   "line": "payoff",
   "words": [
    {
     "text": "Only",
-    "start": 28.23,
-    "end": 28.31
+    "start": 27.88,
+    "end": 27.96
    },
    {
     "text": "the",
-    "start": 28.31,
-    "end": 28.51
+    "start": 27.96,
+    "end": 28.16
    },
    {
     "text": "slope",
-    "start": 28.51,
-    "end": 28.79,
+    "start": 28.16,
+    "end": 28.44,
     "emph": "accent"
    }
   ],
-  "start": 28.23,
-  "end": 28.79
+  "start": 27.88,
+  "end": 28.44
  },
  {
   "line": "payoff",
   "words": [
    {
     "text": "changes",
-    "start": 28.79,
-    "end": 29.17
+    "start": 28.44,
+    "end": 28.82
    }
   ],
-  "start": 28.79,
-  "end": 29.37
+  "start": 28.44,
+  "end": 29.27
  },
  {
   "line": "twist",
   "words": [
    {
     "text": "Then",
-    "start": 29.67,
-    "end": 29.85
+    "start": 29.27,
+    "end": 29.45
    },
    {
     "text": "each",
-    "start": 29.85,
-    "end": 30.17
+    "start": 29.45,
+    "end": 29.77
    },
    {
     "text": "step",
-    "start": 30.17,
-    "end": 30.51
+    "start": 29.77,
+    "end": 30.11
    }
   ],
-  "start": 29.67,
-  "end": 30.51
+  "start": 29.27,
+  "end": 30.11
  },
  {
   "line": "twist",
   "words": [
    {
     "text": "slips",
-    "start": 30.51,
-    "end": 30.87
+    "start": 30.11,
+    "end": 30.47
    },
    {
     "text": "under",
-    "start": 30.87,
-    "end": 31.15
+    "start": 30.47,
+    "end": 30.75
    },
    {
     "text": "the",
-    "start": 31.15,
-    "end": 31.29
+    "start": 30.75,
+    "end": 30.89
    }
   ],
-  "start": 30.51,
-  "end": 31.29
+  "start": 30.11,
+  "end": 30.89
  },
  {
   "line": "twist",
   "words": [
    {
     "text": "landing",
-    "start": 31.29,
-    "end": 31.57
+    "start": 30.89,
+    "end": 31.17
    },
    {
     "text": "and",
-    "start": 31.57,
-    "end": 31.93
+    "start": 31.17,
+    "end": 31.53
    }
   ],
-  "start": 31.29,
-  "end": 31.93
+  "start": 30.89,
+  "end": 31.53
  },
  {
   "line": "twist",
   "words": [
    {
     "text": "rides",
-    "start": 31.93,
-    "end": 32.21
+    "start": 31.53,
+    "end": 31.81
    },
    {
     "text": "back",
-    "start": 32.21,
-    "end": 32.51
+    "start": 31.81,
+    "end": 32.11
    },
    {
     "text": "down",
-    "start": 32.51,
-    "end": 32.93
+    "start": 32.11,
+    "end": 32.53
    }
   ],
-  "start": 31.93,
-  "end": 33.37
+  "start": 31.53,
+  "end": 32.97
  },
  {
   "line": "twist",
   "words": [
    {
     "text": "upside",
-    "start": 33.37,
-    "end": 33.63,
+    "start": 32.97,
+    "end": 33.23,
     "emph": "accent"
    },
    {
     "text": "down",
-    "start": 33.63,
-    "end": 33.95,
+    "start": 33.23,
+    "end": 33.55,
     "emph": "accent"
    }
   ],
-  "start": 33.37,
-  "end": 34.29
+  "start": 32.97,
+  "end": 33.84
  },
  {
   "line": "loop",
   "words": [
    {
     "text": "So",
-    "start": 34.29,
-    "end": 34.41
+    "start": 33.84,
+    "end": 33.96
    },
    {
     "text": "when",
-    "start": 34.41,
-    "end": 34.55
+    "start": 33.96,
+    "end": 34.1
    },
    {
     "text": "the",
-    "start": 34.55,
-    "end": 34.67
+    "start": 34.1,
+    "end": 34.22
    }
   ],
-  "start": 34.29,
-  "end": 34.67
+  "start": 33.84,
+  "end": 34.22
  },
  {
   "line": "loop",
   "words": [
    {
     "text": "stairs",
-    "start": 34.67,
-    "end": 35.03
+    "start": 34.22,
+    "end": 34.58
    },
    {
     "text": "seem",
-    "start": 35.03,
-    "end": 35.25
+    "start": 34.58,
+    "end": 34.8
    },
    {
     "text": "to",
-    "start": 35.25,
-    "end": 35.43
+    "start": 34.8,
+    "end": 34.98
    }
   ],
-  "start": 34.67,
-  "end": 35.43
+  "start": 34.22,
+  "end": 34.98
  },
  {
   "line": "loop",
   "words": [
    {
     "text": "melt",
-    "start": 35.43,
-    "end": 35.63
+    "start": 34.98,
+    "end": 35.18
    },
    {
     "text": "away",
-    "start": 35.63,
-    "end": 35.95
+    "start": 35.18,
+    "end": 35.5
    }
   ],
-  "start": 35.43,
-  "end": 36.2
+  "start": 34.98,
+  "end": 35.75
  }
 ]

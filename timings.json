@@ -1,10 +1,10 @@
 {
  "episode": "014-escalator-step-tracks",
  "fps": 30,
- "frames": 1085,
- "duration": 36.166666666666664,
+ "frames": 1071,
+ "duration": 35.7,
  "words": 103,
- "wpm": 170.9,
+ "wpm": 173.1,
  "cues": {
   "hook": 0.0,
   "hook.end": 2.55,
@@ -16,119 +16,119 @@
   "hook:at": 1.94,
   "hook:the": 2.14,
   "hook:top": 2.28,
-  "part": 2.8,
-  "part.end": 5.93,
-  "part:each": 2.8,
-  "part:step": 3.0,
-  "part:is": 3.3,
-  "part:one": 3.62,
-  "part:solid": 4.0,
-  "part:wedge": 4.46,
-  "part:and": 5.14,
-  "part:it": 5.22,
-  "part:never": 5.34,
-  "part:bends": 5.58,
-  "problem": 6.18,
-  "problem.end": 9.71,
-  "problem:yet": 6.18,
-  "problem:at": 6.34,
-  "problem:the": 6.58,
-  "problem:top": 6.76,
-  "problem:the#2": 7.34,
-  "problem:stairs": 7.42,
-  "problem:must": 7.76,
-  "problem:become": 8.04,
-  "problem:a": 8.42,
-  "problem:flat": 8.66,
-  "problem:floor": 9.06,
-  "wheels": 9.96,
-  "wheels.end": 14.42,
-  "wheels:every": 9.96,
-  "wheels:step": 10.24,
-  "wheels:rides": 10.56,
-  "wheels:on": 11.06,
-  "wheels:two": 11.38,
-  "wheels:pairs": 11.64,
-  "wheels:of": 11.88,
-  "wheels:wheels": 12.06,
-  "wheels:each": 12.88,
-  "wheels:pair": 13.1,
-  "wheels:on#2": 13.42,
-  "wheels:its": 13.7,
-  "wheels:own": 13.86,
-  "wheels:track": 14.08,
-  "level": 14.67,
-  "level.end": 18.89,
-  "level:together": 14.67,
-  "level:the": 15.21,
-  "level:two": 15.35,
-  "level:tracks": 15.57,
-  "level:keep": 15.97,
-  "level:every": 16.29,
-  "level:step's": 16.85,
-  "level:top": 17.69,
-  "level:perfectly": 17.85,
-  "level:level": 18.49,
-  "stairs": 19.14,
-  "stairs.end": 22.81,
-  "stairs:on": 19.14,
-  "stairs:the": 19.28,
-  "stairs:slope": 19.36,
-  "stairs:those": 20.3,
-  "stairs:level": 20.44,
-  "stairs:steps": 20.7,
-  "stairs:stack": 21.02,
-  "stairs:up": 21.46,
-  "stairs:into": 21.76,
-  "stairs:stairs": 22.26,
-  "floor": 23.06,
-  "floor.end": 27.0,
-  "floor:where": 23.06,
-  "floor:the": 23.2,
-  "floor:slope": 23.36,
-  "floor:flattens": 23.64,
-  "floor:out": 24.16,
-  "floor:the#2": 24.72,
-  "floor:same": 24.78,
-  "floor:level": 25.06,
-  "floor:steps": 25.32,
-  "floor:slide": 25.68,
-  "floor:into": 26.08,
-  "floor:a": 26.42,
-  "floor:floor": 26.6,
-  "payoff": 27.25,
-  "payoff.end": 29.42,
-  "payoff:nothing": 27.25,
-  "payoff:folds": 27.49,
-  "payoff:only": 28.23,
-  "payoff:the": 28.31,
-  "payoff:slope": 28.51,
-  "payoff:changes": 28.79,
-  "twist": 29.67,
-  "twist.end": 34.04,
-  "twist:then": 29.67,
-  "twist:each": 29.85,
-  "twist:step": 30.17,
-  "twist:slips": 30.51,
-  "twist:under": 30.87,
-  "twist:the": 31.15,
-  "twist:landing": 31.29,
-  "twist:and": 31.57,
-  "twist:rides": 31.93,
-  "twist:back": 32.21,
-  "twist:down": 32.51,
-  "twist:upside": 33.37,
-  "twist:down#2": 33.63,
-  "loop": 34.29,
-  "loop.end": 36.14,
-  "loop:so": 34.29,
-  "loop:when": 34.41,
-  "loop:the": 34.55,
-  "loop:stairs": 34.67,
-  "loop:seem": 35.03,
-  "loop:to": 35.25,
-  "loop:melt": 35.43,
-  "loop:away": 35.63
+  "part": 2.75,
+  "part.end": 5.88,
+  "part:each": 2.75,
+  "part:step": 2.95,
+  "part:is": 3.25,
+  "part:one": 3.57,
+  "part:solid": 3.95,
+  "part:wedge": 4.41,
+  "part:and": 5.09,
+  "part:it": 5.17,
+  "part:never": 5.29,
+  "part:bends": 5.53,
+  "problem": 6.08,
+  "problem.end": 9.61,
+  "problem:yet": 6.08,
+  "problem:at": 6.24,
+  "problem:the": 6.48,
+  "problem:top": 6.66,
+  "problem:the#2": 7.24,
+  "problem:stairs": 7.32,
+  "problem:must": 7.66,
+  "problem:become": 7.94,
+  "problem:a": 8.32,
+  "problem:flat": 8.56,
+  "problem:floor": 8.96,
+  "wheels": 9.81,
+  "wheels.end": 14.27,
+  "wheels:every": 9.81,
+  "wheels:step": 10.09,
+  "wheels:rides": 10.41,
+  "wheels:on": 10.91,
+  "wheels:two": 11.23,
+  "wheels:pairs": 11.49,
+  "wheels:of": 11.73,
+  "wheels:wheels": 11.91,
+  "wheels:each": 12.73,
+  "wheels:pair": 12.95,
+  "wheels:on#2": 13.27,
+  "wheels:its": 13.55,
+  "wheels:own": 13.71,
+  "wheels:track": 13.93,
+  "level": 14.47,
+  "level.end": 18.69,
+  "level:together": 14.47,
+  "level:the": 15.01,
+  "level:two": 15.15,
+  "level:tracks": 15.37,
+  "level:keep": 15.77,
+  "level:every": 16.09,
+  "level:step's": 16.65,
+  "level:top": 17.49,
+  "level:perfectly": 17.65,
+  "level:level": 18.29,
+  "stairs": 18.89,
+  "stairs.end": 22.56,
+  "stairs:on": 18.89,
+  "stairs:the": 19.03,
+  "stairs:slope": 19.11,
+  "stairs:those": 20.05,
+  "stairs:level": 20.19,
+  "stairs:steps": 20.45,
+  "stairs:stack": 20.77,
+  "stairs:up": 21.21,
+  "stairs:into": 21.51,
+  "stairs:stairs": 22.01,
+  "floor": 22.76,
+  "floor.end": 26.7,
+  "floor:where": 22.76,
+  "floor:the": 22.9,
+  "floor:slope": 23.06,
+  "floor:flattens": 23.34,
+  "floor:out": 23.86,
+  "floor:the#2": 24.42,
+  "floor:same": 24.48,
+  "floor:level": 24.76,
+  "floor:steps": 25.02,
+  "floor:slide": 25.38,
+  "floor:into": 25.78,
+  "floor:a": 26.12,
+  "floor:floor": 26.3,
+  "payoff": 26.9,
+  "payoff.end": 29.07,
+  "payoff:nothing": 26.9,
+  "payoff:folds": 27.14,
+  "payoff:only": 27.88,
+  "payoff:the": 27.96,
+  "payoff:slope": 28.16,
+  "payoff:changes": 28.44,
+  "twist": 29.27,
+  "twist.end": 33.64,
+  "twist:then": 29.27,
+  "twist:each": 29.45,
+  "twist:step": 29.77,
+  "twist:slips": 30.11,
+  "twist:under": 30.47,
+  "twist:the": 30.75,
+  "twist:landing": 30.89,
+  "twist:and": 31.17,
+  "twist:rides": 31.53,
+  "twist:back": 31.81,
+  "twist:down": 32.11,
+  "twist:upside": 32.97,
+  "twist:down#2": 33.23,
+  "loop": 33.84,
+  "loop.end": 35.69,
+  "loop:so": 33.84,
+  "loop:when": 33.96,
+  "loop:the": 34.1,
+  "loop:stairs": 34.22,
+  "loop:seem": 34.58,
+  "loop:to": 34.8,
+  "loop:melt": 34.98,
+  "loop:away": 35.18
  },
  "lines": [
   {
@@ -185,58 +185,58 @@
   {
    "id": "part",
    "text": "Each step is one solid wedge, and it never bends.",
-   "start": 2.8,
-   "end": 5.93,
+   "start": 2.75,
+   "end": 5.88,
    "words": [
     {
      "text": "Each",
-     "start": 2.8,
-     "end": 3.0
+     "start": 2.75,
+     "end": 2.95
     },
     {
      "text": "step",
-     "start": 3.0,
-     "end": 3.3
+     "start": 2.95,
+     "end": 3.25
     },
     {
      "text": "is",
-     "start": 3.3,
-     "end": 3.62
+     "start": 3.25,
+     "end": 3.57
     },
     {
      "text": "one",
-     "start": 3.62,
-     "end": 4.0
+     "start": 3.57,
+     "end": 3.95
     },
     {
      "text": "solid",
-     "start": 4.0,
-     "end": 4.46
+     "start": 3.95,
+     "end": 4.41
     },
     {
      "text": "wedge,",
-     "start": 4.46,
-     "end": 4.86
+     "start": 4.41,
+     "end": 4.81
     },
     {
      "text": "and",
-     "start": 5.14,
-     "end": 5.22
+     "start": 5.09,
+     "end": 5.17
     },
     {
      "text": "it",
-     "start": 5.22,
-     "end": 5.34
+     "start": 5.17,
+     "end": 5.29
     },
     {
      "text": "never",
-     "start": 5.34,
-     "end": 5.58
+     "start": 5.29,
+     "end": 5.53
     },
     {
      "text": "bends.",
-     "start": 5.58,
-     "end": 5.84
+     "start": 5.53,
+     "end": 5.79
     }
    ],
    "emph": {
@@ -246,63 +246,63 @@
   {
    "id": "problem",
    "text": "Yet at the top, the stairs must become a flat floor.",
-   "start": 6.18,
-   "end": 9.71,
+   "start": 6.08,
+   "end": 9.61,
    "words": [
     {
      "text": "Yet",
-     "start": 6.18,
-     "end": 6.34
+     "start": 6.08,
+     "end": 6.24
     },
     {
      "text": "at",
-     "start": 6.34,
-     "end": 6.58
+     "start": 6.24,
+     "end": 6.48
     },
     {
      "text": "the",
-     "start": 6.58,
-     "end": 6.76
+     "start": 6.48,
+     "end": 6.66
     },
     {
      "text": "top,",
-     "start": 6.76,
-     "end": 7.04
+     "start": 6.66,
+     "end": 6.94
     },
     {
      "text": "the",
-     "start": 7.34,
-     "end": 7.42
+     "start": 7.24,
+     "end": 7.32
     },
     {
      "text": "stairs",
-     "start": 7.42,
-     "end": 7.76
+     "start": 7.32,
+     "end": 7.66
     },
     {
      "text": "must",
-     "start": 7.76,
-     "end": 8.04
+     "start": 7.66,
+     "end": 7.94
     },
     {
      "text": "become",
-     "start": 8.04,
-     "end": 8.42
+     "start": 7.94,
+     "end": 8.32
     },
     {
      "text": "a",
-     "start": 8.42,
-     "end": 8.66
+     "start": 8.32,
+     "end": 8.56
     },
     {
      "text": "flat",
-     "start": 8.66,
-     "end": 9.06
+     "start": 8.56,
+     "end": 8.96
     },
     {
      "text": "floor.",
-     "start": 9.06,
-     "end": 9.54
+     "start": 8.96,
+     "end": 9.44
     }
    ],
    "emph": {
@@ -312,78 +312,78 @@
   {
    "id": "wheels",
    "text": "Every step rides on two pairs of wheels, each pair on its own track.",
-   "start": 9.96,
-   "end": 14.42,
+   "start": 9.81,
+   "end": 14.27,
    "words": [
     {
      "text": "Every",
-     "start": 9.96,
-     "end": 10.24
+     "start": 9.81,
+     "end": 10.09
     },
     {
      "text": "step",
-     "start": 10.24,
-     "end": 10.56
+     "start": 10.09,
+     "end": 10.41
     },
     {
      "text": "rides",
-     "start": 10.56,
-     "end": 11.06
+     "start": 10.41,
+     "end": 10.91
     },
     {
      "text": "on",
-     "start": 11.06,
-     "end": 11.38
+     "start": 10.91,
+     "end": 11.23
     },
     {
      "text": "two",
-     "start": 11.38,
-     "end": 11.64
+     "start": 11.23,
+     "end": 11.49
     },
     {
      "text": "pairs",
-     "start": 11.64,
-     "end": 11.88
+     "start": 11.49,
+     "end": 11.73
     },
     {
      "text": "of",
-     "start": 11.88,
-     "end": 12.06
+     "start": 11.73,
+     "end": 11.91
     },
     {
      "text": "wheels,",
-     "start": 12.06,
-     "end": 12.38
+     "start": 11.91,
+     "end": 12.23
     },
     {
      "text": "each",
-     "start": 12.88,
-     "end": 13.1
+     "start": 12.73,
+     "end": 12.95
     },
     {
      "text": "pair",
-     "start": 13.1,
-     "end": 13.42
+     "start": 12.95,
+     "end": 13.27
     },
     {
      "text": "on",
-     "start": 13.42,
-     "end": 13.7
+     "start": 13.27,
+     "end": 13.55
     },
     {
      "text": "its",
-     "start": 13.7,
-     "end": 13.86
+     "start": 13.55,
+     "end": 13.71
     },
     {
      "text": "own",
-     "start": 13.86,
-     "end": 14.08
+     "start": 13.71,
+     "end": 13.93
     },
     {
      "text": "track.",
-     "start": 14.08,
-     "end": 14.4
+     "start": 13.93,
+     "end": 14.25
     }
    ],
    "emph": {
@@ -394,58 +394,58 @@
   {
    "id": "level",
    "text": "Together, the two tracks keep every step's top perfectly level.",
-   "start": 14.67,
-   "end": 18.89,
+   "start": 14.47,
+   "end": 18.69,
    "words": [
     {
      "text": "Together,",
-     "start": 14.67,
-     "end": 15.03
+     "start": 14.47,
+     "end": 14.83
     },
     {
      "text": "the",
-     "start": 15.21,
-     "end": 15.35
+     "start": 15.01,
+     "end": 15.15
     },
     {
      "text": "two",
-     "start": 15.35,
-     "end": 15.57
+     "start": 15.15,
+     "end": 15.37
     },
     {
      "text": "tracks",
-     "start": 15.57,
-     "end": 15.97
+     "start": 15.37,
+     "end": 15.77
     },
     {
      "text": "keep",
-     "start": 15.97,
-     "end": 16.29
+     "start": 15.77,
+     "end": 16.09
     },
     {
      "text": "every",
-     "start": 16.29,
-     "end": 16.85
+     "start": 16.09,
+     "end": 16.65
     },
     {
      "text": "step's",
-     "start": 16.85,
-     "end": 17.69
+     "start": 16.65,
+     "end": 17.49
     },
     {
      "text": "top",
-     "start": 17.69,
-     "end": 17.85
+     "start": 17.49,
+     "end": 17.65
     },
     {
      "text": "perfectly",
-     "start": 17.85,
-     "end": 18.49
+     "start": 17.65,
+     "end": 18.29
     },
     {
      "text": "level.",
-     "start": 18.49,
-     "end": 18.75
+     "start": 18.29,
+     "end": 18.55
     }
    ],
    "emph": {
@@ -455,58 +455,58 @@
   {
    "id": "stairs",
    "text": "On the slope, those level steps stack up into stairs.",
-   "start": 19.14,
-   "end": 22.81,
+   "start": 18.89,
+   "end": 22.56,
    "words": [
     {
      "text": "On",
-     "start": 19.14,
-     "end": 19.28
+     "start": 18.89,
+     "end": 19.03
     },
     {
      "text": "the",
-     "start": 19.28,
-     "end": 19.36
+     "start": 19.03,
+     "end": 19.11
     },
     {
      "text": "slope,",
-     "start": 19.36,
-     "end": 19.8
+     "start": 19.11,
+     "end": 19.55
     },
     {
      "text": "those",
-     "start": 20.3,
-     "end": 20.44
+     "start": 20.05,
+     "end": 20.19
     },
     {
      "text": "level",
-     "start": 20.44,
-     "end": 20.7
+     "start": 20.19,
+     "end": 20.45
     },
     {
      "text": "steps",
-     "start": 20.7,
-     "end": 21.02
+     "start": 20.45,
+     "end": 20.77
     },
     {
      "text": "stack",
-     "start": 21.02,
-     "end": 21.46
+     "start": 20.77,
+     "end": 21.21
     },
     {
      "text": "up",
-     "start": 21.46,
-     "end": 21.76
+     "start": 21.21,
+     "end": 21.51
     },
     {
      "text": "into",
-     "start": 21.76,
-     "end": 22.26
+     "start": 21.51,
+     "end": 22.01
     },
     {
      "text": "stairs.",
-     "start": 22.26,
-     "end": 22.58
+     "start": 22.01,
+     "end": 22.33
     }
    ],
    "emph": {
@@ -516,73 +516,73 @@
   {
    "id": "floor",
    "text": "Where the slope flattens out, the same level steps slide into a floor.",
-   "start": 23.06,
-   "end": 27.0,
+   "start": 22.76,
+   "end": 26.7,
    "words": [
     {
      "text": "Where",
-     "start": 23.06,
-     "end": 23.2
+     "start": 22.76,
+     "end": 22.9
     },
     {
      "text": "the",
-     "start": 23.2,
-     "end": 23.36
+     "start": 22.9,
+     "end": 23.06
     },
     {
      "text": "slope",
-     "start": 23.36,
-     "end": 23.64
+     "start": 23.06,
+     "end": 23.34
     },
     {
      "text": "flattens",
-     "start": 23.64,
-     "end": 24.16
+     "start": 23.34,
+     "end": 23.86
     },
     {
      "text": "out,",
-     "start": 24.16,
-     "end": 24.44
+     "start": 23.86,
+     "end": 24.14
     },
     {
      "text": "the",
-     "start": 24.72,
-     "end": 24.78
+     "start": 24.42,
+     "end": 24.48
     },
     {
      "text": "same",
-     "start": 24.78,
-     "end": 25.06
+     "start": 24.48,
+     "end": 24.76
     },
     {
      "text": "level",
-     "start": 25.06,
-     "end": 25.32
+     "start": 24.76,
+     "end": 25.02
     },
     {
      "text": "steps",
-     "start": 25.32,
-     "end": 25.68
+     "start": 25.02,
+     "end": 25.38
     },
     {
      "text": "slide",
-     "start": 25.68,
-     "end": 26.08
+     "start": 25.38,
+     "end": 25.78
     },
     {
      "text": "into",
-     "start": 26.08,
-     "end": 26.42
+     "start": 25.78,
+     "end": 26.12
     },
     {
      "text": "a",
-     "start": 26.42,
-     "end": 26.6
+     "start": 26.12,
+     "end": 26.3
     },
     {
      "text": "floor.",
-     "start": 26.6,
-     "end": 26.88
+     "start": 26.3,
+     "end": 26.58
     }
    ],
    "emph": {
@@ -592,38 +592,38 @@
   {
    "id": "payoff",
    "text": "Nothing folds. Only the slope changes.",
-   "start": 27.25,
-   "end": 29.42,
+   "start": 26.9,
+   "end": 29.07,
    "words": [
     {
      "text": "Nothing",
-     "start": 27.25,
-     "end": 27.49
+     "start": 26.9,
+     "end": 27.14
     },
     {
      "text": "folds.",
-     "start": 27.49,
-     "end": 27.91
+     "start": 27.14,
+     "end": 27.56
     },
     {
      "text": "Only",
-     "start": 28.23,
-     "end": 28.31
+     "start": 27.88,
+     "end": 27.96
     },
     {
      "text": "the",
-     "start": 28.31,
-     "end": 28.51
+     "start": 27.96,
+     "end": 28.16
     },
     {
      "text": "slope",
-     "start": 28.51,
-     "end": 28.79
+     "start": 28.16,
+     "end": 28.44
     },
     {
      "text": "changes.",
-     "start": 28.79,
-     "end": 29.17
+     "start": 28.44,
+     "end": 28.82
     }
    ],
    "emph": {
@@ -634,73 +634,73 @@
   {
    "id": "twist",
    "text": "Then each step slips under the landing and rides back down, upside down.",
-   "start": 29.67,
-   "end": 34.04,
+   "start": 29.27,
+   "end": 33.64,
    "words": [
     {
      "text": "Then",
-     "start": 29.67,
-     "end": 29.85
+     "start": 29.27,
+     "end": 29.45
     },
     {
      "text": "each",
-     "start": 29.85,
-     "end": 30.17
+     "start": 29.45,
+     "end": 29.77
     },
     {
      "text": "step",
-     "start": 30.17,
-     "end": 30.51
+     "start": 29.77,
+     "end": 30.11
     },
     {
      "text": "slips",
-     "start": 30.51,
-     "end": 30.87
+     "start": 30.11,
+     "end": 30.47
     },
     {
      "text": "under",
-     "start": 30.87,
-     "end": 31.15
+     "start": 30.47,
+     "end": 30.75
     },
     {
      "text": "the",
-     "start": 31.15,
-     "end": 31.29
+     "start": 30.75,
+     "end": 30.89
     },
     {
      "text": "landing",
-     "start": 31.29,
-     "end": 31.57
+     "start": 30.89,
+     "end": 31.17
     },
     {
      "text": "and",
-     "start": 31.57,
-     "end": 31.93
+     "start": 31.17,
+     "end": 31.53
     },
     {
      "text": "rides",
-     "start": 31.93,
-     "end": 32.21
+     "start": 31.53,
+     "end": 31.81
     },
     {
      "text": "back",
-     "start": 32.21,
-     "end": 32.51
+     "start": 31.81,
+     "end": 32.11
     },
     {
      "text": "down,",
-     "start": 32.51,
-     "end": 32.93
+     "start": 32.11,
+     "end": 32.53
     },
     {
      "text": "upside",
-     "start": 33.37,
-     "end": 33.63
+     "start": 32.97,
+     "end": 33.23
     },
     {
      "text": "down.",
-     "start": 33.63,
-     "end": 33.95
+     "start": 33.23,
+     "end": 33.55
     }
    ],
    "emph": {
@@ -710,48 +710,48 @@
   {
    "id": "loop",
    "text": "So when the stairs seem to melt away,",
-   "start": 34.29,
-   "end": 36.14,
+   "start": 33.84,
+   "end": 35.69,
    "words": [
     {
      "text": "So",
-     "start": 34.29,
-     "end": 34.41
+     "start": 33.84,
+     "end": 33.96
     },
     {
      "text": "when",
-     "start": 34.41,
-     "end": 34.55
+     "start": 33.96,
+     "end": 34.1
     },
     {
      "text": "the",
-     "start": 34.55,
-     "end": 34.67
+     "start": 34.1,
+     "end": 34.22
     },
     {
      "text": "stairs",
-     "start": 34.67,
-     "end": 35.03
+     "start": 34.22,
+     "end": 34.58
     },
     {
      "text": "seem",
-     "start": 35.03,
-     "end": 35.25
+     "start": 34.58,
+     "end": 34.8
     },
     {
      "text": "to",
-     "start": 35.25,
-     "end": 35.43
+     "start": 34.8,
+     "end": 34.98
     },
     {
      "text": "melt",
-     "start": 35.43,
-     "end": 35.63
+     "start": 34.98,
+     "end": 35.18
     },
     {
      "text": "away,",
-     "start": 35.63,
-     "end": 35.95
+     "start": 35.18,
+     "end": 35.5
     }
    ],
    "emph": null
