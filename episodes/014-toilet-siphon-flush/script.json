@@ -1,0 +1,20 @@
+{
+  "id": "014-toilet-siphon-flush",
+  "title": "Why your toilet gurgles at the end",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "Many toilets don't push the water away when you flush.", "emph": { "push": "accent" } },
+    { "id": "part",    "text": "The bowl drains through a bent pipe with a hump in it.", "emph": { "bent pipe": "accent", "hump": "accent" } },
+    { "id": "problem", "text": "Still water can't get over that hump, so it just sits there.", "emph": { "can't get over": "accent" } },
+    { "id": "flush",   "text": "Flush, and the tank dumps its water into the bowl.", "emph": { "tank": "cold", "dumps": "cold" } },
+    { "id": "spill",   "text": "The water spills over the hump and fills the pipe to the brim.", "emph": { "spills over": "cold", "to the brim": "cold" } },
+    { "id": "drag",    "text": "Now the falling water drags the rest of the bowl along behind it.", "emph": { "drags": "accent" } },
+    { "id": "payoff",  "text": "The bowl gets sucked empty.", "emph": { "sucked empty": "accent" } },
+    { "id": "siphon",  "text": "That's a siphon, like a hose emptying a fish tank.", "emph": { "siphon": "accent" } },
+    { "id": "twist",   "text": "Then air sneaks into the pipe, breaks the pull, and you hear the gurgle.", "emph": { "air": "air", "breaks the pull": "stop", "gurgle": "air" } },
+    { "id": "loop",    "text": "So next time you hear that gurgle, remember,", "gap_after": 0.0 }
+  ]
+}
