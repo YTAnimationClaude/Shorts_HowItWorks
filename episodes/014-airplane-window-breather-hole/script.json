@@ -1,0 +1,19 @@
+{
+  "id": "014-airplane-window-breather-hole",
+  "title": "Why plane windows have a tiny hole",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "Your plane window's tiny hole isn't damage. It's on purpose.", "emph": { "on purpose": "accent" } },
+    { "id": "part",    "text": "The window is really three panes. The hole is in the middle pane.", "emph": { "three panes": "accent", "middle pane": "cold" } },
+    { "id": "problem", "text": "At cruising height, the air inside the cabin pushes out on every window, hard.", "emph": { "air": "air", "pushes out": "air" } },
+    { "id": "fill",    "text": "The hole lets that cabin air into the gap behind the middle pane.", "emph": { "hole": "accent", "the gap": "air" } },
+    { "id": "equal",   "text": "So the middle pane gets the same push from both sides.", "emph": { "same push": "go", "both sides": "go" } },
+    { "id": "outer",   "text": "The outer pane takes that whole load all by itself.", "emph": { "outer pane": "hot", "whole load": "hot" } },
+    { "id": "payoff",  "text": "The middle pane just waits, as a spare.", "emph": { "spare": "cold" } },
+    { "id": "twist",   "text": "If the outer pane ever cracks, the middle one is fresh and takes the load.", "emph": { "cracks": "stop", "takes the load": "cold" } },
+    { "id": "loop",    "text": "So next time you're by the window,", "gap_after": 0.0 }
+  ]
+}
