@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "Revolving doors are never open, even while you walk through.",
+  "heard": "Revolving doors are never open, even while you walk through.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Inside the round booth, four glass wings turn together around the middle.",
+  "heard": "Inside the round booth, four glass wings turn together around the middle.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "The job is to let you through, but never the cold street air.",
+  "heard": "The job is to let you through, but never the cold street air.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "enter",
+  "script": "You step into one slice of the door, between two of the wings.",
+  "heard": "You step into one slice of the door, between two of the wings.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "seal",
+  "script": "As you push, the wing behind you slides onto the curved wall.",
+  "heard": "As you push, the wing behind you slides onto the curved wall.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "open",
+  "script": "That shuts out the street before your slice reaches the lobby.",
+  "heard": "That shuts out the street before your slice reaches the lobby.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "The street and the lobby never connect.",
+  "heard": "The street and the lobby never connect.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Hold a normal door open, and cold air pours straight into the lobby.",
+  "heard": "Hold a normal door open, and cold air pours straight into the lobby.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So however hard you push it,",
+  "heard": "So however hard you push it,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

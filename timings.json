@@ -1,0 +1,711 @@
+{
+ "episode": "019-revolving-door-always-closed",
+ "fps": 30,
+ "frames": 919,
+ "duration": 30.633333333333333,
+ "words": 97,
+ "wpm": 190.0,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.23,
+  "hook:revolving": 0.0,
+  "hook:doors": 0.44,
+  "hook:are": 0.84,
+  "hook:never": 1.22,
+  "hook:open": 1.44,
+  "hook:even": 1.92,
+  "hook:while": 2.38,
+  "hook:you": 2.62,
+  "hook:walk": 2.8,
+  "hook:through": 3.02,
+  "part": 3.48,
+  "part.end": 7.48,
+  "part:inside": 3.48,
+  "part:the": 3.82,
+  "part:round": 4.0,
+  "part:booth": 4.24,
+  "part:four": 4.92,
+  "part:glass": 5.14,
+  "part:wings": 5.48,
+  "part:turn": 5.92,
+  "part:together": 6.26,
+  "part:around": 6.62,
+  "part:the#2": 7.08,
+  "part:middle": 7.24,
+  "problem": 7.73,
+  "problem.end": 11.02,
+  "problem:the": 7.73,
+  "problem:job": 7.83,
+  "problem:is": 8.11,
+  "problem:to": 8.33,
+  "problem:let": 8.49,
+  "problem:you": 8.61,
+  "problem:through": 8.77,
+  "problem:but": 9.27,
+  "problem:never": 9.49,
+  "problem:the#2": 9.89,
+  "problem:cold": 10.07,
+  "problem:street": 10.35,
+  "problem:air": 10.67,
+  "enter": 11.27,
+  "enter.end": 14.95,
+  "enter:you": 11.27,
+  "enter:step": 11.37,
+  "enter:into": 11.65,
+  "enter:one": 12.03,
+  "enter:slice": 12.37,
+  "enter:of": 12.73,
+  "enter:the": 12.95,
+  "enter:door": 13.09,
+  "enter:between": 13.83,
+  "enter:two": 14.19,
+  "enter:of#2": 14.57,
+  "enter:the#2": 14.69,
+  "enter:wings": 14.83,
+  "seal": 15.2,
+  "seal.end": 19.19,
+  "seal:as": 15.2,
+  "seal:you": 15.38,
+  "seal:push": 15.58,
+  "seal:the": 16.62,
+  "seal:wing": 16.7,
+  "seal:behind": 16.9,
+  "seal:you#2": 17.3,
+  "seal:slides": 17.52,
+  "seal:onto": 17.92,
+  "seal:the#2": 18.34,
+  "seal:curved": 18.56,
+  "seal:wall": 18.82,
+  "open": 19.44,
+  "open.end": 22.65,
+  "open:that": 19.44,
+  "open:shuts": 19.6,
+  "open:out": 19.84,
+  "open:the": 20.04,
+  "open:street": 20.16,
+  "open:before": 20.5,
+  "open:your": 21.22,
+  "open:slice": 21.46,
+  "open:reaches": 21.82,
+  "open:the#2": 22.28,
+  "open:lobby": 22.48,
+  "payoff": 22.9,
+  "payoff.end": 24.71,
+  "payoff:the": 22.9,
+  "payoff:street": 23.0,
+  "payoff:and": 23.28,
+  "payoff:the#2": 23.5,
+  "payoff:lobby": 23.62,
+  "payoff:never": 23.9,
+  "payoff:connect": 24.32,
+  "twist": 24.96,
+  "twist.end": 28.97,
+  "twist:hold": 24.96,
+  "twist:a": 25.18,
+  "twist:normal": 25.4,
+  "twist:door": 25.7,
+  "twist:open": 25.96,
+  "twist:and": 26.64,
+  "twist:cold": 26.84,
+  "twist:air": 27.14,
+  "twist:pours": 27.42,
+  "twist:straight": 27.84,
+  "twist:into": 28.28,
+  "twist:the": 28.6,
+  "twist:lobby": 28.76,
+  "loop": 29.22,
+  "loop.end": 30.62,
+  "loop:so": 29.22,
+  "loop:however": 29.36,
+  "loop:hard": 29.74,
+  "loop:you": 30.04,
+  "loop:push": 30.22,
+  "loop:it": 30.4
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Revolving doors are never open, even while you walk through.",
+   "start": 0.0,
+   "end": 3.23,
+   "words": [
+    {
+     "text": "Revolving",
+     "start": 0.0,
+     "end": 0.44
+    },
+    {
+     "text": "doors",
+     "start": 0.44,
+     "end": 0.84
+    },
+    {
+     "text": "are",
+     "start": 0.84,
+     "end": 1.22
+    },
+    {
+     "text": "never",
+     "start": 1.22,
+     "end": 1.44
+    },
+    {
+     "text": "open,",
+     "start": 1.44,
+     "end": 1.9
+    },
+    {
+     "text": "even",
+     "start": 1.92,
+     "end": 2.38
+    },
+    {
+     "text": "while",
+     "start": 2.38,
+     "end": 2.62
+    },
+    {
+     "text": "you",
+     "start": 2.62,
+     "end": 2.8
+    },
+    {
+     "text": "walk",
+     "start": 2.8,
+     "end": 3.02
+    },
+    {
+     "text": "through.",
+     "start": 3.02,
+     "end": 3.2
+    }
+   ],
+   "emph": {
+    "never open": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Inside the round booth, four glass wings turn together around the middle.",
+   "start": 3.48,
+   "end": 7.48,
+   "words": [
+    {
+     "text": "Inside",
+     "start": 3.48,
+     "end": 3.82
+    },
+    {
+     "text": "the",
+     "start": 3.82,
+     "end": 4.0
+    },
+    {
+     "text": "round",
+     "start": 4.0,
+     "end": 4.24
+    },
+    {
+     "text": "booth,",
+     "start": 4.24,
+     "end": 4.58
+    },
+    {
+     "text": "four",
+     "start": 4.92,
+     "end": 5.14
+    },
+    {
+     "text": "glass",
+     "start": 5.14,
+     "end": 5.48
+    },
+    {
+     "text": "wings",
+     "start": 5.48,
+     "end": 5.92
+    },
+    {
+     "text": "turn",
+     "start": 5.92,
+     "end": 6.26
+    },
+    {
+     "text": "together",
+     "start": 6.26,
+     "end": 6.62
+    },
+    {
+     "text": "around",
+     "start": 6.62,
+     "end": 7.08
+    },
+    {
+     "text": "the",
+     "start": 7.08,
+     "end": 7.24
+    },
+    {
+     "text": "middle.",
+     "start": 7.24,
+     "end": 7.38
+    }
+   ],
+   "emph": {
+    "four glass wings": "accent"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "The job is to let you through, but never the cold street air.",
+   "start": 7.73,
+   "end": 11.02,
+   "words": [
+    {
+     "text": "The",
+     "start": 7.73,
+     "end": 7.83
+    },
+    {
+     "text": "job",
+     "start": 7.83,
+     "end": 8.11
+    },
+    {
+     "text": "is",
+     "start": 8.11,
+     "end": 8.33
+    },
+    {
+     "text": "to",
+     "start": 8.33,
+     "end": 8.49
+    },
+    {
+     "text": "let",
+     "start": 8.49,
+     "end": 8.61
+    },
+    {
+     "text": "you",
+     "start": 8.61,
+     "end": 8.77
+    },
+    {
+     "text": "through,",
+     "start": 8.77,
+     "end": 9.01
+    },
+    {
+     "text": "but",
+     "start": 9.27,
+     "end": 9.49
+    },
+    {
+     "text": "never",
+     "start": 9.49,
+     "end": 9.89
+    },
+    {
+     "text": "the",
+     "start": 9.89,
+     "end": 10.07
+    },
+    {
+     "text": "cold",
+     "start": 10.07,
+     "end": 10.35
+    },
+    {
+     "text": "street",
+     "start": 10.35,
+     "end": 10.67
+    },
+    {
+     "text": "air.",
+     "start": 10.67,
+     "end": 10.93
+    }
+   ],
+   "emph": {
+    "cold street air": "cold"
+   }
+  },
+  {
+   "id": "enter",
+   "text": "You step into one slice of the door, between two of the wings.",
+   "start": 11.27,
+   "end": 14.95,
+   "words": [
+    {
+     "text": "You",
+     "start": 11.27,
+     "end": 11.37
+    },
+    {
+     "text": "step",
+     "start": 11.37,
+     "end": 11.65
+    },
+    {
+     "text": "into",
+     "start": 11.65,
+     "end": 12.03
+    },
+    {
+     "text": "one",
+     "start": 12.03,
+     "end": 12.37
+    },
+    {
+     "text": "slice",
+     "start": 12.37,
+     "end": 12.73
+    },
+    {
+     "text": "of",
+     "start": 12.73,
+     "end": 12.95
+    },
+    {
+     "text": "the",
+     "start": 12.95,
+     "end": 13.09
+    },
+    {
+     "text": "door,",
+     "start": 13.09,
+     "end": 13.35
+    },
+    {
+     "text": "between",
+     "start": 13.83,
+     "end": 14.19
+    },
+    {
+     "text": "two",
+     "start": 14.19,
+     "end": 14.57
+    },
+    {
+     "text": "of",
+     "start": 14.57,
+     "end": 14.69
+    },
+    {
+     "text": "the",
+     "start": 14.69,
+     "end": 14.83
+    },
+    {
+     "text": "wings.",
+     "start": 14.83,
+     "end": 14.93
+    }
+   ],
+   "emph": {
+    "one slice": "accent"
+   }
+  },
+  {
+   "id": "seal",
+   "text": "As you push, the wing behind you slides onto the curved wall.",
+   "start": 15.2,
+   "end": 19.19,
+   "words": [
+    {
+     "text": "As",
+     "start": 15.2,
+     "end": 15.38
+    },
+    {
+     "text": "you",
+     "start": 15.38,
+     "end": 15.58
+    },
+    {
+     "text": "push,",
+     "start": 15.58,
+     "end": 15.94
+    },
+    {
+     "text": "the",
+     "start": 16.62,
+     "end": 16.7
+    },
+    {
+     "text": "wing",
+     "start": 16.7,
+     "end": 16.9
+    },
+    {
+     "text": "behind",
+     "start": 16.9,
+     "end": 17.3
+    },
+    {
+     "text": "you",
+     "start": 17.3,
+     "end": 17.52
+    },
+    {
+     "text": "slides",
+     "start": 17.52,
+     "end": 17.92
+    },
+    {
+     "text": "onto",
+     "start": 17.92,
+     "end": 18.34
+    },
+    {
+     "text": "the",
+     "start": 18.34,
+     "end": 18.56
+    },
+    {
+     "text": "curved",
+     "start": 18.56,
+     "end": 18.82
+    },
+    {
+     "text": "wall.",
+     "start": 18.82,
+     "end": 19.16
+    }
+   ],
+   "emph": {
+    "curved wall": "accent"
+   }
+  },
+  {
+   "id": "open",
+   "text": "That shuts out the street before your slice reaches the lobby.",
+   "start": 19.44,
+   "end": 22.65,
+   "words": [
+    {
+     "text": "That",
+     "start": 19.44,
+     "end": 19.6
+    },
+    {
+     "text": "shuts",
+     "start": 19.6,
+     "end": 19.84
+    },
+    {
+     "text": "out",
+     "start": 19.84,
+     "end": 20.04
+    },
+    {
+     "text": "the",
+     "start": 20.04,
+     "end": 20.16
+    },
+    {
+     "text": "street",
+     "start": 20.16,
+     "end": 20.5
+    },
+    {
+     "text": "before",
+     "start": 20.5,
+     "end": 21.22
+    },
+    {
+     "text": "your",
+     "start": 21.22,
+     "end": 21.46
+    },
+    {
+     "text": "slice",
+     "start": 21.46,
+     "end": 21.82
+    },
+    {
+     "text": "reaches",
+     "start": 21.82,
+     "end": 22.28
+    },
+    {
+     "text": "the",
+     "start": 22.28,
+     "end": 22.48
+    },
+    {
+     "text": "lobby.",
+     "start": 22.48,
+     "end": 22.62
+    }
+   ],
+   "emph": {
+    "shuts out": "stop",
+    "lobby": "go"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "The street and the lobby never connect.",
+   "start": 22.9,
+   "end": 24.71,
+   "words": [
+    {
+     "text": "The",
+     "start": 22.9,
+     "end": 23.0
+    },
+    {
+     "text": "street",
+     "start": 23.0,
+     "end": 23.28
+    },
+    {
+     "text": "and",
+     "start": 23.28,
+     "end": 23.5
+    },
+    {
+     "text": "the",
+     "start": 23.5,
+     "end": 23.62
+    },
+    {
+     "text": "lobby",
+     "start": 23.62,
+     "end": 23.9
+    },
+    {
+     "text": "never",
+     "start": 23.9,
+     "end": 24.32
+    },
+    {
+     "text": "connect.",
+     "start": 24.32,
+     "end": 24.68
+    }
+   ],
+   "emph": {
+    "never connect": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Hold a normal door open, and cold air pours straight into the lobby.",
+   "start": 24.96,
+   "end": 28.97,
+   "words": [
+    {
+     "text": "Hold",
+     "start": 24.96,
+     "end": 25.18
+    },
+    {
+     "text": "a",
+     "start": 25.18,
+     "end": 25.4
+    },
+    {
+     "text": "normal",
+     "start": 25.4,
+     "end": 25.7
+    },
+    {
+     "text": "door",
+     "start": 25.7,
+     "end": 25.96
+    },
+    {
+     "text": "open,",
+     "start": 25.96,
+     "end": 26.34
+    },
+    {
+     "text": "and",
+     "start": 26.64,
+     "end": 26.84
+    },
+    {
+     "text": "cold",
+     "start": 26.84,
+     "end": 27.14
+    },
+    {
+     "text": "air",
+     "start": 27.14,
+     "end": 27.42
+    },
+    {
+     "text": "pours",
+     "start": 27.42,
+     "end": 27.84
+    },
+    {
+     "text": "straight",
+     "start": 27.84,
+     "end": 28.28
+    },
+    {
+     "text": "into",
+     "start": 28.28,
+     "end": 28.6
+    },
+    {
+     "text": "the",
+     "start": 28.6,
+     "end": 28.76
+    },
+    {
+     "text": "lobby.",
+     "start": 28.76,
+     "end": 28.94
+    }
+   ],
+   "emph": {
+    "normal door": "accent",
+    "cold air": "cold"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So however hard you push it,",
+   "start": 29.22,
+   "end": 30.62,
+   "words": [
+    {
+     "text": "So",
+     "start": 29.22,
+     "end": 29.36
+    },
+    {
+     "text": "however",
+     "start": 29.36,
+     "end": 29.74
+    },
+    {
+     "text": "hard",
+     "start": 29.74,
+     "end": 30.04
+    },
+    {
+     "text": "you",
+     "start": 30.04,
+     "end": 30.22
+    },
+    {
+     "text": "push",
+     "start": 30.22,
+     "end": 30.4
+    },
+    {
+     "text": "it,",
+     "start": 30.4,
+     "end": 30.6
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
