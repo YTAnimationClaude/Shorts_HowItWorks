@@ -35,6 +35,10 @@ known.
 - Loop: zipping again, the slider re-solidifies, the card returns.
 
 ## QA record
-- Automated checks: …
+- Automated checks (final, Tyler, one ElevenLabs take, 533 characters): ALL AUTOMATED CHECKS PASSED — 34.13 s,
+  106 words, 186 wpm, -14.2 LUFS / -1.6 dBTP, 41/41 caption cards in sync, every line heard word-for-word, loop
+  difference 8.24 (normal step p90 10.81).
 - Fact review: none (owner's automatic flow, 2026-12-05).
-- Frames looked at: …
+- Frames looked at: stills while building (one fix round: the green gap markers were lit along the closed chain too;
+  now only where a gap is wider than one tooth; tapes darkened and narrowed), the five contact sheets of the
+  free-voice check render, and the final's last sheet and thumbnail.
