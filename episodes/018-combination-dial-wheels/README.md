@@ -2,7 +2,7 @@
 
 **Title:** Why the dial goes right, left, right  
 **Hook card:** WHY THE DIAL REVERSES  
-**Description:** A dial padlock hides three notched wheels. Each one only drags its neighbour after almost a full turn, so
+**Description:** A dial padlock hides three notched wheels. Each one only drags its neighbor after almost a full turn, so
 every change of direction leaves one wheel parked on its number until all three notches line up and the bar drops in.
 #howitworks #engineering #locks
 
@@ -63,4 +63,8 @@ table. The right spin of the first number is fitted so the dial ends a whole num
 - Proportions (wheel spacing, peg size) are chosen for clarity.
 
 ## QA record
-- (filled in after the final build)
+- Automated checks (final build, 2026-12-15, ElevenLabs "Tyler", one take, every line heard word-for-word): 33.33 s,
+  187.2 wpm (104 words), -14.3 LUFS / -1.8 dBTP, 44/44 captions in sync, loop, motion, captions safe, speech in mix 98.1 %:
+  ALL AUTOMATED CHECKS PASSED. The free-voice draft (34.90 s) passed the same checks first.
+- Fact review: none (owner's automatic flow, 2026-12-05)
+- Frames looked at: stills of the free-voice build, QA contact sheets of the draft and the final, thumbnail (2026-12-15)

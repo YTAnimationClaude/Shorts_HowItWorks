@@ -1,6 +1,6 @@
 {
   "title": "Why the dial goes right, left, right",
-  "description": "A dial padlock hides three notched wheels. Each one only drags its neighbour after almost a full turn, so every change of direction leaves one wheel parked on its number until all three notches line up and the bar drops in.",
+  "description": "A dial padlock hides three notched wheels. Each one only drags its neighbor after almost a full turn, so every change of direction leaves one wheel parked on its number until all three notches line up and the bar drops in.",
   "hashtags": ["#howitworks", "#engineering", "#locks"],
   "sources": [
     "Wikipedia, \"Combination lock\": in a multiple-dial (wheel pack) lock, wheels on a common spindle carry fly or drive pins so each wheel picks up the next after nearly a full turn; the dialling sequence of alternating directions sets the wheels one at a time, starting with the wheel farthest from the dial, and when every gate is aligned the fence drops into them - https://en.wikipedia.org/wiki/Combination_lock",
