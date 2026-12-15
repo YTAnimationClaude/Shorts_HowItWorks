@@ -1,0 +1,12 @@
+TITLE
+What your trolley coin really does
+
+DESCRIPTION
+A trolley's coin lock is a swap, not a fee: your coin tips a lever that lets go of the key from the trolley in front and locks the coin in, and only a key pushed back in tips it the other way.
+
+Sources: Wikipedia, "Shopping cart": coin-operated trolley locks; parked trolleys are chained together, a coin in the lock releases the chain's key, and pushing the key of the next trolley back in returns the coin — https://en.wikipedia.org/wiki/Shopping_cart; Wikipedia (German), "Einkaufswagen", section on the Pfandschloss (deposit lock): the coin or token is held in the lock while the chain key is out and is released only when a chain key is inserted again — https://de.wikipedia.org/wiki/Einkaufswagen
+
+#howitworks #engineering #shoppingtrolley
+
+PINNED COMMENT
+Sources: Wikipedia "Shopping cart"; Wikipedia (German) "Einkaufswagen" (Pfandschloss). Simplified: the lock is drawn as one straight passage where the coin and the key meet at one lever; real locks differ by maker (most add springs that push the key or the coin out, and the slots often face different ways). The trolleys are drawn plain.
