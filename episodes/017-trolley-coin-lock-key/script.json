@@ -1,0 +1,60 @@
+{
+  "id": "017-trolley-coin-lock-key",
+  "title": "What your trolley coin really does",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.35,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Your trolley coin isn't paying for anything.",
+      "emph": { "isn't": "accent" }
+    },
+    {
+      "id": "part",
+      "text": "Parked in a row, your trolley holds a key from the trolley in front.",
+      "emph": { "key": "cold" }
+    },
+    {
+      "id": "problem",
+      "text": "While that key is locked in, your trolley can't leave.",
+      "emph": { "can't leave": "stop" }
+    },
+    {
+      "id": "push",
+      "text": "Push your coin in, and it shoves a little lever.",
+      "emph": { "coin": "hot", "lever": "accent" }
+    },
+    {
+      "id": "tip",
+      "text": "The lever tips, and lets go of the key. At the same time, it locks your coin in.",
+      "emph": { "lets go": "go", "locks": "stop" }
+    },
+    {
+      "id": "payoff",
+      "text": "The key pops out. Your trolley is free.",
+      "emph": { "free": "go" }
+    },
+    {
+      "id": "back",
+      "text": "Back at the row, push a key in. The lever tips the other way.",
+      "emph": { "other way": "accent" }
+    },
+    {
+      "id": "swap",
+      "text": "It locks the key, and lets your coin out.",
+      "emph": { "locks": "stop", "coin out": "go" }
+    },
+    {
+      "id": "twist",
+      "text": "Leave the trolley anywhere else, and your coin stays locked inside.",
+      "emph": { "locked inside": "stop" }
+    },
+    {
+      "id": "loop",
+      "text": "Coin for key. So the whole time,",
+      "gap_after": 0.0
+    }
+  ]
+}
