@@ -1,0 +1,55 @@
+{
+  "id": "019-revolving-door-always-closed",
+  "title": "Why revolving doors are never open",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.25,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Revolving doors are never open, even while you walk through.",
+      "emph": { "never open": "accent" }
+    },
+    {
+      "id": "part",
+      "text": "Inside the round booth, four glass wings turn together around the middle.",
+      "emph": { "four glass wings": "accent" }
+    },
+    {
+      "id": "problem",
+      "text": "The job is to let you through, but never the cold street air.",
+      "emph": { "cold street air": "cold" }
+    },
+    {
+      "id": "enter",
+      "text": "You step into one slice of the door, between two of the wings.",
+      "emph": { "one slice": "accent" }
+    },
+    {
+      "id": "seal",
+      "text": "As you push, the wing behind you slides onto the curved wall.",
+      "emph": { "curved wall": "accent" }
+    },
+    {
+      "id": "open",
+      "text": "That shuts out the street before your slice reaches the lobby.",
+      "emph": { "shuts out": "stop", "lobby": "go" }
+    },
+    {
+      "id": "payoff",
+      "text": "The street and the lobby never connect.",
+      "emph": { "never connect": "go" }
+    },
+    {
+      "id": "twist",
+      "text": "Hold a normal door open, and cold air pours straight into the lobby.",
+      "emph": { "normal door": "accent", "cold air": "cold" }
+    },
+    {
+      "id": "loop",
+      "text": "So however hard you push it,",
+      "gap_after": 0.0
+    }
+  ]
+}
