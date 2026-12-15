@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "Your zipper isn't held shut by its slider.",
+  "heard": "Your zipper isn't held shut by its slider.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "The teeth hold themselves. Each has a bump on top and a dip underneath.",
+  "heard": "The teeth hold themselves. Each has a bump on top and a dip underneath.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "But in a straight row, the gaps between teeth are too tight to let one in.",
+  "heard": "But in a straight row, the gaps between teeth are too tight to let one in.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "bend",
+  "script": "So the slider bends each row, like fanning a deck of cards.",
+  "heard": "So the slider bends each row, like fanning a deck of cards.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "enter",
+  "script": "The gaps open wide, and each tooth slips in between two from the other side.",
+  "heard": "The gaps open wide, and each tooth slips in between two from the other side.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "lock",
+  "script": "Coming out straight, the gaps shrink, and every bump is trapped in a dip.",
+  "heard": "Coming out straight, the gaps shrink, and every bump is trapped in a dip.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Tug the sides. Nothing gives.",
+  "heard": "Tug the sides. Nothing gives.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Going back, a little wedge in the slider bends them again, and they pop apart.",
+  "heard": "Going back, a little wedge in the slider bends them again, and they pop apart.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So once the slider has gone by,",
+  "heard": "So once the slider has gone by,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
