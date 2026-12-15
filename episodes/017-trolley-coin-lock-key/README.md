@@ -40,6 +40,12 @@ known.
 - Loop: whip back to the opening shot, the box re-solidifies, the card returns.
 
 ## QA record
-- Automated checks: (pending)
+- Automated checks (final, Tyler, one ElevenLabs take, 534 characters, every line heard word-for-word): the take came
+  out at 212 wpm, over QA's 200 limit, so the same take was re-spaced (line gaps 0.35 -> 0.62 s, no new synthesis;
+  the raw take is on branch `voice/017-trolley-coin-lock-key`). 33.00 s, 196.4 wpm (108 words), -14.2 LUFS / -1.7
+  dBTP, 47/47 caption cards in sync, loop difference 0.30 (normal step p90 7.39), speech in mix 99.1 %: ALL AUTOMATED
+  CHECKS PASSED.
 - Fact review: none (owner's automatic flow, 2026-12-05).
-- Frames looked at: (pending)
+- Frames looked at: stills every half second while building (one fix round: the coin was cut off at the left of the
+  opening shot, a stray handle stub under the box was removed, the box's inside darkened so the lever reads, two
+  trolley shots widened), the free-voice check render's contact sheet, and the final's last sheet and thumbnail.
