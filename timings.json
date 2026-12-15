@@ -1,0 +1,773 @@
+{
+ "episode": "018-combination-dial-wheels",
+ "fps": 30,
+ "frames": 1000,
+ "duration": 33.333333333333336,
+ "words": 104,
+ "wpm": 187.2,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.5,
+  "hook:your": 0.0,
+  "hook:combination": 0.16,
+  "hook:lock's": 0.58,
+  "hook:rightleftright": 1.24,
+  "hook:isn't": 2.06,
+  "hook:there": 2.6,
+  "hook:to": 2.74,
+  "hook:confuse": 2.88,
+  "hook:you": 3.22,
+  "part": 3.75,
+  "part.end": 7.43,
+  "part:behind": 3.75,
+  "part:the": 4.01,
+  "part:dial": 4.17,
+  "part:hide": 4.47,
+  "part:three": 5.19,
+  "part:wheels": 5.59,
+  "part:each": 6.45,
+  "part:with": 6.69,
+  "part:a": 6.93,
+  "part:notch": 7.05,
+  "problem": 7.68,
+  "problem.end": 10.53,
+  "problem:it": 7.68,
+  "problem:opens": 7.82,
+  "problem:only": 8.14,
+  "problem:when": 8.58,
+  "problem:all": 8.88,
+  "problem:three": 9.22,
+  "problem:notches": 9.5,
+  "problem:line": 9.96,
+  "problem:up": 10.28,
+  "gather": 10.78,
+  "gather.end": 14.39,
+  "gather:spin": 10.78,
+  "gather:right": 11.1,
+  "gather:a": 11.36,
+  "gather:few": 11.48,
+  "gather:turns": 11.62,
+  "gather:the": 12.38,
+  "gather:wheels": 12.44,
+  "gather:grab": 12.68,
+  "gather:each": 13.06,
+  "gather:other": 13.3,
+  "gather:and": 13.54,
+  "gather:turn": 13.8,
+  "gather:together": 14.02,
+  "first": 14.64,
+  "first.end": 17.41,
+  "first:stop": 14.64,
+  "first:on": 14.94,
+  "first:your": 15.2,
+  "first:first": 15.34,
+  "first:number": 15.56,
+  "first:the": 16.14,
+  "first:back": 16.26,
+  "first:wheel": 16.5,
+  "first:is": 16.74,
+  "first:set": 17.12,
+  "second": 17.66,
+  "second.end": 22.23,
+  "second:turn": 17.66,
+  "second:left": 17.88,
+  "second:a": 18.12,
+  "second:full": 18.44,
+  "second:turn#2": 18.66,
+  "second:then": 19.44,
+  "second:stop": 19.64,
+  "second:on": 19.98,
+  "second:number": 20.22,
+  "second:two": 20.4,
+  "second:the": 21.24,
+  "second:middle": 21.4,
+  "second:wheel": 21.6,
+  "second:is": 21.82,
+  "second:set": 22.02,
+  "third": 22.48,
+  "third.end": 25.56,
+  "third:turn": 22.48,
+  "third:right": 22.7,
+  "third:to": 22.94,
+  "third:number": 23.28,
+  "third:three": 23.42,
+  "third:the": 24.44,
+  "third:front": 24.54,
+  "third:wheel": 24.76,
+  "third:is": 25.02,
+  "third:set": 25.3,
+  "payoff": 25.81,
+  "payoff.end": 28.04,
+  "payoff:three": 25.81,
+  "payoff:notches": 26.01,
+  "payoff:in": 26.35,
+  "payoff:a": 26.49,
+  "payoff:row": 26.59,
+  "payoff:the": 27.09,
+  "payoff:bar": 27.23,
+  "payoff:drops": 27.45,
+  "payoff:in#2": 27.77,
+  "twist": 28.29,
+  "twist.end": 31.42,
+  "twist:turn": 28.29,
+  "twist:only": 28.43,
+  "twist:one": 28.67,
+  "twist:way": 28.83,
+  "twist:and": 29.29,
+  "twist:you'd": 29.33,
+  "twist:drag": 29.49,
+  "twist:every": 29.77,
+  "twist:wheel": 30.15,
+  "twist:off": 30.53,
+  "twist:its": 30.91,
+  "twist:number": 31.09,
+  "loop": 31.67,
+  "loop.end": 33.31,
+  "loop:so": 31.67,
+  "loop:next": 31.89,
+  "loop:time": 32.23,
+  "loop:you're": 32.43,
+  "loop:at": 32.59,
+  "loop:your": 32.69,
+  "loop:locker": 32.81
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your combination lock's right-left-right isn't there to confuse you.",
+   "start": 0.0,
+   "end": 3.5,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "text": "combination",
+     "start": 0.16,
+     "end": 0.58
+    },
+    {
+     "text": "lock's",
+     "start": 0.58,
+     "end": 1.24
+    },
+    {
+     "text": "right-left-right",
+     "start": 1.24,
+     "end": 2.06
+    },
+    {
+     "text": "isn't",
+     "start": 2.06,
+     "end": 2.6
+    },
+    {
+     "text": "there",
+     "start": 2.6,
+     "end": 2.74
+    },
+    {
+     "text": "to",
+     "start": 2.74,
+     "end": 2.88
+    },
+    {
+     "text": "confuse",
+     "start": 2.88,
+     "end": 3.22
+    },
+    {
+     "text": "you.",
+     "start": 3.22,
+     "end": 3.48
+    }
+   ],
+   "emph": {
+    "isn't": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Behind the dial hide three wheels, each with a notch.",
+   "start": 3.75,
+   "end": 7.43,
+   "words": [
+    {
+     "text": "Behind",
+     "start": 3.75,
+     "end": 4.01
+    },
+    {
+     "text": "the",
+     "start": 4.01,
+     "end": 4.17
+    },
+    {
+     "text": "dial",
+     "start": 4.17,
+     "end": 4.47
+    },
+    {
+     "text": "hide",
+     "start": 4.47,
+     "end": 5.19
+    },
+    {
+     "text": "three",
+     "start": 5.19,
+     "end": 5.59
+    },
+    {
+     "text": "wheels,",
+     "start": 5.59,
+     "end": 6.01
+    },
+    {
+     "text": "each",
+     "start": 6.45,
+     "end": 6.69
+    },
+    {
+     "text": "with",
+     "start": 6.69,
+     "end": 6.93
+    },
+    {
+     "text": "a",
+     "start": 6.93,
+     "end": 7.05
+    },
+    {
+     "text": "notch.",
+     "start": 7.05,
+     "end": 7.27
+    }
+   ],
+   "emph": {
+    "three wheels": "hot",
+    "notch": "accent"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "It opens only when all three notches line up.",
+   "start": 7.68,
+   "end": 10.53,
+   "words": [
+    {
+     "text": "It",
+     "start": 7.68,
+     "end": 7.82
+    },
+    {
+     "text": "opens",
+     "start": 7.82,
+     "end": 8.14
+    },
+    {
+     "text": "only",
+     "start": 8.14,
+     "end": 8.58
+    },
+    {
+     "text": "when",
+     "start": 8.58,
+     "end": 8.88
+    },
+    {
+     "text": "all",
+     "start": 8.88,
+     "end": 9.22
+    },
+    {
+     "text": "three",
+     "start": 9.22,
+     "end": 9.5
+    },
+    {
+     "text": "notches",
+     "start": 9.5,
+     "end": 9.96
+    },
+    {
+     "text": "line",
+     "start": 9.96,
+     "end": 10.28
+    },
+    {
+     "text": "up.",
+     "start": 10.28,
+     "end": 10.5
+    }
+   ],
+   "emph": {
+    "line up": "go"
+   }
+  },
+  {
+   "id": "gather",
+   "text": "Spin right a few turns. The wheels grab each other and turn together.",
+   "start": 10.78,
+   "end": 14.39,
+   "words": [
+    {
+     "text": "Spin",
+     "start": 10.78,
+     "end": 11.1
+    },
+    {
+     "text": "right",
+     "start": 11.1,
+     "end": 11.36
+    },
+    {
+     "text": "a",
+     "start": 11.36,
+     "end": 11.48
+    },
+    {
+     "text": "few",
+     "start": 11.48,
+     "end": 11.62
+    },
+    {
+     "text": "turns.",
+     "start": 11.62,
+     "end": 12.02
+    },
+    {
+     "text": "The",
+     "start": 12.38,
+     "end": 12.44
+    },
+    {
+     "text": "wheels",
+     "start": 12.44,
+     "end": 12.68
+    },
+    {
+     "text": "grab",
+     "start": 12.68,
+     "end": 13.06
+    },
+    {
+     "text": "each",
+     "start": 13.06,
+     "end": 13.3
+    },
+    {
+     "text": "other",
+     "start": 13.3,
+     "end": 13.54
+    },
+    {
+     "text": "and",
+     "start": 13.54,
+     "end": 13.8
+    },
+    {
+     "text": "turn",
+     "start": 13.8,
+     "end": 14.02
+    },
+    {
+     "text": "together.",
+     "start": 14.02,
+     "end": 14.36
+    }
+   ],
+   "emph": {
+    "right": "accent",
+    "grab each other": "accent"
+   }
+  },
+  {
+   "id": "first",
+   "text": "Stop on your first number. The back wheel is set.",
+   "start": 14.64,
+   "end": 17.41,
+   "words": [
+    {
+     "text": "Stop",
+     "start": 14.64,
+     "end": 14.94
+    },
+    {
+     "text": "on",
+     "start": 14.94,
+     "end": 15.2
+    },
+    {
+     "text": "your",
+     "start": 15.2,
+     "end": 15.34
+    },
+    {
+     "text": "first",
+     "start": 15.34,
+     "end": 15.56
+    },
+    {
+     "text": "number.",
+     "start": 15.56,
+     "end": 15.88
+    },
+    {
+     "text": "The",
+     "start": 16.14,
+     "end": 16.26
+    },
+    {
+     "text": "back",
+     "start": 16.26,
+     "end": 16.5
+    },
+    {
+     "text": "wheel",
+     "start": 16.5,
+     "end": 16.74
+    },
+    {
+     "text": "is",
+     "start": 16.74,
+     "end": 17.12
+    },
+    {
+     "text": "set.",
+     "start": 17.12,
+     "end": 17.38
+    }
+   ],
+   "emph": {
+    "back wheel": "hot",
+    "set": "go"
+   }
+  },
+  {
+   "id": "second",
+   "text": "Turn left a full turn, then stop on number two. The middle wheel is set.",
+   "start": 17.66,
+   "end": 22.23,
+   "words": [
+    {
+     "text": "Turn",
+     "start": 17.66,
+     "end": 17.88
+    },
+    {
+     "text": "left",
+     "start": 17.88,
+     "end": 18.12
+    },
+    {
+     "text": "a",
+     "start": 18.12,
+     "end": 18.44
+    },
+    {
+     "text": "full",
+     "start": 18.44,
+     "end": 18.66
+    },
+    {
+     "text": "turn,",
+     "start": 18.66,
+     "end": 19.04
+    },
+    {
+     "text": "then",
+     "start": 19.44,
+     "end": 19.64
+    },
+    {
+     "text": "stop",
+     "start": 19.64,
+     "end": 19.98
+    },
+    {
+     "text": "on",
+     "start": 19.98,
+     "end": 20.22
+    },
+    {
+     "text": "number",
+     "start": 20.22,
+     "end": 20.4
+    },
+    {
+     "text": "two.",
+     "start": 20.4,
+     "end": 20.76
+    },
+    {
+     "text": "The",
+     "start": 21.24,
+     "end": 21.4
+    },
+    {
+     "text": "middle",
+     "start": 21.4,
+     "end": 21.6
+    },
+    {
+     "text": "wheel",
+     "start": 21.6,
+     "end": 21.82
+    },
+    {
+     "text": "is",
+     "start": 21.82,
+     "end": 22.02
+    },
+    {
+     "text": "set.",
+     "start": 22.02,
+     "end": 22.2
+    }
+   ],
+   "emph": {
+    "left": "accent",
+    "middle wheel": "hot",
+    "set": "go"
+   }
+  },
+  {
+   "id": "third",
+   "text": "Turn right to number three. The front wheel is set.",
+   "start": 22.48,
+   "end": 25.56,
+   "words": [
+    {
+     "text": "Turn",
+     "start": 22.48,
+     "end": 22.7
+    },
+    {
+     "text": "right",
+     "start": 22.7,
+     "end": 22.94
+    },
+    {
+     "text": "to",
+     "start": 22.94,
+     "end": 23.28
+    },
+    {
+     "text": "number",
+     "start": 23.28,
+     "end": 23.42
+    },
+    {
+     "text": "three.",
+     "start": 23.42,
+     "end": 23.82
+    },
+    {
+     "text": "The",
+     "start": 24.44,
+     "end": 24.54
+    },
+    {
+     "text": "front",
+     "start": 24.54,
+     "end": 24.76
+    },
+    {
+     "text": "wheel",
+     "start": 24.76,
+     "end": 25.02
+    },
+    {
+     "text": "is",
+     "start": 25.02,
+     "end": 25.3
+    },
+    {
+     "text": "set.",
+     "start": 25.3,
+     "end": 25.5
+    }
+   ],
+   "emph": {
+    "right": "accent",
+    "front wheel": "hot",
+    "set": "go"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Three notches in a row. The bar drops in.",
+   "start": 25.81,
+   "end": 28.04,
+   "words": [
+    {
+     "text": "Three",
+     "start": 25.81,
+     "end": 26.01
+    },
+    {
+     "text": "notches",
+     "start": 26.01,
+     "end": 26.35
+    },
+    {
+     "text": "in",
+     "start": 26.35,
+     "end": 26.49
+    },
+    {
+     "text": "a",
+     "start": 26.49,
+     "end": 26.59
+    },
+    {
+     "text": "row.",
+     "start": 26.59,
+     "end": 26.85
+    },
+    {
+     "text": "The",
+     "start": 27.09,
+     "end": 27.23
+    },
+    {
+     "text": "bar",
+     "start": 27.23,
+     "end": 27.45
+    },
+    {
+     "text": "drops",
+     "start": 27.45,
+     "end": 27.77
+    },
+    {
+     "text": "in.",
+     "start": 27.77,
+     "end": 28.01
+    }
+   ],
+   "emph": {
+    "bar": "cold",
+    "drops in": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Turn only one way, and you'd drag every wheel off its number.",
+   "start": 28.29,
+   "end": 31.42,
+   "words": [
+    {
+     "text": "Turn",
+     "start": 28.29,
+     "end": 28.43
+    },
+    {
+     "text": "only",
+     "start": 28.43,
+     "end": 28.67
+    },
+    {
+     "text": "one",
+     "start": 28.67,
+     "end": 28.83
+    },
+    {
+     "text": "way,",
+     "start": 28.83,
+     "end": 29.07
+    },
+    {
+     "text": "and",
+     "start": 29.29,
+     "end": 29.33
+    },
+    {
+     "text": "you'd",
+     "start": 29.33,
+     "end": 29.49
+    },
+    {
+     "text": "drag",
+     "start": 29.49,
+     "end": 29.77
+    },
+    {
+     "text": "every",
+     "start": 29.77,
+     "end": 30.15
+    },
+    {
+     "text": "wheel",
+     "start": 30.15,
+     "end": 30.53
+    },
+    {
+     "text": "off",
+     "start": 30.53,
+     "end": 30.91
+    },
+    {
+     "text": "its",
+     "start": 30.91,
+     "end": 31.09
+    },
+    {
+     "text": "number.",
+     "start": 31.09,
+     "end": 31.29
+    }
+   ],
+   "emph": {
+    "one way": "accent",
+    "off its number": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So next time you're at your locker,",
+   "start": 31.67,
+   "end": 33.31,
+   "words": [
+    {
+     "text": "So",
+     "start": 31.67,
+     "end": 31.89
+    },
+    {
+     "text": "next",
+     "start": 31.89,
+     "end": 32.23
+    },
+    {
+     "text": "time",
+     "start": 32.23,
+     "end": 32.43
+    },
+    {
+     "text": "you're",
+     "start": 32.43,
+     "end": 32.59
+    },
+    {
+     "text": "at",
+     "start": 32.59,
+     "end": 32.69
+    },
+    {
+     "text": "your",
+     "start": 32.69,
+     "end": 32.81
+    },
+    {
+     "text": "locker,",
+     "start": 32.81,
+     "end": 33.07
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

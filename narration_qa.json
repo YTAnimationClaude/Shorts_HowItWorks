@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "Your combination lock's right-left-right isn't there to confuse you.",
+  "heard": "Your combination lock's right-left-right isn't there to confuse you.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Behind the dial hide three wheels, each with a notch.",
+  "heard": "Behind the dial hide three wheels, each with a notch.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "It opens only when all three notches line up.",
+  "heard": "It opens only when all three notches line up.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "gather",
+  "script": "Spin right a few turns. The wheels grab each other and turn together.",
+  "heard": "Spin right a few turns. The wheels grab each other and turn together.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "first",
+  "script": "Stop on your first number. The back wheel is set.",
+  "heard": "Stop on your first number. The back wheel is set.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "second",
+  "script": "Turn left a full turn, then stop on number two. The middle wheel is set.",
+  "heard": "Turn left a full turn, then stop on number two. The middle wheel is set.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "third",
+  "script": "Turn right to number three. The front wheel is set.",
+  "heard": "Turn right to number three. The front wheel is set.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Three notches in a row. The bar drops in.",
+  "heard": "Three notches in a row. The bar drops in.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Turn only one way, and you'd drag every wheel off its number.",
+  "heard": "Turn only one way, and you'd drag every wheel off its number.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So next time you're at your locker,",
+  "heard": "So next time you're at your locker,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
