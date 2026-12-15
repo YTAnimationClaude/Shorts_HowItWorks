@@ -1,0 +1,12 @@
+TITLE
+Why a zipper holds but slides apart
+
+DESCRIPTION
+A zipper's teeth hold themselves: each bump is trapped in the dip of the tooth above it, and only the slider's bend opens the gaps wide enough to hook or unhook them.
+
+Sources: Wikipedia, "Zipper": a zipper is two rows of protruding teeth that interdigitate; each tooth has a projection on one side and a recess on the other, and the slider, a Y-shaped channel, meshes the rows when pulled one way and its wedge separates them when pulled the other; the teeth stay locked when the chain is straight — https://en.wikipedia.org/wiki/Zipper; Chris Woodford, Explain That Stuff, "Zippers": each tooth has a hook (bump) on top and a hollow underneath; the slider bends the two rows of teeth so they meet at an angle and hook together, and the rows can only be hooked or unhooked while bent, which is why a closed zipper does not pull apart sideways — https://www.explainthatstuff.com/zippers.html
+
+#howitworks #engineering #zipper
+
+PINNED COMMENT
+Sources: Wikipedia "Zipper"; Explain That Stuff, "Zippers". Simplified: the teeth are drawn as flat blocks with the bump and dip on their faces along the row (real metal and moulded teeth are cupped, so each one nests into the next like stacked spoons); the slider is drawn as two plates and a wedge, without its flanges; the tape is drawn flat.
