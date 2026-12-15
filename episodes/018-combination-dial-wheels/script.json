@@ -1,0 +1,60 @@
+{
+  "id": "018-combination-dial-wheels",
+  "title": "Why the dial goes right, left, right",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.25,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Your combination lock's right-left-right isn't there to confuse you.",
+      "emph": { "isn't": "accent" }
+    },
+    {
+      "id": "part",
+      "text": "Behind the dial hide three wheels, each with a notch.",
+      "emph": { "three wheels": "hot", "notch": "accent" }
+    },
+    {
+      "id": "problem",
+      "text": "It opens only when all three notches line up.",
+      "emph": { "line up": "go" }
+    },
+    {
+      "id": "gather",
+      "text": "Spin right a few turns. The wheels grab each other and turn together.",
+      "emph": { "right": "accent", "grab each other": "accent" }
+    },
+    {
+      "id": "first",
+      "text": "Stop on your first number. The back wheel is set.",
+      "emph": { "back wheel": "hot", "set": "go" }
+    },
+    {
+      "id": "second",
+      "text": "Turn left a full turn, then stop on number two. The middle wheel is set.",
+      "emph": { "left": "accent", "middle wheel": "hot", "set": "go" }
+    },
+    {
+      "id": "third",
+      "text": "Turn right to number three. The front wheel is set.",
+      "emph": { "right": "accent", "front wheel": "hot", "set": "go" }
+    },
+    {
+      "id": "payoff",
+      "text": "Three notches in a row. The bar drops in.",
+      "emph": { "bar": "cold", "drops in": "go" }
+    },
+    {
+      "id": "twist",
+      "text": "Turn only one way, and you'd drag every wheel off its number.",
+      "emph": { "one way": "accent", "off its number": "stop" }
+    },
+    {
+      "id": "loop",
+      "text": "So next time you're at your locker,",
+      "gap_after": 0.0
+    }
+  ]
+}
