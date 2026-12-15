@@ -1,8 +1,11 @@
 {
-  "title": "A framed hook, 40 characters or fewer",
-  "description": "One or two sentences stating the principle the video shows.",
-  "hashtags": ["#howitworks", "#engineering", "#topic"],
-  "sources": ["Source 1 — URL", "Source 2 — URL"],
-  "pinned_comment": "Sources: …  Simplified: …",
-  "thumbnail": { "cue": "payoff", "offset": 0.3 }
+  "title": "Why the dial goes right, left, right",
+  "description": "A dial padlock hides three notched wheels. Each one only drags its neighbour after almost a full turn, so every change of direction leaves one wheel parked on its number until all three notches line up and the bar drops in.",
+  "hashtags": ["#howitworks", "#engineering", "#locks"],
+  "sources": [
+    "Wikipedia, \"Combination lock\": in a multiple-dial (wheel pack) lock, wheels on a common spindle carry fly or drive pins so each wheel picks up the next after nearly a full turn; the dialling sequence of alternating directions sets the wheels one at a time, starting with the wheel farthest from the dial, and when every gate is aligned the fence drops into them - https://en.wikipedia.org/wiki/Combination_lock",
+    "Marc Weber Tobias, \"Locks, Safes and Security\" (Charles C. Thomas), combination locks: wheel pack with drive cam fixed to the dial, wheel flies that engage after nearly a full revolution, gates cut in each wheel, and a lever with a fence that falls into the aligned gates - https://www.ccthomas.com"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Combination lock\"; Marc Weber Tobias, \"Locks, Safes and Security\" (combination locks). Simplified: the front wheel is drawn as a notched wheel fixed to the dial (in many padlocks it is the drive cam); the lever that carries the bar and the shackle's latch are left out (the shackle springs up when the bar drops); real dials have numbers, here only the marks are drawn; proportions are chosen for clarity.",
+  "thumbnail": { "cue": "hook:rightleftright", "offset": 0.1 }
 }
