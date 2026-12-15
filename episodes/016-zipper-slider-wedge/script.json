@@ -1,0 +1,55 @@
+{
+  "id": "016-zipper-slider-wedge",
+  "title": "Why a zipper holds but slides apart",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.35,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Your zipper isn't held shut by its slider.",
+      "emph": { "isn't": "accent" }
+    },
+    {
+      "id": "part",
+      "text": "The teeth hold themselves. Each has a bump on top and a dip underneath.",
+      "emph": { "teeth": "accent", "bump": "accent", "dip": "accent" }
+    },
+    {
+      "id": "problem",
+      "text": "But in a straight row, the gaps between teeth are too tight to let one in.",
+      "emph": { "too tight": "stop" }
+    },
+    {
+      "id": "bend",
+      "text": "So the slider bends each row, like fanning a deck of cards.",
+      "emph": { "slider": "accent", "bends": "accent" }
+    },
+    {
+      "id": "enter",
+      "text": "The gaps open wide, and each tooth slips in between two from the other side.",
+      "emph": { "open wide": "go", "slips in": "go" }
+    },
+    {
+      "id": "lock",
+      "text": "Coming out straight, the gaps shrink, and every bump is trapped in a dip.",
+      "emph": { "shrink": "accent", "trapped": "accent" }
+    },
+    {
+      "id": "payoff",
+      "text": "Tug the sides. Nothing gives.",
+      "emph": { "nothing gives": "go" }
+    },
+    {
+      "id": "twist",
+      "text": "Going back, a little wedge in the slider bends them again, and they pop apart.",
+      "emph": { "wedge": "accent", "pop apart": "go" }
+    },
+    {
+      "id": "loop",
+      "text": "So once the slider has gone by,",
+      "gap_after": 0.0
+    }
+  ]
+}
