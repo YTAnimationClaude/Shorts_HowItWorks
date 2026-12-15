@@ -1,0 +1,791 @@
+{
+ "episode": "017-trolley-coin-lock-key",
+ "fps": 30,
+ "frames": 918,
+ "duration": 30.6,
+ "words": 108,
+ "wpm": 211.8,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 1.97,
+  "hook:your": 0.0,
+  "hook:trolley": 0.14,
+  "hook:coin": 0.48,
+  "hook:isn't": 0.86,
+  "hook:paying": 1.34,
+  "hook:for": 1.52,
+  "hook:anything": 1.76,
+  "part": 2.32,
+  "part.end": 5.87,
+  "part:parked": 2.32,
+  "part:in": 2.66,
+  "part:a": 2.72,
+  "part:row": 2.84,
+  "part:your": 3.44,
+  "part:trolley": 3.54,
+  "part:holds": 3.94,
+  "part:a#2": 4.22,
+  "part:key": 4.42,
+  "part:from": 4.66,
+  "part:the": 4.92,
+  "part:trolley#2": 5.08,
+  "part:in#2": 5.4,
+  "part:front": 5.58,
+  "problem": 6.22,
+  "problem.end": 8.63,
+  "problem:while": 6.22,
+  "problem:that": 6.38,
+  "problem:key": 6.54,
+  "problem:is": 6.72,
+  "problem:locked": 6.88,
+  "problem:in": 7.14,
+  "problem:your": 7.72,
+  "problem:trolley": 7.84,
+  "problem:can't": 8.1,
+  "problem:leave": 8.46,
+  "push": 8.98,
+  "push.end": 11.46,
+  "push:push": 8.98,
+  "push:your": 9.14,
+  "push:coin": 9.32,
+  "push:in": 9.58,
+  "push:and": 10.0,
+  "push:it": 10.18,
+  "push:shoves": 10.3,
+  "push:a": 10.72,
+  "push:little": 10.9,
+  "push:lever": 11.06,
+  "tip": 11.81,
+  "tip.end": 16.36,
+  "tip:the": 11.81,
+  "tip:lever": 11.95,
+  "tip:tips": 12.13,
+  "tip:and": 12.97,
+  "tip:lets": 13.15,
+  "tip:go": 13.29,
+  "tip:of": 13.51,
+  "tip:the#2": 13.63,
+  "tip:key": 13.73,
+  "tip:at": 14.25,
+  "tip:the#3": 14.33,
+  "tip:same": 14.47,
+  "tip:time": 14.67,
+  "tip:it": 15.13,
+  "tip:locks": 15.33,
+  "tip:your": 15.67,
+  "tip:coin": 15.89,
+  "tip:in": 16.13,
+  "payoff": 16.71,
+  "payoff.end": 19.05,
+  "payoff:the": 16.71,
+  "payoff:key": 16.85,
+  "payoff:pops": 17.11,
+  "payoff:out": 17.45,
+  "payoff:your": 18.23,
+  "payoff:trolley": 18.33,
+  "payoff:is": 18.63,
+  "payoff:free": 18.83,
+  "back": 19.4,
+  "back.end": 22.43,
+  "back:back": 19.4,
+  "back:at": 19.56,
+  "back:the": 19.68,
+  "back:row": 19.8,
+  "back:push": 20.16,
+  "back:a": 20.34,
+  "back:key": 20.5,
+  "back:in": 20.68,
+  "back:the#2": 21.3,
+  "back:lever": 21.44,
+  "back:tips": 21.64,
+  "back:the#3": 21.94,
+  "back:other": 22.14,
+  "back:way": 22.28,
+  "swap": 22.78,
+  "swap.end": 24.45,
+  "swap:it": 22.78,
+  "swap:locks": 22.92,
+  "swap:the": 23.14,
+  "swap:key": 23.34,
+  "swap:and": 23.8,
+  "swap:lets": 23.86,
+  "swap:your": 23.96,
+  "swap:coin": 24.14,
+  "swap:out": 24.32,
+  "twist": 24.8,
+  "twist.end": 28.4,
+  "twist:leave": 24.8,
+  "twist:the": 24.98,
+  "twist:trolley": 25.16,
+  "twist:anywhere": 25.48,
+  "twist:else": 25.86,
+  "twist:and": 26.38,
+  "twist:your": 26.54,
+  "twist:coin": 26.7,
+  "twist:stays": 27.0,
+  "twist:locked": 27.42,
+  "twist:inside": 27.82,
+  "loop": 28.75,
+  "loop.end": 30.57,
+  "loop:coin": 28.75,
+  "loop:for": 29.01,
+  "loop:key": 29.21,
+  "loop:so": 29.77,
+  "loop:the": 29.79,
+  "loop:whole": 29.91,
+  "loop:time": 30.11
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your trolley coin isn't paying for anything.",
+   "start": 0.0,
+   "end": 1.97,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "text": "trolley",
+     "start": 0.14,
+     "end": 0.48
+    },
+    {
+     "text": "coin",
+     "start": 0.48,
+     "end": 0.86
+    },
+    {
+     "text": "isn't",
+     "start": 0.86,
+     "end": 1.34
+    },
+    {
+     "text": "paying",
+     "start": 1.34,
+     "end": 1.52
+    },
+    {
+     "text": "for",
+     "start": 1.52,
+     "end": 1.76
+    },
+    {
+     "text": "anything.",
+     "start": 1.76,
+     "end": 1.94
+    }
+   ],
+   "emph": {
+    "isn't": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Parked in a row, your trolley holds a key from the trolley in front.",
+   "start": 2.32,
+   "end": 5.87,
+   "words": [
+    {
+     "text": "Parked",
+     "start": 2.32,
+     "end": 2.66
+    },
+    {
+     "text": "in",
+     "start": 2.66,
+     "end": 2.72
+    },
+    {
+     "text": "a",
+     "start": 2.72,
+     "end": 2.84
+    },
+    {
+     "text": "row,",
+     "start": 2.84,
+     "end": 3.1
+    },
+    {
+     "text": "your",
+     "start": 3.44,
+     "end": 3.54
+    },
+    {
+     "text": "trolley",
+     "start": 3.54,
+     "end": 3.94
+    },
+    {
+     "text": "holds",
+     "start": 3.94,
+     "end": 4.22
+    },
+    {
+     "text": "a",
+     "start": 4.22,
+     "end": 4.42
+    },
+    {
+     "text": "key",
+     "start": 4.42,
+     "end": 4.66
+    },
+    {
+     "text": "from",
+     "start": 4.66,
+     "end": 4.92
+    },
+    {
+     "text": "the",
+     "start": 4.92,
+     "end": 5.08
+    },
+    {
+     "text": "trolley",
+     "start": 5.08,
+     "end": 5.4
+    },
+    {
+     "text": "in",
+     "start": 5.4,
+     "end": 5.58
+    },
+    {
+     "text": "front.",
+     "start": 5.58,
+     "end": 5.8
+    }
+   ],
+   "emph": {
+    "key": "cold"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "While that key is locked in, your trolley can't leave.",
+   "start": 6.22,
+   "end": 8.63,
+   "words": [
+    {
+     "text": "While",
+     "start": 6.22,
+     "end": 6.38
+    },
+    {
+     "text": "that",
+     "start": 6.38,
+     "end": 6.54
+    },
+    {
+     "text": "key",
+     "start": 6.54,
+     "end": 6.72
+    },
+    {
+     "text": "is",
+     "start": 6.72,
+     "end": 6.88
+    },
+    {
+     "text": "locked",
+     "start": 6.88,
+     "end": 7.14
+    },
+    {
+     "text": "in,",
+     "start": 7.14,
+     "end": 7.6
+    },
+    {
+     "text": "your",
+     "start": 7.72,
+     "end": 7.84
+    },
+    {
+     "text": "trolley",
+     "start": 7.84,
+     "end": 8.1
+    },
+    {
+     "text": "can't",
+     "start": 8.1,
+     "end": 8.46
+    },
+    {
+     "text": "leave.",
+     "start": 8.46,
+     "end": 8.6
+    }
+   ],
+   "emph": {
+    "can't leave": "stop"
+   }
+  },
+  {
+   "id": "push",
+   "text": "Push your coin in, and it shoves a little lever.",
+   "start": 8.98,
+   "end": 11.46,
+   "words": [
+    {
+     "text": "Push",
+     "start": 8.98,
+     "end": 9.14
+    },
+    {
+     "text": "your",
+     "start": 9.14,
+     "end": 9.32
+    },
+    {
+     "text": "coin",
+     "start": 9.32,
+     "end": 9.58
+    },
+    {
+     "text": "in,",
+     "start": 9.58,
+     "end": 9.86
+    },
+    {
+     "text": "and",
+     "start": 10.0,
+     "end": 10.18
+    },
+    {
+     "text": "it",
+     "start": 10.18,
+     "end": 10.3
+    },
+    {
+     "text": "shoves",
+     "start": 10.3,
+     "end": 10.72
+    },
+    {
+     "text": "a",
+     "start": 10.72,
+     "end": 10.9
+    },
+    {
+     "text": "little",
+     "start": 10.9,
+     "end": 11.06
+    },
+    {
+     "text": "lever.",
+     "start": 11.06,
+     "end": 11.32
+    }
+   ],
+   "emph": {
+    "coin": "hot",
+    "lever": "accent"
+   }
+  },
+  {
+   "id": "tip",
+   "text": "The lever tips, and lets go of the key. At the same time, it locks your coin in.",
+   "start": 11.81,
+   "end": 16.36,
+   "words": [
+    {
+     "text": "The",
+     "start": 11.81,
+     "end": 11.95
+    },
+    {
+     "text": "lever",
+     "start": 11.95,
+     "end": 12.13
+    },
+    {
+     "text": "tips,",
+     "start": 12.13,
+     "end": 12.51
+    },
+    {
+     "text": "and",
+     "start": 12.97,
+     "end": 13.15
+    },
+    {
+     "text": "lets",
+     "start": 13.15,
+     "end": 13.29
+    },
+    {
+     "text": "go",
+     "start": 13.29,
+     "end": 13.51
+    },
+    {
+     "text": "of",
+     "start": 13.51,
+     "end": 13.63
+    },
+    {
+     "text": "the",
+     "start": 13.63,
+     "end": 13.73
+    },
+    {
+     "text": "key.",
+     "start": 13.73,
+     "end": 13.95
+    },
+    {
+     "text": "At",
+     "start": 14.25,
+     "end": 14.33
+    },
+    {
+     "text": "the",
+     "start": 14.33,
+     "end": 14.47
+    },
+    {
+     "text": "same",
+     "start": 14.47,
+     "end": 14.67
+    },
+    {
+     "text": "time,",
+     "start": 14.67,
+     "end": 15.03
+    },
+    {
+     "text": "it",
+     "start": 15.13,
+     "end": 15.33
+    },
+    {
+     "text": "locks",
+     "start": 15.33,
+     "end": 15.67
+    },
+    {
+     "text": "your",
+     "start": 15.67,
+     "end": 15.89
+    },
+    {
+     "text": "coin",
+     "start": 15.89,
+     "end": 16.13
+    },
+    {
+     "text": "in.",
+     "start": 16.13,
+     "end": 16.33
+    }
+   ],
+   "emph": {
+    "lets go": "go",
+    "locks": "stop"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "The key pops out. Your trolley is free.",
+   "start": 16.71,
+   "end": 19.05,
+   "words": [
+    {
+     "text": "The",
+     "start": 16.71,
+     "end": 16.85
+    },
+    {
+     "text": "key",
+     "start": 16.85,
+     "end": 17.11
+    },
+    {
+     "text": "pops",
+     "start": 17.11,
+     "end": 17.45
+    },
+    {
+     "text": "out.",
+     "start": 17.45,
+     "end": 17.79
+    },
+    {
+     "text": "Your",
+     "start": 18.23,
+     "end": 18.33
+    },
+    {
+     "text": "trolley",
+     "start": 18.33,
+     "end": 18.63
+    },
+    {
+     "text": "is",
+     "start": 18.63,
+     "end": 18.83
+    },
+    {
+     "text": "free.",
+     "start": 18.83,
+     "end": 19.03
+    }
+   ],
+   "emph": {
+    "free": "go"
+   }
+  },
+  {
+   "id": "back",
+   "text": "Back at the row, push a key in. The lever tips the other way.",
+   "start": 19.4,
+   "end": 22.43,
+   "words": [
+    {
+     "text": "Back",
+     "start": 19.4,
+     "end": 19.56
+    },
+    {
+     "text": "at",
+     "start": 19.56,
+     "end": 19.68
+    },
+    {
+     "text": "the",
+     "start": 19.68,
+     "end": 19.8
+    },
+    {
+     "text": "row,",
+     "start": 19.8,
+     "end": 20.02
+    },
+    {
+     "text": "push",
+     "start": 20.16,
+     "end": 20.34
+    },
+    {
+     "text": "a",
+     "start": 20.34,
+     "end": 20.5
+    },
+    {
+     "text": "key",
+     "start": 20.5,
+     "end": 20.68
+    },
+    {
+     "text": "in.",
+     "start": 20.68,
+     "end": 20.9
+    },
+    {
+     "text": "The",
+     "start": 21.3,
+     "end": 21.44
+    },
+    {
+     "text": "lever",
+     "start": 21.44,
+     "end": 21.64
+    },
+    {
+     "text": "tips",
+     "start": 21.64,
+     "end": 21.94
+    },
+    {
+     "text": "the",
+     "start": 21.94,
+     "end": 22.14
+    },
+    {
+     "text": "other",
+     "start": 22.14,
+     "end": 22.28
+    },
+    {
+     "text": "way.",
+     "start": 22.28,
+     "end": 22.4
+    }
+   ],
+   "emph": {
+    "other way": "accent"
+   }
+  },
+  {
+   "id": "swap",
+   "text": "It locks the key, and lets your coin out.",
+   "start": 22.78,
+   "end": 24.45,
+   "words": [
+    {
+     "text": "It",
+     "start": 22.78,
+     "end": 22.92
+    },
+    {
+     "text": "locks",
+     "start": 22.92,
+     "end": 23.14
+    },
+    {
+     "text": "the",
+     "start": 23.14,
+     "end": 23.34
+    },
+    {
+     "text": "key,",
+     "start": 23.34,
+     "end": 23.56
+    },
+    {
+     "text": "and",
+     "start": 23.8,
+     "end": 23.86
+    },
+    {
+     "text": "lets",
+     "start": 23.86,
+     "end": 23.96
+    },
+    {
+     "text": "your",
+     "start": 23.96,
+     "end": 24.14
+    },
+    {
+     "text": "coin",
+     "start": 24.14,
+     "end": 24.32
+    },
+    {
+     "text": "out.",
+     "start": 24.32,
+     "end": 24.42
+    }
+   ],
+   "emph": {
+    "locks": "stop",
+    "coin out": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Leave the trolley anywhere else, and your coin stays locked inside.",
+   "start": 24.8,
+   "end": 28.4,
+   "words": [
+    {
+     "text": "Leave",
+     "start": 24.8,
+     "end": 24.98
+    },
+    {
+     "text": "the",
+     "start": 24.98,
+     "end": 25.16
+    },
+    {
+     "text": "trolley",
+     "start": 25.16,
+     "end": 25.48
+    },
+    {
+     "text": "anywhere",
+     "start": 25.48,
+     "end": 25.86
+    },
+    {
+     "text": "else,",
+     "start": 25.86,
+     "end": 26.24
+    },
+    {
+     "text": "and",
+     "start": 26.38,
+     "end": 26.54
+    },
+    {
+     "text": "your",
+     "start": 26.54,
+     "end": 26.7
+    },
+    {
+     "text": "coin",
+     "start": 26.7,
+     "end": 27.0
+    },
+    {
+     "text": "stays",
+     "start": 27.0,
+     "end": 27.42
+    },
+    {
+     "text": "locked",
+     "start": 27.42,
+     "end": 27.82
+    },
+    {
+     "text": "inside.",
+     "start": 27.82,
+     "end": 28.26
+    }
+   ],
+   "emph": {
+    "locked inside": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "Coin for key. So the whole time,",
+   "start": 28.75,
+   "end": 30.57,
+   "words": [
+    {
+     "text": "Coin",
+     "start": 28.75,
+     "end": 29.01
+    },
+    {
+     "text": "for",
+     "start": 29.01,
+     "end": 29.21
+    },
+    {
+     "text": "key.",
+     "start": 29.21,
+     "end": 29.49
+    },
+    {
+     "text": "So",
+     "start": 29.77,
+     "end": 29.81
+    },
+    {
+     "text": "the",
+     "start": 29.79,
+     "end": 29.91
+    },
+    {
+     "text": "whole",
+     "start": 29.91,
+     "end": 30.11
+    },
+    {
+     "text": "time,",
+     "start": 30.11,
+     "end": 30.47
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

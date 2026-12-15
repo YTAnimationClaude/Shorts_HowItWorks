@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "Your trolley coin isn't paying for anything.",
+  "heard": "Your trolley coin isn't paying for anything.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Parked in a row, your trolley holds a key from the trolley in front.",
+  "heard": "Parked in a row, your trolley holds a key from the trolley in front.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "While that key is locked in, your trolley can't leave.",
+  "heard": "While that key is locked in, your trolley can't leave.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "push",
+  "script": "Push your coin in, and it shoves a little lever.",
+  "heard": "Push your coin in, and it shoves a little lever.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "tip",
+  "script": "The lever tips, and lets go of the key. At the same time, it locks your coin in.",
+  "heard": "The lever tips, and lets go of the key. At the same time, it locks your coin in.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "The key pops out. Your trolley is free.",
+  "heard": "The key pops out. Your trolley is free.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "back",
+  "script": "Back at the row, push a key in. The lever tips the other way.",
+  "heard": "Back at the row, push a key in. The lever tips the other way.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "swap",
+  "script": "It locks the key, and lets your coin out.",
+  "heard": "It locks the key, and lets your coin out.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Leave the trolley anywhere else, and your coin stays locked inside.",
+  "heard": "Leave the trolley anywhere else, and your coin stays locked inside.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "Coin for key. So the whole time,",
+  "heard": "Coin for key. So the whole time,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
