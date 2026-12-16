@@ -1,0 +1,19 @@
+{
+  "id": "022-mixer-tap-ceramic-discs",
+  "title": "How one lever mixes your water",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.25,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "Your mixer tap has no hot valve and no cold valve.", "emph": { "hot": "hot", "cold": "cold" } },
+    { "id": "part",    "text": "Inside are just two ceramic discs, polished so flat they seal with no rubber.", "emph": { "ceramic discs": "accent" } },
+    { "id": "holes",   "text": "The bottom disc stays still. It has a hot hole and a cold hole.", "emph": { "hot hole": "hot", "cold hole": "cold" } },
+    { "id": "slide",   "text": "The lever slides the top disc, and its one opening lets water through.", "emph": { "opening": "accent" } },
+    { "id": "lift",    "text": "Lift the lever, and the opening uncovers more of both holes: stronger flow.", "emph": { "stronger flow": "go" } },
+    { "id": "swing",   "text": "Swing it left, and the opening covers more hot than cold.", "emph": { "hot": "hot", "cold": "cold" } },
+    { "id": "payoff",  "text": "One opening sets the heat and the flow.", "emph": { "heat": "hot", "flow": "accent" } },
+    { "id": "twist",   "text": "Push it down, and solid ceramic seals both holes. No washer to wear out.", "emph": { "seals": "go", "washer": "stop" } },
+    { "id": "loop",    "text": "So every time you pour a glass,", "gap_after": 0.0 }
+  ]
+}
