@@ -1,0 +1,1 @@
+A pop-up toaster never checks the toast: a timer switches off the magnet holding it down, and a spring pops it up

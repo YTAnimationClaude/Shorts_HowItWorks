@@ -1,0 +1,19 @@
+{
+  "id": "020-toaster-timer-electromagnet",
+  "title": "Your toaster can't see your toast",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.3,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "Your toaster has no idea how brown your toast is.", "emph": { "no idea": "accent" } },
+    { "id": "part",    "text": "Push the toast down, and an electric magnet holds it there while it heats.", "emph": { "electric magnet": "cold" } },
+    { "id": "problem", "text": "A strong spring pulls the other way, trying to throw the toast back up.", "emph": { "strong spring": "air" } },
+    { "id": "dial",    "text": "The browning dial doesn't check the color. It only sets a time.", "emph": { "browning dial": "accent", "sets a time": "accent" } },
+    { "id": "count",   "text": "Then your toaster just counts down, whatever color the bread turns.", "emph": { "counts down": "accent" } },
+    { "id": "cut",     "text": "When time runs out, it cuts the power to the magnet.", "emph": { "cuts the power": "stop" } },
+    { "id": "payoff",  "text": "The magnet lets go, and the spring fires.", "emph": { "lets go": "go", "spring fires": "air" } },
+    { "id": "twist",   "text": "Put in toast that's already brown, and it still gets the full time.", "emph": { "already brown": "accent", "full time": "stop" } },
+    { "id": "loop",    "text": "So no matter how dark it gets,", "gap_after": 0.0 }
+  ]
+}
