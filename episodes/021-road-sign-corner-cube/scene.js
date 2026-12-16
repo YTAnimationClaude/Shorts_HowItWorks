@@ -270,7 +270,7 @@ export default {
       [tHit1, PR(4, 28, 4.6), 'inOut'],
       [tHit3 + 0.3, PR(10, 30, 4.8), 'inOut'],
       [tTurn, PR(62, 18, 6.0, [0.3, 1.0, 1.2]), 'inOut'],
-      [tAround + 0.4, PR(74, 14, 6.2, [0.3, 1.0, 1.3]), 'inOut'],
+      [Math.min(tAround + 0.4, T.payoff - 0.25), PR(74, 14, 6.2, [0.3, 1.0, 1.3]), 'inOut'],
       ...whipOut(T.payoff, PR(76, 14, 6.2, [0.3, 1.0, 1.3]), 40),
       ...whipIn(T.payoff, SIDE_P, -45),
       [tCar + 0.1, { ...SIDE_P, az: -60, width: 6.0 }, 'inOut'],
