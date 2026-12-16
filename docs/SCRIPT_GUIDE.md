@@ -39,6 +39,22 @@ Not every topic needs the twist; every topic needs the hook, the payoff and the 
 11. **Pace check.** After `pipeline.narrate`, the log shows words per minute. Target 180–195; outside
     150–200 QA fails.
 
+## Aggressive hooks (owner, 2026-12-16)
+The owner: "raise hook appeal by 50% even by making it almost not true, even if its almost fake, much more aggressive". This section wins over every other hook rule in this file and in `CLAUDE.md` where they differ. It applies to every video built from 2026-12-16 on; videos already made or scheduled keep their hooks.
+- **Half again as strong.** Write the hook the rules below would give, then push it a clear step further: bigger stakes, a harder accusation, an absolute.
+- **Absolutes, no hedges in the hook.** "Never", "every", "always", "nothing", "no one" are allowed; "most", "probably", "in one study" move to the second line or later.
+- **Accuse and confront.** The object is lying, faking, fooling or working against the viewer; the viewer has been doing it wrong, or believing a lie, for years. Danger, money and being tricked beat curiosity.
+- **The strongest reading of the fact.** When the mechanism can be read as the dramatic version, say the dramatic version.
+- **4 to 9 words**, one short sentence (two very short ones at most), everyday words.
+- **The floor is "almost true".** The hook may stretch, exaggerate and drop every qualifier, but the video must back it up: within its first 10 seconds the script gives the real version, and the payoff shows the hook was fair in spirit. Never an invented fact, a made-up number, or a claim the video itself contradicts. Why: a hook the video does not pay off loses the viewer at second five, which costs more than a weak hook, and YouTube treats titles and thumbnails that mislead about what is in the video as spam (removal and strikes).
+- Write ten candidates, keep the one a stranger scrolling past would most want to argue with in the comments, then sharpen it once more. The title and the hook card say the same thing, card shorter (3–5 words), and the title states the same aggressive claim.
+
+Old hook → new hook:
+- "That tab on your rearview mirror isn't for adjusting it." → "You've been using your rearview mirror wrong for years."
+- "Your medicine cap isn't broken. It's spinning on purpose." → "Your medicine cap was designed to defeat you."
+- "Your kettle has no idea your water is boiling." → "Your kettle has never once seen your water boil."
+- New: "The close-door button in your elevator is fake." (in most US elevators it does nothing in normal service; the video says so in line two)
+
 ## Strong hook, easy explanation (owner, 2026-12-09)
 The owner: "hook needs to be stronger and explanations a bit easier, sometimes they get complicated". This
 section wins over anything above that says otherwise.

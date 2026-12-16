@@ -148,6 +148,7 @@ Read in this order before starting an episode (after `docs/RUNBOOK.md`):
   part doing something it does not do. A reviewer subagent (`docs/REVIEWER_BRIEF.md`) fact-checks the
   draft before the final render.
 - **One idea.** One object, one mechanism, one payoff. If the script needs "also", cut it.
+- **Aggressive hooks** (owner, 2026-12-16: "raise hook appeal by 50% even by making it almost not true, even if its almost fake, much more aggressive"): from 2026-12-16 every hook is pushed half again further: absolutes, no hedges, an accusation ("Your medicine cap was designed to defeat you."); the floor is "almost true": the video backs it up within 10 seconds, never an invented fact or a claim the video contradicts. Wins over the "You're wrong" rule below where they differ. Full rule: `docs/SCRIPT_GUIDE.md`, "Aggressive hooks".
 - **Strong hook, easy explanation** (owner, 2026-12-09: "hook needs to be stronger and explanations a bit
   easier, sometimes they get complicated"). The hook is in the **"You're wrong" style** (owner's choice,
   2026-12-09): it names what the viewer assumes about the object and says it is not so ("Your kettle has
