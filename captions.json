@@ -1,0 +1,834 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "toaster",
+    "start": 0.14,
+    "end": 0.56
+   },
+   {
+    "text": "has",
+    "start": 0.56,
+    "end": 0.96
+   }
+  ],
+  "start": 0.0,
+  "end": 0.96
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "no",
+    "start": 0.96,
+    "end": 1.18,
+    "emph": "accent"
+   },
+   {
+    "text": "idea",
+    "start": 1.18,
+    "end": 1.64,
+    "emph": "accent"
+   },
+   {
+    "text": "how",
+    "start": 1.64,
+    "end": 2.06
+   }
+  ],
+  "start": 0.96,
+  "end": 2.06
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "brown",
+    "start": 2.06,
+    "end": 2.28
+   },
+   {
+    "text": "your",
+    "start": 2.28,
+    "end": 2.48
+   },
+   {
+    "text": "toast",
+    "start": 2.48,
+    "end": 2.7
+   }
+  ],
+  "start": 2.06,
+  "end": 2.7
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "is",
+    "start": 2.7,
+    "end": 2.94
+   }
+  ],
+  "start": 2.7,
+  "end": 3.14
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Push",
+    "start": 3.39,
+    "end": 3.55
+   },
+   {
+    "text": "the",
+    "start": 3.55,
+    "end": 3.73
+   },
+   {
+    "text": "toast",
+    "start": 3.73,
+    "end": 3.93
+   }
+  ],
+  "start": 3.39,
+  "end": 3.93
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "down",
+    "start": 3.93,
+    "end": 4.29
+   }
+  ],
+  "start": 3.93,
+  "end": 4.49
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "and",
+    "start": 4.87,
+    "end": 4.97
+   },
+   {
+    "text": "an",
+    "start": 4.97,
+    "end": 5.17
+   }
+  ],
+  "start": 4.87,
+  "end": 5.17
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "electric",
+    "start": 5.17,
+    "end": 5.53,
+    "emph": "cold"
+   },
+   {
+    "text": "magnet",
+    "start": 5.53,
+    "end": 5.87,
+    "emph": "cold"
+   }
+  ],
+  "start": 5.17,
+  "end": 5.87
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "holds",
+    "start": 5.87,
+    "end": 6.19
+   },
+   {
+    "text": "it",
+    "start": 6.19,
+    "end": 6.39
+   },
+   {
+    "text": "there",
+    "start": 6.39,
+    "end": 6.69
+   }
+  ],
+  "start": 5.87,
+  "end": 6.69
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "while",
+    "start": 6.69,
+    "end": 7.09
+   },
+   {
+    "text": "it",
+    "start": 7.09,
+    "end": 7.25
+   },
+   {
+    "text": "heats",
+    "start": 7.25,
+    "end": 7.45
+   }
+  ],
+  "start": 6.69,
+  "end": 7.65
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "A",
+    "start": 7.94,
+    "end": 8.1
+   },
+   {
+    "text": "strong",
+    "start": 8.1,
+    "end": 8.42,
+    "emph": "air"
+   },
+   {
+    "text": "spring",
+    "start": 8.42,
+    "end": 8.8,
+    "emph": "air"
+   }
+  ],
+  "start": 7.94,
+  "end": 8.8
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "pulls",
+    "start": 8.8,
+    "end": 9.12
+   },
+   {
+    "text": "the",
+    "start": 9.12,
+    "end": 9.3
+   },
+   {
+    "text": "other",
+    "start": 9.3,
+    "end": 9.46
+   }
+  ],
+  "start": 8.8,
+  "end": 9.46
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "way",
+    "start": 9.46,
+    "end": 9.8
+   }
+  ],
+  "start": 9.46,
+  "end": 10.14
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "trying",
+    "start": 10.14,
+    "end": 10.4
+   },
+   {
+    "text": "to",
+    "start": 10.4,
+    "end": 10.54
+   },
+   {
+    "text": "throw",
+    "start": 10.54,
+    "end": 10.7
+   }
+  ],
+  "start": 10.14,
+  "end": 10.7
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "the",
+    "start": 10.7,
+    "end": 10.86
+   },
+   {
+    "text": "toast",
+    "start": 10.86,
+    "end": 11.14
+   },
+   {
+    "text": "back",
+    "start": 11.14,
+    "end": 11.44
+   }
+  ],
+  "start": 10.7,
+  "end": 11.44
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "up",
+    "start": 11.44,
+    "end": 11.7
+   }
+  ],
+  "start": 11.44,
+  "end": 12.02
+ },
+ {
+  "line": "dial",
+  "words": [
+   {
+    "text": "The",
+    "start": 12.02,
+    "end": 12.14
+   },
+   {
+    "text": "browning",
+    "start": 12.14,
+    "end": 12.5,
+    "emph": "accent"
+   }
+  ],
+  "start": 12.02,
+  "end": 12.5
+ },
+ {
+  "line": "dial",
+  "words": [
+   {
+    "text": "dial",
+    "start": 12.5,
+    "end": 12.74,
+    "emph": "accent"
+   },
+   {
+    "text": "doesn't",
+    "start": 12.74,
+    "end": 13.08
+   }
+  ],
+  "start": 12.5,
+  "end": 13.08
+ },
+ {
+  "line": "dial",
+  "words": [
+   {
+    "text": "check",
+    "start": 13.08,
+    "end": 13.28
+   },
+   {
+    "text": "the",
+    "start": 13.28,
+    "end": 13.46
+   },
+   {
+    "text": "color",
+    "start": 13.46,
+    "end": 13.68
+   }
+  ],
+  "start": 13.08,
+  "end": 13.94
+ },
+ {
+  "line": "dial",
+  "words": [
+   {
+    "text": "It",
+    "start": 13.94,
+    "end": 14.06
+   },
+   {
+    "text": "only",
+    "start": 14.06,
+    "end": 14.24
+   }
+  ],
+  "start": 13.94,
+  "end": 14.24
+ },
+ {
+  "line": "dial",
+  "words": [
+   {
+    "text": "sets",
+    "start": 14.24,
+    "end": 14.52,
+    "emph": "accent"
+   },
+   {
+    "text": "a",
+    "start": 14.52,
+    "end": 14.74,
+    "emph": "accent"
+   },
+   {
+    "text": "time",
+    "start": 14.74,
+    "end": 15.0,
+    "emph": "accent"
+   }
+  ],
+  "start": 14.24,
+  "end": 15.33
+ },
+ {
+  "line": "count",
+  "words": [
+   {
+    "text": "Then",
+    "start": 15.33,
+    "end": 15.55
+   },
+   {
+    "text": "your",
+    "start": 15.55,
+    "end": 15.89
+   }
+  ],
+  "start": 15.33,
+  "end": 15.89
+ },
+ {
+  "line": "count",
+  "words": [
+   {
+    "text": "toaster",
+    "start": 15.89,
+    "end": 16.25
+   },
+   {
+    "text": "just",
+    "start": 16.25,
+    "end": 16.47
+   }
+  ],
+  "start": 15.89,
+  "end": 16.47
+ },
+ {
+  "line": "count",
+  "words": [
+   {
+    "text": "counts",
+    "start": 16.47,
+    "end": 16.73,
+    "emph": "accent"
+   },
+   {
+    "text": "down",
+    "start": 16.73,
+    "end": 17.01,
+    "emph": "accent"
+   }
+  ],
+  "start": 16.47,
+  "end": 17.15
+ },
+ {
+  "line": "count",
+  "words": [
+   {
+    "text": "whatever",
+    "start": 17.15,
+    "end": 17.35
+   },
+   {
+    "text": "color",
+    "start": 17.35,
+    "end": 17.67
+   }
+  ],
+  "start": 17.15,
+  "end": 17.67
+ },
+ {
+  "line": "count",
+  "words": [
+   {
+    "text": "the",
+    "start": 17.67,
+    "end": 17.95
+   },
+   {
+    "text": "bread",
+    "start": 17.95,
+    "end": 18.17
+   },
+   {
+    "text": "turns",
+    "start": 18.17,
+    "end": 18.47
+   }
+  ],
+  "start": 17.67,
+  "end": 18.67
+ },
+ {
+  "line": "cut",
+  "words": [
+   {
+    "text": "When",
+    "start": 18.97,
+    "end": 19.11
+   },
+   {
+    "text": "time",
+    "start": 19.11,
+    "end": 19.33
+   },
+   {
+    "text": "runs",
+    "start": 19.33,
+    "end": 19.55
+   }
+  ],
+  "start": 18.97,
+  "end": 19.55
+ },
+ {
+  "line": "cut",
+  "words": [
+   {
+    "text": "out",
+    "start": 19.55,
+    "end": 19.95
+   }
+  ],
+  "start": 19.55,
+  "end": 20.03
+ },
+ {
+  "line": "cut",
+  "words": [
+   {
+    "text": "it",
+    "start": 20.03,
+    "end": 20.17
+   }
+  ],
+  "start": 20.03,
+  "end": 20.17
+ },
+ {
+  "line": "cut",
+  "words": [
+   {
+    "text": "cuts",
+    "start": 20.17,
+    "end": 20.39,
+    "emph": "stop"
+   },
+   {
+    "text": "the",
+    "start": 20.39,
+    "end": 20.59,
+    "emph": "stop"
+   },
+   {
+    "text": "power",
+    "start": 20.59,
+    "end": 20.81,
+    "emph": "stop"
+   }
+  ],
+  "start": 20.17,
+  "end": 20.81
+ },
+ {
+  "line": "cut",
+  "words": [
+   {
+    "text": "to",
+    "start": 20.81,
+    "end": 21.05
+   },
+   {
+    "text": "the",
+    "start": 21.05,
+    "end": 21.19
+   },
+   {
+    "text": "magnet",
+    "start": 21.19,
+    "end": 21.41
+   }
+  ],
+  "start": 20.81,
+  "end": 21.61
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "The",
+    "start": 21.87,
+    "end": 21.97
+   },
+   {
+    "text": "magnet",
+    "start": 21.97,
+    "end": 22.25
+   }
+  ],
+  "start": 21.87,
+  "end": 22.25
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "lets",
+    "start": 22.25,
+    "end": 22.49,
+    "emph": "go"
+   },
+   {
+    "text": "go",
+    "start": 22.49,
+    "end": 22.89,
+    "emph": "go"
+   }
+  ],
+  "start": 22.25,
+  "end": 23.25
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "and",
+    "start": 23.25,
+    "end": 23.29
+   },
+   {
+    "text": "the",
+    "start": 23.27,
+    "end": 23.39
+   }
+  ],
+  "start": 23.25,
+  "end": 23.39
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "spring",
+    "start": 23.39,
+    "end": 23.63,
+    "emph": "air"
+   },
+   {
+    "text": "fires",
+    "start": 23.63,
+    "end": 24.01,
+    "emph": "air"
+   }
+  ],
+  "start": 23.39,
+  "end": 24.21
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Put",
+    "start": 24.51,
+    "end": 24.65
+   },
+   {
+    "text": "in",
+    "start": 24.65,
+    "end": 24.81
+   },
+   {
+    "text": "toast",
+    "start": 24.81,
+    "end": 25.15
+   }
+  ],
+  "start": 24.51,
+  "end": 25.15
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "that's",
+    "start": 25.15,
+    "end": 25.43
+   },
+   {
+    "text": "already",
+    "start": 25.43,
+    "end": 25.61,
+    "emph": "accent"
+   }
+  ],
+  "start": 25.15,
+  "end": 25.61
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "brown",
+    "start": 25.61,
+    "end": 25.99,
+    "emph": "accent"
+   }
+  ],
+  "start": 25.61,
+  "end": 26.19
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "and",
+    "start": 26.45,
+    "end": 26.61
+   },
+   {
+    "text": "it",
+    "start": 26.61,
+    "end": 26.75
+   },
+   {
+    "text": "still",
+    "start": 26.75,
+    "end": 26.97
+   }
+  ],
+  "start": 26.45,
+  "end": 26.97
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "gets",
+    "start": 26.97,
+    "end": 27.19
+   },
+   {
+    "text": "the",
+    "start": 27.19,
+    "end": 27.39
+   }
+  ],
+  "start": 26.97,
+  "end": 27.39
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "full",
+    "start": 27.39,
+    "end": 27.61,
+    "emph": "stop"
+   },
+   {
+    "text": "time",
+    "start": 27.61,
+    "end": 27.91,
+    "emph": "stop"
+   }
+  ],
+  "start": 27.39,
+  "end": 28.29
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 28.29,
+    "end": 28.55
+   },
+   {
+    "text": "no",
+    "start": 28.55,
+    "end": 29.05
+   },
+   {
+    "text": "matter",
+    "start": 29.05,
+    "end": 29.21
+   }
+  ],
+  "start": 28.29,
+  "end": 29.21
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "how",
+    "start": 29.21,
+    "end": 29.35
+   },
+   {
+    "text": "dark",
+    "start": 29.35,
+    "end": 29.61
+   },
+   {
+    "text": "it",
+    "start": 29.61,
+    "end": 29.79
+   }
+  ],
+  "start": 29.21,
+  "end": 29.79
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "gets",
+    "start": 29.79,
+    "end": 30.01
+   }
+  ],
+  "start": 29.79,
+  "end": 30.26
+ }
+]

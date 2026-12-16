@@ -1,0 +1,730 @@
+{
+ "episode": "020-toaster-timer-electromagnet",
+ "fps": 30,
+ "frames": 905,
+ "duration": 30.166666666666668,
+ "words": 100,
+ "wpm": 198.9,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.09,
+  "hook:your": 0.0,
+  "hook:toaster": 0.14,
+  "hook:has": 0.56,
+  "hook:no": 0.96,
+  "hook:idea": 1.18,
+  "hook:how": 1.64,
+  "hook:brown": 2.06,
+  "hook:your#2": 2.28,
+  "hook:toast": 2.48,
+  "hook:is": 2.7,
+  "part": 3.39,
+  "part.end": 7.64,
+  "part:push": 3.39,
+  "part:the": 3.55,
+  "part:toast": 3.73,
+  "part:down": 3.93,
+  "part:and": 4.87,
+  "part:an": 4.97,
+  "part:electric": 5.17,
+  "part:magnet": 5.53,
+  "part:holds": 5.87,
+  "part:it": 6.19,
+  "part:there": 6.39,
+  "part:while": 6.69,
+  "part:it#2": 7.09,
+  "part:heats": 7.25,
+  "problem": 7.94,
+  "problem.end": 11.72,
+  "problem:a": 7.94,
+  "problem:strong": 8.1,
+  "problem:spring": 8.42,
+  "problem:pulls": 8.8,
+  "problem:the": 9.12,
+  "problem:other": 9.3,
+  "problem:way": 9.46,
+  "problem:trying": 10.14,
+  "problem:to": 10.4,
+  "problem:throw": 10.54,
+  "problem:the#2": 10.7,
+  "problem:toast": 10.86,
+  "problem:back": 11.14,
+  "problem:up": 11.44,
+  "dial": 12.02,
+  "dial.end": 15.03,
+  "dial:the": 12.02,
+  "dial:browning": 12.14,
+  "dial:dial": 12.5,
+  "dial:doesn't": 12.74,
+  "dial:check": 13.08,
+  "dial:the#2": 13.28,
+  "dial:color": 13.46,
+  "dial:it": 13.94,
+  "dial:only": 14.06,
+  "dial:sets": 14.24,
+  "dial:a": 14.52,
+  "dial:time": 14.74,
+  "count": 15.33,
+  "count.end": 18.67,
+  "count:then": 15.33,
+  "count:your": 15.55,
+  "count:toaster": 15.89,
+  "count:just": 16.25,
+  "count:counts": 16.47,
+  "count:down": 16.73,
+  "count:whatever": 17.15,
+  "count:color": 17.35,
+  "count:the": 17.67,
+  "count:bread": 17.95,
+  "count:turns": 18.17,
+  "cut": 18.97,
+  "cut.end": 21.57,
+  "cut:when": 18.97,
+  "cut:time": 19.11,
+  "cut:runs": 19.33,
+  "cut:out": 19.55,
+  "cut:it": 20.03,
+  "cut:cuts": 20.17,
+  "cut:the": 20.39,
+  "cut:power": 20.59,
+  "cut:to": 20.81,
+  "cut:the#2": 21.05,
+  "cut:magnet": 21.19,
+  "payoff": 21.87,
+  "payoff.end": 24.21,
+  "payoff:the": 21.87,
+  "payoff:magnet": 21.97,
+  "payoff:lets": 22.25,
+  "payoff:go": 22.49,
+  "payoff:and": 23.25,
+  "payoff:the#2": 23.27,
+  "payoff:spring": 23.39,
+  "payoff:fires": 23.63,
+  "twist": 24.51,
+  "twist.end": 27.99,
+  "twist:put": 24.51,
+  "twist:in": 24.65,
+  "twist:toast": 24.81,
+  "twist:that's": 25.15,
+  "twist:already": 25.43,
+  "twist:brown": 25.61,
+  "twist:and": 26.45,
+  "twist:it": 26.61,
+  "twist:still": 26.75,
+  "twist:gets": 26.97,
+  "twist:the": 27.19,
+  "twist:full": 27.39,
+  "twist:time": 27.61,
+  "loop": 28.29,
+  "loop.end": 30.16,
+  "loop:so": 28.29,
+  "loop:no": 28.55,
+  "loop:matter": 29.05,
+  "loop:how": 29.21,
+  "loop:dark": 29.35,
+  "loop:it": 29.61,
+  "loop:gets": 29.79
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your toaster has no idea how brown your toast is.",
+   "start": 0.0,
+   "end": 3.09,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "text": "toaster",
+     "start": 0.14,
+     "end": 0.56
+    },
+    {
+     "text": "has",
+     "start": 0.56,
+     "end": 0.96
+    },
+    {
+     "text": "no",
+     "start": 0.96,
+     "end": 1.18
+    },
+    {
+     "text": "idea",
+     "start": 1.18,
+     "end": 1.64
+    },
+    {
+     "text": "how",
+     "start": 1.64,
+     "end": 2.06
+    },
+    {
+     "text": "brown",
+     "start": 2.06,
+     "end": 2.28
+    },
+    {
+     "text": "your",
+     "start": 2.28,
+     "end": 2.48
+    },
+    {
+     "text": "toast",
+     "start": 2.48,
+     "end": 2.7
+    },
+    {
+     "text": "is.",
+     "start": 2.7,
+     "end": 2.94
+    }
+   ],
+   "emph": {
+    "no idea": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Push the toast down, and an electric magnet holds it there while it heats.",
+   "start": 3.39,
+   "end": 7.64,
+   "words": [
+    {
+     "text": "Push",
+     "start": 3.39,
+     "end": 3.55
+    },
+    {
+     "text": "the",
+     "start": 3.55,
+     "end": 3.73
+    },
+    {
+     "text": "toast",
+     "start": 3.73,
+     "end": 3.93
+    },
+    {
+     "text": "down,",
+     "start": 3.93,
+     "end": 4.29
+    },
+    {
+     "text": "and",
+     "start": 4.87,
+     "end": 4.97
+    },
+    {
+     "text": "an",
+     "start": 4.97,
+     "end": 5.17
+    },
+    {
+     "text": "electric",
+     "start": 5.17,
+     "end": 5.53
+    },
+    {
+     "text": "magnet",
+     "start": 5.53,
+     "end": 5.87
+    },
+    {
+     "text": "holds",
+     "start": 5.87,
+     "end": 6.19
+    },
+    {
+     "text": "it",
+     "start": 6.19,
+     "end": 6.39
+    },
+    {
+     "text": "there",
+     "start": 6.39,
+     "end": 6.69
+    },
+    {
+     "text": "while",
+     "start": 6.69,
+     "end": 7.09
+    },
+    {
+     "text": "it",
+     "start": 7.09,
+     "end": 7.25
+    },
+    {
+     "text": "heats.",
+     "start": 7.25,
+     "end": 7.45
+    }
+   ],
+   "emph": {
+    "electric magnet": "cold"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "A strong spring pulls the other way, trying to throw the toast back up.",
+   "start": 7.94,
+   "end": 11.72,
+   "words": [
+    {
+     "text": "A",
+     "start": 7.94,
+     "end": 8.1
+    },
+    {
+     "text": "strong",
+     "start": 8.1,
+     "end": 8.42
+    },
+    {
+     "text": "spring",
+     "start": 8.42,
+     "end": 8.8
+    },
+    {
+     "text": "pulls",
+     "start": 8.8,
+     "end": 9.12
+    },
+    {
+     "text": "the",
+     "start": 9.12,
+     "end": 9.3
+    },
+    {
+     "text": "other",
+     "start": 9.3,
+     "end": 9.46
+    },
+    {
+     "text": "way,",
+     "start": 9.46,
+     "end": 9.8
+    },
+    {
+     "text": "trying",
+     "start": 10.14,
+     "end": 10.4
+    },
+    {
+     "text": "to",
+     "start": 10.4,
+     "end": 10.54
+    },
+    {
+     "text": "throw",
+     "start": 10.54,
+     "end": 10.7
+    },
+    {
+     "text": "the",
+     "start": 10.7,
+     "end": 10.86
+    },
+    {
+     "text": "toast",
+     "start": 10.86,
+     "end": 11.14
+    },
+    {
+     "text": "back",
+     "start": 11.14,
+     "end": 11.44
+    },
+    {
+     "text": "up.",
+     "start": 11.44,
+     "end": 11.7
+    }
+   ],
+   "emph": {
+    "strong spring": "air"
+   }
+  },
+  {
+   "id": "dial",
+   "text": "The browning dial doesn't check the color. It only sets a time.",
+   "start": 12.02,
+   "end": 15.03,
+   "words": [
+    {
+     "text": "The",
+     "start": 12.02,
+     "end": 12.14
+    },
+    {
+     "text": "browning",
+     "start": 12.14,
+     "end": 12.5
+    },
+    {
+     "text": "dial",
+     "start": 12.5,
+     "end": 12.74
+    },
+    {
+     "text": "doesn't",
+     "start": 12.74,
+     "end": 13.08
+    },
+    {
+     "text": "check",
+     "start": 13.08,
+     "end": 13.28
+    },
+    {
+     "text": "the",
+     "start": 13.28,
+     "end": 13.46
+    },
+    {
+     "text": "color.",
+     "start": 13.46,
+     "end": 13.68
+    },
+    {
+     "text": "It",
+     "start": 13.94,
+     "end": 14.06
+    },
+    {
+     "text": "only",
+     "start": 14.06,
+     "end": 14.24
+    },
+    {
+     "text": "sets",
+     "start": 14.24,
+     "end": 14.52
+    },
+    {
+     "text": "a",
+     "start": 14.52,
+     "end": 14.74
+    },
+    {
+     "text": "time.",
+     "start": 14.74,
+     "end": 15.0
+    }
+   ],
+   "emph": {
+    "browning dial": "accent",
+    "sets a time": "accent"
+   }
+  },
+  {
+   "id": "count",
+   "text": "Then your toaster just counts down, whatever color the bread turns.",
+   "start": 15.33,
+   "end": 18.67,
+   "words": [
+    {
+     "text": "Then",
+     "start": 15.33,
+     "end": 15.55
+    },
+    {
+     "text": "your",
+     "start": 15.55,
+     "end": 15.89
+    },
+    {
+     "text": "toaster",
+     "start": 15.89,
+     "end": 16.25
+    },
+    {
+     "text": "just",
+     "start": 16.25,
+     "end": 16.47
+    },
+    {
+     "text": "counts",
+     "start": 16.47,
+     "end": 16.73
+    },
+    {
+     "text": "down,",
+     "start": 16.73,
+     "end": 17.01
+    },
+    {
+     "text": "whatever",
+     "start": 17.15,
+     "end": 17.35
+    },
+    {
+     "text": "color",
+     "start": 17.35,
+     "end": 17.67
+    },
+    {
+     "text": "the",
+     "start": 17.67,
+     "end": 17.95
+    },
+    {
+     "text": "bread",
+     "start": 17.95,
+     "end": 18.17
+    },
+    {
+     "text": "turns.",
+     "start": 18.17,
+     "end": 18.47
+    }
+   ],
+   "emph": {
+    "counts down": "accent"
+   }
+  },
+  {
+   "id": "cut",
+   "text": "When time runs out, it cuts the power to the magnet.",
+   "start": 18.97,
+   "end": 21.57,
+   "words": [
+    {
+     "text": "When",
+     "start": 18.97,
+     "end": 19.11
+    },
+    {
+     "text": "time",
+     "start": 19.11,
+     "end": 19.33
+    },
+    {
+     "text": "runs",
+     "start": 19.33,
+     "end": 19.55
+    },
+    {
+     "text": "out,",
+     "start": 19.55,
+     "end": 19.95
+    },
+    {
+     "text": "it",
+     "start": 20.03,
+     "end": 20.17
+    },
+    {
+     "text": "cuts",
+     "start": 20.17,
+     "end": 20.39
+    },
+    {
+     "text": "the",
+     "start": 20.39,
+     "end": 20.59
+    },
+    {
+     "text": "power",
+     "start": 20.59,
+     "end": 20.81
+    },
+    {
+     "text": "to",
+     "start": 20.81,
+     "end": 21.05
+    },
+    {
+     "text": "the",
+     "start": 21.05,
+     "end": 21.19
+    },
+    {
+     "text": "magnet.",
+     "start": 21.19,
+     "end": 21.41
+    }
+   ],
+   "emph": {
+    "cuts the power": "stop"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "The magnet lets go, and the spring fires.",
+   "start": 21.87,
+   "end": 24.21,
+   "words": [
+    {
+     "text": "The",
+     "start": 21.87,
+     "end": 21.97
+    },
+    {
+     "text": "magnet",
+     "start": 21.97,
+     "end": 22.25
+    },
+    {
+     "text": "lets",
+     "start": 22.25,
+     "end": 22.49
+    },
+    {
+     "text": "go,",
+     "start": 22.49,
+     "end": 22.89
+    },
+    {
+     "text": "and",
+     "start": 23.25,
+     "end": 23.29
+    },
+    {
+     "text": "the",
+     "start": 23.27,
+     "end": 23.39
+    },
+    {
+     "text": "spring",
+     "start": 23.39,
+     "end": 23.63
+    },
+    {
+     "text": "fires.",
+     "start": 23.63,
+     "end": 24.01
+    }
+   ],
+   "emph": {
+    "lets go": "go",
+    "spring fires": "air"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Put in toast that's already brown, and it still gets the full time.",
+   "start": 24.51,
+   "end": 27.99,
+   "words": [
+    {
+     "text": "Put",
+     "start": 24.51,
+     "end": 24.65
+    },
+    {
+     "text": "in",
+     "start": 24.65,
+     "end": 24.81
+    },
+    {
+     "text": "toast",
+     "start": 24.81,
+     "end": 25.15
+    },
+    {
+     "text": "that's",
+     "start": 25.15,
+     "end": 25.43
+    },
+    {
+     "text": "already",
+     "start": 25.43,
+     "end": 25.61
+    },
+    {
+     "text": "brown,",
+     "start": 25.61,
+     "end": 25.99
+    },
+    {
+     "text": "and",
+     "start": 26.45,
+     "end": 26.61
+    },
+    {
+     "text": "it",
+     "start": 26.61,
+     "end": 26.75
+    },
+    {
+     "text": "still",
+     "start": 26.75,
+     "end": 26.97
+    },
+    {
+     "text": "gets",
+     "start": 26.97,
+     "end": 27.19
+    },
+    {
+     "text": "the",
+     "start": 27.19,
+     "end": 27.39
+    },
+    {
+     "text": "full",
+     "start": 27.39,
+     "end": 27.61
+    },
+    {
+     "text": "time.",
+     "start": 27.61,
+     "end": 27.91
+    }
+   ],
+   "emph": {
+    "already brown": "accent",
+    "full time": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So no matter how dark it gets,",
+   "start": 28.29,
+   "end": 30.16,
+   "words": [
+    {
+     "text": "So",
+     "start": 28.29,
+     "end": 28.55
+    },
+    {
+     "text": "no",
+     "start": 28.55,
+     "end": 29.05
+    },
+    {
+     "text": "matter",
+     "start": 29.05,
+     "end": 29.21
+    },
+    {
+     "text": "how",
+     "start": 29.21,
+     "end": 29.35
+    },
+    {
+     "text": "dark",
+     "start": 29.35,
+     "end": 29.61
+    },
+    {
+     "text": "it",
+     "start": 29.61,
+     "end": 29.79
+    },
+    {
+     "text": "gets,",
+     "start": 29.79,
+     "end": 30.01
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "Your toaster has no idea how brown your toast is.",
+  "heard": "Your toaster has no idea how brown your toast is.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Push the toast down, and an electric magnet holds it there while it heats.",
+  "heard": "Push the toast down, and an electric magnet holds it there while it heats.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "A strong spring pulls the other way, trying to throw the toast back up.",
+  "heard": "A strong spring pulls the other way, trying to throw the toast back up.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "dial",
+  "script": "The browning dial doesn't check the color. It only sets a time.",
+  "heard": "The browning dial doesn't check the color. It only sets a time.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "count",
+  "script": "Then your toaster just counts down, whatever color the bread turns.",
+  "heard": "Then your toaster just counts down, whatever color the bread turns.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "cut",
+  "script": "When time runs out, it cuts the power to the magnet.",
+  "heard": "When time runs out, it cuts the power to the magnet.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "The magnet lets go, and the spring fires.",
+  "heard": "The magnet lets go, and the spring fires.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Put in toast that's already brown, and it still gets the full time.",
+  "heard": "Put in toast that's already brown, and it still gets the full time.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So no matter how dark it gets,",
+  "heard": "So no matter how dark it gets,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
