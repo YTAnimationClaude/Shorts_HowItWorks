@@ -1,0 +1,12 @@
+TITLE
+Your toaster can't see your toast
+
+DESCRIPTION
+A pop-up toaster never checks how brown the bread is. An electric magnet holds the toast down while a timer, set by the browning dial, counts down; when time runs out it cuts the magnet's power and a spring throws the toast up.
+
+Sources: Wikipedia, "Toaster": in a pop-up toaster the lever lowers the bread and switches on the heating elements; many modern toasters hold the carriage down with an electromagnet, and an electronic timer (set by the browning control) cuts the magnet's current at the end of the time, so a spring raises the toast and the elements switch off; most toasters do not sense the colour of the bread - https://en.wikipedia.org/wiki/Toaster; Explain That Stuff (Chris Woodford), "Toasters": nichrome heating elements wound on mica sheets toast the bread; the browning control sets how long the toaster stays on; when the timer runs out the catch holding the bread tray is released and a spring pushes the toast up - https://www.explainthatstuff.com/toasters.html
+
+#howitworks #engineering #kitchen
+
+PINNED COMMENT
+Sources: Wikipedia "Toaster"; Explain That Stuff, "Toasters". Simplified: the timer's circuit board is drawn as a plain green box behind the dial; the outer heating element in front of the near slice is left out so the bread stays visible; the countdown is sped up (a real setting runs for a minute or more); older toasters use a clockwork or bimetal timer and a mechanical catch instead of the magnet; a few high-end toasters do have a colour sensor.
