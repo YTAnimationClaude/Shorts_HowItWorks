@@ -320,7 +320,7 @@ export default {
         let a = 0.8 * window01(t, tBooth - 0.05, tBooth + 1.1, 0.12, 0.35), c = YEL;
         if (w === 0) a = Math.max(a, 0.9 * window01(t, tCurved - 0.05, T.open - 0.1, 0.15, 0.3));
         if (t >= T.payoff && t < T.twist) { const g = 0.9 * window01(t, tConnect - 0.05, T.twist + 0.2, 0.15, 0.25); if (g > a) { a = g; c = GREEN; } }
-        for (const m of wallArcs[w]) { show(m, a); m.material.color.copy(c).multiplyScalar(1 + 0.5 * pulse(t, tConnect + 0.1, 0.4)); }
+        for (const m of wallArcs[w]) { show(m, a); m.material.color.copy(c).multiplyScalar((c === GREEN ? 0.62 : 1) * (1 + 0.3 * pulse(t, tConnect + 0.1, 0.4))); }
       }
 
       // the street air

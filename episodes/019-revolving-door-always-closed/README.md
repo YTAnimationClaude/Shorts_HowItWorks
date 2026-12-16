@@ -54,6 +54,8 @@ NORMAL DOOR.
 | loop | booth (whip) | The rotor turns; the glass turns solid -> frame 0 |
 
 ## QA record
-- Automated checks: …
+- Automated checks (final build, 2026-12-16, ElevenLabs "Tyler", one take, every line heard word-for-word): 30.63 s,
+  190.0 wpm (97 words), -14.4 LUFS / -2.3 dBTP, 38/38 captions in sync, loop, motion, captions safe, speech in mix 100 %:
+  ALL AUTOMATED CHECKS PASSED. The free-voice draft (32.43 s) passed the same checks first.
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: …
+- Frames looked at: stills of the free-voice build, QA contact sheets of the draft and the final, thumbnail (2026-12-16)
