@@ -1,0 +1,13 @@
+{
+  "approved": true,
+  "publish_at": "2026-12-18 02:00",
+  "youtube": {
+    "title": "Your toaster can't see your toast",
+    "description": "A pop-up toaster never checks how brown the bread is. An electric magnet holds the toast down while a timer, set by the browning dial, counts down; when time runs out it cuts the magnet's power and a spring throws the toast up.\n\n#howitworks #engineering #kitchen",
+    "tags": [],
+    "category_id": "28",
+    "made_for_kids": false,
+    "synthetic_media": false,
+    "thumbnail": "thumbnail.jpg"
+  }
+}
