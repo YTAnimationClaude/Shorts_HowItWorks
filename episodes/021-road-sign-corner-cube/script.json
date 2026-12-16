@@ -1,0 +1,20 @@
+{
+  "id": "021-road-sign-corner-cube",
+  "title": "Why road signs only glow for drivers",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.25,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "That glowing road sign has no light inside it.", "emph": { "no light": "accent" } },
+    { "id": "part",    "text": "Its face is covered in thousands of tiny plastic prisms.", "emph": { "tiny plastic prisms": "cold" } },
+    { "id": "corner",  "text": "Each prism is shaped like the inside corner of a box.", "emph": { "inside corner": "accent" } },
+    { "id": "problem", "text": "A tilted mirror would just bounce your headlights off to the side.", "emph": { "off to the side": "stop" } },
+    { "id": "bounce",  "text": "But in the corner, your light hits one wall, then the next, then the third.", "emph": { "third": "accent" } },
+    { "id": "turn",    "text": "Three bounces turn it all the way around.", "emph": { "all the way around": "accent" } },
+    { "id": "payoff",  "text": "It flies straight back to your car.", "emph": { "straight back": "go" } },
+    { "id": "eyes",    "text": "Your eyes sit right behind your headlights, so the sign blazes for you.", "emph": { "blazes": "accent" } },
+    { "id": "side",    "text": "From the sidewalk, it looks dull.", "emph": { "dull": "stop" } },
+    { "id": "loop",    "text": "So when a sign lights up for you,", "gap_after": 0.0 }
+  ]
+}
