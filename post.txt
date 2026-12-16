@@ -1,0 +1,12 @@
+TITLE
+Why revolving doors are never open
+
+DESCRIPTION
+A revolving door's curved walls are each wider than the slice between two wings, so a wing always seals each side and the street and the lobby never connect, while an ordinary door held open lets cold air pour straight in.
+
+Sources: Wikipedia, "Revolving door": wings (usually three or four) turn on a central shaft inside a round enclosure; the door acts as an airlock, so it does not let drafts through and reduces the stack effect and the heating and cooling lost through a building's entrance - https://en.wikipedia.org/wiki/Revolving_door; B. Cullum et al., "Modeling of Flow Through Revolving Doors", MIT Department of Mechanical Engineering (2006): with the wings always sealed against the enclosure, a revolving door only exchanges the air carried in each compartment, about eight times less air than a swinging door for the same traffic - https://web.mit.edu
+
+#howitworks #engineering #architecture
+
+PINNED COMMENT
+Sources: Wikipedia "Revolving door"; Cullum et al., MIT 2006, "Modeling of Flow Through Revolving Doors". Simplified: each slice still carries its own small pocket of air round with it (that is why a revolving door lets in far less air, not none); the rubber or brush seals on the wing tips, the ceiling and the floor are drawn as dark strips; people are left out; proportions are chosen for clarity.
