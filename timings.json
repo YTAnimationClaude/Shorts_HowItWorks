@@ -1,0 +1,762 @@
+{
+ "episode": "022-mixer-tap-ceramic-discs",
+ "fps": 30,
+ "frames": 1020,
+ "duration": 34.0,
+ "words": 105,
+ "wpm": 185.3,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.51,
+  "hook:your": 0.0,
+  "hook:mixer": 0.12,
+  "hook:tap": 0.36,
+  "hook:has": 0.64,
+  "hook:no": 0.86,
+  "hook:hot": 1.04,
+  "hook:valve": 1.24,
+  "hook:and": 1.54,
+  "hook:no#2": 1.82,
+  "hook:cold": 2.0,
+  "hook:valve#2": 2.22,
+  "part": 2.76,
+  "part.end": 7.67,
+  "part:inside": 2.76,
+  "part:are": 3.14,
+  "part:just": 3.44,
+  "part:two": 3.66,
+  "part:ceramic": 3.96,
+  "part:discs": 4.42,
+  "part:polished": 5.4,
+  "part:so": 5.72,
+  "part:flat": 6.02,
+  "part:they": 6.36,
+  "part:seal": 6.6,
+  "part:with": 6.9,
+  "part:no": 7.1,
+  "part:rubber": 7.3,
+  "holes": 7.92,
+  "holes.end": 12.01,
+  "holes:the": 7.92,
+  "holes:bottom": 8.06,
+  "holes:disc": 8.34,
+  "holes:stays": 8.76,
+  "holes:still": 9.26,
+  "holes:it": 10.04,
+  "holes:has": 10.12,
+  "holes:a": 10.24,
+  "holes:hot": 10.38,
+  "holes:hole": 10.56,
+  "holes:and": 10.88,
+  "holes:a#2": 11.5,
+  "holes:cold": 11.7,
+  "holes:hole#2": 11.94,
+  "slide": 12.26,
+  "slide.end": 15.89,
+  "slide:the": 12.26,
+  "slide:lever": 12.38,
+  "slide:slides": 12.6,
+  "slide:the#2": 12.98,
+  "slide:top": 13.28,
+  "slide:disc": 13.46,
+  "slide:and": 14.06,
+  "slide:its": 14.16,
+  "slide:one": 14.28,
+  "slide:opening": 14.48,
+  "slide:lets": 14.86,
+  "slide:water": 15.2,
+  "slide:through": 15.52,
+  "lift": 16.14,
+  "lift.end": 21.33,
+  "lift:lift": 16.14,
+  "lift:the": 16.36,
+  "lift:lever": 16.52,
+  "lift:and": 17.0,
+  "lift:the#2": 17.2,
+  "lift:opening": 17.3,
+  "lift:uncovers": 17.72,
+  "lift:more": 18.48,
+  "lift:of": 18.84,
+  "lift:both": 19.12,
+  "lift:holes": 19.46,
+  "lift:stronger": 20.68,
+  "lift:flow": 20.84,
+  "swing": 21.58,
+  "swing.end": 25.03,
+  "swing:swing": 21.58,
+  "swing:it": 21.86,
+  "swing:left": 21.98,
+  "swing:and": 22.74,
+  "swing:the": 22.94,
+  "swing:opening": 23.04,
+  "swing:covers": 23.42,
+  "swing:more": 23.86,
+  "swing:hot": 24.18,
+  "swing:than": 24.46,
+  "swing:cold": 24.7,
+  "payoff": 25.28,
+  "payoff.end": 27.24,
+  "payoff:one": 25.28,
+  "payoff:opening": 25.46,
+  "payoff:sets": 25.8,
+  "payoff:the": 26.12,
+  "payoff:heat": 26.36,
+  "payoff:and": 26.56,
+  "payoff:the#2": 26.84,
+  "payoff:flow": 26.94,
+  "twist": 27.49,
+  "twist.end": 32.11,
+  "twist:push": 27.49,
+  "twist:it": 27.65,
+  "twist:down": 27.81,
+  "twist:and": 28.45,
+  "twist:solid": 28.53,
+  "twist:ceramic": 28.87,
+  "twist:seals": 29.25,
+  "twist:both": 29.63,
+  "twist:holes": 30.01,
+  "twist:no": 30.93,
+  "twist:washer": 31.09,
+  "twist:to": 31.55,
+  "twist:wear": 31.71,
+  "twist:out": 31.85,
+  "loop": 32.36,
+  "loop.end": 33.98,
+  "loop:so": 32.36,
+  "loop:every": 32.52,
+  "loop:time": 32.7,
+  "loop:you": 32.88,
+  "loop:pour": 33.06,
+  "loop:a": 33.26,
+  "loop:glass": 33.42
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your mixer tap has no hot valve and no cold valve.",
+   "start": 0.0,
+   "end": 2.51,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "text": "mixer",
+     "start": 0.12,
+     "end": 0.36
+    },
+    {
+     "text": "tap",
+     "start": 0.36,
+     "end": 0.64
+    },
+    {
+     "text": "has",
+     "start": 0.64,
+     "end": 0.86
+    },
+    {
+     "text": "no",
+     "start": 0.86,
+     "end": 1.04
+    },
+    {
+     "text": "hot",
+     "start": 1.04,
+     "end": 1.24
+    },
+    {
+     "text": "valve",
+     "start": 1.24,
+     "end": 1.54
+    },
+    {
+     "text": "and",
+     "start": 1.54,
+     "end": 1.82
+    },
+    {
+     "text": "no",
+     "start": 1.82,
+     "end": 2.0
+    },
+    {
+     "text": "cold",
+     "start": 2.0,
+     "end": 2.22
+    },
+    {
+     "text": "valve.",
+     "start": 2.22,
+     "end": 2.44
+    }
+   ],
+   "emph": {
+    "hot": "hot",
+    "cold": "cold"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Inside are just two ceramic discs, polished so flat they seal with no rubber.",
+   "start": 2.76,
+   "end": 7.67,
+   "words": [
+    {
+     "text": "Inside",
+     "start": 2.76,
+     "end": 3.14
+    },
+    {
+     "text": "are",
+     "start": 3.14,
+     "end": 3.44
+    },
+    {
+     "text": "just",
+     "start": 3.44,
+     "end": 3.66
+    },
+    {
+     "text": "two",
+     "start": 3.66,
+     "end": 3.96
+    },
+    {
+     "text": "ceramic",
+     "start": 3.96,
+     "end": 4.42
+    },
+    {
+     "text": "discs,",
+     "start": 4.42,
+     "end": 4.9
+    },
+    {
+     "text": "polished",
+     "start": 5.4,
+     "end": 5.72
+    },
+    {
+     "text": "so",
+     "start": 5.72,
+     "end": 6.02
+    },
+    {
+     "text": "flat",
+     "start": 6.02,
+     "end": 6.36
+    },
+    {
+     "text": "they",
+     "start": 6.36,
+     "end": 6.6
+    },
+    {
+     "text": "seal",
+     "start": 6.6,
+     "end": 6.9
+    },
+    {
+     "text": "with",
+     "start": 6.9,
+     "end": 7.1
+    },
+    {
+     "text": "no",
+     "start": 7.1,
+     "end": 7.3
+    },
+    {
+     "text": "rubber.",
+     "start": 7.3,
+     "end": 7.52
+    }
+   ],
+   "emph": {
+    "ceramic discs": "accent"
+   }
+  },
+  {
+   "id": "holes",
+   "text": "The bottom disc stays still. It has a hot hole and a cold hole.",
+   "start": 7.92,
+   "end": 12.01,
+   "words": [
+    {
+     "text": "The",
+     "start": 7.92,
+     "end": 8.06
+    },
+    {
+     "text": "bottom",
+     "start": 8.06,
+     "end": 8.34
+    },
+    {
+     "text": "disc",
+     "start": 8.34,
+     "end": 8.76
+    },
+    {
+     "text": "stays",
+     "start": 8.76,
+     "end": 9.26
+    },
+    {
+     "text": "still.",
+     "start": 9.26,
+     "end": 9.66
+    },
+    {
+     "text": "It",
+     "start": 10.04,
+     "end": 10.12
+    },
+    {
+     "text": "has",
+     "start": 10.12,
+     "end": 10.24
+    },
+    {
+     "text": "a",
+     "start": 10.24,
+     "end": 10.38
+    },
+    {
+     "text": "hot",
+     "start": 10.38,
+     "end": 10.56
+    },
+    {
+     "text": "hole",
+     "start": 10.56,
+     "end": 10.88
+    },
+    {
+     "text": "and",
+     "start": 10.88,
+     "end": 11.5
+    },
+    {
+     "text": "a",
+     "start": 11.5,
+     "end": 11.7
+    },
+    {
+     "text": "cold",
+     "start": 11.7,
+     "end": 11.94
+    },
+    {
+     "text": "hole.",
+     "start": 11.94,
+     "end": 11.98
+    }
+   ],
+   "emph": {
+    "hot hole": "hot",
+    "cold hole": "cold"
+   }
+  },
+  {
+   "id": "slide",
+   "text": "The lever slides the top disc, and its one opening lets water through.",
+   "start": 12.26,
+   "end": 15.89,
+   "words": [
+    {
+     "text": "The",
+     "start": 12.26,
+     "end": 12.38
+    },
+    {
+     "text": "lever",
+     "start": 12.38,
+     "end": 12.6
+    },
+    {
+     "text": "slides",
+     "start": 12.6,
+     "end": 12.98
+    },
+    {
+     "text": "the",
+     "start": 12.98,
+     "end": 13.28
+    },
+    {
+     "text": "top",
+     "start": 13.28,
+     "end": 13.46
+    },
+    {
+     "text": "disc,",
+     "start": 13.46,
+     "end": 13.82
+    },
+    {
+     "text": "and",
+     "start": 14.06,
+     "end": 14.16
+    },
+    {
+     "text": "its",
+     "start": 14.16,
+     "end": 14.28
+    },
+    {
+     "text": "one",
+     "start": 14.28,
+     "end": 14.48
+    },
+    {
+     "text": "opening",
+     "start": 14.48,
+     "end": 14.86
+    },
+    {
+     "text": "lets",
+     "start": 14.86,
+     "end": 15.2
+    },
+    {
+     "text": "water",
+     "start": 15.2,
+     "end": 15.52
+    },
+    {
+     "text": "through.",
+     "start": 15.52,
+     "end": 15.86
+    }
+   ],
+   "emph": {
+    "opening": "accent"
+   }
+  },
+  {
+   "id": "lift",
+   "text": "Lift the lever, and the opening uncovers more of both holes: stronger flow.",
+   "start": 16.14,
+   "end": 21.33,
+   "words": [
+    {
+     "text": "Lift",
+     "start": 16.14,
+     "end": 16.36
+    },
+    {
+     "text": "the",
+     "start": 16.36,
+     "end": 16.52
+    },
+    {
+     "text": "lever,",
+     "start": 16.52,
+     "end": 16.74
+    },
+    {
+     "text": "and",
+     "start": 17.0,
+     "end": 17.2
+    },
+    {
+     "text": "the",
+     "start": 17.2,
+     "end": 17.3
+    },
+    {
+     "text": "opening",
+     "start": 17.3,
+     "end": 17.72
+    },
+    {
+     "text": "uncovers",
+     "start": 17.72,
+     "end": 18.48
+    },
+    {
+     "text": "more",
+     "start": 18.48,
+     "end": 18.84
+    },
+    {
+     "text": "of",
+     "start": 18.84,
+     "end": 19.12
+    },
+    {
+     "text": "both",
+     "start": 19.12,
+     "end": 19.46
+    },
+    {
+     "text": "holes:",
+     "start": 19.46,
+     "end": 19.96
+    },
+    {
+     "text": "stronger",
+     "start": 20.68,
+     "end": 20.84
+    },
+    {
+     "text": "flow.",
+     "start": 20.84,
+     "end": 21.26
+    }
+   ],
+   "emph": {
+    "stronger flow": "go"
+   }
+  },
+  {
+   "id": "swing",
+   "text": "Swing it left, and the opening covers more hot than cold.",
+   "start": 21.58,
+   "end": 25.03,
+   "words": [
+    {
+     "text": "Swing",
+     "start": 21.58,
+     "end": 21.86
+    },
+    {
+     "text": "it",
+     "start": 21.86,
+     "end": 21.98
+    },
+    {
+     "text": "left,",
+     "start": 21.98,
+     "end": 22.26
+    },
+    {
+     "text": "and",
+     "start": 22.74,
+     "end": 22.94
+    },
+    {
+     "text": "the",
+     "start": 22.94,
+     "end": 23.04
+    },
+    {
+     "text": "opening",
+     "start": 23.04,
+     "end": 23.42
+    },
+    {
+     "text": "covers",
+     "start": 23.42,
+     "end": 23.86
+    },
+    {
+     "text": "more",
+     "start": 23.86,
+     "end": 24.18
+    },
+    {
+     "text": "hot",
+     "start": 24.18,
+     "end": 24.46
+    },
+    {
+     "text": "than",
+     "start": 24.46,
+     "end": 24.7
+    },
+    {
+     "text": "cold.",
+     "start": 24.7,
+     "end": 24.94
+    }
+   ],
+   "emph": {
+    "hot": "hot",
+    "cold": "cold"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "One opening sets the heat and the flow.",
+   "start": 25.28,
+   "end": 27.24,
+   "words": [
+    {
+     "text": "One",
+     "start": 25.28,
+     "end": 25.46
+    },
+    {
+     "text": "opening",
+     "start": 25.46,
+     "end": 25.8
+    },
+    {
+     "text": "sets",
+     "start": 25.8,
+     "end": 26.12
+    },
+    {
+     "text": "the",
+     "start": 26.12,
+     "end": 26.36
+    },
+    {
+     "text": "heat",
+     "start": 26.36,
+     "end": 26.56
+    },
+    {
+     "text": "and",
+     "start": 26.56,
+     "end": 26.84
+    },
+    {
+     "text": "the",
+     "start": 26.84,
+     "end": 26.94
+    },
+    {
+     "text": "flow.",
+     "start": 26.94,
+     "end": 27.14
+    }
+   ],
+   "emph": {
+    "heat": "hot",
+    "flow": "accent"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Push it down, and solid ceramic seals both holes. No washer to wear out.",
+   "start": 27.49,
+   "end": 32.11,
+   "words": [
+    {
+     "text": "Push",
+     "start": 27.49,
+     "end": 27.65
+    },
+    {
+     "text": "it",
+     "start": 27.65,
+     "end": 27.81
+    },
+    {
+     "text": "down,",
+     "start": 27.81,
+     "end": 28.13
+    },
+    {
+     "text": "and",
+     "start": 28.45,
+     "end": 28.53
+    },
+    {
+     "text": "solid",
+     "start": 28.53,
+     "end": 28.87
+    },
+    {
+     "text": "ceramic",
+     "start": 28.87,
+     "end": 29.25
+    },
+    {
+     "text": "seals",
+     "start": 29.25,
+     "end": 29.63
+    },
+    {
+     "text": "both",
+     "start": 29.63,
+     "end": 30.01
+    },
+    {
+     "text": "holes.",
+     "start": 30.01,
+     "end": 30.41
+    },
+    {
+     "text": "No",
+     "start": 30.93,
+     "end": 31.09
+    },
+    {
+     "text": "washer",
+     "start": 31.09,
+     "end": 31.55
+    },
+    {
+     "text": "to",
+     "start": 31.55,
+     "end": 31.71
+    },
+    {
+     "text": "wear",
+     "start": 31.71,
+     "end": 31.85
+    },
+    {
+     "text": "out.",
+     "start": 31.85,
+     "end": 32.09
+    }
+   ],
+   "emph": {
+    "seals": "go",
+    "washer": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So every time you pour a glass,",
+   "start": 32.36,
+   "end": 33.98,
+   "words": [
+    {
+     "text": "So",
+     "start": 32.36,
+     "end": 32.52
+    },
+    {
+     "text": "every",
+     "start": 32.52,
+     "end": 32.7
+    },
+    {
+     "text": "time",
+     "start": 32.7,
+     "end": 32.88
+    },
+    {
+     "text": "you",
+     "start": 32.88,
+     "end": 33.06
+    },
+    {
+     "text": "pour",
+     "start": 33.06,
+     "end": 33.26
+    },
+    {
+     "text": "a",
+     "start": 33.26,
+     "end": 33.42
+    },
+    {
+     "text": "glass,",
+     "start": 33.42,
+     "end": 33.7
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "Your mixer tap has no hot valve and no cold valve.",
+  "heard": "Your mixer tap has no hot valve and no cold valve.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Inside are just two ceramic discs, polished so flat they seal with no rubber.",
+  "heard": "Inside are just two ceramic discs, polished so flat they seal with no rubber.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "holes",
+  "script": "The bottom disc stays still. It has a hot hole and a cold hole.",
+  "heard": "The bottom disc stays still. It has a hot hole and a cold hole.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "slide",
+  "script": "The lever slides the top disc, and its one opening lets water through.",
+  "heard": "The lever slides the top disc, and its one opening lets water through.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "lift",
+  "script": "Lift the lever, and the opening uncovers more of both holes: stronger flow.",
+  "heard": "Lift the lever, and the opening uncovers more of both holes, stronger flow.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "swing",
+  "script": "Swing it left, and the opening covers more hot than cold.",
+  "heard": "Swing it left, and the opening covers more hot than cold.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "One opening sets the heat and the flow.",
+  "heard": "One opening sets the heat and the flow.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Push it down, and solid ceramic seals both holes. No washer to wear out.",
+  "heard": "Push it down, and solid ceramic seals both holes. No washer to wear out.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So every time you pour a glass,",
+  "heard": "so every time you pour a glass,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
