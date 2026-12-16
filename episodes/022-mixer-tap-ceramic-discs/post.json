@@ -1,8 +1,11 @@
 {
-  "title": "A framed hook, 40 characters or fewer",
-  "description": "One or two sentences stating the principle the video shows.",
-  "hashtags": ["#howitworks", "#engineering", "#topic"],
-  "sources": ["Source 1 — URL", "Source 2 — URL"],
-  "pinned_comment": "Sources: …  Simplified: …",
-  "thumbnail": { "cue": "payoff", "offset": 0.3 }
+  "title": "Your mixer tap has no hot valve",
+  "description": "A single-lever mixer tap has no separate hot and cold valves. Two ceramic discs, polished so flat they seal with no rubber, sit inside; the lever slides and turns the top one, and how much of its one opening sits over the hot hole and the cold hole sets both the heat and the flow.",
+  "hashtags": ["#howitworks", "#engineering", "#plumbing"],
+  "sources": [
+    "Wikipedia, \"Tap (valve)\" (ceramic disc taps: two polished ceramic discs, one fixed and one moved by the handle, whose openings line up to let water through; single-lever mixers set flow and temperature with one handle) - https://en.wikipedia.org/wiki/Tap_(valve)",
+    "Kerox (maker of ceramic mixing cartridges), single-lever cartridge documentation (a fixed lower disc with hot, cold and outlet ports and a moving upper disc with a mixing pocket; lifting the lever slides the upper disc to set the flow, turning it sets the hot/cold ratio; the discs seal by their flatness alone) - https://www.kerox.com"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Tap (valve)\"; Kerox single-lever ceramic cartridge documentation. Simplified: the discs are a few centimeters across and drawn much larger; the top disc's opening is a pocket on its underside that turns the mixed water back down through a third hole (the outlet) in the bottom disc; real hole shapes vary by maker; the water is slowed down so it can be seen; most taps put hot on the left, as shown.",
+  "thumbnail": { "cue": "payoff:sets", "offset": 0.1 }
 }

@@ -346,14 +346,14 @@ export default {
     const V_DISC = 0.9;
     // the washer that is not there (twist), with a red cross
     const washer = new THREE.Group(); disc.add(washer);
-    { const w = P.mesh(new THREE.TorusGeometry(0.3, 0.085, 24, 64), mat.rubber()); w.rotation.x = Math.PI / 2; washer.add(w); }
+    { const w = P.mesh(new THREE.TorusGeometry(0.3, 0.09, 24, 64), mat.rubber('#4a505b')); w.rotation.x = Math.PI / 2; washer.add(w); }
     const xMat = mat.glow(), xCore = mat.glow();
     const xMark = new THREE.Group(); washer.add(xMark);
     for (const a of [Math.PI / 4, -Math.PI / 4]) {
-      const b = new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.12, 0.03), xMat); b.rotation.z = a; b.renderOrder = 14; xMark.add(b);
-      const c = new THREE.Mesh(new THREE.BoxGeometry(0.76, 0.04, 0.035), xCore); c.rotation.z = a; c.renderOrder = 15; xMark.add(c);
+      const b = new THREE.Mesh(new THREE.BoxGeometry(0.78, 0.1, 0.03), xMat); b.rotation.z = a; b.renderOrder = 14; xMark.add(b);
+      const c = new THREE.Mesh(new THREE.BoxGeometry(0.66, 0.034, 0.035), xCore); c.rotation.z = a; c.renderOrder = 15; xMark.add(c);
     }
-    const WASH = V3(1.02, 0.5, 0.75);
+    const WASH = V3(0.98, 0.5, 0.75);
 
     // ------------------------------------------------------------------ overlay: hook card + labels
     const hookLines = [['ONE LEVER,'], ['TWO ', ['JOBS', 'accent']]];
