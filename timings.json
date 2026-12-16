@@ -1,0 +1,734 @@
+{
+ "episode": "021-road-sign-corner-cube",
+ "fps": 30,
+ "frames": 927,
+ "duration": 30.9,
+ "words": 99,
+ "wpm": 192.2,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.55,
+  "hook:that": 0.0,
+  "hook:glowing": 0.16,
+  "hook:road": 0.5,
+  "hook:sign": 0.8,
+  "hook:has": 1.1,
+  "hook:no": 1.52,
+  "hook:light": 1.72,
+  "hook:inside": 1.96,
+  "hook:it": 2.34,
+  "part": 2.8,
+  "part.end": 6.77,
+  "part:its": 2.8,
+  "part:face": 2.96,
+  "part:is": 3.28,
+  "part:covered": 3.62,
+  "part:in": 3.94,
+  "part:thousands": 4.3,
+  "part:of": 4.7,
+  "part:tiny": 5.2,
+  "part:plastic": 5.54,
+  "part:prisms": 6.08,
+  "corner": 7.02,
+  "corner.end": 10.29,
+  "corner:each": 7.02,
+  "corner:prism": 7.26,
+  "corner:is": 7.62,
+  "corner:shaped": 8.0,
+  "corner:like": 8.26,
+  "corner:the": 8.5,
+  "corner:inside": 8.66,
+  "corner:corner": 9.06,
+  "corner:of": 9.4,
+  "corner:a": 9.7,
+  "corner:box": 9.82,
+  "problem": 10.54,
+  "problem.end": 13.78,
+  "problem:a": 10.54,
+  "problem:tilted": 10.72,
+  "problem:mirror": 11.0,
+  "problem:would": 11.46,
+  "problem:just": 11.84,
+  "problem:bounce": 12.02,
+  "problem:your": 12.32,
+  "problem:headlights": 12.52,
+  "problem:off": 12.86,
+  "problem:to": 13.16,
+  "problem:the": 13.3,
+  "problem:side": 13.4,
+  "bounce": 14.03,
+  "bounce.end": 18.48,
+  "bounce:but": 14.03,
+  "bounce:in": 14.45,
+  "bounce:the": 14.61,
+  "bounce:corner": 14.75,
+  "bounce:your": 15.23,
+  "bounce:light": 15.41,
+  "bounce:hits": 15.69,
+  "bounce:one": 15.95,
+  "bounce:wall": 16.23,
+  "bounce:then": 16.83,
+  "bounce:the#2": 16.87,
+  "bounce:next": 17.01,
+  "bounce:then#2": 17.79,
+  "bounce:the#3": 17.99,
+  "bounce:third": 18.15,
+  "turn": 18.73,
+  "turn.end": 20.55,
+  "turn:three": 18.73,
+  "turn:bounces": 18.87,
+  "turn:turn": 19.23,
+  "turn:it": 19.57,
+  "turn:all": 19.69,
+  "turn:the": 19.91,
+  "turn:way": 20.03,
+  "turn:around": 20.17,
+  "payoff": 20.8,
+  "payoff.end": 22.6,
+  "payoff:it": 20.8,
+  "payoff:flies": 20.92,
+  "payoff:straight": 21.22,
+  "payoff:back": 21.66,
+  "payoff:to": 21.92,
+  "payoff:your": 22.08,
+  "payoff:car": 22.2,
+  "eyes": 22.85,
+  "eyes.end": 27.0,
+  "eyes:your": 22.85,
+  "eyes:eyes": 22.97,
+  "eyes:sit": 23.37,
+  "eyes:right": 23.65,
+  "eyes:behind": 23.99,
+  "eyes:your#2": 24.31,
+  "eyes:headlights": 24.49,
+  "eyes:so": 25.35,
+  "eyes:the": 25.53,
+  "eyes:sign": 25.69,
+  "eyes:blazes": 26.13,
+  "eyes:for": 26.75,
+  "eyes:you": 26.97,
+  "side": 27.25,
+  "side.end": 29.01,
+  "side:from": 27.25,
+  "side:the": 27.37,
+  "side:sidewalk": 27.49,
+  "side:it": 28.33,
+  "side:looks": 28.47,
+  "side:dull": 28.69,
+  "loop": 29.26,
+  "loop.end": 30.9,
+  "loop:so": 29.26,
+  "loop:when": 29.46,
+  "loop:a": 29.74,
+  "loop:sign": 29.88,
+  "loop:lights": 30.1,
+  "loop:up": 30.34,
+  "loop:for": 30.54,
+  "loop:you": 30.68
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "That glowing road sign has no light inside it.",
+   "start": 0.0,
+   "end": 2.55,
+   "words": [
+    {
+     "text": "That",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "text": "glowing",
+     "start": 0.16,
+     "end": 0.5
+    },
+    {
+     "text": "road",
+     "start": 0.5,
+     "end": 0.8
+    },
+    {
+     "text": "sign",
+     "start": 0.8,
+     "end": 1.1
+    },
+    {
+     "text": "has",
+     "start": 1.1,
+     "end": 1.52
+    },
+    {
+     "text": "no",
+     "start": 1.52,
+     "end": 1.72
+    },
+    {
+     "text": "light",
+     "start": 1.72,
+     "end": 1.96
+    },
+    {
+     "text": "inside",
+     "start": 1.96,
+     "end": 2.34
+    },
+    {
+     "text": "it.",
+     "start": 2.34,
+     "end": 2.52
+    }
+   ],
+   "emph": {
+    "no light": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Its face is covered in thousands of tiny plastic prisms.",
+   "start": 2.8,
+   "end": 6.77,
+   "words": [
+    {
+     "text": "Its",
+     "start": 2.8,
+     "end": 2.96
+    },
+    {
+     "text": "face",
+     "start": 2.96,
+     "end": 3.28
+    },
+    {
+     "text": "is",
+     "start": 3.28,
+     "end": 3.62
+    },
+    {
+     "text": "covered",
+     "start": 3.62,
+     "end": 3.94
+    },
+    {
+     "text": "in",
+     "start": 3.94,
+     "end": 4.3
+    },
+    {
+     "text": "thousands",
+     "start": 4.3,
+     "end": 4.7
+    },
+    {
+     "text": "of",
+     "start": 4.7,
+     "end": 5.2
+    },
+    {
+     "text": "tiny",
+     "start": 5.2,
+     "end": 5.54
+    },
+    {
+     "text": "plastic",
+     "start": 5.54,
+     "end": 6.08
+    },
+    {
+     "text": "prisms.",
+     "start": 6.08,
+     "end": 6.5
+    }
+   ],
+   "emph": {
+    "tiny plastic prisms": "cold"
+   }
+  },
+  {
+   "id": "corner",
+   "text": "Each prism is shaped like the inside corner of a box.",
+   "start": 7.02,
+   "end": 10.29,
+   "words": [
+    {
+     "text": "Each",
+     "start": 7.02,
+     "end": 7.26
+    },
+    {
+     "text": "prism",
+     "start": 7.26,
+     "end": 7.62
+    },
+    {
+     "text": "is",
+     "start": 7.62,
+     "end": 8.0
+    },
+    {
+     "text": "shaped",
+     "start": 8.0,
+     "end": 8.26
+    },
+    {
+     "text": "like",
+     "start": 8.26,
+     "end": 8.5
+    },
+    {
+     "text": "the",
+     "start": 8.5,
+     "end": 8.66
+    },
+    {
+     "text": "inside",
+     "start": 8.66,
+     "end": 9.06
+    },
+    {
+     "text": "corner",
+     "start": 9.06,
+     "end": 9.4
+    },
+    {
+     "text": "of",
+     "start": 9.4,
+     "end": 9.7
+    },
+    {
+     "text": "a",
+     "start": 9.7,
+     "end": 9.82
+    },
+    {
+     "text": "box.",
+     "start": 9.82,
+     "end": 10.08
+    }
+   ],
+   "emph": {
+    "inside corner": "accent"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "A tilted mirror would just bounce your headlights off to the side.",
+   "start": 10.54,
+   "end": 13.78,
+   "words": [
+    {
+     "text": "A",
+     "start": 10.54,
+     "end": 10.72
+    },
+    {
+     "text": "tilted",
+     "start": 10.72,
+     "end": 11.0
+    },
+    {
+     "text": "mirror",
+     "start": 11.0,
+     "end": 11.46
+    },
+    {
+     "text": "would",
+     "start": 11.46,
+     "end": 11.84
+    },
+    {
+     "text": "just",
+     "start": 11.84,
+     "end": 12.02
+    },
+    {
+     "text": "bounce",
+     "start": 12.02,
+     "end": 12.32
+    },
+    {
+     "text": "your",
+     "start": 12.32,
+     "end": 12.52
+    },
+    {
+     "text": "headlights",
+     "start": 12.52,
+     "end": 12.86
+    },
+    {
+     "text": "off",
+     "start": 12.86,
+     "end": 13.16
+    },
+    {
+     "text": "to",
+     "start": 13.16,
+     "end": 13.3
+    },
+    {
+     "text": "the",
+     "start": 13.3,
+     "end": 13.4
+    },
+    {
+     "text": "side.",
+     "start": 13.4,
+     "end": 13.66
+    }
+   ],
+   "emph": {
+    "off to the side": "stop"
+   }
+  },
+  {
+   "id": "bounce",
+   "text": "But in the corner, your light hits one wall, then the next, then the third.",
+   "start": 14.03,
+   "end": 18.48,
+   "words": [
+    {
+     "text": "But",
+     "start": 14.03,
+     "end": 14.45
+    },
+    {
+     "text": "in",
+     "start": 14.45,
+     "end": 14.61
+    },
+    {
+     "text": "the",
+     "start": 14.61,
+     "end": 14.75
+    },
+    {
+     "text": "corner,",
+     "start": 14.75,
+     "end": 15.03
+    },
+    {
+     "text": "your",
+     "start": 15.23,
+     "end": 15.41
+    },
+    {
+     "text": "light",
+     "start": 15.41,
+     "end": 15.69
+    },
+    {
+     "text": "hits",
+     "start": 15.69,
+     "end": 15.95
+    },
+    {
+     "text": "one",
+     "start": 15.95,
+     "end": 16.23
+    },
+    {
+     "text": "wall,",
+     "start": 16.23,
+     "end": 16.55
+    },
+    {
+     "text": "then",
+     "start": 16.83,
+     "end": 16.87
+    },
+    {
+     "text": "the",
+     "start": 16.87,
+     "end": 17.01
+    },
+    {
+     "text": "next,",
+     "start": 17.01,
+     "end": 17.35
+    },
+    {
+     "text": "then",
+     "start": 17.79,
+     "end": 17.99
+    },
+    {
+     "text": "the",
+     "start": 17.99,
+     "end": 18.15
+    },
+    {
+     "text": "third.",
+     "start": 18.15,
+     "end": 18.37
+    }
+   ],
+   "emph": {
+    "third": "accent"
+   }
+  },
+  {
+   "id": "turn",
+   "text": "Three bounces turn it all the way around.",
+   "start": 18.73,
+   "end": 20.55,
+   "words": [
+    {
+     "text": "Three",
+     "start": 18.73,
+     "end": 18.87
+    },
+    {
+     "text": "bounces",
+     "start": 18.87,
+     "end": 19.23
+    },
+    {
+     "text": "turn",
+     "start": 19.23,
+     "end": 19.57
+    },
+    {
+     "text": "it",
+     "start": 19.57,
+     "end": 19.69
+    },
+    {
+     "text": "all",
+     "start": 19.69,
+     "end": 19.91
+    },
+    {
+     "text": "the",
+     "start": 19.91,
+     "end": 20.03
+    },
+    {
+     "text": "way",
+     "start": 20.03,
+     "end": 20.17
+    },
+    {
+     "text": "around.",
+     "start": 20.17,
+     "end": 20.43
+    }
+   ],
+   "emph": {
+    "all the way around": "accent"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "It flies straight back to your car.",
+   "start": 20.8,
+   "end": 22.6,
+   "words": [
+    {
+     "text": "It",
+     "start": 20.8,
+     "end": 20.92
+    },
+    {
+     "text": "flies",
+     "start": 20.92,
+     "end": 21.22
+    },
+    {
+     "text": "straight",
+     "start": 21.22,
+     "end": 21.66
+    },
+    {
+     "text": "back",
+     "start": 21.66,
+     "end": 21.92
+    },
+    {
+     "text": "to",
+     "start": 21.92,
+     "end": 22.08
+    },
+    {
+     "text": "your",
+     "start": 22.08,
+     "end": 22.2
+    },
+    {
+     "text": "car.",
+     "start": 22.2,
+     "end": 22.48
+    }
+   ],
+   "emph": {
+    "straight back": "go"
+   }
+  },
+  {
+   "id": "eyes",
+   "text": "Your eyes sit right behind your headlights, so the sign blazes for you.",
+   "start": 22.85,
+   "end": 27.0,
+   "words": [
+    {
+     "text": "Your",
+     "start": 22.85,
+     "end": 22.97
+    },
+    {
+     "text": "eyes",
+     "start": 22.97,
+     "end": 23.37
+    },
+    {
+     "text": "sit",
+     "start": 23.37,
+     "end": 23.65
+    },
+    {
+     "text": "right",
+     "start": 23.65,
+     "end": 23.99
+    },
+    {
+     "text": "behind",
+     "start": 23.99,
+     "end": 24.31
+    },
+    {
+     "text": "your",
+     "start": 24.31,
+     "end": 24.49
+    },
+    {
+     "text": "headlights,",
+     "start": 24.49,
+     "end": 24.85
+    },
+    {
+     "text": "so",
+     "start": 25.35,
+     "end": 25.53
+    },
+    {
+     "text": "the",
+     "start": 25.53,
+     "end": 25.69
+    },
+    {
+     "text": "sign",
+     "start": 25.69,
+     "end": 26.13
+    },
+    {
+     "text": "blazes",
+     "start": 26.13,
+     "end": 26.75
+    },
+    {
+     "text": "for",
+     "start": 26.75,
+     "end": 26.97
+    },
+    {
+     "text": "you.",
+     "start": 26.97,
+     "end": 27.0
+    }
+   ],
+   "emph": {
+    "blazes": "accent"
+   }
+  },
+  {
+   "id": "side",
+   "text": "From the sidewalk, it looks dull.",
+   "start": 27.25,
+   "end": 29.01,
+   "words": [
+    {
+     "text": "From",
+     "start": 27.25,
+     "end": 27.37
+    },
+    {
+     "text": "the",
+     "start": 27.37,
+     "end": 27.49
+    },
+    {
+     "text": "sidewalk,",
+     "start": 27.49,
+     "end": 27.89
+    },
+    {
+     "text": "it",
+     "start": 28.33,
+     "end": 28.47
+    },
+    {
+     "text": "looks",
+     "start": 28.47,
+     "end": 28.69
+    },
+    {
+     "text": "dull.",
+     "start": 28.69,
+     "end": 28.95
+    }
+   ],
+   "emph": {
+    "dull": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So when a sign lights up for you,",
+   "start": 29.26,
+   "end": 30.9,
+   "words": [
+    {
+     "text": "So",
+     "start": 29.26,
+     "end": 29.46
+    },
+    {
+     "text": "when",
+     "start": 29.46,
+     "end": 29.74
+    },
+    {
+     "text": "a",
+     "start": 29.74,
+     "end": 29.88
+    },
+    {
+     "text": "sign",
+     "start": 29.88,
+     "end": 30.1
+    },
+    {
+     "text": "lights",
+     "start": 30.1,
+     "end": 30.34
+    },
+    {
+     "text": "up",
+     "start": 30.34,
+     "end": 30.54
+    },
+    {
+     "text": "for",
+     "start": 30.54,
+     "end": 30.68
+    },
+    {
+     "text": "you,",
+     "start": 30.68,
+     "end": 30.82
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

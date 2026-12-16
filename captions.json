@@ -1,0 +1,818 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "That",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "glowing",
+    "start": 0.16,
+    "end": 0.5
+   }
+  ],
+  "start": 0.0,
+  "end": 0.5
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "road",
+    "start": 0.5,
+    "end": 0.8
+   },
+   {
+    "text": "sign",
+    "start": 0.8,
+    "end": 1.1
+   },
+   {
+    "text": "has",
+    "start": 1.1,
+    "end": 1.52
+   }
+  ],
+  "start": 0.5,
+  "end": 1.52
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "no",
+    "start": 1.52,
+    "end": 1.72,
+    "emph": "accent"
+   },
+   {
+    "text": "light",
+    "start": 1.72,
+    "end": 1.96,
+    "emph": "accent"
+   },
+   {
+    "text": "inside",
+    "start": 1.96,
+    "end": 2.34
+   }
+  ],
+  "start": 1.52,
+  "end": 2.34
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "it",
+    "start": 2.34,
+    "end": 2.52
+   }
+  ],
+  "start": 2.34,
+  "end": 2.8
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Its",
+    "start": 2.8,
+    "end": 2.96
+   },
+   {
+    "text": "face",
+    "start": 2.96,
+    "end": 3.28
+   },
+   {
+    "text": "is",
+    "start": 3.28,
+    "end": 3.62
+   }
+  ],
+  "start": 2.8,
+  "end": 3.62
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "covered",
+    "start": 3.62,
+    "end": 3.94
+   },
+   {
+    "text": "in",
+    "start": 3.94,
+    "end": 4.3
+   }
+  ],
+  "start": 3.62,
+  "end": 4.3
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "thousands",
+    "start": 4.3,
+    "end": 4.7
+   },
+   {
+    "text": "of",
+    "start": 4.7,
+    "end": 5.2
+   }
+  ],
+  "start": 4.3,
+  "end": 5.2
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "tiny",
+    "start": 5.2,
+    "end": 5.54,
+    "emph": "cold"
+   },
+   {
+    "text": "plastic",
+    "start": 5.54,
+    "end": 6.08,
+    "emph": "cold"
+   }
+  ],
+  "start": 5.2,
+  "end": 6.08
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "prisms",
+    "start": 6.08,
+    "end": 6.5,
+    "emph": "cold"
+   }
+  ],
+  "start": 6.08,
+  "end": 6.7
+ },
+ {
+  "line": "corner",
+  "words": [
+   {
+    "text": "Each",
+    "start": 7.02,
+    "end": 7.26
+   },
+   {
+    "text": "prism",
+    "start": 7.26,
+    "end": 7.62
+   },
+   {
+    "text": "is",
+    "start": 7.62,
+    "end": 8.0
+   }
+  ],
+  "start": 7.02,
+  "end": 8.0
+ },
+ {
+  "line": "corner",
+  "words": [
+   {
+    "text": "shaped",
+    "start": 8.0,
+    "end": 8.26
+   },
+   {
+    "text": "like",
+    "start": 8.26,
+    "end": 8.5
+   },
+   {
+    "text": "the",
+    "start": 8.5,
+    "end": 8.66
+   }
+  ],
+  "start": 8.0,
+  "end": 8.66
+ },
+ {
+  "line": "corner",
+  "words": [
+   {
+    "text": "inside",
+    "start": 8.66,
+    "end": 9.06,
+    "emph": "accent"
+   },
+   {
+    "text": "corner",
+    "start": 9.06,
+    "end": 9.4,
+    "emph": "accent"
+   },
+   {
+    "text": "of",
+    "start": 9.4,
+    "end": 9.7
+   }
+  ],
+  "start": 8.66,
+  "end": 9.7
+ },
+ {
+  "line": "corner",
+  "words": [
+   {
+    "text": "a",
+    "start": 9.7,
+    "end": 9.82
+   },
+   {
+    "text": "box",
+    "start": 9.82,
+    "end": 10.08
+   }
+  ],
+  "start": 9.7,
+  "end": 10.28
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "A",
+    "start": 10.54,
+    "end": 10.72
+   },
+   {
+    "text": "tilted",
+    "start": 10.72,
+    "end": 11.0
+   },
+   {
+    "text": "mirror",
+    "start": 11.0,
+    "end": 11.46
+   }
+  ],
+  "start": 10.54,
+  "end": 11.46
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "would",
+    "start": 11.46,
+    "end": 11.84
+   },
+   {
+    "text": "just",
+    "start": 11.84,
+    "end": 12.02
+   }
+  ],
+  "start": 11.46,
+  "end": 12.02
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "bounce",
+    "start": 12.02,
+    "end": 12.32
+   },
+   {
+    "text": "your",
+    "start": 12.32,
+    "end": 12.52
+   }
+  ],
+  "start": 12.02,
+  "end": 12.52
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "headlights",
+    "start": 12.52,
+    "end": 12.86
+   }
+  ],
+  "start": 12.52,
+  "end": 12.86
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "off",
+    "start": 12.86,
+    "end": 13.16,
+    "emph": "stop"
+   },
+   {
+    "text": "to",
+    "start": 13.16,
+    "end": 13.3,
+    "emph": "stop"
+   },
+   {
+    "text": "the",
+    "start": 13.3,
+    "end": 13.4,
+    "emph": "stop"
+   }
+  ],
+  "start": 12.86,
+  "end": 13.4
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "side",
+    "start": 13.4,
+    "end": 13.66,
+    "emph": "stop"
+   }
+  ],
+  "start": 13.4,
+  "end": 14.03
+ },
+ {
+  "line": "bounce",
+  "words": [
+   {
+    "text": "But",
+    "start": 14.03,
+    "end": 14.45
+   },
+   {
+    "text": "in",
+    "start": 14.45,
+    "end": 14.61
+   },
+   {
+    "text": "the",
+    "start": 14.61,
+    "end": 14.75
+   }
+  ],
+  "start": 14.03,
+  "end": 14.75
+ },
+ {
+  "line": "bounce",
+  "words": [
+   {
+    "text": "corner",
+    "start": 14.75,
+    "end": 15.03
+   }
+  ],
+  "start": 14.75,
+  "end": 15.23
+ },
+ {
+  "line": "bounce",
+  "words": [
+   {
+    "text": "your",
+    "start": 15.23,
+    "end": 15.41
+   },
+   {
+    "text": "light",
+    "start": 15.41,
+    "end": 15.69
+   },
+   {
+    "text": "hits",
+    "start": 15.69,
+    "end": 15.95
+   }
+  ],
+  "start": 15.23,
+  "end": 15.95
+ },
+ {
+  "line": "bounce",
+  "words": [
+   {
+    "text": "one",
+    "start": 15.95,
+    "end": 16.23
+   },
+   {
+    "text": "wall",
+    "start": 16.23,
+    "end": 16.55
+   }
+  ],
+  "start": 15.95,
+  "end": 16.83
+ },
+ {
+  "line": "bounce",
+  "words": [
+   {
+    "text": "then",
+    "start": 16.83,
+    "end": 16.87
+   },
+   {
+    "text": "the",
+    "start": 16.87,
+    "end": 17.01
+   },
+   {
+    "text": "next",
+    "start": 17.01,
+    "end": 17.35
+   }
+  ],
+  "start": 16.83,
+  "end": 17.79
+ },
+ {
+  "line": "bounce",
+  "words": [
+   {
+    "text": "then",
+    "start": 17.79,
+    "end": 17.99
+   },
+   {
+    "text": "the",
+    "start": 17.99,
+    "end": 18.15
+   },
+   {
+    "text": "third",
+    "start": 18.15,
+    "end": 18.37,
+    "emph": "accent"
+   }
+  ],
+  "start": 17.79,
+  "end": 18.73
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "Three",
+    "start": 18.73,
+    "end": 18.87
+   },
+   {
+    "text": "bounces",
+    "start": 18.87,
+    "end": 19.23
+   }
+  ],
+  "start": 18.73,
+  "end": 19.23
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "turn",
+    "start": 19.23,
+    "end": 19.57
+   },
+   {
+    "text": "it",
+    "start": 19.57,
+    "end": 19.69
+   }
+  ],
+  "start": 19.23,
+  "end": 19.69
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "all",
+    "start": 19.69,
+    "end": 19.91,
+    "emph": "accent"
+   },
+   {
+    "text": "the",
+    "start": 19.91,
+    "end": 20.03,
+    "emph": "accent"
+   },
+   {
+    "text": "way",
+    "start": 20.03,
+    "end": 20.17,
+    "emph": "accent"
+   }
+  ],
+  "start": 19.69,
+  "end": 20.17
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "around",
+    "start": 20.17,
+    "end": 20.43,
+    "emph": "accent"
+   }
+  ],
+  "start": 20.17,
+  "end": 20.8
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "It",
+    "start": 20.8,
+    "end": 20.92
+   },
+   {
+    "text": "flies",
+    "start": 20.92,
+    "end": 21.22
+   }
+  ],
+  "start": 20.8,
+  "end": 21.22
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "straight",
+    "start": 21.22,
+    "end": 21.66,
+    "emph": "go"
+   },
+   {
+    "text": "back",
+    "start": 21.66,
+    "end": 21.92,
+    "emph": "go"
+   },
+   {
+    "text": "to",
+    "start": 21.92,
+    "end": 22.08
+   }
+  ],
+  "start": 21.22,
+  "end": 22.08
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "your",
+    "start": 22.08,
+    "end": 22.2
+   },
+   {
+    "text": "car",
+    "start": 22.2,
+    "end": 22.48
+   }
+  ],
+  "start": 22.08,
+  "end": 22.85
+ },
+ {
+  "line": "eyes",
+  "words": [
+   {
+    "text": "Your",
+    "start": 22.85,
+    "end": 22.97
+   },
+   {
+    "text": "eyes",
+    "start": 22.97,
+    "end": 23.37
+   },
+   {
+    "text": "sit",
+    "start": 23.37,
+    "end": 23.65
+   }
+  ],
+  "start": 22.85,
+  "end": 23.65
+ },
+ {
+  "line": "eyes",
+  "words": [
+   {
+    "text": "right",
+    "start": 23.65,
+    "end": 23.99
+   },
+   {
+    "text": "behind",
+    "start": 23.99,
+    "end": 24.31
+   }
+  ],
+  "start": 23.65,
+  "end": 24.31
+ },
+ {
+  "line": "eyes",
+  "words": [
+   {
+    "text": "your",
+    "start": 24.31,
+    "end": 24.49
+   },
+   {
+    "text": "headlights",
+    "start": 24.49,
+    "end": 24.85
+   }
+  ],
+  "start": 24.31,
+  "end": 25.05
+ },
+ {
+  "line": "eyes",
+  "words": [
+   {
+    "text": "so",
+    "start": 25.35,
+    "end": 25.53
+   },
+   {
+    "text": "the",
+    "start": 25.53,
+    "end": 25.69
+   },
+   {
+    "text": "sign",
+    "start": 25.69,
+    "end": 26.13
+   }
+  ],
+  "start": 25.35,
+  "end": 26.13
+ },
+ {
+  "line": "eyes",
+  "words": [
+   {
+    "text": "blazes",
+    "start": 26.13,
+    "end": 26.75,
+    "emph": "accent"
+   },
+   {
+    "text": "for",
+    "start": 26.75,
+    "end": 26.97
+   },
+   {
+    "text": "you",
+    "start": 26.97,
+    "end": 27.0
+   }
+  ],
+  "start": 26.13,
+  "end": 27.25
+ },
+ {
+  "line": "side",
+  "words": [
+   {
+    "text": "From",
+    "start": 27.25,
+    "end": 27.37
+   },
+   {
+    "text": "the",
+    "start": 27.37,
+    "end": 27.49
+   }
+  ],
+  "start": 27.25,
+  "end": 27.49
+ },
+ {
+  "line": "side",
+  "words": [
+   {
+    "text": "sidewalk",
+    "start": 27.49,
+    "end": 27.89
+   }
+  ],
+  "start": 27.49,
+  "end": 28.33
+ },
+ {
+  "line": "side",
+  "words": [
+   {
+    "text": "it",
+    "start": 28.33,
+    "end": 28.47
+   },
+   {
+    "text": "looks",
+    "start": 28.47,
+    "end": 28.69
+   },
+   {
+    "text": "dull",
+    "start": 28.69,
+    "end": 28.95,
+    "emph": "stop"
+   }
+  ],
+  "start": 28.33,
+  "end": 29.26
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 29.26,
+    "end": 29.46
+   },
+   {
+    "text": "when",
+    "start": 29.46,
+    "end": 29.74
+   },
+   {
+    "text": "a",
+    "start": 29.74,
+    "end": 29.88
+   }
+  ],
+  "start": 29.26,
+  "end": 29.88
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "sign",
+    "start": 29.88,
+    "end": 30.1
+   },
+   {
+    "text": "lights",
+    "start": 30.1,
+    "end": 30.34
+   },
+   {
+    "text": "up",
+    "start": 30.34,
+    "end": 30.54
+   }
+  ],
+  "start": 29.88,
+  "end": 30.54
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "for",
+    "start": 30.54,
+    "end": 30.68
+   },
+   {
+    "text": "you",
+    "start": 30.68,
+    "end": 30.82
+   }
+  ],
+  "start": 30.54,
+  "end": 31.07
+ }
+]

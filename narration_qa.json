@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "That glowing road sign has no light inside it.",
+  "heard": "That glowing road sign has no light inside it.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Its face is covered in thousands of tiny plastic prisms.",
+  "heard": "Its face is covered in thousands of tiny plastic prisms.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "corner",
+  "script": "Each prism is shaped like the inside corner of a box.",
+  "heard": "Each prism is shaped like the inside corner of a box.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "A tilted mirror would just bounce your headlights off to the side.",
+  "heard": "A tilted mirror would just bounce your headlights off to the side.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "bounce",
+  "script": "But in the corner, your light hits one wall, then the next, then the third.",
+  "heard": "But in the corner, your light hits one wall, then the next, then the third.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "turn",
+  "script": "Three bounces turn it all the way around.",
+  "heard": "Three bounces turn it all the way around.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "It flies straight back to your car.",
+  "heard": "It flies straight back to your car.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "eyes",
+  "script": "Your eyes sit right behind your headlights, so the sign blazes for you.",
+  "heard": "Your eyes sit right behind your headlights, so the sign blazes for you.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "side",
+  "script": "From the sidewalk, it looks dull.",
+  "heard": "From the sidewalk, it looks dull.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So when a sign lights up for you,",
+  "heard": "So when a sign lights up for you,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
