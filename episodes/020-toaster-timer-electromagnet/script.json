@@ -11,7 +11,7 @@
     { "id": "problem", "text": "A strong spring pulls the other way, trying to throw the toast back up.", "emph": { "strong spring": "air" } },
     { "id": "dial",    "text": "The browning dial doesn't check the color. It only sets a time.", "emph": { "browning dial": "accent", "sets a time": "accent" } },
     { "id": "count",   "text": "Then your toaster just counts down, whatever color the bread turns.", "emph": { "counts down": "accent" } },
-    { "id": "cut",     "text": "When time runs out, it cuts the power to the magnet.", "emph": { "cuts the power": "stop" } },
+    { "id": "cut",     "text": "When time runs out, it cuts the power to the magnet.", "emph": { "the power": "stop" } },
     { "id": "payoff",  "text": "The magnet lets go, and the spring fires.", "emph": { "lets go": "go", "spring fires": "air" } },
     { "id": "twist",   "text": "Put in toast that's already brown, and it still gets the full time.", "emph": { "already brown": "accent", "full time": "stop" } },
     { "id": "loop",    "text": "So no matter how dark it gets,", "gap_after": 0.0 }

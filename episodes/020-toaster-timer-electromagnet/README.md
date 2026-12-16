@@ -56,6 +56,10 @@ ALREADY BROWN.
 | loop | opening view (whip) | Still toasting, dark; the glass turns solid -> frame 0 |
 
 ## QA record
-- Automated checks: …
+- Automated checks (final build, 2026-12-16, ElevenLabs "Tyler", one take, every line heard word-for-word): 30.17 s,
+  198.9 wpm (100 words), -14.2 LUFS / -1.3 dBTP, 43/43 captions in sync, loop, motion, captions safe, speech in mix 100 %:
+  ALL AUTOMATED CHECKS PASSED. The first final failed `sync` on a 4-frame card ("IT") left alone before the kept-together
+  phrase "cuts the power"; the emphasis became "the power" and the captions were regrouped from the same take. The
+  free-voice draft (33.23 s) passed the same checks first.
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: …
+- Frames looked at: stills every 0.5 s of the free-voice build, QA contact sheets of the draft and the final, thumbnail (2026-12-16)
