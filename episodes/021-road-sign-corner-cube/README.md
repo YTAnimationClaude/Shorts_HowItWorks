@@ -58,6 +58,11 @@ Named parts in the narration: prisms, wall (headlights are the car's, not the si
 | loop | opening view | The sign lights up again; the film turns solid -> frame 0 |
 
 ## QA record
-- Automated checks: …
+- Automated checks (final build, 2026-12-16, ElevenLabs "Tyler", one take, every line heard word-for-word): 30.90 s,
+  192.2 wpm (99 words), -14.2 LUFS / -1.6 dBTP, 42/42 captions in sync, loop, motion, captions safe, speech in mix 98.5 %
+  (the recogniser heard "blazes forth" for "blazes for you" under the shimmer; the voice alone was heard word-for-word):
+  ALL AUTOMATED CHECKS PASSED. The free-voice draft (31.63 s) passed the same checks first. The first final stopped on a
+  camera key that the faster take pushed past the payoff cut; that key now follows the cut, rebuilt from the saved take.
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: …
+- Frames looked at: stills every 0.5 s of the free-voice and Tyler timings, QA contact sheets of the draft and the final,
+  thumbnail (2026-12-16)
