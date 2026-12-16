@@ -60,4 +60,9 @@ COLD, OPENING.
 | loop | tap (whip) | The lever lifts again, water rushes up; the body turns solid -> frame 0 |
 
 ## QA record
-- (filled in after the final build)
+- Automated checks (final build, 2026-12-16, ElevenLabs "Tyler", one take, every line heard word-for-word): 34.00 s,
+  185.3 wpm (105 words), -14.2 LUFS / -1.8 dBTP, 40/40 captions in sync, loop, motion, captions safe, speech in mix 98.6 %
+  (in the mix the recogniser heard "a cold." for "a cold hole."; the voice alone was heard word-for-word):
+  ALL AUTOMATED CHECKS PASSED. The free-voice draft (35.67 s) passed the same checks first.
+- Fact review: none (owner's automatic flow, 2026-12-05)
+- Frames looked at: stills of the free-voice timings, QA contact sheets of the draft and the final, thumbnail (2026-12-16)
