@@ -1,0 +1,12 @@
+TITLE
+Why road signs only glow for drivers
+
+DESCRIPTION
+A road sign has no lamp: its face is covered in tiny corner-shaped prisms. Light bounces off three walls at right angles and goes straight back the way it came, so your headlights return to your eyes and the sign blazes for you, while it looks dull from the side.
+
+Sources: Wikipedia, "Retroreflector": a corner reflector (corner cube) is three mutually perpendicular reflecting surfaces; a ray that reflects off all three leaves parallel to the incoming ray, travelling back toward the source; microprismatic retroreflective sheeting on traffic signs uses arrays of small corner cubes - https://en.wikipedia.org/wiki/Retroreflector; U.S. Federal Highway Administration, "Retroreflective Sheeting Identification Guide" / MUTCD sign retroreflectivity: sign sheeting returns vehicle headlight light toward the driver, whose eyes are a small angle (the observation angle) above the headlights; microprismatic sheeting uses cube-corner prisms - https://safety.fhwa.dot.gov/roadway_dept/night_visib/
+
+#howitworks #engineering #physics
+
+PINNED COMMENT
+Sources: Wikipedia "Retroreflector"; U.S. Federal Highway Administration, sign retroreflectivity and the sheeting identification guide. Simplified: in real sheeting each prism is solid clear plastic and the light reflects inside it off its three back faces (total internal reflection or a metal coating); the prisms are drawn far larger than real (a fraction of a millimeter); the returned light really spreads in a narrow cone, just wide enough to reach the driver's eyes above the headlights; older signs use tiny glass beads instead of prisms; the pulses of light are slowed down so they can be seen.
