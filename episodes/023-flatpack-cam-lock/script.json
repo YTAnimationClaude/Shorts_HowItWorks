@@ -1,0 +1,20 @@
+{
+  "id": "023-flatpack-cam-lock",
+  "title": "Your wardrobe's screws aren't screws",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.25,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "The screws in your wardrobe were never screws." },
+    { "id": "part",    "text": "Each one is a cam, a tiny winch hidden in the board.", "emph": { "cam": "hot", "winch": "accent" } },
+    { "id": "bolt",    "text": "A bolt in the other panel pokes its head inside.", "emph": { "bolt": "cold", "head": "cold" } },
+    { "id": "problem", "text": "Until you turn it, nothing pulls the panels together.", "emph": { "nothing": "stop" } },
+    { "id": "spiral",  "text": "Look inside the cam. Its wall is a spiral.", "emph": { "cam": "hot", "spiral": "accent" } },
+    { "id": "turn",    "text": "Turn it, and the spiral slides behind the bolt's head.", "emph": { "spiral": "accent", "bolt's head": "cold" } },
+    { "id": "reel",    "text": "Every degree drags the head further in, like a fishing reel.", "emph": { "further in": "accent" } },
+    { "id": "payoff",  "text": "Half a turn, and the gap slams shut.", "emph": { "slams shut": "go" } },
+    { "id": "twist",   "text": "Turn it back, and the bolt slides out again, ready for your next move.", "emph": { "slides out": "accent" } },
+    { "id": "loop",    "text": "So the next time you build a wardrobe,", "gap_after": 0.0 }
+  ]
+}
