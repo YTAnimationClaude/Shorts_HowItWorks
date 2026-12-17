@@ -1,0 +1,19 @@
+{
+  "id": "023-cats-eye-self-cleaning",
+  "title": "Your tires are washing cat's eyes",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.25,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "You're not crushing cat's eyes. You're washing them.", "emph": { "washing": "accent" } },
+    { "id": "part",    "text": "Each glowing road stud is two pairs of glass eyes in a soft rubber pad.", "emph": { "glass eyes": "accent", "rubber pad": "hot" } },
+    { "id": "problem", "text": "Road grime splashes onto the glass, and dirty glass can't shine back at you.", "emph": { "can't shine": "stop" } },
+    { "id": "squash",  "text": "Your tire rolls on and pushes the rubber pad down.", "emph": { "down": "accent" } },
+    { "id": "sink",    "text": "The glass eyes sink down, out of the tire's way.", "emph": { "out of the tire's way": "go" } },
+    { "id": "wipe",    "text": "On the way down, they slide past rubber wipers, wet with rainwater from below.", "emph": { "rubber wipers": "cold", "rainwater": "cold" } },
+    { "id": "payoff",  "text": "The tire rolls off, and they pop back up, clean.", "emph": { "clean": "go" } },
+    { "id": "twist",   "text": "Every car makes them blink, and every single blink wipes them clean.", "emph": { "blink": "accent" } },
+    { "id": "loop",    "text": "So when your tires thump over one,", "gap_after": 0.0 }
+  ]
+}

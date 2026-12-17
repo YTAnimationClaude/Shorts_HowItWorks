@@ -1,0 +1,8 @@
+{
+  "title": "A framed hook, 40 characters or fewer",
+  "description": "One or two sentences stating the principle the video shows.",
+  "hashtags": ["#howitworks", "#engineering", "#topic"],
+  "sources": ["Source 1 — URL", "Source 2 — URL"],
+  "pinned_comment": "Sources: …  Simplified: …",
+  "thumbnail": { "cue": "payoff", "offset": 0.3 }
+}
