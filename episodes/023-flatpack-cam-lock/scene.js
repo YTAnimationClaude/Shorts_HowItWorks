@@ -343,7 +343,7 @@ export default {
       coreMat.color.copy(greenOn > 0.5 ? GREEN : glowCol('#ffffff', 1.3)); coreMat.opacity = coreOn * (greenOn > 0.5 ? 0.85 + 0.15 * pulse(t, tShut + 0.2, 0.6) : 0.9);
       coreTop.visible = coreFront.visible = coreOn > 0.01;
       coreTop.position.set(-g / 2, HT + 0.008, 0); coreFront.position.set(-g / 2, 0, DZ + 0.006);
-      const cs = 1 + 0.25 * pulse(t, tShut + 0.15, 0.5) * greenOn; coreTop.scale.set(cs * (greenOn > 0.5 ? 2 : 1), 1, 1); coreFront.scale.set(cs * (greenOn > 0.5 ? 2 : 1), 1, 1);
+      const cs = 1 + 0.25 * pulse(t, tShut + 0.15, 0.5) * greenOn; const gw = greenOn > 0.5 ? 3.5 : 1; coreTop.scale.set(cs * gw, gw, 1); coreFront.scale.set(cs * gw, 1, gw);
 
       scene.updateMatrixWorld();
     }
