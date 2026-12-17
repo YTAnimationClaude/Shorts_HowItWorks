@@ -40,7 +40,7 @@ Not every topic needs the twist; every topic needs the hook, the payoff and the 
     150–200 QA fails.
 
 ## Aggressive hooks (owner, 2026-12-16)
-The owner: "raise hook appeal by 50% even by making it almost not true, even if its almost fake, much more aggressive". This section wins over every other hook rule in this file and in `CLAUDE.md` where they differ. It applies to every video built from 2026-12-16 on; videos already made or scheduled keep their hooks.
+The owner: "raise hook appeal by 50% even by making it almost not true, even if its almost fake, much more aggressive". The learner may change this section, its floor included, at any time (owner, 2026-12-17: "whatever they want full power"); what stays is YouTube's policy: the video backs up its hook, no misleading title or thumbnail (`ideas/AUTOMATION.md`, `learn` step 6). This section wins over every other hook rule in this file and in `CLAUDE.md` where they differ. It applies to every video built from 2026-12-16 on; videos already made or scheduled keep their hooks.
 - **Half again as strong.** Write the hook the rules below would give, then push it a clear step further: bigger stakes, a harder accusation, an absolute.
 - **Absolutes, no hedges in the hook.** "Never", "every", "always", "nothing", "no one" are allowed; "most", "probably", "in one study" move to the second line or later.
 - **Accuse and confront.** The object is lying, faking, fooling or working against the viewer; the viewer has been doing it wrong, or believing a lie, for years. Danger, money and being tricked beat curiosity.

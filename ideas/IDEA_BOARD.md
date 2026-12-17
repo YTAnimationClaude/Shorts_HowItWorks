@@ -30,6 +30,6 @@ Collection `ideas`, one document per idea, id = the idea's **slug** (lowercase l
 | `youtube_id`, `video_url`, `yt_title`, `thumbnail_note` | Claude | The YouTube video, its title, and what the hub said if the custom thumbnail was refused |
 
 **Status flow:** `new` → owner: Keep (the consent for the video's one ElevenLabs take and the yes to publish it) or Drop → `kept` → automatic: `in_production` (made, voiced, handed to the hub) → `published` (shown as Scheduled until `publish_at_utc`).
-- Only the owner keeps, stars, drops or restores ideas, except the automatic keep from 2026-12-12 (owner, 2026-12-05; done by the daily round since 2026-12-17). Never delete documents.
+- Only the owner keeps, stars, drops or restores ideas, except the automatic keep from 2026-12-12 (owner, 2026-12-05; done by the daily round since 2026-12-17) and the learner (job `learn`; owner, 2026-12-17: "whatever they want full power"), which may keep, drop with a written reason (`dropped_by: "learn"`, `drop_reason`), restore, rewrite, re-rank or add ideas. Never delete documents.
 - If a video cannot be made, write the reason in `error` and set the idea back to `kept` without `job`.
 - **Every idea is new:** check the board (dropped included), the videos made and `ideas/youtube_uploads.sh` before adding ideas and again before making one.
