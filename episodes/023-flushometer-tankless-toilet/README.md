@@ -66,3 +66,13 @@ The hook is backed up by lines 4 and 5 (by about 15 s): the push only tips a tin
 | shut | the seal | The seal lands on the rim (thunk, shake), red ring, arrows down again, the flow drains away |
 | payoff | push to the pinhole, then back | The pinhole flashes (ding); the egg timer flips on "how long" |
 | loop | room (whip) | The handle goes down again, the seal opens, water rushes out; the valve turns solid -> frame 0 |
+
+## QA record
+- Automated checks (final build, 2026-12-17, ElevenLabs "Tyler", one take, every line heard word-for-word): 35.83 s,
+  175.8 wpm (105 words), -14.3 LUFS / -1.8 dBTP, 43/43 captions in sync, loop, motion, captions safe, speech in mix 100 %:
+  ALL AUTOMATED CHECKS PASSED. The paid take is on branch `voice/023-flushometer-tankless-toilet`.
+- Fact review: none (owner's automatic flow).
+- Frames looked at: stills every half second while building the scene (one fix round: the room shot framed lower so
+  the valve clears the hook card, standing water in the bowl, thicker seal, the egg timer kept inside the frame, smaller
+  beads in close-ups); the draft's contact sheet before the paid take; the final's last contact sheet; the thumbnail
+  (hook moment, no reveal).
