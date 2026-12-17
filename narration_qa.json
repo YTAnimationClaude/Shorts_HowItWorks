@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "A crossing gate's motor never closes it.",
+  "heard": "A crossing gate's motor never closes it.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "The motor only lifts the arm. Then an electric magnet holds it up.",
+  "heard": "The motor only lifts the arm. Then an electric magnet holds it up.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "A heavy counterweight almost balances the arm, but not quite.",
+  "heard": "A heavy counterweight almost balances the arm, but not quite.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "heavy",
+  "script": "The arm is left a little heavier, on purpose.",
+  "heard": "The arm is left a little heavier, on purpose.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "cut",
+  "script": "When a train comes, the power to the magnet is cut.",
+  "heard": "When a train comes, the power to the magnet is cut.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "fall",
+  "script": "The magnet lets go, and the arm's own weight swings it down.",
+  "heard": "The magnet lets go, and the arm's own weight swings it down.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "brake",
+  "script": "The motor now works as a brake, so it lands gently.",
+  "heard": "The motor now works as a brake, so it lands gently.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Gravity closes the gate.",
+  "heard": "Gravity closes the gate.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "And if all the power ever fails, the gate still comes down.",
+  "heard": "And if all the power ever fails, the gate still comes down.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So the moment the lights start flashing,",
+  "heard": "so the moment the lights start flashing,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

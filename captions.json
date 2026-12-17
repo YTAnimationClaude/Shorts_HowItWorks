@@ -1,0 +1,794 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "A",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "crossing",
+    "start": 0.12,
+    "end": 0.42
+   }
+  ],
+  "start": 0.0,
+  "end": 0.42
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "gate's",
+    "start": 0.42,
+    "end": 0.84
+   },
+   {
+    "text": "motor",
+    "start": 0.84,
+    "end": 1.08
+   }
+  ],
+  "start": 0.42,
+  "end": 1.08
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "never",
+    "start": 1.08,
+    "end": 1.46,
+    "emph": "accent"
+   },
+   {
+    "text": "closes",
+    "start": 1.46,
+    "end": 1.86
+   },
+   {
+    "text": "it",
+    "start": 1.86,
+    "end": 2.12
+   }
+  ],
+  "start": 1.08,
+  "end": 2.4
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "The",
+    "start": 2.4,
+    "end": 2.52
+   },
+   {
+    "text": "motor",
+    "start": 2.52,
+    "end": 2.72,
+    "emph": "air"
+   },
+   {
+    "text": "only",
+    "start": 2.72,
+    "end": 3.02
+   }
+  ],
+  "start": 2.4,
+  "end": 3.02
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "lifts",
+    "start": 3.02,
+    "end": 3.28
+   },
+   {
+    "text": "the",
+    "start": 3.28,
+    "end": 3.52
+   },
+   {
+    "text": "arm",
+    "start": 3.52,
+    "end": 3.78
+   }
+  ],
+  "start": 3.02,
+  "end": 3.98
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Then",
+    "start": 4.38,
+    "end": 4.5
+   },
+   {
+    "text": "an",
+    "start": 4.5,
+    "end": 4.76
+   }
+  ],
+  "start": 4.38,
+  "end": 4.76
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "electric",
+    "start": 4.76,
+    "end": 5.14,
+    "emph": "cold"
+   },
+   {
+    "text": "magnet",
+    "start": 5.14,
+    "end": 5.56,
+    "emph": "cold"
+   }
+  ],
+  "start": 4.76,
+  "end": 5.56
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "holds",
+    "start": 5.56,
+    "end": 5.84
+   },
+   {
+    "text": "it",
+    "start": 5.84,
+    "end": 6.02
+   },
+   {
+    "text": "up",
+    "start": 6.02,
+    "end": 6.16
+   }
+  ],
+  "start": 5.56,
+  "end": 6.44
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "A",
+    "start": 6.44,
+    "end": 6.58
+   },
+   {
+    "text": "heavy",
+    "start": 6.58,
+    "end": 6.8,
+    "emph": "hot"
+   }
+  ],
+  "start": 6.44,
+  "end": 6.8
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "counterweight",
+    "start": 6.8,
+    "end": 7.38,
+    "emph": "hot"
+   }
+  ],
+  "start": 6.8,
+  "end": 7.38
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "almost",
+    "start": 7.38,
+    "end": 7.68
+   },
+   {
+    "text": "balances",
+    "start": 7.68,
+    "end": 8.24
+   }
+  ],
+  "start": 7.38,
+  "end": 8.24
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "the",
+    "start": 8.24,
+    "end": 8.46
+   },
+   {
+    "text": "arm",
+    "start": 8.46,
+    "end": 8.68
+   }
+  ],
+  "start": 8.24,
+  "end": 9.08
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "but",
+    "start": 9.08,
+    "end": 9.2
+   },
+   {
+    "text": "not",
+    "start": 9.2,
+    "end": 9.38
+   },
+   {
+    "text": "quite",
+    "start": 9.38,
+    "end": 9.68
+   }
+  ],
+  "start": 9.08,
+  "end": 10.01
+ },
+ {
+  "line": "heavy",
+  "words": [
+   {
+    "text": "The",
+    "start": 10.01,
+    "end": 10.09
+   },
+   {
+    "text": "arm",
+    "start": 10.09,
+    "end": 10.29
+   },
+   {
+    "text": "is",
+    "start": 10.29,
+    "end": 10.43
+   }
+  ],
+  "start": 10.01,
+  "end": 10.43
+ },
+ {
+  "line": "heavy",
+  "words": [
+   {
+    "text": "left",
+    "start": 10.43,
+    "end": 10.65
+   },
+   {
+    "text": "a",
+    "start": 10.65,
+    "end": 10.79
+   },
+   {
+    "text": "little",
+    "start": 10.79,
+    "end": 10.93
+   }
+  ],
+  "start": 10.43,
+  "end": 10.93
+ },
+ {
+  "line": "heavy",
+  "words": [
+   {
+    "text": "heavier",
+    "start": 10.93,
+    "end": 11.33,
+    "emph": "accent"
+   }
+  ],
+  "start": 10.93,
+  "end": 11.63
+ },
+ {
+  "line": "heavy",
+  "words": [
+   {
+    "text": "on",
+    "start": 11.63,
+    "end": 11.81
+   },
+   {
+    "text": "purpose",
+    "start": 11.81,
+    "end": 12.07
+   }
+  ],
+  "start": 11.63,
+  "end": 12.27
+ },
+ {
+  "line": "cut",
+  "words": [
+   {
+    "text": "When",
+    "start": 12.59,
+    "end": 12.71
+   },
+   {
+    "text": "a",
+    "start": 12.71,
+    "end": 12.83
+   },
+   {
+    "text": "train",
+    "start": 12.83,
+    "end": 13.01
+   }
+  ],
+  "start": 12.59,
+  "end": 13.01
+ },
+ {
+  "line": "cut",
+  "words": [
+   {
+    "text": "comes",
+    "start": 13.01,
+    "end": 13.43
+   }
+  ],
+  "start": 13.01,
+  "end": 13.67
+ },
+ {
+  "line": "cut",
+  "words": [
+   {
+    "text": "the",
+    "start": 13.67,
+    "end": 13.75
+   },
+   {
+    "text": "power",
+    "start": 13.75,
+    "end": 13.99,
+    "emph": "stop"
+   },
+   {
+    "text": "to",
+    "start": 13.99,
+    "end": 14.23
+   }
+  ],
+  "start": 13.67,
+  "end": 14.23
+ },
+ {
+  "line": "cut",
+  "words": [
+   {
+    "text": "the",
+    "start": 14.23,
+    "end": 14.35
+   },
+   {
+    "text": "magnet",
+    "start": 14.35,
+    "end": 14.65
+   },
+   {
+    "text": "is",
+    "start": 14.65,
+    "end": 14.97
+   }
+  ],
+  "start": 14.23,
+  "end": 14.97
+ },
+ {
+  "line": "cut",
+  "words": [
+   {
+    "text": "cut",
+    "start": 14.97,
+    "end": 15.25
+   }
+  ],
+  "start": 14.97,
+  "end": 15.57
+ },
+ {
+  "line": "fall",
+  "words": [
+   {
+    "text": "The",
+    "start": 15.57,
+    "end": 15.67
+   },
+   {
+    "text": "magnet",
+    "start": 15.67,
+    "end": 15.95
+   }
+  ],
+  "start": 15.57,
+  "end": 15.95
+ },
+ {
+  "line": "fall",
+  "words": [
+   {
+    "text": "lets",
+    "start": 15.95,
+    "end": 16.19,
+    "emph": "go"
+   },
+   {
+    "text": "go",
+    "start": 16.19,
+    "end": 16.55,
+    "emph": "go"
+   }
+  ],
+  "start": 15.95,
+  "end": 16.81
+ },
+ {
+  "line": "fall",
+  "words": [
+   {
+    "text": "and",
+    "start": 16.81,
+    "end": 16.85
+   },
+   {
+    "text": "the",
+    "start": 16.83,
+    "end": 16.93
+   },
+   {
+    "text": "arm's",
+    "start": 16.93,
+    "end": 17.37
+   }
+  ],
+  "start": 16.81,
+  "end": 17.37
+ },
+ {
+  "line": "fall",
+  "words": [
+   {
+    "text": "own",
+    "start": 17.37,
+    "end": 17.65,
+    "emph": "accent"
+   },
+   {
+    "text": "weight",
+    "start": 17.65,
+    "end": 17.91,
+    "emph": "accent"
+   }
+  ],
+  "start": 17.37,
+  "end": 17.91
+ },
+ {
+  "line": "fall",
+  "words": [
+   {
+    "text": "swings",
+    "start": 17.91,
+    "end": 18.29
+   },
+   {
+    "text": "it",
+    "start": 18.29,
+    "end": 18.53
+   },
+   {
+    "text": "down",
+    "start": 18.53,
+    "end": 18.77
+   }
+  ],
+  "start": 17.91,
+  "end": 19.05
+ },
+ {
+  "line": "brake",
+  "words": [
+   {
+    "text": "The",
+    "start": 19.05,
+    "end": 19.15
+   },
+   {
+    "text": "motor",
+    "start": 19.15,
+    "end": 19.39
+   },
+   {
+    "text": "now",
+    "start": 19.39,
+    "end": 19.65
+   }
+  ],
+  "start": 19.05,
+  "end": 19.65
+ },
+ {
+  "line": "brake",
+  "words": [
+   {
+    "text": "works",
+    "start": 19.65,
+    "end": 19.89
+   },
+   {
+    "text": "as",
+    "start": 19.89,
+    "end": 20.09
+   },
+   {
+    "text": "a",
+    "start": 20.09,
+    "end": 20.21
+   }
+  ],
+  "start": 19.65,
+  "end": 20.21
+ },
+ {
+  "line": "brake",
+  "words": [
+   {
+    "text": "brake",
+    "start": 20.21,
+    "end": 20.47,
+    "emph": "air"
+   }
+  ],
+  "start": 20.21,
+  "end": 20.73
+ },
+ {
+  "line": "brake",
+  "words": [
+   {
+    "text": "so",
+    "start": 20.73,
+    "end": 20.81
+   },
+   {
+    "text": "it",
+    "start": 20.81,
+    "end": 20.93
+   },
+   {
+    "text": "lands",
+    "start": 20.93,
+    "end": 21.15
+   }
+  ],
+  "start": 20.73,
+  "end": 21.15
+ },
+ {
+  "line": "brake",
+  "words": [
+   {
+    "text": "gently",
+    "start": 21.15,
+    "end": 21.47
+   }
+  ],
+  "start": 21.15,
+  "end": 21.86
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Gravity",
+    "start": 21.86,
+    "end": 22.16,
+    "emph": "accent"
+   },
+   {
+    "text": "closes",
+    "start": 22.16,
+    "end": 22.6
+   }
+  ],
+  "start": 21.86,
+  "end": 22.6
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "the",
+    "start": 22.6,
+    "end": 22.86
+   },
+   {
+    "text": "gate",
+    "start": 22.86,
+    "end": 23.06
+   }
+  ],
+  "start": 22.6,
+  "end": 23.43
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "And",
+    "start": 23.43,
+    "end": 23.55
+   },
+   {
+    "text": "if",
+    "start": 23.55,
+    "end": 23.69
+   },
+   {
+    "text": "all",
+    "start": 23.69,
+    "end": 23.93
+   }
+  ],
+  "start": 23.43,
+  "end": 23.93
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "the",
+    "start": 23.93,
+    "end": 24.09
+   },
+   {
+    "text": "power",
+    "start": 24.09,
+    "end": 24.43,
+    "emph": "stop"
+   },
+   {
+    "text": "ever",
+    "start": 24.43,
+    "end": 24.81
+   }
+  ],
+  "start": 23.93,
+  "end": 24.81
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "fails",
+    "start": 24.81,
+    "end": 25.23
+   }
+  ],
+  "start": 24.81,
+  "end": 25.43
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "the",
+    "start": 25.83,
+    "end": 25.91
+   },
+   {
+    "text": "gate",
+    "start": 25.91,
+    "end": 26.15
+   }
+  ],
+  "start": 25.83,
+  "end": 26.15
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "still",
+    "start": 26.15,
+    "end": 26.43,
+    "emph": "go"
+   },
+   {
+    "text": "comes",
+    "start": 26.43,
+    "end": 26.69,
+    "emph": "go"
+   },
+   {
+    "text": "down",
+    "start": 26.69,
+    "end": 26.95,
+    "emph": "go"
+   }
+  ],
+  "start": 26.15,
+  "end": 27.23
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 27.23,
+    "end": 27.51
+   },
+   {
+    "text": "the",
+    "start": 27.51,
+    "end": 27.87
+   },
+   {
+    "text": "moment",
+    "start": 27.87,
+    "end": 28.07
+   }
+  ],
+  "start": 27.23,
+  "end": 28.07
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "the",
+    "start": 28.07,
+    "end": 28.33
+   },
+   {
+    "text": "lights",
+    "start": 28.33,
+    "end": 28.53
+   },
+   {
+    "text": "start",
+    "start": 28.53,
+    "end": 28.81
+   }
+  ],
+  "start": 28.07,
+  "end": 28.81
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "flashing",
+    "start": 28.81,
+    "end": 29.13
+   }
+  ],
+  "start": 28.81,
+  "end": 29.38
+ }
+]

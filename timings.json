@@ -1,0 +1,719 @@
+{
+ "episode": "023-level-crossing-falling-gate",
+ "fps": 30,
+ "frames": 879,
+ "duration": 29.3,
+ "words": 96,
+ "wpm": 196.6,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.15,
+  "hook:a": 0.0,
+  "hook:crossing": 0.12,
+  "hook:gate's": 0.42,
+  "hook:motor": 0.84,
+  "hook:never": 1.08,
+  "hook:closes": 1.46,
+  "hook:it": 1.86,
+  "part": 2.4,
+  "part.end": 6.19,
+  "part:the": 2.4,
+  "part:motor": 2.52,
+  "part:only": 2.72,
+  "part:lifts": 3.02,
+  "part:the#2": 3.28,
+  "part:arm": 3.52,
+  "part:then": 4.38,
+  "part:an": 4.5,
+  "part:electric": 4.76,
+  "part:magnet": 5.14,
+  "part:holds": 5.56,
+  "part:it": 5.84,
+  "part:up": 6.02,
+  "problem": 6.44,
+  "problem.end": 9.76,
+  "problem:a": 6.44,
+  "problem:heavy": 6.58,
+  "problem:counterweight": 6.8,
+  "problem:almost": 7.38,
+  "problem:balances": 7.68,
+  "problem:the": 8.24,
+  "problem:arm": 8.46,
+  "problem:but": 9.08,
+  "problem:not": 9.2,
+  "problem:quite": 9.38,
+  "heavy": 10.01,
+  "heavy.end": 12.34,
+  "heavy:the": 10.01,
+  "heavy:arm": 10.09,
+  "heavy:is": 10.29,
+  "heavy:left": 10.43,
+  "heavy:a": 10.65,
+  "heavy:little": 10.79,
+  "heavy:heavier": 10.93,
+  "heavy:on": 11.63,
+  "heavy:purpose": 11.81,
+  "cut": 12.59,
+  "cut.end": 15.32,
+  "cut:when": 12.59,
+  "cut:a": 12.71,
+  "cut:train": 12.83,
+  "cut:comes": 13.01,
+  "cut:the": 13.67,
+  "cut:power": 13.75,
+  "cut:to": 13.99,
+  "cut:the#2": 14.23,
+  "cut:magnet": 14.35,
+  "cut:is": 14.65,
+  "cut:cut": 14.97,
+  "fall": 15.57,
+  "fall.end": 18.8,
+  "fall:the": 15.57,
+  "fall:magnet": 15.67,
+  "fall:lets": 15.95,
+  "fall:go": 16.19,
+  "fall:and": 16.81,
+  "fall:the#2": 16.83,
+  "fall:arm's": 16.93,
+  "fall:own": 17.37,
+  "fall:weight": 17.65,
+  "fall:swings": 17.91,
+  "fall:it": 18.29,
+  "fall:down": 18.53,
+  "brake": 19.05,
+  "brake.end": 21.61,
+  "brake:the": 19.05,
+  "brake:motor": 19.15,
+  "brake:now": 19.39,
+  "brake:works": 19.65,
+  "brake:as": 19.89,
+  "brake:a": 20.09,
+  "brake:brake": 20.21,
+  "brake:so": 20.73,
+  "brake:it": 20.81,
+  "brake:lands": 20.93,
+  "brake:gently": 21.15,
+  "payoff": 21.86,
+  "payoff.end": 23.18,
+  "payoff:gravity": 21.86,
+  "payoff:closes": 22.16,
+  "payoff:the": 22.6,
+  "payoff:gate": 22.86,
+  "twist": 23.43,
+  "twist.end": 26.98,
+  "twist:and": 23.43,
+  "twist:if": 23.55,
+  "twist:all": 23.69,
+  "twist:the": 23.93,
+  "twist:power": 24.09,
+  "twist:ever": 24.43,
+  "twist:fails": 24.81,
+  "twist:the#2": 25.83,
+  "twist:gate": 25.91,
+  "twist:still": 26.15,
+  "twist:comes": 26.43,
+  "twist:down": 26.69,
+  "loop": 27.23,
+  "loop.end": 29.3,
+  "loop:so": 27.23,
+  "loop:the": 27.51,
+  "loop:moment": 27.87,
+  "loop:the#2": 28.07,
+  "loop:lights": 28.33,
+  "loop:start": 28.53,
+  "loop:flashing": 28.81
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "A crossing gate's motor never closes it.",
+   "start": 0.0,
+   "end": 2.15,
+   "words": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "text": "crossing",
+     "start": 0.12,
+     "end": 0.42
+    },
+    {
+     "text": "gate's",
+     "start": 0.42,
+     "end": 0.84
+    },
+    {
+     "text": "motor",
+     "start": 0.84,
+     "end": 1.08
+    },
+    {
+     "text": "never",
+     "start": 1.08,
+     "end": 1.46
+    },
+    {
+     "text": "closes",
+     "start": 1.46,
+     "end": 1.86
+    },
+    {
+     "text": "it.",
+     "start": 1.86,
+     "end": 2.12
+    }
+   ],
+   "emph": {
+    "never": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "The motor only lifts the arm. Then an electric magnet holds it up.",
+   "start": 2.4,
+   "end": 6.19,
+   "words": [
+    {
+     "text": "The",
+     "start": 2.4,
+     "end": 2.52
+    },
+    {
+     "text": "motor",
+     "start": 2.52,
+     "end": 2.72
+    },
+    {
+     "text": "only",
+     "start": 2.72,
+     "end": 3.02
+    },
+    {
+     "text": "lifts",
+     "start": 3.02,
+     "end": 3.28
+    },
+    {
+     "text": "the",
+     "start": 3.28,
+     "end": 3.52
+    },
+    {
+     "text": "arm.",
+     "start": 3.52,
+     "end": 3.78
+    },
+    {
+     "text": "Then",
+     "start": 4.38,
+     "end": 4.5
+    },
+    {
+     "text": "an",
+     "start": 4.5,
+     "end": 4.76
+    },
+    {
+     "text": "electric",
+     "start": 4.76,
+     "end": 5.14
+    },
+    {
+     "text": "magnet",
+     "start": 5.14,
+     "end": 5.56
+    },
+    {
+     "text": "holds",
+     "start": 5.56,
+     "end": 5.84
+    },
+    {
+     "text": "it",
+     "start": 5.84,
+     "end": 6.02
+    },
+    {
+     "text": "up.",
+     "start": 6.02,
+     "end": 6.16
+    }
+   ],
+   "emph": {
+    "motor": "air",
+    "electric magnet": "cold"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "A heavy counterweight almost balances the arm, but not quite.",
+   "start": 6.44,
+   "end": 9.76,
+   "words": [
+    {
+     "text": "A",
+     "start": 6.44,
+     "end": 6.58
+    },
+    {
+     "text": "heavy",
+     "start": 6.58,
+     "end": 6.8
+    },
+    {
+     "text": "counterweight",
+     "start": 6.8,
+     "end": 7.38
+    },
+    {
+     "text": "almost",
+     "start": 7.38,
+     "end": 7.68
+    },
+    {
+     "text": "balances",
+     "start": 7.68,
+     "end": 8.24
+    },
+    {
+     "text": "the",
+     "start": 8.24,
+     "end": 8.46
+    },
+    {
+     "text": "arm,",
+     "start": 8.46,
+     "end": 8.68
+    },
+    {
+     "text": "but",
+     "start": 9.08,
+     "end": 9.2
+    },
+    {
+     "text": "not",
+     "start": 9.2,
+     "end": 9.38
+    },
+    {
+     "text": "quite.",
+     "start": 9.38,
+     "end": 9.68
+    }
+   ],
+   "emph": {
+    "heavy counterweight": "hot"
+   }
+  },
+  {
+   "id": "heavy",
+   "text": "The arm is left a little heavier, on purpose.",
+   "start": 10.01,
+   "end": 12.34,
+   "words": [
+    {
+     "text": "The",
+     "start": 10.01,
+     "end": 10.09
+    },
+    {
+     "text": "arm",
+     "start": 10.09,
+     "end": 10.29
+    },
+    {
+     "text": "is",
+     "start": 10.29,
+     "end": 10.43
+    },
+    {
+     "text": "left",
+     "start": 10.43,
+     "end": 10.65
+    },
+    {
+     "text": "a",
+     "start": 10.65,
+     "end": 10.79
+    },
+    {
+     "text": "little",
+     "start": 10.79,
+     "end": 10.93
+    },
+    {
+     "text": "heavier,",
+     "start": 10.93,
+     "end": 11.33
+    },
+    {
+     "text": "on",
+     "start": 11.63,
+     "end": 11.81
+    },
+    {
+     "text": "purpose.",
+     "start": 11.81,
+     "end": 12.07
+    }
+   ],
+   "emph": {
+    "heavier": "accent"
+   }
+  },
+  {
+   "id": "cut",
+   "text": "When a train comes, the power to the magnet is cut.",
+   "start": 12.59,
+   "end": 15.32,
+   "words": [
+    {
+     "text": "When",
+     "start": 12.59,
+     "end": 12.71
+    },
+    {
+     "text": "a",
+     "start": 12.71,
+     "end": 12.83
+    },
+    {
+     "text": "train",
+     "start": 12.83,
+     "end": 13.01
+    },
+    {
+     "text": "comes,",
+     "start": 13.01,
+     "end": 13.43
+    },
+    {
+     "text": "the",
+     "start": 13.67,
+     "end": 13.75
+    },
+    {
+     "text": "power",
+     "start": 13.75,
+     "end": 13.99
+    },
+    {
+     "text": "to",
+     "start": 13.99,
+     "end": 14.23
+    },
+    {
+     "text": "the",
+     "start": 14.23,
+     "end": 14.35
+    },
+    {
+     "text": "magnet",
+     "start": 14.35,
+     "end": 14.65
+    },
+    {
+     "text": "is",
+     "start": 14.65,
+     "end": 14.97
+    },
+    {
+     "text": "cut.",
+     "start": 14.97,
+     "end": 15.25
+    }
+   ],
+   "emph": {
+    "power": "stop"
+   }
+  },
+  {
+   "id": "fall",
+   "text": "The magnet lets go, and the arm's own weight swings it down.",
+   "start": 15.57,
+   "end": 18.8,
+   "words": [
+    {
+     "text": "The",
+     "start": 15.57,
+     "end": 15.67
+    },
+    {
+     "text": "magnet",
+     "start": 15.67,
+     "end": 15.95
+    },
+    {
+     "text": "lets",
+     "start": 15.95,
+     "end": 16.19
+    },
+    {
+     "text": "go,",
+     "start": 16.19,
+     "end": 16.55
+    },
+    {
+     "text": "and",
+     "start": 16.81,
+     "end": 16.85
+    },
+    {
+     "text": "the",
+     "start": 16.83,
+     "end": 16.93
+    },
+    {
+     "text": "arm's",
+     "start": 16.93,
+     "end": 17.37
+    },
+    {
+     "text": "own",
+     "start": 17.37,
+     "end": 17.65
+    },
+    {
+     "text": "weight",
+     "start": 17.65,
+     "end": 17.91
+    },
+    {
+     "text": "swings",
+     "start": 17.91,
+     "end": 18.29
+    },
+    {
+     "text": "it",
+     "start": 18.29,
+     "end": 18.53
+    },
+    {
+     "text": "down.",
+     "start": 18.53,
+     "end": 18.77
+    }
+   ],
+   "emph": {
+    "lets go": "go",
+    "own weight": "accent"
+   }
+  },
+  {
+   "id": "brake",
+   "text": "The motor now works as a brake, so it lands gently.",
+   "start": 19.05,
+   "end": 21.61,
+   "words": [
+    {
+     "text": "The",
+     "start": 19.05,
+     "end": 19.15
+    },
+    {
+     "text": "motor",
+     "start": 19.15,
+     "end": 19.39
+    },
+    {
+     "text": "now",
+     "start": 19.39,
+     "end": 19.65
+    },
+    {
+     "text": "works",
+     "start": 19.65,
+     "end": 19.89
+    },
+    {
+     "text": "as",
+     "start": 19.89,
+     "end": 20.09
+    },
+    {
+     "text": "a",
+     "start": 20.09,
+     "end": 20.21
+    },
+    {
+     "text": "brake,",
+     "start": 20.21,
+     "end": 20.47
+    },
+    {
+     "text": "so",
+     "start": 20.73,
+     "end": 20.81
+    },
+    {
+     "text": "it",
+     "start": 20.81,
+     "end": 20.93
+    },
+    {
+     "text": "lands",
+     "start": 20.93,
+     "end": 21.15
+    },
+    {
+     "text": "gently.",
+     "start": 21.15,
+     "end": 21.47
+    }
+   ],
+   "emph": {
+    "brake": "air"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Gravity closes the gate.",
+   "start": 21.86,
+   "end": 23.18,
+   "words": [
+    {
+     "text": "Gravity",
+     "start": 21.86,
+     "end": 22.16
+    },
+    {
+     "text": "closes",
+     "start": 22.16,
+     "end": 22.6
+    },
+    {
+     "text": "the",
+     "start": 22.6,
+     "end": 22.86
+    },
+    {
+     "text": "gate.",
+     "start": 22.86,
+     "end": 23.06
+    }
+   ],
+   "emph": {
+    "gravity": "accent"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "And if all the power ever fails, the gate still comes down.",
+   "start": 23.43,
+   "end": 26.98,
+   "words": [
+    {
+     "text": "And",
+     "start": 23.43,
+     "end": 23.55
+    },
+    {
+     "text": "if",
+     "start": 23.55,
+     "end": 23.69
+    },
+    {
+     "text": "all",
+     "start": 23.69,
+     "end": 23.93
+    },
+    {
+     "text": "the",
+     "start": 23.93,
+     "end": 24.09
+    },
+    {
+     "text": "power",
+     "start": 24.09,
+     "end": 24.43
+    },
+    {
+     "text": "ever",
+     "start": 24.43,
+     "end": 24.81
+    },
+    {
+     "text": "fails,",
+     "start": 24.81,
+     "end": 25.23
+    },
+    {
+     "text": "the",
+     "start": 25.83,
+     "end": 25.91
+    },
+    {
+     "text": "gate",
+     "start": 25.91,
+     "end": 26.15
+    },
+    {
+     "text": "still",
+     "start": 26.15,
+     "end": 26.43
+    },
+    {
+     "text": "comes",
+     "start": 26.43,
+     "end": 26.69
+    },
+    {
+     "text": "down.",
+     "start": 26.69,
+     "end": 26.95
+    }
+   ],
+   "emph": {
+    "power": "stop",
+    "still comes down": "go"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So the moment the lights start flashing,",
+   "start": 27.23,
+   "end": 29.3,
+   "words": [
+    {
+     "text": "So",
+     "start": 27.23,
+     "end": 27.51
+    },
+    {
+     "text": "the",
+     "start": 27.51,
+     "end": 27.87
+    },
+    {
+     "text": "moment",
+     "start": 27.87,
+     "end": 28.07
+    },
+    {
+     "text": "the",
+     "start": 28.07,
+     "end": 28.33
+    },
+    {
+     "text": "lights",
+     "start": 28.33,
+     "end": 28.53
+    },
+    {
+     "text": "start",
+     "start": 28.53,
+     "end": 28.81
+    },
+    {
+     "text": "flashing,",
+     "start": 28.81,
+     "end": 29.13
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
