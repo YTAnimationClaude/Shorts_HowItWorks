@@ -1,0 +1,827 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "No",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "skyscraper",
+    "start": 0.16,
+    "end": 0.88
+   }
+  ],
+  "start": 0.0,
+  "end": 0.88
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "ever",
+    "start": 0.88,
+    "end": 1.24
+   },
+   {
+    "text": "stands",
+    "start": 1.24,
+    "end": 1.56,
+    "emph": "accent"
+   }
+  ],
+  "start": 0.88,
+  "end": 1.56
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "still",
+    "start": 1.56,
+    "end": 1.94,
+    "emph": "accent"
+   }
+  ],
+  "start": 1.56,
+  "end": 2.14
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Steel",
+    "start": 2.6,
+    "end": 2.66
+   },
+   {
+    "text": "can't",
+    "start": 2.66,
+    "end": 3.16,
+    "emph": "stop"
+   },
+   {
+    "text": "stop",
+    "start": 3.16,
+    "end": 3.34,
+    "emph": "stop"
+   }
+  ],
+  "start": 2.6,
+  "end": 3.34
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "it",
+    "start": 3.34,
+    "end": 3.44
+   }
+  ],
+  "start": 3.34,
+  "end": 3.69
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "Every",
+    "start": 3.69,
+    "end": 3.97
+   },
+   {
+    "text": "gust",
+    "start": 3.97,
+    "end": 4.37
+   }
+  ],
+  "start": 3.69,
+  "end": 4.37
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "shoves",
+    "start": 4.37,
+    "end": 4.97
+   },
+   {
+    "text": "the",
+    "start": 4.97,
+    "end": 5.15
+   },
+   {
+    "text": "tower",
+    "start": 5.15,
+    "end": 5.45
+   }
+  ],
+  "start": 4.37,
+  "end": 5.61
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "and",
+    "start": 5.61,
+    "end": 5.75
+   },
+   {
+    "text": "its",
+    "start": 5.75,
+    "end": 5.93
+   },
+   {
+    "text": "top",
+    "start": 5.93,
+    "end": 6.21
+   }
+  ],
+  "start": 5.61,
+  "end": 6.21
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "rocks",
+    "start": 6.21,
+    "end": 6.59,
+    "emph": "accent"
+   },
+   {
+    "text": "back",
+    "start": 6.59,
+    "end": 6.91
+   },
+   {
+    "text": "and",
+    "start": 6.91,
+    "end": 7.11
+   }
+  ],
+  "start": 6.21,
+  "end": 7.11
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "forth",
+    "start": 7.11,
+    "end": 7.35
+   }
+  ],
+  "start": 7.11,
+  "end": 7.59
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "So",
+    "start": 7.59,
+    "end": 7.83
+   },
+   {
+    "text": "some",
+    "start": 7.83,
+    "end": 8.23
+   },
+   {
+    "text": "towers",
+    "start": 8.23,
+    "end": 8.59
+   }
+  ],
+  "start": 7.59,
+  "end": 8.59
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "hang",
+    "start": 8.59,
+    "end": 8.85
+   },
+   {
+    "text": "a",
+    "start": 8.85,
+    "end": 9.01
+   }
+  ],
+  "start": 8.59,
+  "end": 9.01
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "huge",
+    "start": 9.01,
+    "end": 9.17,
+    "emph": "cold"
+   },
+   {
+    "text": "ball",
+    "start": 9.17,
+    "end": 9.57,
+    "emph": "cold"
+   },
+   {
+    "text": "near",
+    "start": 9.57,
+    "end": 10.03
+   }
+  ],
+  "start": 9.01,
+  "end": 10.03
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "the",
+    "start": 10.03,
+    "end": 10.21
+   },
+   {
+    "text": "top",
+    "start": 10.21,
+    "end": 10.51
+   }
+  ],
+  "start": 10.03,
+  "end": 10.55
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "on",
+    "start": 10.55,
+    "end": 10.97
+   },
+   {
+    "text": "cables",
+    "start": 10.97,
+    "end": 11.27,
+    "emph": "accent"
+   }
+  ],
+  "start": 10.55,
+  "end": 11.47
+ },
+ {
+  "line": "tune",
+  "words": [
+   {
+    "text": "The",
+    "start": 11.74,
+    "end": 11.86
+   },
+   {
+    "text": "cables",
+    "start": 11.86,
+    "end": 12.14
+   },
+   {
+    "text": "are",
+    "start": 12.14,
+    "end": 12.4
+   }
+  ],
+  "start": 11.74,
+  "end": 12.4
+ },
+ {
+  "line": "tune",
+  "words": [
+   {
+    "text": "just",
+    "start": 12.4,
+    "end": 12.58
+   },
+   {
+    "text": "the",
+    "start": 12.58,
+    "end": 12.76
+   }
+  ],
+  "start": 12.4,
+  "end": 12.76
+ },
+ {
+  "line": "tune",
+  "words": [
+   {
+    "text": "right",
+    "start": 12.76,
+    "end": 12.94,
+    "emph": "accent"
+   },
+   {
+    "text": "length",
+    "start": 12.94,
+    "end": 13.22,
+    "emph": "accent"
+   }
+  ],
+  "start": 12.76,
+  "end": 13.44
+ },
+ {
+  "line": "tune",
+  "words": [
+   {
+    "text": "so",
+    "start": 13.44,
+    "end": 13.48
+   },
+   {
+    "text": "it",
+    "start": 13.48,
+    "end": 13.58
+   },
+   {
+    "text": "swings",
+    "start": 13.58,
+    "end": 13.92
+   }
+  ],
+  "start": 13.44,
+  "end": 13.92
+ },
+ {
+  "line": "tune",
+  "words": [
+   {
+    "text": "at",
+    "start": 13.92,
+    "end": 14.28
+   },
+   {
+    "text": "the",
+    "start": 14.28,
+    "end": 14.44
+   },
+   {
+    "text": "tower's",
+    "start": 14.44,
+    "end": 14.8
+   }
+  ],
+  "start": 13.92,
+  "end": 14.8
+ },
+ {
+  "line": "tune",
+  "words": [
+   {
+    "text": "pace",
+    "start": 14.8,
+    "end": 15.02,
+    "emph": "accent"
+   }
+  ],
+  "start": 14.8,
+  "end": 15.45
+ },
+ {
+  "line": "lag",
+  "words": [
+   {
+    "text": "When",
+    "start": 15.45,
+    "end": 15.55
+   },
+   {
+    "text": "the",
+    "start": 15.55,
+    "end": 15.67
+   },
+   {
+    "text": "tower",
+    "start": 15.67,
+    "end": 15.91
+   }
+  ],
+  "start": 15.45,
+  "end": 15.91
+ },
+ {
+  "line": "lag",
+  "words": [
+   {
+    "text": "leans",
+    "start": 15.91,
+    "end": 16.15
+   },
+   {
+    "text": "one",
+    "start": 16.15,
+    "end": 16.51
+   },
+   {
+    "text": "way",
+    "start": 16.51,
+    "end": 16.83
+   }
+  ],
+  "start": 15.91,
+  "end": 17.21
+ },
+ {
+  "line": "lag",
+  "words": [
+   {
+    "text": "the",
+    "start": 17.21,
+    "end": 17.39
+   },
+   {
+    "text": "ball",
+    "start": 17.39,
+    "end": 17.65
+   }
+  ],
+  "start": 17.21,
+  "end": 17.65
+ },
+ {
+  "line": "lag",
+  "words": [
+   {
+    "text": "lags",
+    "start": 17.65,
+    "end": 17.97,
+    "emph": "cold"
+   },
+   {
+    "text": "behind",
+    "start": 17.97,
+    "end": 18.33,
+    "emph": "cold"
+   }
+  ],
+  "start": 17.65,
+  "end": 18.58
+ },
+ {
+  "line": "pull",
+  "words": [
+   {
+    "text": "Its",
+    "start": 18.58,
+    "end": 18.74
+   },
+   {
+    "text": "weight",
+    "start": 18.74,
+    "end": 19.02
+   },
+   {
+    "text": "pulls",
+    "start": 19.02,
+    "end": 19.34,
+    "emph": "go"
+   }
+  ],
+  "start": 18.58,
+  "end": 19.34
+ },
+ {
+  "line": "pull",
+  "words": [
+   {
+    "text": "the",
+    "start": 19.34,
+    "end": 19.56
+   },
+   {
+    "text": "top",
+    "start": 19.56,
+    "end": 19.78
+   },
+   {
+    "text": "back",
+    "start": 19.78,
+    "end": 20.14
+   }
+  ],
+  "start": 19.34,
+  "end": 20.26
+ },
+ {
+  "line": "pull",
+  "words": [
+   {
+    "text": "like",
+    "start": 20.26,
+    "end": 20.4
+   },
+   {
+    "text": "a",
+    "start": 20.4,
+    "end": 20.54
+   },
+   {
+    "text": "hand",
+    "start": 20.54,
+    "end": 20.9
+   }
+  ],
+  "start": 20.26,
+  "end": 20.9
+ },
+ {
+  "line": "pull",
+  "words": [
+   {
+    "text": "slowing",
+    "start": 20.9,
+    "end": 21.28
+   },
+   {
+    "text": "a",
+    "start": 21.28,
+    "end": 21.5
+   },
+   {
+    "text": "swing",
+    "start": 21.5,
+    "end": 21.72
+   }
+  ],
+  "start": 20.9,
+  "end": 21.97
+ },
+ {
+  "line": "heat",
+  "words": [
+   {
+    "text": "Giant",
+    "start": 21.97,
+    "end": 22.29
+   },
+   {
+    "text": "shock",
+    "start": 22.29,
+    "end": 22.65,
+    "emph": "hot"
+   }
+  ],
+  "start": 21.97,
+  "end": 22.65
+ },
+ {
+  "line": "heat",
+  "words": [
+   {
+    "text": "absorbers",
+    "start": 22.65,
+    "end": 23.27,
+    "emph": "hot"
+   },
+   {
+    "text": "turn",
+    "start": 23.27,
+    "end": 23.61
+   }
+  ],
+  "start": 22.65,
+  "end": 23.61
+ },
+ {
+  "line": "heat",
+  "words": [
+   {
+    "text": "each",
+    "start": 23.61,
+    "end": 23.99
+   },
+   {
+    "text": "swing",
+    "start": 23.99,
+    "end": 24.39
+   },
+   {
+    "text": "into",
+    "start": 24.39,
+    "end": 24.79
+   }
+  ],
+  "start": 23.61,
+  "end": 24.79
+ },
+ {
+  "line": "heat",
+  "words": [
+   {
+    "text": "heat",
+    "start": 24.79,
+    "end": 25.09,
+    "emph": "hot"
+   }
+  ],
+  "start": 24.79,
+  "end": 25.33
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "The",
+    "start": 25.33,
+    "end": 25.45
+   },
+   {
+    "text": "sway",
+    "start": 25.45,
+    "end": 25.71
+   },
+   {
+    "text": "dies",
+    "start": 25.71,
+    "end": 26.05
+   }
+  ],
+  "start": 25.33,
+  "end": 26.05
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "down",
+    "start": 26.05,
+    "end": 26.45
+   }
+  ],
+  "start": 26.05,
+  "end": 26.67
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "and",
+    "start": 26.67,
+    "end": 26.73
+   },
+   {
+    "text": "the",
+    "start": 26.73,
+    "end": 26.85
+   },
+   {
+    "text": "tower",
+    "start": 26.85,
+    "end": 27.17
+   }
+  ],
+  "start": 26.67,
+  "end": 27.17
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "calms",
+    "start": 27.17,
+    "end": 27.65,
+    "emph": "go"
+   },
+   {
+    "text": "itself",
+    "start": 27.65,
+    "end": 27.89
+   }
+  ],
+  "start": 27.17,
+  "end": 28.23
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Without",
+    "start": 28.23,
+    "end": 28.49
+   },
+   {
+    "text": "it",
+    "start": 28.49,
+    "end": 28.69
+   }
+  ],
+  "start": 28.23,
+  "end": 28.89
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "people",
+    "start": 29.17,
+    "end": 29.31
+   },
+   {
+    "text": "at",
+    "start": 29.31,
+    "end": 29.47
+   },
+   {
+    "text": "the",
+    "start": 29.47,
+    "end": 29.61
+   }
+  ],
+  "start": 29.17,
+  "end": 29.61
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "top",
+    "start": 29.61,
+    "end": 29.89
+   },
+   {
+    "text": "would",
+    "start": 29.89,
+    "end": 30.09
+   },
+   {
+    "text": "feel",
+    "start": 30.09,
+    "end": 30.35
+   }
+  ],
+  "start": 29.61,
+  "end": 30.35
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "seasick",
+    "start": 30.35,
+    "end": 30.87,
+    "emph": "stop"
+   }
+  ],
+  "start": 30.35,
+  "end": 31.11
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "Because",
+    "start": 31.11,
+    "end": 31.41
+   },
+   {
+    "text": "even",
+    "start": 31.41,
+    "end": 31.85
+   },
+   {
+    "text": "on",
+    "start": 31.85,
+    "end": 32.03
+   }
+  ],
+  "start": 31.11,
+  "end": 32.03
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "a",
+    "start": 32.03,
+    "end": 32.19
+   },
+   {
+    "text": "quiet",
+    "start": 32.19,
+    "end": 32.49
+   },
+   {
+    "text": "day",
+    "start": 32.49,
+    "end": 32.85
+   }
+  ],
+  "start": 32.03,
+  "end": 33.1
+ }
+]

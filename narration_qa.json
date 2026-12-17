@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "No skyscraper ever stands still. Steel can't stop it.",
+  "heard": "No skyscraper ever stands still. Steel can't stop it.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "Every gust shoves the tower, and its top rocks back and forth.",
+  "heard": "Every gust shoves the tower, and its top rocks back and forth.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "So some towers hang a huge ball near the top, on cables.",
+  "heard": "So some towers hang a huge ball near the top, on cables.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "tune",
+  "script": "The cables are just the right length, so it swings at the tower's pace.",
+  "heard": "The cables are just the right length, so it swings at the tower's pace.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "lag",
+  "script": "When the tower leans one way, the ball lags behind.",
+  "heard": "When the tower leans one way, the ball lags behind.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "pull",
+  "script": "Its weight pulls the top back, like a hand slowing a swing.",
+  "heard": "Its weight pulls the top back, like a hand slowing a swing.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "heat",
+  "script": "Giant shock absorbers turn each swing into heat.",
+  "heard": "Giant shock absorbers turn each swing into heat.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "The sway dies down, and the tower calms itself.",
+  "heard": "The sway dies down, and the tower calms itself.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Without it, people at the top would feel seasick.",
+  "heard": "Without it, people at the top would feel seasick.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "Because even on a quiet day,",
+  "heard": "because even on a quiet day,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
