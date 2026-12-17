@@ -1,0 +1,12 @@
+TITLE
+No motor ever closes a crossing gate
+
+DESCRIPTION
+A railroad crossing gate's motor only lifts the arm, and an electric magnet holds it up. The arm is left a little heavier than its counterweight, so when the power to the magnet is cut, its own weight brings it down, with the motor working as a brake.
+
+Sources: Federal Railroad Administration / AREMA Communications & Signals Manual, highway-rail grade crossing warning systems (gate arms raised by the mechanism's motor, held clear by an energized hold-clear device, and lowered by gravity when power is removed: fail-safe) - https://railroads.dot.gov; Crossing gate mechanism manuals, e.g. Siemens/Safetran S-60 and WRSI Model 2000 (DC motor and gear train lift the arm; electromagnetic hold-clear holds it; counterweights set so the arm is slightly arm-heavy; dynamic braking of the motor slows the descent) - https://www.wrsi.com
+
+#howitworks #engineering #railroad
+
+PINNED COMMENT
+Sources: FRA / AREMA signal manual on crossing gates; Safetran S-60 and WRSI Model 2000 gate mechanism manuals. Simplified: the hold-clear device is usually an electromagnetic brake in the gear train, drawn here as a magnet holding an iron bar; the arm is drawn much shorter and the motion is sped up; the motor brakes the fall by having its windings shorted (dynamic braking); crossings run on batteries backed by mains power, and only if both fail does everything go dark.
