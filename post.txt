@@ -1,0 +1,12 @@
+TITLE
+Your wardrobe's screws aren't screws
+
+DESCRIPTION
+The round metal heads in flat-pack furniture are cams, not screws. A bolt in the other panel pokes its head inside, and the cam's inner wall is a spiral: turning it half a turn slides that wall behind the head and reels the bolt in, pulling the two panels tight.
+
+Sources: Wikipedia, "Knock-down fastener" (cam lock fittings: a cam in one panel engages the head of a dowel bolt screwed into the other panel; turning the cam draws the bolt in and pulls the panels together) - https://en.wikipedia.org/wiki/Knock-down_fastener; Häfele, Minifix connecting fitting technical documentation (a zinc cam housing set in a bored hole in one panel, a connecting bolt screwed into the other; turning the cam with a screwdriver, within about half a turn, grips the bolt head on the cam's eccentric inner profile and pulls the joint tight; the joint can be released and reassembled) - https://www.hafele.com
+
+#howitworks #engineering #furniture
+
+PINNED COMMENT
+Sources: Wikipedia "Knock-down fastener"; Häfele Minifix connecting fitting documentation. Simplified: the cam is about 15 mm across and drawn much larger next to the boards; the bolt's neck passes through a slot in the side of the cam, and the head bears on the edges of that slot; the spiral is drawn as an even spiral (real profiles vary by maker); the gap between the panels is exaggerated.
