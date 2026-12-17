@@ -1,0 +1,19 @@
+{
+  "id": "023-dishwasher-spray-arm-jets",
+  "title": "Your dishwasher arm has no motor",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.25,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "Your dishwasher's spinning arm has never had a motor.", "emph": { "never": "stop", "motor": "accent" } },
+    { "id": "part",    "text": "The arm is hollow. A pump shoves water up into its middle.", "emph": { "hollow": "accent", "pump": "hot", "water": "cold" } },
+    { "id": "problem", "text": "Nothing grabs it to turn it: no gears, no belt.", "emph": { "gears": "stop", "belt": "stop" } },
+    { "id": "ends",    "text": "The water races out to both ends and sprays through rows of holes.", "emph": { "both ends": "cold", "holes": "accent" } },
+    { "id": "tilt",    "text": "But the holes aren't aimed straight. Each one is tilted to the side.", "emph": { "tilted": "accent" } },
+    { "id": "kick",    "text": "Each jet kicks water one way. The water kicks the arm back the other way.", "emph": { "water": "cold", "arm": "accent" } },
+    { "id": "payoff",  "text": "So the arm spins itself, like a garden sprinkler.", "emph": { "spins itself": "go" } },
+    { "id": "twist",   "text": "Clog the holes with food, and the push fades. The arm slows, and your dishes stay dirty.", "emph": { "clog": "stop", "slows": "stop", "dirty": "stop" } },
+    { "id": "loop",    "text": "No matter how fast it whirls,", "gap_after": 0.0 }
+  ]
+}
