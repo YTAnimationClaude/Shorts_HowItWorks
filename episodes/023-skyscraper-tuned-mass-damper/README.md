@@ -65,6 +65,8 @@ more steel but a swinging ball.
 | loop | the whole tower (whip) | Ball free again, sway back to frame 0; the façade turns solid; hook card returns -> frame 0 |
 
 ## QA record
-- Automated checks: (filled in after the final build)
+- Automated checks (final build, 2026-12-17, ElevenLabs "Tyler", one take, every line heard word-for-word): 33.00 s,
+  183.6 wpm (101 words), -14.2 LUFS / -1.8 dBTP, 42/42 captions in sync, loop, motion, captions safe, speech in mix 100 %:
+  ALL AUTOMATED CHECKS PASSED. The free-voice draft (33.47 s) passed the same checks first.
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: stills of the free-voice timings (2026-12-17)
+- Frames looked at: stills of the free-voice timings, QA contact sheets of the draft and the final, thumbnail (2026-12-17)
