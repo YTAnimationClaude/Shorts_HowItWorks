@@ -1,0 +1,20 @@
+{
+  "id": "023-skyscraper-tuned-mass-damper",
+  "title": "No skyscraper ever stands still",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.22,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "No skyscraper ever stands still. Steel can't stop it.", "emph": { "stands still": "accent", "can't stop": "stop" } },
+    { "id": "problem", "text": "Every gust shoves the tower, and its top rocks back and forth.", "emph": { "rocks": "accent" } },
+    { "id": "part",    "text": "So some towers hang a huge ball near the top, on cables.", "emph": { "huge ball": "cold", "cables": "accent" } },
+    { "id": "tune",    "text": "The cables are just the right length, so it swings at the tower's pace.", "emph": { "right length": "accent", "pace": "accent" } },
+    { "id": "lag",     "text": "When the tower leans one way, the ball lags behind.", "emph": { "lags behind": "cold" } },
+    { "id": "pull",    "text": "Its weight pulls the top back, like a hand slowing a swing.", "emph": { "pulls": "go" } },
+    { "id": "heat",    "text": "Giant shock absorbers turn each swing into heat.", "emph": { "shock absorbers": "hot", "heat": "hot" } },
+    { "id": "payoff",  "text": "The sway dies down, and the tower calms itself.", "emph": { "calms": "go" } },
+    { "id": "twist",   "text": "Without it, people at the top would feel seasick.", "emph": { "seasick": "stop" } },
+    { "id": "loop",    "text": "Because even on a quiet day,", "gap_after": 0.0 }
+  ]
+}
