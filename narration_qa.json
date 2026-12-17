@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "Your shelf screw never even touches the wall.",
+  "heard": "Your shelf screw never even touches the wall.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "It only touches a plastic wall plug. On its own, the plug slides right out.",
+  "heard": "It only touches a plastic wall plug. On its own, the plug slides right out.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "split",
+  "script": "The plug is split down the middle, and its hole is thinner than the screw.",
+  "heard": "The plug is split down the middle, and its hole is thinner than the screw.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "drive",
+  "script": "Drive the screw in, and its thread cuts into the plastic.",
+  "heard": "Drive the screw in, and its thread cuts into the plastic.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "wedge",
+  "script": "Every turn wedges the two halves further apart.",
+  "heard": "Every turn wedges the two halves further apart.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "press",
+  "script": "They press out against the wall, like a foot jammed in a door.",
+  "heard": "They press out against the wall, like a foot jammed in a door.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "That squeeze is what holds your shelf.",
+  "heard": "That squeeze is what holds your shelf.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Use a screw that's too thin, and the plug never spreads. It pulls straight out.",
+  "heard": "Use a screw that's too thin, and the plug never spreads. It pulls straight out.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "Because no matter how hard you tighten it,",
+  "heard": "Because no matter how hard you tighten it,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

@@ -1,0 +1,729 @@
+{
+ "episode": "023-wall-plug-expansion",
+ "fps": 30,
+ "frames": 884,
+ "duration": 29.466666666666665,
+ "words": 100,
+ "wpm": 203.6,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.46,
+  "hook:your": 0.0,
+  "hook:shelf": 0.16,
+  "hook:screw": 0.42,
+  "hook:never": 0.78,
+  "hook:even": 1.22,
+  "hook:touches": 1.54,
+  "hook:the": 1.88,
+  "hook:wall": 2.16,
+  "part": 2.71,
+  "part.end": 7.39,
+  "part:it": 2.71,
+  "part:only": 2.83,
+  "part:touches": 3.03,
+  "part:a": 3.37,
+  "part:plastic": 3.71,
+  "part:wall": 4.13,
+  "part:plug": 4.39,
+  "part:on": 5.43,
+  "part:its": 5.59,
+  "part:own": 5.73,
+  "part:the": 6.15,
+  "part:plug#2": 6.29,
+  "part:slides": 6.49,
+  "part:right": 6.91,
+  "part:out": 7.17,
+  "split": 7.64,
+  "split.end": 10.9,
+  "split:the": 7.64,
+  "split:plug": 7.76,
+  "split:is": 7.94,
+  "split:split": 8.08,
+  "split:down": 8.36,
+  "split:the#2": 8.58,
+  "split:middle": 8.7,
+  "split:and": 9.14,
+  "split:its": 9.16,
+  "split:hole": 9.32,
+  "split:is#2": 9.56,
+  "split:thinner": 9.88,
+  "split:than": 10.14,
+  "split:the#3": 10.48,
+  "split:screw": 10.64,
+  "drive": 11.15,
+  "drive.end": 13.96,
+  "drive:drive": 11.15,
+  "drive:the": 11.35,
+  "drive:screw": 11.51,
+  "drive:in": 11.75,
+  "drive:and": 12.23,
+  "drive:its": 12.33,
+  "drive:thread": 12.49,
+  "drive:cuts": 12.79,
+  "drive:into": 13.15,
+  "drive:the#2": 13.41,
+  "drive:plastic": 13.55,
+  "wedge": 14.21,
+  "wedge.end": 16.93,
+  "wedge:every": 14.21,
+  "wedge:turn": 14.49,
+  "wedge:wedges": 14.85,
+  "wedge:the": 15.47,
+  "wedge:two": 15.61,
+  "wedge:halves": 15.83,
+  "wedge:further": 16.17,
+  "wedge:apart": 16.43,
+  "press": 17.18,
+  "press.end": 20.31,
+  "press:they": 17.18,
+  "press:press": 17.32,
+  "press:out": 17.52,
+  "press:against": 17.72,
+  "press:the": 17.94,
+  "press:wall": 18.14,
+  "press:like": 18.52,
+  "press:a": 18.7,
+  "press:foot": 18.86,
+  "press:jammed": 19.14,
+  "press:in": 19.6,
+  "press:a#2": 19.82,
+  "press:door": 19.96,
+  "payoff": 20.56,
+  "payoff.end": 22.51,
+  "payoff:that": 20.56,
+  "payoff:squeeze": 20.74,
+  "payoff:is": 21.14,
+  "payoff:what": 21.44,
+  "payoff:holds": 21.66,
+  "payoff:your": 22.0,
+  "payoff:shelf": 22.24,
+  "twist": 22.76,
+  "twist.end": 27.19,
+  "twist:use": 22.76,
+  "twist:a": 22.94,
+  "twist:screw": 23.12,
+  "twist:that's": 23.36,
+  "twist:too": 23.72,
+  "twist:thin": 23.86,
+  "twist:and": 24.42,
+  "twist:the": 24.54,
+  "twist:plug": 24.66,
+  "twist:never": 24.9,
+  "twist:spreads": 25.14,
+  "twist:it": 26.14,
+  "twist:pulls": 26.34,
+  "twist:straight": 26.62,
+  "twist:out": 26.92,
+  "loop": 27.44,
+  "loop.end": 29.46,
+  "loop:because": 27.44,
+  "loop:no": 27.68,
+  "loop:matter": 27.9,
+  "loop:how": 28.08,
+  "loop:hard": 28.42,
+  "loop:you": 28.74,
+  "loop:tighten": 29.0,
+  "loop:it": 29.28
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your shelf screw never even touches the wall.",
+   "start": 0.0,
+   "end": 2.46,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "text": "shelf",
+     "start": 0.16,
+     "end": 0.42
+    },
+    {
+     "text": "screw",
+     "start": 0.42,
+     "end": 0.78
+    },
+    {
+     "text": "never",
+     "start": 0.78,
+     "end": 1.22
+    },
+    {
+     "text": "even",
+     "start": 1.22,
+     "end": 1.54
+    },
+    {
+     "text": "touches",
+     "start": 1.54,
+     "end": 1.88
+    },
+    {
+     "text": "the",
+     "start": 1.88,
+     "end": 2.16
+    },
+    {
+     "text": "wall.",
+     "start": 2.16,
+     "end": 2.44
+    }
+   ],
+   "emph": {
+    "never": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "It only touches a plastic wall plug. On its own, the plug slides right out.",
+   "start": 2.71,
+   "end": 7.39,
+   "words": [
+    {
+     "text": "It",
+     "start": 2.71,
+     "end": 2.83
+    },
+    {
+     "text": "only",
+     "start": 2.83,
+     "end": 3.03
+    },
+    {
+     "text": "touches",
+     "start": 3.03,
+     "end": 3.37
+    },
+    {
+     "text": "a",
+     "start": 3.37,
+     "end": 3.71
+    },
+    {
+     "text": "plastic",
+     "start": 3.71,
+     "end": 4.13
+    },
+    {
+     "text": "wall",
+     "start": 4.13,
+     "end": 4.39
+    },
+    {
+     "text": "plug.",
+     "start": 4.39,
+     "end": 4.73
+    },
+    {
+     "text": "On",
+     "start": 5.43,
+     "end": 5.59
+    },
+    {
+     "text": "its",
+     "start": 5.59,
+     "end": 5.73
+    },
+    {
+     "text": "own,",
+     "start": 5.73,
+     "end": 5.99
+    },
+    {
+     "text": "the",
+     "start": 6.15,
+     "end": 6.29
+    },
+    {
+     "text": "plug",
+     "start": 6.29,
+     "end": 6.49
+    },
+    {
+     "text": "slides",
+     "start": 6.49,
+     "end": 6.91
+    },
+    {
+     "text": "right",
+     "start": 6.91,
+     "end": 7.17
+    },
+    {
+     "text": "out.",
+     "start": 7.17,
+     "end": 7.37
+    }
+   ],
+   "emph": {
+    "wall plug": "hot"
+   }
+  },
+  {
+   "id": "split",
+   "text": "The plug is split down the middle, and its hole is thinner than the screw.",
+   "start": 7.64,
+   "end": 10.9,
+   "words": [
+    {
+     "text": "The",
+     "start": 7.64,
+     "end": 7.76
+    },
+    {
+     "text": "plug",
+     "start": 7.76,
+     "end": 7.94
+    },
+    {
+     "text": "is",
+     "start": 7.94,
+     "end": 8.08
+    },
+    {
+     "text": "split",
+     "start": 8.08,
+     "end": 8.36
+    },
+    {
+     "text": "down",
+     "start": 8.36,
+     "end": 8.58
+    },
+    {
+     "text": "the",
+     "start": 8.58,
+     "end": 8.7
+    },
+    {
+     "text": "middle,",
+     "start": 8.7,
+     "end": 8.88
+    },
+    {
+     "text": "and",
+     "start": 9.14,
+     "end": 9.18
+    },
+    {
+     "text": "its",
+     "start": 9.16,
+     "end": 9.32
+    },
+    {
+     "text": "hole",
+     "start": 9.32,
+     "end": 9.56
+    },
+    {
+     "text": "is",
+     "start": 9.56,
+     "end": 9.88
+    },
+    {
+     "text": "thinner",
+     "start": 9.88,
+     "end": 10.14
+    },
+    {
+     "text": "than",
+     "start": 10.14,
+     "end": 10.48
+    },
+    {
+     "text": "the",
+     "start": 10.48,
+     "end": 10.64
+    },
+    {
+     "text": "screw.",
+     "start": 10.64,
+     "end": 10.88
+    }
+   ],
+   "emph": {
+    "split": "accent",
+    "thinner": "accent"
+   }
+  },
+  {
+   "id": "drive",
+   "text": "Drive the screw in, and its thread cuts into the plastic.",
+   "start": 11.15,
+   "end": 13.96,
+   "words": [
+    {
+     "text": "Drive",
+     "start": 11.15,
+     "end": 11.35
+    },
+    {
+     "text": "the",
+     "start": 11.35,
+     "end": 11.51
+    },
+    {
+     "text": "screw",
+     "start": 11.51,
+     "end": 11.75
+    },
+    {
+     "text": "in,",
+     "start": 11.75,
+     "end": 12.01
+    },
+    {
+     "text": "and",
+     "start": 12.23,
+     "end": 12.33
+    },
+    {
+     "text": "its",
+     "start": 12.33,
+     "end": 12.49
+    },
+    {
+     "text": "thread",
+     "start": 12.49,
+     "end": 12.79
+    },
+    {
+     "text": "cuts",
+     "start": 12.79,
+     "end": 13.15
+    },
+    {
+     "text": "into",
+     "start": 13.15,
+     "end": 13.41
+    },
+    {
+     "text": "the",
+     "start": 13.41,
+     "end": 13.55
+    },
+    {
+     "text": "plastic.",
+     "start": 13.55,
+     "end": 13.75
+    }
+   ],
+   "emph": {
+    "thread": "accent"
+   }
+  },
+  {
+   "id": "wedge",
+   "text": "Every turn wedges the two halves further apart.",
+   "start": 14.21,
+   "end": 16.93,
+   "words": [
+    {
+     "text": "Every",
+     "start": 14.21,
+     "end": 14.49
+    },
+    {
+     "text": "turn",
+     "start": 14.49,
+     "end": 14.85
+    },
+    {
+     "text": "wedges",
+     "start": 14.85,
+     "end": 15.47
+    },
+    {
+     "text": "the",
+     "start": 15.47,
+     "end": 15.61
+    },
+    {
+     "text": "two",
+     "start": 15.61,
+     "end": 15.83
+    },
+    {
+     "text": "halves",
+     "start": 15.83,
+     "end": 16.17
+    },
+    {
+     "text": "further",
+     "start": 16.17,
+     "end": 16.43
+    },
+    {
+     "text": "apart.",
+     "start": 16.43,
+     "end": 16.83
+    }
+   ],
+   "emph": {
+    "two halves": "hot"
+   }
+  },
+  {
+   "id": "press",
+   "text": "They press out against the wall, like a foot jammed in a door.",
+   "start": 17.18,
+   "end": 20.31,
+   "words": [
+    {
+     "text": "They",
+     "start": 17.18,
+     "end": 17.32
+    },
+    {
+     "text": "press",
+     "start": 17.32,
+     "end": 17.52
+    },
+    {
+     "text": "out",
+     "start": 17.52,
+     "end": 17.72
+    },
+    {
+     "text": "against",
+     "start": 17.72,
+     "end": 17.94
+    },
+    {
+     "text": "the",
+     "start": 17.94,
+     "end": 18.14
+    },
+    {
+     "text": "wall,",
+     "start": 18.14,
+     "end": 18.4
+    },
+    {
+     "text": "like",
+     "start": 18.52,
+     "end": 18.7
+    },
+    {
+     "text": "a",
+     "start": 18.7,
+     "end": 18.86
+    },
+    {
+     "text": "foot",
+     "start": 18.86,
+     "end": 19.14
+    },
+    {
+     "text": "jammed",
+     "start": 19.14,
+     "end": 19.6
+    },
+    {
+     "text": "in",
+     "start": 19.6,
+     "end": 19.82
+    },
+    {
+     "text": "a",
+     "start": 19.82,
+     "end": 19.96
+    },
+    {
+     "text": "door.",
+     "start": 19.96,
+     "end": 20.18
+    }
+   ],
+   "emph": {
+    "press": "accent"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "That squeeze is what holds your shelf.",
+   "start": 20.56,
+   "end": 22.51,
+   "words": [
+    {
+     "text": "That",
+     "start": 20.56,
+     "end": 20.74
+    },
+    {
+     "text": "squeeze",
+     "start": 20.74,
+     "end": 21.14
+    },
+    {
+     "text": "is",
+     "start": 21.14,
+     "end": 21.44
+    },
+    {
+     "text": "what",
+     "start": 21.44,
+     "end": 21.66
+    },
+    {
+     "text": "holds",
+     "start": 21.66,
+     "end": 22.0
+    },
+    {
+     "text": "your",
+     "start": 22.0,
+     "end": 22.24
+    },
+    {
+     "text": "shelf.",
+     "start": 22.24,
+     "end": 22.44
+    }
+   ],
+   "emph": {
+    "squeeze": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Use a screw that's too thin, and the plug never spreads. It pulls straight out.",
+   "start": 22.76,
+   "end": 27.19,
+   "words": [
+    {
+     "text": "Use",
+     "start": 22.76,
+     "end": 22.94
+    },
+    {
+     "text": "a",
+     "start": 22.94,
+     "end": 23.12
+    },
+    {
+     "text": "screw",
+     "start": 23.12,
+     "end": 23.36
+    },
+    {
+     "text": "that's",
+     "start": 23.36,
+     "end": 23.72
+    },
+    {
+     "text": "too",
+     "start": 23.72,
+     "end": 23.86
+    },
+    {
+     "text": "thin,",
+     "start": 23.86,
+     "end": 24.16
+    },
+    {
+     "text": "and",
+     "start": 24.42,
+     "end": 24.54
+    },
+    {
+     "text": "the",
+     "start": 24.54,
+     "end": 24.66
+    },
+    {
+     "text": "plug",
+     "start": 24.66,
+     "end": 24.9
+    },
+    {
+     "text": "never",
+     "start": 24.9,
+     "end": 25.14
+    },
+    {
+     "text": "spreads.",
+     "start": 25.14,
+     "end": 25.54
+    },
+    {
+     "text": "It",
+     "start": 26.14,
+     "end": 26.34
+    },
+    {
+     "text": "pulls",
+     "start": 26.34,
+     "end": 26.62
+    },
+    {
+     "text": "straight",
+     "start": 26.62,
+     "end": 26.92
+    },
+    {
+     "text": "out.",
+     "start": 26.92,
+     "end": 27.16
+    }
+   ],
+   "emph": {
+    "too thin": "stop",
+    "pulls straight out": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "Because no matter how hard you tighten it,",
+   "start": 27.44,
+   "end": 29.46,
+   "words": [
+    {
+     "text": "Because",
+     "start": 27.44,
+     "end": 27.68
+    },
+    {
+     "text": "no",
+     "start": 27.68,
+     "end": 27.9
+    },
+    {
+     "text": "matter",
+     "start": 27.9,
+     "end": 28.08
+    },
+    {
+     "text": "how",
+     "start": 28.08,
+     "end": 28.42
+    },
+    {
+     "text": "hard",
+     "start": 28.42,
+     "end": 28.74
+    },
+    {
+     "text": "you",
+     "start": 28.74,
+     "end": 29.0
+    },
+    {
+     "text": "tighten",
+     "start": 29.0,
+     "end": 29.28
+    },
+    {
+     "text": "it,",
+     "start": 29.28,
+     "end": 29.44
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

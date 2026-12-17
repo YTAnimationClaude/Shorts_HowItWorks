@@ -1,0 +1,811 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "shelf",
+    "start": 0.16,
+    "end": 0.42
+   },
+   {
+    "text": "screw",
+    "start": 0.42,
+    "end": 0.78
+   }
+  ],
+  "start": 0.0,
+  "end": 0.78
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "never",
+    "start": 0.78,
+    "end": 1.22,
+    "emph": "accent"
+   },
+   {
+    "text": "even",
+    "start": 1.22,
+    "end": 1.54
+   }
+  ],
+  "start": 0.78,
+  "end": 1.54
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "touches",
+    "start": 1.54,
+    "end": 1.88
+   },
+   {
+    "text": "the",
+    "start": 1.88,
+    "end": 2.16
+   },
+   {
+    "text": "wall",
+    "start": 2.16,
+    "end": 2.44
+   }
+  ],
+  "start": 1.54,
+  "end": 2.71
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "It",
+    "start": 2.71,
+    "end": 2.83
+   },
+   {
+    "text": "only",
+    "start": 2.83,
+    "end": 3.03
+   },
+   {
+    "text": "touches",
+    "start": 3.03,
+    "end": 3.37
+   }
+  ],
+  "start": 2.71,
+  "end": 3.37
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "a",
+    "start": 3.37,
+    "end": 3.71
+   },
+   {
+    "text": "plastic",
+    "start": 3.71,
+    "end": 4.13
+   }
+  ],
+  "start": 3.37,
+  "end": 4.13
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "wall",
+    "start": 4.13,
+    "end": 4.39,
+    "emph": "hot"
+   },
+   {
+    "text": "plug",
+    "start": 4.39,
+    "end": 4.73,
+    "emph": "hot"
+   }
+  ],
+  "start": 4.13,
+  "end": 4.93
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "On",
+    "start": 5.43,
+    "end": 5.59
+   },
+   {
+    "text": "its",
+    "start": 5.59,
+    "end": 5.73
+   },
+   {
+    "text": "own",
+    "start": 5.73,
+    "end": 5.99
+   }
+  ],
+  "start": 5.43,
+  "end": 6.15
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "the",
+    "start": 6.15,
+    "end": 6.29
+   },
+   {
+    "text": "plug",
+    "start": 6.29,
+    "end": 6.49
+   },
+   {
+    "text": "slides",
+    "start": 6.49,
+    "end": 6.91
+   }
+  ],
+  "start": 6.15,
+  "end": 6.91
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "right",
+    "start": 6.91,
+    "end": 7.17
+   },
+   {
+    "text": "out",
+    "start": 7.17,
+    "end": 7.37
+   }
+  ],
+  "start": 6.91,
+  "end": 7.64
+ },
+ {
+  "line": "split",
+  "words": [
+   {
+    "text": "The",
+    "start": 7.64,
+    "end": 7.76
+   },
+   {
+    "text": "plug",
+    "start": 7.76,
+    "end": 7.94
+   },
+   {
+    "text": "is",
+    "start": 7.94,
+    "end": 8.08
+   }
+  ],
+  "start": 7.64,
+  "end": 8.08
+ },
+ {
+  "line": "split",
+  "words": [
+   {
+    "text": "split",
+    "start": 8.08,
+    "end": 8.36,
+    "emph": "accent"
+   },
+   {
+    "text": "down",
+    "start": 8.36,
+    "end": 8.58
+   },
+   {
+    "text": "the",
+    "start": 8.58,
+    "end": 8.7
+   }
+  ],
+  "start": 8.08,
+  "end": 8.7
+ },
+ {
+  "line": "split",
+  "words": [
+   {
+    "text": "middle",
+    "start": 8.7,
+    "end": 8.88
+   }
+  ],
+  "start": 8.7,
+  "end": 9.14
+ },
+ {
+  "line": "split",
+  "words": [
+   {
+    "text": "and",
+    "start": 9.14,
+    "end": 9.18
+   },
+   {
+    "text": "its",
+    "start": 9.16,
+    "end": 9.32
+   },
+   {
+    "text": "hole",
+    "start": 9.32,
+    "end": 9.56
+   }
+  ],
+  "start": 9.14,
+  "end": 9.56
+ },
+ {
+  "line": "split",
+  "words": [
+   {
+    "text": "is",
+    "start": 9.56,
+    "end": 9.88
+   },
+   {
+    "text": "thinner",
+    "start": 9.88,
+    "end": 10.14,
+    "emph": "accent"
+   },
+   {
+    "text": "than",
+    "start": 10.14,
+    "end": 10.48
+   }
+  ],
+  "start": 9.56,
+  "end": 10.48
+ },
+ {
+  "line": "split",
+  "words": [
+   {
+    "text": "the",
+    "start": 10.48,
+    "end": 10.64
+   },
+   {
+    "text": "screw",
+    "start": 10.64,
+    "end": 10.88
+   }
+  ],
+  "start": 10.48,
+  "end": 11.15
+ },
+ {
+  "line": "drive",
+  "words": [
+   {
+    "text": "Drive",
+    "start": 11.15,
+    "end": 11.35
+   },
+   {
+    "text": "the",
+    "start": 11.35,
+    "end": 11.51
+   },
+   {
+    "text": "screw",
+    "start": 11.51,
+    "end": 11.75
+   }
+  ],
+  "start": 11.15,
+  "end": 11.75
+ },
+ {
+  "line": "drive",
+  "words": [
+   {
+    "text": "in",
+    "start": 11.75,
+    "end": 12.01
+   }
+  ],
+  "start": 11.75,
+  "end": 12.23
+ },
+ {
+  "line": "drive",
+  "words": [
+   {
+    "text": "and",
+    "start": 12.23,
+    "end": 12.33
+   },
+   {
+    "text": "its",
+    "start": 12.33,
+    "end": 12.49
+   },
+   {
+    "text": "thread",
+    "start": 12.49,
+    "end": 12.79,
+    "emph": "accent"
+   }
+  ],
+  "start": 12.23,
+  "end": 12.79
+ },
+ {
+  "line": "drive",
+  "words": [
+   {
+    "text": "cuts",
+    "start": 12.79,
+    "end": 13.15
+   },
+   {
+    "text": "into",
+    "start": 13.15,
+    "end": 13.41
+   },
+   {
+    "text": "the",
+    "start": 13.41,
+    "end": 13.55
+   }
+  ],
+  "start": 12.79,
+  "end": 13.55
+ },
+ {
+  "line": "drive",
+  "words": [
+   {
+    "text": "plastic",
+    "start": 13.55,
+    "end": 13.75
+   }
+  ],
+  "start": 13.55,
+  "end": 13.95
+ },
+ {
+  "line": "wedge",
+  "words": [
+   {
+    "text": "Every",
+    "start": 14.21,
+    "end": 14.49
+   },
+   {
+    "text": "turn",
+    "start": 14.49,
+    "end": 14.85
+   }
+  ],
+  "start": 14.21,
+  "end": 14.85
+ },
+ {
+  "line": "wedge",
+  "words": [
+   {
+    "text": "wedges",
+    "start": 14.85,
+    "end": 15.47
+   },
+   {
+    "text": "the",
+    "start": 15.47,
+    "end": 15.61
+   }
+  ],
+  "start": 14.85,
+  "end": 15.61
+ },
+ {
+  "line": "wedge",
+  "words": [
+   {
+    "text": "two",
+    "start": 15.61,
+    "end": 15.83,
+    "emph": "hot"
+   },
+   {
+    "text": "halves",
+    "start": 15.83,
+    "end": 16.17,
+    "emph": "hot"
+   }
+  ],
+  "start": 15.61,
+  "end": 16.17
+ },
+ {
+  "line": "wedge",
+  "words": [
+   {
+    "text": "further",
+    "start": 16.17,
+    "end": 16.43
+   },
+   {
+    "text": "apart",
+    "start": 16.43,
+    "end": 16.83
+   }
+  ],
+  "start": 16.17,
+  "end": 17.18
+ },
+ {
+  "line": "press",
+  "words": [
+   {
+    "text": "They",
+    "start": 17.18,
+    "end": 17.32
+   },
+   {
+    "text": "press",
+    "start": 17.32,
+    "end": 17.52,
+    "emph": "accent"
+   },
+   {
+    "text": "out",
+    "start": 17.52,
+    "end": 17.72
+   }
+  ],
+  "start": 17.18,
+  "end": 17.72
+ },
+ {
+  "line": "press",
+  "words": [
+   {
+    "text": "against",
+    "start": 17.72,
+    "end": 17.94
+   },
+   {
+    "text": "the",
+    "start": 17.94,
+    "end": 18.14
+   },
+   {
+    "text": "wall",
+    "start": 18.14,
+    "end": 18.4
+   }
+  ],
+  "start": 17.72,
+  "end": 18.52
+ },
+ {
+  "line": "press",
+  "words": [
+   {
+    "text": "like",
+    "start": 18.52,
+    "end": 18.7
+   },
+   {
+    "text": "a",
+    "start": 18.7,
+    "end": 18.86
+   },
+   {
+    "text": "foot",
+    "start": 18.86,
+    "end": 19.14
+   }
+  ],
+  "start": 18.52,
+  "end": 19.14
+ },
+ {
+  "line": "press",
+  "words": [
+   {
+    "text": "jammed",
+    "start": 19.14,
+    "end": 19.6
+   },
+   {
+    "text": "in",
+    "start": 19.6,
+    "end": 19.82
+   },
+   {
+    "text": "a",
+    "start": 19.82,
+    "end": 19.96
+   }
+  ],
+  "start": 19.14,
+  "end": 19.96
+ },
+ {
+  "line": "press",
+  "words": [
+   {
+    "text": "door",
+    "start": 19.96,
+    "end": 20.18
+   }
+  ],
+  "start": 19.96,
+  "end": 20.56
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "That",
+    "start": 20.56,
+    "end": 20.74
+   },
+   {
+    "text": "squeeze",
+    "start": 20.74,
+    "end": 21.14,
+    "emph": "go"
+   },
+   {
+    "text": "is",
+    "start": 21.14,
+    "end": 21.44
+   }
+  ],
+  "start": 20.56,
+  "end": 21.44
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "what",
+    "start": 21.44,
+    "end": 21.66
+   },
+   {
+    "text": "holds",
+    "start": 21.66,
+    "end": 22.0
+   },
+   {
+    "text": "your",
+    "start": 22.0,
+    "end": 22.24
+   }
+  ],
+  "start": 21.44,
+  "end": 22.24
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "shelf",
+    "start": 22.24,
+    "end": 22.44
+   }
+  ],
+  "start": 22.24,
+  "end": 22.76
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Use",
+    "start": 22.76,
+    "end": 22.94
+   },
+   {
+    "text": "a",
+    "start": 22.94,
+    "end": 23.12
+   },
+   {
+    "text": "screw",
+    "start": 23.12,
+    "end": 23.36
+   }
+  ],
+  "start": 22.76,
+  "end": 23.36
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "that's",
+    "start": 23.36,
+    "end": 23.72
+   },
+   {
+    "text": "too",
+    "start": 23.72,
+    "end": 23.86,
+    "emph": "stop"
+   },
+   {
+    "text": "thin",
+    "start": 23.86,
+    "end": 24.16,
+    "emph": "stop"
+   }
+  ],
+  "start": 23.36,
+  "end": 24.42
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "and",
+    "start": 24.42,
+    "end": 24.54
+   },
+   {
+    "text": "the",
+    "start": 24.54,
+    "end": 24.66
+   },
+   {
+    "text": "plug",
+    "start": 24.66,
+    "end": 24.9
+   }
+  ],
+  "start": 24.42,
+  "end": 24.9
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "never",
+    "start": 24.9,
+    "end": 25.14
+   },
+   {
+    "text": "spreads",
+    "start": 25.14,
+    "end": 25.54
+   }
+  ],
+  "start": 24.9,
+  "end": 25.74
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "It",
+    "start": 26.14,
+    "end": 26.34
+   }
+  ],
+  "start": 26.14,
+  "end": 26.34
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "pulls",
+    "start": 26.34,
+    "end": 26.62,
+    "emph": "stop"
+   },
+   {
+    "text": "straight",
+    "start": 26.62,
+    "end": 26.92,
+    "emph": "stop"
+   }
+  ],
+  "start": 26.34,
+  "end": 26.92
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "out",
+    "start": 26.92,
+    "end": 27.16,
+    "emph": "stop"
+   }
+  ],
+  "start": 26.92,
+  "end": 27.44
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "Because",
+    "start": 27.44,
+    "end": 27.68
+   },
+   {
+    "text": "no",
+    "start": 27.68,
+    "end": 27.9
+   }
+  ],
+  "start": 27.44,
+  "end": 27.9
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "matter",
+    "start": 27.9,
+    "end": 28.08
+   },
+   {
+    "text": "how",
+    "start": 28.08,
+    "end": 28.42
+   },
+   {
+    "text": "hard",
+    "start": 28.42,
+    "end": 28.74
+   }
+  ],
+  "start": 27.9,
+  "end": 28.74
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you",
+    "start": 28.74,
+    "end": 29.0
+   },
+   {
+    "text": "tighten",
+    "start": 29.0,
+    "end": 29.28
+   },
+   {
+    "text": "it",
+    "start": 29.28,
+    "end": 29.44
+   }
+  ],
+  "start": 28.74,
+  "end": 29.69
+ }
+]
