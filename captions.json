@@ -1,0 +1,858 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "office",
+    "start": 0.14,
+    "end": 0.48
+   }
+  ],
+  "start": 0.0,
+  "end": 0.48
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "chair",
+    "start": 0.48,
+    "end": 0.8
+   },
+   {
+    "text": "floats",
+    "start": 0.8,
+    "end": 1.18
+   },
+   {
+    "text": "on",
+    "start": 1.18,
+    "end": 1.56
+   }
+  ],
+  "start": 0.48,
+  "end": 1.56
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "nothing",
+    "start": 1.56,
+    "end": 1.8
+   },
+   {
+    "text": "but",
+    "start": 1.8,
+    "end": 2.04
+   },
+   {
+    "text": "gas",
+    "start": 2.04,
+    "end": 2.32,
+    "emph": "air"
+   }
+  ],
+  "start": 1.56,
+  "end": 2.52
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Under",
+    "start": 2.81,
+    "end": 2.97
+   },
+   {
+    "text": "the",
+    "start": 2.97,
+    "end": 3.15
+   },
+   {
+    "text": "seat",
+    "start": 3.15,
+    "end": 3.43
+   }
+  ],
+  "start": 2.81,
+  "end": 3.43
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "is",
+    "start": 3.43,
+    "end": 3.87
+   },
+   {
+    "text": "a",
+    "start": 3.87,
+    "end": 4.05
+   },
+   {
+    "text": "sealed",
+    "start": 4.05,
+    "end": 4.27
+   }
+  ],
+  "start": 3.43,
+  "end": 4.27
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "tube",
+    "start": 4.27,
+    "end": 4.67
+   },
+   {
+    "text": "of",
+    "start": 4.67,
+    "end": 4.91
+   }
+  ],
+  "start": 4.27,
+  "end": 4.91
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "squeezed",
+    "start": 4.91,
+    "end": 5.33,
+    "emph": "air"
+   },
+   {
+    "text": "gas",
+    "start": 5.33,
+    "end": 5.77,
+    "emph": "air"
+   }
+  ],
+  "start": 4.91,
+  "end": 5.89
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "split",
+    "start": 5.89,
+    "end": 6.21
+   },
+   {
+    "text": "by",
+    "start": 6.21,
+    "end": 6.49
+   },
+   {
+    "text": "a",
+    "start": 6.49,
+    "end": 6.61
+   }
+  ],
+  "start": 5.89,
+  "end": 6.61
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "piston",
+    "start": 6.61,
+    "end": 6.79,
+    "emph": "cold"
+   }
+  ],
+  "start": 6.61,
+  "end": 7.21
+ },
+ {
+  "line": "lever",
+  "words": [
+   {
+    "text": "Pull",
+    "start": 7.21,
+    "end": 7.37
+   },
+   {
+    "text": "the",
+    "start": 7.37,
+    "end": 7.51
+   },
+   {
+    "text": "lever",
+    "start": 7.51,
+    "end": 7.73
+   }
+  ],
+  "start": 7.21,
+  "end": 8.01
+ },
+ {
+  "line": "lever",
+  "words": [
+   {
+    "text": "and",
+    "start": 8.01,
+    "end": 8.17
+   },
+   {
+    "text": "it",
+    "start": 8.17,
+    "end": 8.33
+   },
+   {
+    "text": "opens",
+    "start": 8.33,
+    "end": 8.61
+   }
+  ],
+  "start": 8.01,
+  "end": 8.61
+ },
+ {
+  "line": "lever",
+  "words": [
+   {
+    "text": "a",
+    "start": 8.61,
+    "end": 8.83
+   },
+   {
+    "text": "tiny",
+    "start": 8.83,
+    "end": 9.03
+   },
+   {
+    "text": "valve",
+    "start": 9.03,
+    "end": 9.27,
+    "emph": "hot"
+   }
+  ],
+  "start": 8.61,
+  "end": 9.6
+ },
+ {
+  "line": "flow",
+  "words": [
+   {
+    "text": "Now",
+    "start": 9.6,
+    "end": 9.8
+   },
+   {
+    "text": "gas",
+    "start": 9.8,
+    "end": 10.12
+   },
+   {
+    "text": "can",
+    "start": 10.12,
+    "end": 10.34
+   }
+  ],
+  "start": 9.6,
+  "end": 10.34
+ },
+ {
+  "line": "flow",
+  "words": [
+   {
+    "text": "rush",
+    "start": 10.34,
+    "end": 10.54,
+    "emph": "go"
+   },
+   {
+    "text": "from",
+    "start": 10.54,
+    "end": 10.78
+   },
+   {
+    "text": "one",
+    "start": 10.78,
+    "end": 11.02
+   }
+  ],
+  "start": 10.34,
+  "end": 11.02
+ },
+ {
+  "line": "flow",
+  "words": [
+   {
+    "text": "side",
+    "start": 11.02,
+    "end": 11.26
+   },
+   {
+    "text": "of",
+    "start": 11.26,
+    "end": 11.5
+   },
+   {
+    "text": "the",
+    "start": 11.5,
+    "end": 11.62
+   }
+  ],
+  "start": 11.02,
+  "end": 11.62
+ },
+ {
+  "line": "flow",
+  "words": [
+   {
+    "text": "piston",
+    "start": 11.62,
+    "end": 11.82
+   },
+   {
+    "text": "to",
+    "start": 11.82,
+    "end": 12.1
+   },
+   {
+    "text": "the",
+    "start": 12.1,
+    "end": 12.24
+   }
+  ],
+  "start": 11.62,
+  "end": 12.24
+ },
+ {
+  "line": "flow",
+  "words": [
+   {
+    "text": "other",
+    "start": 12.24,
+    "end": 12.36
+   }
+  ],
+  "start": 12.24,
+  "end": 12.69
+ },
+ {
+  "line": "sit",
+  "words": [
+   {
+    "text": "Sit",
+    "start": 12.69,
+    "end": 12.87
+   },
+   {
+    "text": "down",
+    "start": 12.87,
+    "end": 13.13
+   }
+  ],
+  "start": 12.69,
+  "end": 13.39
+ },
+ {
+  "line": "sit",
+  "words": [
+   {
+    "text": "and",
+    "start": 13.39,
+    "end": 13.49
+   },
+   {
+    "text": "your",
+    "start": 13.49,
+    "end": 13.61
+   },
+   {
+    "text": "weight",
+    "start": 13.61,
+    "end": 13.83,
+    "emph": "accent"
+   }
+  ],
+  "start": 13.39,
+  "end": 13.83
+ },
+ {
+  "line": "sit",
+  "words": [
+   {
+    "text": "wins",
+    "start": 13.83,
+    "end": 14.23
+   }
+  ],
+  "start": 13.83,
+  "end": 14.67
+ },
+ {
+  "line": "sit",
+  "words": [
+   {
+    "text": "the",
+    "start": 14.67,
+    "end": 14.81
+   },
+   {
+    "text": "gas",
+    "start": 14.81,
+    "end": 15.09
+   },
+   {
+    "text": "squeezes",
+    "start": 15.09,
+    "end": 15.57
+   }
+  ],
+  "start": 14.67,
+  "end": 15.57
+ },
+ {
+  "line": "sit",
+  "words": [
+   {
+    "text": "past",
+    "start": 15.57,
+    "end": 15.89
+   }
+  ],
+  "start": 15.57,
+  "end": 16.09
+ },
+ {
+  "line": "sit",
+  "words": [
+   {
+    "text": "and",
+    "start": 16.45,
+    "end": 16.63
+   },
+   {
+    "text": "the",
+    "start": 16.63,
+    "end": 16.73
+   },
+   {
+    "text": "seat",
+    "start": 16.73,
+    "end": 16.99
+   }
+  ],
+  "start": 16.45,
+  "end": 16.99
+ },
+ {
+  "line": "sit",
+  "words": [
+   {
+    "text": "sinks",
+    "start": 16.99,
+    "end": 17.29
+   }
+  ],
+  "start": 16.99,
+  "end": 17.49
+ },
+ {
+  "line": "stand",
+  "words": [
+   {
+    "text": "Stand",
+    "start": 17.77,
+    "end": 18.03
+   },
+   {
+    "text": "up",
+    "start": 18.03,
+    "end": 18.33
+   }
+  ],
+  "start": 17.77,
+  "end": 18.59
+ },
+ {
+  "line": "stand",
+  "words": [
+   {
+    "text": "and",
+    "start": 18.59,
+    "end": 18.63
+   },
+   {
+    "text": "the",
+    "start": 18.63,
+    "end": 18.75
+   },
+   {
+    "text": "gas",
+    "start": 18.75,
+    "end": 19.03,
+    "emph": "air"
+   }
+  ],
+  "start": 18.59,
+  "end": 19.03
+ },
+ {
+  "line": "stand",
+  "words": [
+   {
+    "text": "wins",
+    "start": 19.03,
+    "end": 19.43
+   }
+  ],
+  "start": 19.03,
+  "end": 19.63
+ },
+ {
+  "line": "stand",
+  "words": [
+   {
+    "text": "the",
+    "start": 20.01,
+    "end": 20.13
+   },
+   {
+    "text": "seat",
+    "start": 20.13,
+    "end": 20.37
+   },
+   {
+    "text": "rises",
+    "start": 20.37,
+    "end": 20.75
+   }
+  ],
+  "start": 20.01,
+  "end": 20.95
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Let",
+    "start": 21.29,
+    "end": 21.43
+   },
+   {
+    "text": "go",
+    "start": 21.43,
+    "end": 21.73
+   }
+  ],
+  "start": 21.29,
+  "end": 21.93
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "and",
+    "start": 21.93,
+    "end": 22.01
+   },
+   {
+    "text": "the",
+    "start": 22.01,
+    "end": 22.11
+   },
+   {
+    "text": "valve",
+    "start": 22.11,
+    "end": 22.39
+   }
+  ],
+  "start": 21.93,
+  "end": 22.39
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "shuts",
+    "start": 22.39,
+    "end": 22.77,
+    "emph": "stop"
+   }
+  ],
+  "start": 22.39,
+  "end": 22.97
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "The",
+    "start": 23.41,
+    "end": 23.53
+   },
+   {
+    "text": "gas",
+    "start": 23.53,
+    "end": 23.75
+   },
+   {
+    "text": "is",
+    "start": 23.75,
+    "end": 23.93
+   }
+  ],
+  "start": 23.41,
+  "end": 23.93
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "trapped",
+    "start": 23.93,
+    "end": 24.27,
+    "emph": "accent"
+   }
+  ],
+  "start": 23.93,
+  "end": 24.7
+ },
+ {
+  "line": "lock",
+  "words": [
+   {
+    "text": "Now",
+    "start": 24.7,
+    "end": 24.86
+   },
+   {
+    "text": "the",
+    "start": 24.86,
+    "end": 25.02
+   },
+   {
+    "text": "piston",
+    "start": 25.02,
+    "end": 25.34
+   }
+  ],
+  "start": 24.7,
+  "end": 25.34
+ },
+ {
+  "line": "lock",
+  "words": [
+   {
+    "text": "can",
+    "start": 25.34,
+    "end": 25.62
+   },
+   {
+    "text": "barely",
+    "start": 25.62,
+    "end": 25.88
+   },
+   {
+    "text": "move",
+    "start": 25.88,
+    "end": 26.26
+   }
+  ],
+  "start": 25.34,
+  "end": 26.46
+ },
+ {
+  "line": "lock",
+  "words": [
+   {
+    "text": "Your",
+    "start": 26.74,
+    "end": 26.88
+   },
+   {
+    "text": "height",
+    "start": 26.88,
+    "end": 27.1
+   },
+   {
+    "text": "is",
+    "start": 27.1,
+    "end": 27.3
+   }
+  ],
+  "start": 26.74,
+  "end": 27.3
+ },
+ {
+  "line": "lock",
+  "words": [
+   {
+    "text": "locked",
+    "start": 27.3,
+    "end": 27.56,
+    "emph": "go"
+   }
+  ],
+  "start": 27.3,
+  "end": 27.97
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "When",
+    "start": 27.97,
+    "end": 28.07
+   },
+   {
+    "text": "a",
+    "start": 28.07,
+    "end": 28.21
+   },
+   {
+    "text": "chair",
+    "start": 28.21,
+    "end": 28.47
+   }
+  ],
+  "start": 27.97,
+  "end": 28.47
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "slowly",
+    "start": 28.47,
+    "end": 28.93
+   },
+   {
+    "text": "sinks",
+    "start": 28.93,
+    "end": 29.31
+   }
+  ],
+  "start": 28.47,
+  "end": 29.51
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "a",
+    "start": 30.03,
+    "end": 30.07
+   },
+   {
+    "text": "worn",
+    "start": 30.07,
+    "end": 30.39,
+    "emph": "stop"
+   },
+   {
+    "text": "valve",
+    "start": 30.39,
+    "end": 30.83,
+    "emph": "stop"
+   }
+  ],
+  "start": 30.03,
+  "end": 30.83
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "lets",
+    "start": 30.83,
+    "end": 31.13
+   },
+   {
+    "text": "the",
+    "start": 31.13,
+    "end": 31.37
+   },
+   {
+    "text": "trapped",
+    "start": 31.37,
+    "end": 31.67
+   }
+  ],
+  "start": 30.83,
+  "end": 31.67
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "gas",
+    "start": 31.67,
+    "end": 32.03
+   },
+   {
+    "text": "sneak",
+    "start": 32.03,
+    "end": 32.37
+   },
+   {
+    "text": "past",
+    "start": 32.37,
+    "end": 32.71
+   }
+  ],
+  "start": 31.67,
+  "end": 33.15
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 33.15,
+    "end": 33.41
+   },
+   {
+    "text": "every",
+    "start": 33.41,
+    "end": 33.89
+   },
+   {
+    "text": "time",
+    "start": 33.89,
+    "end": 34.07
+   }
+  ],
+  "start": 33.15,
+  "end": 34.07
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you",
+    "start": 34.07,
+    "end": 34.23
+   },
+   {
+    "text": "sit",
+    "start": 34.23,
+    "end": 34.37
+   },
+   {
+    "text": "down",
+    "start": 34.37,
+    "end": 34.61
+   }
+  ],
+  "start": 34.07,
+  "end": 34.86
+ }
+]

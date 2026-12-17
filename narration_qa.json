@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "Your office chair floats on nothing but gas.",
+  "heard": "Your office chair floats on nothing but gas.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Under the seat is a sealed tube of squeezed gas, split by a piston.",
+  "heard": "Under the seat is a sealed tube of squeezed gas, split by a piston.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "lever",
+  "script": "Pull the lever, and it opens a tiny valve.",
+  "heard": "Pull the lever, and it opens a tiny valve.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "flow",
+  "script": "Now gas can rush from one side of the piston to the other.",
+  "heard": "Now gas can rush from one side of the piston to the other.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "sit",
+  "script": "Sit down, and your weight wins: the gas squeezes past, and the seat sinks.",
+  "heard": "Sit down, and your weight wins. The gas squeezes past, and the seat sinks.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "stand",
+  "script": "Stand up, and the gas wins: the seat rises.",
+  "heard": "Stand up, and the gas wins. The seat rises.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Let go, and the valve shuts. The gas is trapped.",
+  "heard": "Let go, and the valve shuts. The gas is trapped.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "lock",
+  "script": "Now the piston can barely move. Your height is locked.",
+  "heard": "Now the piston can barely move. Your height is locked.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "When a chair slowly sinks, a worn valve lets the trapped gas sneak past.",
+  "heard": "When a chair slowly sinks, a worn valve lets the trapped gas sneak past.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So every time you sit down,",
+  "heard": "so every time you sit down,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
