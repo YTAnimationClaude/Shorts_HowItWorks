@@ -63,6 +63,9 @@ Named parts in the narration: tube (the column the viewer knows), piston, valve.
 | loop | the chair (whip) | The weight arrow lands: "sit down" -> the seat bobs; the column turns solid -> frame 0 |
 
 ## QA record
-- Automated checks: (pending)
+- Automated checks (final build, 2026-12-17, ElevenLabs "Tyler", one take, every line heard word-for-word): 34.80 s,
+  184.5 wpm (107 words), -14.3 LUFS / -1.6 dBTP, 43/43 captions in sync, loop, motion, captions safe, speech in mix 100 %:
+  ALL AUTOMATED CHECKS PASSED. The free-voice draft (35.20 s) passed the same checks first.
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: (pending)
+- Frames looked at: stills every half second of the free-voice timings, QA contact sheets of the draft and the final,
+  thumbnail (2026-12-17)
