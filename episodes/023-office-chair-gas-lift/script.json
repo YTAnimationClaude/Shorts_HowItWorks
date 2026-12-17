@@ -1,0 +1,20 @@
+{
+  "id": "023-office-chair-gas-lift",
+  "title": "Your office chair floats on gas",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.25,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",   "text": "Your office chair floats on nothing but gas.", "emph": { "gas": "air" } },
+    { "id": "part",   "text": "Under the seat is a sealed tube of squeezed gas, split by a piston.", "emph": { "squeezed gas": "air", "piston": "cold" } },
+    { "id": "lever",  "text": "Pull the lever, and it opens a tiny valve.", "emph": { "valve": "hot" } },
+    { "id": "flow",   "text": "Now gas can rush from one side of the piston to the other.", "emph": { "rush": "go" } },
+    { "id": "sit",    "text": "Sit down, and your weight wins: the gas squeezes past, and the seat sinks.", "emph": { "weight": "accent" } },
+    { "id": "stand",  "text": "Stand up, and the gas wins: the seat rises.", "emph": { "gas": "air" } },
+    { "id": "payoff", "text": "Let go, and the valve shuts. The gas is trapped.", "emph": { "shuts": "stop", "trapped": "accent" } },
+    { "id": "lock",   "text": "Now the piston can barely move. Your height is locked.", "emph": { "locked": "go" } },
+    { "id": "twist",  "text": "When a chair slowly sinks, a worn valve lets the trapped gas sneak past.", "emph": { "worn valve": "stop" } },
+    { "id": "loop",   "text": "So every time you sit down,", "gap_after": 0.0 }
+  ]
+}
