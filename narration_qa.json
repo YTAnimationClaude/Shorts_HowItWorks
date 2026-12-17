@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "The screws in your wardrobe were never screws.",
+  "heard": "The screws in your wardrobe were never screws.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Each one is a cam, a tiny winch hidden in the board.",
+  "heard": "Each one is a cam, a tiny winch hidden in the board.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "bolt",
+  "script": "A bolt in the other panel pokes its head inside.",
+  "heard": "A bolt in the other panel pokes its head inside.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "Until you turn it, nothing pulls the panels together.",
+  "heard": "Until you turn it, nothing pulls the panels together.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "spiral",
+  "script": "Look inside the cam. Its wall is a spiral.",
+  "heard": "Look inside the cam. Its wall is a spiral.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "turn",
+  "script": "Turn it, and the spiral slides behind the bolt's head.",
+  "heard": "Turn it, and the spiral slides behind the bolt's head.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "reel",
+  "script": "Every degree drags the head further in, like a fishing reel.",
+  "heard": "Every degree drags the head further in, like a fishing reel.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Half a turn, and the gap slams shut.",
+  "heard": "Half a turn, and the gap slams shut.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Turn it back, and the bolt slides out again, ready for your next move.",
+  "heard": "Turn it back, and the bolt slides out again, ready for your next move.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So the next time you build a wardrobe,",
+  "heard": "so the next time you build a wardrobe,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

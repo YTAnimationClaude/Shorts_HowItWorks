@@ -1,0 +1,807 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "screws",
+    "start": 0.12,
+    "end": 0.4
+   },
+   {
+    "text": "in",
+    "start": 0.4,
+    "end": 0.64
+   }
+  ],
+  "start": 0.0,
+  "end": 0.64
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "your",
+    "start": 0.64,
+    "end": 0.78
+   },
+   {
+    "text": "wardrobe",
+    "start": 0.78,
+    "end": 1.28
+   }
+  ],
+  "start": 0.64,
+  "end": 1.28
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "were",
+    "start": 1.28,
+    "end": 1.5
+   },
+   {
+    "text": "never",
+    "start": 1.5,
+    "end": 1.76
+   }
+  ],
+  "start": 1.28,
+  "end": 1.76
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "screws",
+    "start": 1.76,
+    "end": 2.16
+   }
+  ],
+  "start": 1.76,
+  "end": 2.59
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Each",
+    "start": 2.59,
+    "end": 2.81
+   },
+   {
+    "text": "one",
+    "start": 2.81,
+    "end": 3.13
+   },
+   {
+    "text": "is",
+    "start": 3.13,
+    "end": 3.47
+   }
+  ],
+  "start": 2.59,
+  "end": 3.47
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "a",
+    "start": 3.47,
+    "end": 3.63
+   },
+   {
+    "text": "cam",
+    "start": 3.63,
+    "end": 3.93,
+    "emph": "hot"
+   }
+  ],
+  "start": 3.47,
+  "end": 4.27
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "a",
+    "start": 4.27,
+    "end": 4.43
+   },
+   {
+    "text": "tiny",
+    "start": 4.43,
+    "end": 4.71
+   },
+   {
+    "text": "winch",
+    "start": 4.71,
+    "end": 5.19,
+    "emph": "accent"
+   }
+  ],
+  "start": 4.27,
+  "end": 5.19
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "hidden",
+    "start": 5.19,
+    "end": 5.37
+   },
+   {
+    "text": "in",
+    "start": 5.37,
+    "end": 5.53
+   },
+   {
+    "text": "the",
+    "start": 5.53,
+    "end": 5.63
+   }
+  ],
+  "start": 5.19,
+  "end": 5.63
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "board",
+    "start": 5.63,
+    "end": 5.87
+   }
+  ],
+  "start": 5.63,
+  "end": 6.15
+ },
+ {
+  "line": "bolt",
+  "words": [
+   {
+    "text": "A",
+    "start": 6.15,
+    "end": 6.31
+   },
+   {
+    "text": "bolt",
+    "start": 6.31,
+    "end": 6.63,
+    "emph": "cold"
+   },
+   {
+    "text": "in",
+    "start": 6.63,
+    "end": 6.97
+   }
+  ],
+  "start": 6.15,
+  "end": 6.97
+ },
+ {
+  "line": "bolt",
+  "words": [
+   {
+    "text": "the",
+    "start": 6.97,
+    "end": 7.09
+   },
+   {
+    "text": "other",
+    "start": 7.09,
+    "end": 7.31
+   },
+   {
+    "text": "panel",
+    "start": 7.31,
+    "end": 7.69
+   }
+  ],
+  "start": 6.97,
+  "end": 7.69
+ },
+ {
+  "line": "bolt",
+  "words": [
+   {
+    "text": "pokes",
+    "start": 7.69,
+    "end": 8.13
+   },
+   {
+    "text": "its",
+    "start": 8.13,
+    "end": 8.31
+   },
+   {
+    "text": "head",
+    "start": 8.31,
+    "end": 8.49,
+    "emph": "cold"
+   }
+  ],
+  "start": 7.69,
+  "end": 8.49
+ },
+ {
+  "line": "bolt",
+  "words": [
+   {
+    "text": "inside",
+    "start": 8.49,
+    "end": 8.91
+   }
+  ],
+  "start": 8.49,
+  "end": 9.26
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "Until",
+    "start": 9.26,
+    "end": 9.52
+   },
+   {
+    "text": "you",
+    "start": 9.52,
+    "end": 9.72
+   },
+   {
+    "text": "turn",
+    "start": 9.72,
+    "end": 9.98
+   }
+  ],
+  "start": 9.26,
+  "end": 9.98
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "it",
+    "start": 9.98,
+    "end": 10.3
+   }
+  ],
+  "start": 9.98,
+  "end": 10.5
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "nothing",
+    "start": 10.86,
+    "end": 11.02,
+    "emph": "stop"
+   },
+   {
+    "text": "pulls",
+    "start": 11.02,
+    "end": 11.44
+   }
+  ],
+  "start": 10.86,
+  "end": 11.44
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "the",
+    "start": 11.44,
+    "end": 11.64
+   },
+   {
+    "text": "panels",
+    "start": 11.64,
+    "end": 11.96
+   }
+  ],
+  "start": 11.44,
+  "end": 11.96
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "together",
+    "start": 11.96,
+    "end": 12.32
+   }
+  ],
+  "start": 11.96,
+  "end": 12.73
+ },
+ {
+  "line": "spiral",
+  "words": [
+   {
+    "text": "Look",
+    "start": 12.73,
+    "end": 12.89
+   },
+   {
+    "text": "inside",
+    "start": 12.89,
+    "end": 13.15
+   },
+   {
+    "text": "the",
+    "start": 13.15,
+    "end": 13.35
+   }
+  ],
+  "start": 12.73,
+  "end": 13.35
+ },
+ {
+  "line": "spiral",
+  "words": [
+   {
+    "text": "cam",
+    "start": 13.35,
+    "end": 13.61,
+    "emph": "hot"
+   }
+  ],
+  "start": 13.35,
+  "end": 13.95
+ },
+ {
+  "line": "spiral",
+  "words": [
+   {
+    "text": "Its",
+    "start": 13.95,
+    "end": 14.07
+   },
+   {
+    "text": "wall",
+    "start": 14.07,
+    "end": 14.41
+   },
+   {
+    "text": "is",
+    "start": 14.41,
+    "end": 14.65
+   }
+  ],
+  "start": 13.95,
+  "end": 14.65
+ },
+ {
+  "line": "spiral",
+  "words": [
+   {
+    "text": "a",
+    "start": 14.65,
+    "end": 14.81
+   },
+   {
+    "text": "spiral",
+    "start": 14.81,
+    "end": 15.15,
+    "emph": "accent"
+   }
+  ],
+  "start": 14.65,
+  "end": 15.58
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "Turn",
+    "start": 15.58,
+    "end": 15.78
+   },
+   {
+    "text": "it",
+    "start": 15.78,
+    "end": 15.98
+   }
+  ],
+  "start": 15.58,
+  "end": 16.18
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "and",
+    "start": 16.18,
+    "end": 16.26
+   },
+   {
+    "text": "the",
+    "start": 16.26,
+    "end": 16.38
+   },
+   {
+    "text": "spiral",
+    "start": 16.38,
+    "end": 16.82,
+    "emph": "accent"
+   }
+  ],
+  "start": 16.18,
+  "end": 16.82
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "slides",
+    "start": 16.82,
+    "end": 17.3
+   },
+   {
+    "text": "behind",
+    "start": 17.3,
+    "end": 17.72
+   }
+  ],
+  "start": 16.82,
+  "end": 17.72
+ },
+ {
+  "line": "turn",
+  "words": [
+   {
+    "text": "the",
+    "start": 17.72,
+    "end": 17.92
+   },
+   {
+    "text": "bolt's",
+    "start": 17.92,
+    "end": 18.3,
+    "emph": "cold"
+   },
+   {
+    "text": "head",
+    "start": 18.3,
+    "end": 18.42,
+    "emph": "cold"
+   }
+  ],
+  "start": 17.72,
+  "end": 18.7
+ },
+ {
+  "line": "reel",
+  "words": [
+   {
+    "text": "Every",
+    "start": 18.7,
+    "end": 18.94
+   },
+   {
+    "text": "degree",
+    "start": 18.94,
+    "end": 19.36
+   }
+  ],
+  "start": 18.7,
+  "end": 19.36
+ },
+ {
+  "line": "reel",
+  "words": [
+   {
+    "text": "drags",
+    "start": 19.36,
+    "end": 20.02
+   },
+   {
+    "text": "the",
+    "start": 20.02,
+    "end": 20.14
+   },
+   {
+    "text": "head",
+    "start": 20.14,
+    "end": 20.34
+   }
+  ],
+  "start": 19.36,
+  "end": 20.34
+ },
+ {
+  "line": "reel",
+  "words": [
+   {
+    "text": "further",
+    "start": 20.34,
+    "end": 20.7,
+    "emph": "accent"
+   },
+   {
+    "text": "in",
+    "start": 20.7,
+    "end": 21.16,
+    "emph": "accent"
+   }
+  ],
+  "start": 20.34,
+  "end": 21.5
+ },
+ {
+  "line": "reel",
+  "words": [
+   {
+    "text": "like",
+    "start": 21.5,
+    "end": 21.74
+   },
+   {
+    "text": "a",
+    "start": 21.74,
+    "end": 21.86
+   },
+   {
+    "text": "fishing",
+    "start": 21.86,
+    "end": 22.12
+   }
+  ],
+  "start": 21.5,
+  "end": 22.12
+ },
+ {
+  "line": "reel",
+  "words": [
+   {
+    "text": "reel",
+    "start": 22.12,
+    "end": 22.34
+   }
+  ],
+  "start": 22.12,
+  "end": 22.62
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Half",
+    "start": 22.62,
+    "end": 22.8
+   },
+   {
+    "text": "a",
+    "start": 22.8,
+    "end": 22.88
+   },
+   {
+    "text": "turn",
+    "start": 22.88,
+    "end": 23.16
+   }
+  ],
+  "start": 22.62,
+  "end": 23.44
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "and",
+    "start": 23.44,
+    "end": 23.5
+   },
+   {
+    "text": "the",
+    "start": 23.5,
+    "end": 23.62
+   },
+   {
+    "text": "gap",
+    "start": 23.62,
+    "end": 23.88
+   }
+  ],
+  "start": 23.44,
+  "end": 23.88
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "slams",
+    "start": 23.88,
+    "end": 24.26,
+    "emph": "go"
+   },
+   {
+    "text": "shut",
+    "start": 24.26,
+    "end": 24.64,
+    "emph": "go"
+   }
+  ],
+  "start": 23.88,
+  "end": 24.96
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Turn",
+    "start": 24.96,
+    "end": 25.12
+   },
+   {
+    "text": "it",
+    "start": 25.12,
+    "end": 25.24
+   },
+   {
+    "text": "back",
+    "start": 25.24,
+    "end": 25.48
+   }
+  ],
+  "start": 24.96,
+  "end": 25.7
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "and",
+    "start": 25.7,
+    "end": 25.76
+   },
+   {
+    "text": "the",
+    "start": 25.76,
+    "end": 25.88
+   },
+   {
+    "text": "bolt",
+    "start": 25.88,
+    "end": 26.12
+   }
+  ],
+  "start": 25.7,
+  "end": 26.12
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "slides",
+    "start": 26.12,
+    "end": 26.56,
+    "emph": "accent"
+   },
+   {
+    "text": "out",
+    "start": 26.56,
+    "end": 26.88,
+    "emph": "accent"
+   },
+   {
+    "text": "again",
+    "start": 26.88,
+    "end": 27.26
+   }
+  ],
+  "start": 26.12,
+  "end": 27.58
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "ready",
+    "start": 27.58,
+    "end": 27.8
+   },
+   {
+    "text": "for",
+    "start": 27.8,
+    "end": 28.02
+   },
+   {
+    "text": "your",
+    "start": 28.02,
+    "end": 28.14
+   }
+  ],
+  "start": 27.58,
+  "end": 28.14
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "next",
+    "start": 28.14,
+    "end": 28.36
+   },
+   {
+    "text": "move",
+    "start": 28.36,
+    "end": 28.54
+   }
+  ],
+  "start": 28.14,
+  "end": 28.81
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 28.81,
+    "end": 29.09
+   },
+   {
+    "text": "the",
+    "start": 29.09,
+    "end": 29.55
+   },
+   {
+    "text": "next",
+    "start": 29.55,
+    "end": 29.71
+   }
+  ],
+  "start": 28.81,
+  "end": 29.71
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "time",
+    "start": 29.71,
+    "end": 29.89
+   },
+   {
+    "text": "you",
+    "start": 29.89,
+    "end": 30.05
+   },
+   {
+    "text": "build",
+    "start": 30.05,
+    "end": 30.19
+   }
+  ],
+  "start": 29.71,
+  "end": 30.19
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "a",
+    "start": 30.19,
+    "end": 30.35
+   },
+   {
+    "text": "wardrobe",
+    "start": 30.35,
+    "end": 30.63
+   }
+  ],
+  "start": 30.19,
+  "end": 30.88
+ }
+]
