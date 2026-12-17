@@ -59,4 +59,13 @@ WALL PLUG, SPLIT, THREAD, TWO HALVES.
 | loop | the wall (whip) | The screw turns home again; the wall turns solid -> frame 0 |
 
 ## QA record
-- (filled in after the final build)
+- Automated checks (final, Tyler, one ElevenLabs take, 519 characters, every line heard word-for-word): the take came
+  out at 204 wpm, over QA's 200 limit, so the same take was re-spaced (line gaps 0.25 -> 0.40 s, no new synthesis; the
+  raw take is on branch `voice/023-wall-plug-expansion`); the twist line's caption emphasis was narrowed to "straight out"
+  so the lone card "IT" joined "PULLS" (the first final failed sync on that card). 30.67 s, 195.7 wpm (100 words),
+  -14.2 LUFS / -1.8 dBTP, 40/40 caption cards in sync, loop difference 0.32 (normal step p90 3.29), speech in mix 100 %:
+  ALL AUTOMATED CHECKS PASSED.
+- Fact review: none (owner's automatic flow, 2026-12-05).
+- Frames looked at: stills every second of the free-voice timings (one fix round: the wall darkened so the orange plug
+  reads, a thicker screw thread, the cross-section's screw drawn light so it does not read as a hole), the four QA contact
+  sheets of the final, and the thumbnail (2026-12-17). Known small flaw: the screw head is shaded dark from the wall side.

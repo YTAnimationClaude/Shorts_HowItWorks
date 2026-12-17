@@ -13,7 +13,7 @@
     { "id": "wedge",  "text": "Every turn wedges the two halves further apart.", "emph": { "two halves": "hot" } },
     { "id": "press",  "text": "They press out against the wall, like a foot jammed in a door.", "emph": { "press": "accent" } },
     { "id": "payoff", "text": "That squeeze is what holds your shelf.", "emph": { "squeeze": "go" } },
-    { "id": "twist",  "text": "Use a screw that's too thin, and the plug never spreads. It pulls straight out.", "emph": { "too thin": "stop", "pulls straight out": "stop" } },
+    { "id": "twist",  "text": "Use a screw that's too thin, and the plug never spreads. It pulls straight out.", "emph": { "too thin": "stop", "straight out": "stop" } },
     { "id": "loop",   "text": "Because no matter how hard you tighten it,", "gap_after": 0.0 }
   ]
 }
