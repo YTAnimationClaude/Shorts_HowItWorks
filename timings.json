@@ -1,0 +1,759 @@
+{
+ "episode": "023-dishwasher-spray-arm-jets",
+ "fps": 30,
+ "frames": 1041,
+ "duration": 34.7,
+ "words": 104,
+ "wpm": 179.8,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.72,
+  "hook:your": 0.0,
+  "hook:dishwasher's": 0.14,
+  "hook:spinning": 0.88,
+  "hook:arm": 1.16,
+  "hook:has": 1.52,
+  "hook:never": 1.82,
+  "hook:had": 2.06,
+  "hook:a": 2.26,
+  "hook:motor": 2.38,
+  "part": 2.97,
+  "part.end": 6.68,
+  "part:the": 2.97,
+  "part:arm": 3.07,
+  "part:is": 3.29,
+  "part:hollow": 3.45,
+  "part:a": 4.27,
+  "part:pump": 4.45,
+  "part:shoves": 4.77,
+  "part:water": 5.29,
+  "part:up": 5.65,
+  "part:into": 5.97,
+  "part:its": 6.25,
+  "part:middle": 6.41,
+  "problem": 6.93,
+  "problem.end": 10.03,
+  "problem:nothing": 6.93,
+  "problem:grabs": 7.21,
+  "problem:it": 7.51,
+  "problem:to": 7.73,
+  "problem:turn": 7.87,
+  "problem:it#2": 8.07,
+  "problem:no": 8.61,
+  "problem:gears": 8.79,
+  "problem:no#2": 9.49,
+  "problem:belt": 9.71,
+  "ends": 10.28,
+  "ends.end": 13.93,
+  "ends:the": 10.28,
+  "ends:water": 10.38,
+  "ends:races": 10.62,
+  "ends:out": 10.98,
+  "ends:to": 11.26,
+  "ends:both": 11.44,
+  "ends:ends": 11.6,
+  "ends:and": 11.96,
+  "ends:sprays": 12.24,
+  "ends:through": 12.72,
+  "ends:rows": 12.92,
+  "ends:of": 13.2,
+  "ends:holes": 13.48,
+  "tilt": 14.18,
+  "tilt.end": 18.14,
+  "tilt:but": 14.18,
+  "tilt:the": 14.28,
+  "tilt:holes": 14.4,
+  "tilt:aren't": 14.68,
+  "tilt:aimed": 15.04,
+  "tilt:straight": 15.3,
+  "tilt:each": 16.48,
+  "tilt:one": 16.62,
+  "tilt:is": 16.88,
+  "tilt:tilted": 17.12,
+  "tilt:to": 17.38,
+  "tilt:the#2": 17.68,
+  "tilt:side": 17.82,
+  "kick": 18.39,
+  "kick.end": 23.0,
+  "kick:each": 18.39,
+  "kick:jet": 18.63,
+  "kick:kicks": 18.99,
+  "kick:water": 19.45,
+  "kick:one": 19.83,
+  "kick:way": 20.23,
+  "kick:the": 21.05,
+  "kick:water#2": 21.11,
+  "kick:kicks#2": 21.33,
+  "kick:the#2": 21.65,
+  "kick:arm": 21.85,
+  "kick:back": 22.09,
+  "kick:the#3": 22.47,
+  "kick:other": 22.67,
+  "kick:way#2": 22.83,
+  "payoff": 23.25,
+  "payoff.end": 26.14,
+  "payoff:so": 23.25,
+  "payoff:the": 23.47,
+  "payoff:arm": 23.81,
+  "payoff:spins": 24.03,
+  "payoff:itself": 24.43,
+  "payoff:like": 25.05,
+  "payoff:a": 25.21,
+  "payoff:garden": 25.37,
+  "payoff:sprinkler": 25.63,
+  "twist": 26.39,
+  "twist.end": 32.8,
+  "twist:clog": 26.39,
+  "twist:the": 26.61,
+  "twist:holes": 26.73,
+  "twist:with": 26.99,
+  "twist:food": 27.29,
+  "twist:and": 28.07,
+  "twist:the#2": 28.13,
+  "twist:push": 28.25,
+  "twist:fades": 28.55,
+  "twist:the#3": 29.69,
+  "twist:arm": 29.85,
+  "twist:slows": 30.09,
+  "twist:and#2": 31.01,
+  "twist:your": 31.21,
+  "twist:dishes": 31.33,
+  "twist:stay": 31.65,
+  "twist:dirty": 32.51,
+  "loop": 33.05,
+  "loop.end": 34.7,
+  "loop:no": 33.05,
+  "loop:matter": 33.15,
+  "loop:how": 33.33,
+  "loop:fast": 33.63,
+  "loop:it": 33.97,
+  "loop:whirls": 34.17
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your dishwasher's spinning arm has never had a motor.",
+   "start": 0.0,
+   "end": 2.72,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "text": "dishwasher's",
+     "start": 0.14,
+     "end": 0.88
+    },
+    {
+     "text": "spinning",
+     "start": 0.88,
+     "end": 1.16
+    },
+    {
+     "text": "arm",
+     "start": 1.16,
+     "end": 1.52
+    },
+    {
+     "text": "has",
+     "start": 1.52,
+     "end": 1.82
+    },
+    {
+     "text": "never",
+     "start": 1.82,
+     "end": 2.06
+    },
+    {
+     "text": "had",
+     "start": 2.06,
+     "end": 2.26
+    },
+    {
+     "text": "a",
+     "start": 2.26,
+     "end": 2.38
+    },
+    {
+     "text": "motor.",
+     "start": 2.38,
+     "end": 2.56
+    }
+   ],
+   "emph": {
+    "never": "stop",
+    "motor": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "The arm is hollow. A pump shoves water up into its middle.",
+   "start": 2.97,
+   "end": 6.68,
+   "words": [
+    {
+     "text": "The",
+     "start": 2.97,
+     "end": 3.07
+    },
+    {
+     "text": "arm",
+     "start": 3.07,
+     "end": 3.29
+    },
+    {
+     "text": "is",
+     "start": 3.29,
+     "end": 3.45
+    },
+    {
+     "text": "hollow.",
+     "start": 3.45,
+     "end": 3.87
+    },
+    {
+     "text": "A",
+     "start": 4.27,
+     "end": 4.45
+    },
+    {
+     "text": "pump",
+     "start": 4.45,
+     "end": 4.77
+    },
+    {
+     "text": "shoves",
+     "start": 4.77,
+     "end": 5.29
+    },
+    {
+     "text": "water",
+     "start": 5.29,
+     "end": 5.65
+    },
+    {
+     "text": "up",
+     "start": 5.65,
+     "end": 5.97
+    },
+    {
+     "text": "into",
+     "start": 5.97,
+     "end": 6.25
+    },
+    {
+     "text": "its",
+     "start": 6.25,
+     "end": 6.41
+    },
+    {
+     "text": "middle.",
+     "start": 6.41,
+     "end": 6.57
+    }
+   ],
+   "emph": {
+    "hollow": "accent",
+    "pump": "hot",
+    "water": "cold"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "Nothing grabs it to turn it: no gears, no belt.",
+   "start": 6.93,
+   "end": 10.03,
+   "words": [
+    {
+     "text": "Nothing",
+     "start": 6.93,
+     "end": 7.21
+    },
+    {
+     "text": "grabs",
+     "start": 7.21,
+     "end": 7.51
+    },
+    {
+     "text": "it",
+     "start": 7.51,
+     "end": 7.73
+    },
+    {
+     "text": "to",
+     "start": 7.73,
+     "end": 7.87
+    },
+    {
+     "text": "turn",
+     "start": 7.87,
+     "end": 8.07
+    },
+    {
+     "text": "it:",
+     "start": 8.07,
+     "end": 8.35
+    },
+    {
+     "text": "no",
+     "start": 8.61,
+     "end": 8.79
+    },
+    {
+     "text": "gears,",
+     "start": 8.79,
+     "end": 9.11
+    },
+    {
+     "text": "no",
+     "start": 9.49,
+     "end": 9.71
+    },
+    {
+     "text": "belt.",
+     "start": 9.71,
+     "end": 9.91
+    }
+   ],
+   "emph": {
+    "gears": "stop",
+    "belt": "stop"
+   }
+  },
+  {
+   "id": "ends",
+   "text": "The water races out to both ends and sprays through rows of holes.",
+   "start": 10.28,
+   "end": 13.93,
+   "words": [
+    {
+     "text": "The",
+     "start": 10.28,
+     "end": 10.38
+    },
+    {
+     "text": "water",
+     "start": 10.38,
+     "end": 10.62
+    },
+    {
+     "text": "races",
+     "start": 10.62,
+     "end": 10.98
+    },
+    {
+     "text": "out",
+     "start": 10.98,
+     "end": 11.26
+    },
+    {
+     "text": "to",
+     "start": 11.26,
+     "end": 11.44
+    },
+    {
+     "text": "both",
+     "start": 11.44,
+     "end": 11.6
+    },
+    {
+     "text": "ends",
+     "start": 11.6,
+     "end": 11.96
+    },
+    {
+     "text": "and",
+     "start": 11.96,
+     "end": 12.24
+    },
+    {
+     "text": "sprays",
+     "start": 12.24,
+     "end": 12.72
+    },
+    {
+     "text": "through",
+     "start": 12.72,
+     "end": 12.92
+    },
+    {
+     "text": "rows",
+     "start": 12.92,
+     "end": 13.2
+    },
+    {
+     "text": "of",
+     "start": 13.2,
+     "end": 13.48
+    },
+    {
+     "text": "holes.",
+     "start": 13.48,
+     "end": 13.74
+    }
+   ],
+   "emph": {
+    "both ends": "cold",
+    "holes": "accent"
+   }
+  },
+  {
+   "id": "tilt",
+   "text": "But the holes aren't aimed straight. Each one is tilted to the side.",
+   "start": 14.18,
+   "end": 18.14,
+   "words": [
+    {
+     "text": "But",
+     "start": 14.18,
+     "end": 14.28
+    },
+    {
+     "text": "the",
+     "start": 14.28,
+     "end": 14.4
+    },
+    {
+     "text": "holes",
+     "start": 14.4,
+     "end": 14.68
+    },
+    {
+     "text": "aren't",
+     "start": 14.68,
+     "end": 15.04
+    },
+    {
+     "text": "aimed",
+     "start": 15.04,
+     "end": 15.3
+    },
+    {
+     "text": "straight.",
+     "start": 15.3,
+     "end": 15.72
+    },
+    {
+     "text": "Each",
+     "start": 16.48,
+     "end": 16.62
+    },
+    {
+     "text": "one",
+     "start": 16.62,
+     "end": 16.88
+    },
+    {
+     "text": "is",
+     "start": 16.88,
+     "end": 17.12
+    },
+    {
+     "text": "tilted",
+     "start": 17.12,
+     "end": 17.38
+    },
+    {
+     "text": "to",
+     "start": 17.38,
+     "end": 17.68
+    },
+    {
+     "text": "the",
+     "start": 17.68,
+     "end": 17.82
+    },
+    {
+     "text": "side.",
+     "start": 17.82,
+     "end": 18.06
+    }
+   ],
+   "emph": {
+    "tilted": "accent"
+   }
+  },
+  {
+   "id": "kick",
+   "text": "Each jet kicks water one way. The water kicks the arm back the other way.",
+   "start": 18.39,
+   "end": 23.0,
+   "words": [
+    {
+     "text": "Each",
+     "start": 18.39,
+     "end": 18.63
+    },
+    {
+     "text": "jet",
+     "start": 18.63,
+     "end": 18.99
+    },
+    {
+     "text": "kicks",
+     "start": 18.99,
+     "end": 19.45
+    },
+    {
+     "text": "water",
+     "start": 19.45,
+     "end": 19.83
+    },
+    {
+     "text": "one",
+     "start": 19.83,
+     "end": 20.23
+    },
+    {
+     "text": "way.",
+     "start": 20.23,
+     "end": 20.51
+    },
+    {
+     "text": "The",
+     "start": 21.05,
+     "end": 21.11
+    },
+    {
+     "text": "water",
+     "start": 21.11,
+     "end": 21.33
+    },
+    {
+     "text": "kicks",
+     "start": 21.33,
+     "end": 21.65
+    },
+    {
+     "text": "the",
+     "start": 21.65,
+     "end": 21.85
+    },
+    {
+     "text": "arm",
+     "start": 21.85,
+     "end": 22.09
+    },
+    {
+     "text": "back",
+     "start": 22.09,
+     "end": 22.47
+    },
+    {
+     "text": "the",
+     "start": 22.47,
+     "end": 22.67
+    },
+    {
+     "text": "other",
+     "start": 22.67,
+     "end": 22.83
+    },
+    {
+     "text": "way.",
+     "start": 22.83,
+     "end": 22.97
+    }
+   ],
+   "emph": {
+    "water": "cold",
+    "arm": "accent"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "So the arm spins itself, like a garden sprinkler.",
+   "start": 23.25,
+   "end": 26.14,
+   "words": [
+    {
+     "text": "So",
+     "start": 23.25,
+     "end": 23.47
+    },
+    {
+     "text": "the",
+     "start": 23.47,
+     "end": 23.81
+    },
+    {
+     "text": "arm",
+     "start": 23.81,
+     "end": 24.03
+    },
+    {
+     "text": "spins",
+     "start": 24.03,
+     "end": 24.43
+    },
+    {
+     "text": "itself,",
+     "start": 24.43,
+     "end": 24.87
+    },
+    {
+     "text": "like",
+     "start": 25.05,
+     "end": 25.21
+    },
+    {
+     "text": "a",
+     "start": 25.21,
+     "end": 25.37
+    },
+    {
+     "text": "garden",
+     "start": 25.37,
+     "end": 25.63
+    },
+    {
+     "text": "sprinkler.",
+     "start": 25.63,
+     "end": 26.11
+    }
+   ],
+   "emph": {
+    "spins itself": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Clog the holes with food, and the push fades. The arm slows, and your dishes stay dirty.",
+   "start": 26.39,
+   "end": 32.8,
+   "words": [
+    {
+     "text": "Clog",
+     "start": 26.39,
+     "end": 26.61
+    },
+    {
+     "text": "the",
+     "start": 26.61,
+     "end": 26.73
+    },
+    {
+     "text": "holes",
+     "start": 26.73,
+     "end": 26.99
+    },
+    {
+     "text": "with",
+     "start": 26.99,
+     "end": 27.29
+    },
+    {
+     "text": "food,",
+     "start": 27.29,
+     "end": 27.75
+    },
+    {
+     "text": "and",
+     "start": 28.07,
+     "end": 28.13
+    },
+    {
+     "text": "the",
+     "start": 28.13,
+     "end": 28.25
+    },
+    {
+     "text": "push",
+     "start": 28.25,
+     "end": 28.55
+    },
+    {
+     "text": "fades.",
+     "start": 28.55,
+     "end": 29.01
+    },
+    {
+     "text": "The",
+     "start": 29.69,
+     "end": 29.85
+    },
+    {
+     "text": "arm",
+     "start": 29.85,
+     "end": 30.09
+    },
+    {
+     "text": "slows,",
+     "start": 30.09,
+     "end": 30.43
+    },
+    {
+     "text": "and",
+     "start": 31.01,
+     "end": 31.21
+    },
+    {
+     "text": "your",
+     "start": 31.21,
+     "end": 31.33
+    },
+    {
+     "text": "dishes",
+     "start": 31.33,
+     "end": 31.65
+    },
+    {
+     "text": "stay",
+     "start": 31.65,
+     "end": 32.51
+    },
+    {
+     "text": "dirty.",
+     "start": 32.51,
+     "end": 32.73
+    }
+   ],
+   "emph": {
+    "clog": "stop",
+    "slows": "stop",
+    "dirty": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "No matter how fast it whirls,",
+   "start": 33.05,
+   "end": 34.7,
+   "words": [
+    {
+     "text": "No",
+     "start": 33.05,
+     "end": 33.15
+    },
+    {
+     "text": "matter",
+     "start": 33.15,
+     "end": 33.33
+    },
+    {
+     "text": "how",
+     "start": 33.33,
+     "end": 33.63
+    },
+    {
+     "text": "fast",
+     "start": 33.63,
+     "end": 33.97
+    },
+    {
+     "text": "it",
+     "start": 33.97,
+     "end": 34.17
+    },
+    {
+     "text": "whirls,",
+     "start": 34.17,
+     "end": 34.67
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

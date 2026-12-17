@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "Your dishwasher's spinning arm has never had a motor.",
+  "heard": "Your dishwasher's spinning arm has never had a motor.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "The arm is hollow. A pump shoves water up into its middle.",
+  "heard": "The arm is hollow. A pump shoves water up into its middle.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "Nothing grabs it to turn it: no gears, no belt.",
+  "heard": "Nothing grabs it to turn it. No gears, no belt.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "ends",
+  "script": "The water races out to both ends and sprays through rows of holes.",
+  "heard": "The water races out to both ends and sprays through rows of holes.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "tilt",
+  "script": "But the holes aren't aimed straight. Each one is tilted to the side.",
+  "heard": "But the holes aren't aimed straight. Each one is tilted to the side.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "kick",
+  "script": "Each jet kicks water one way. The water kicks the arm back the other way.",
+  "heard": "Each jet kicks water one way. The water kicks the arm back the other way.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "So the arm spins itself, like a garden sprinkler.",
+  "heard": "So the arm spins itself, like a garden sprinkler.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Clog the holes with food, and the push fades. The arm slows, and your dishes stay dirty.",
+  "heard": "Clog the holes with food, and the push fades. The arm slows, and your dishes stay dirty.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "No matter how fast it whirls,",
+  "heard": "no matter how fast it whirls,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
