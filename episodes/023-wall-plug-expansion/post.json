@@ -1,0 +1,11 @@
+{
+  "title": "Your shelf screw never touches the wall",
+  "description": "The screw holding your shelf only touches a plastic wall plug. The plug is split, and its hole is thinner than the screw, so driving the screw in wedges the two halves apart until they press hard against the wall: that squeeze is the grip.",
+  "hashtags": ["#howitworks", "#engineering", "#diy"],
+  "sources": [
+    "Wikipedia, \"Wall plug\" (a plastic anchor fitted into a drilled hole; the screw expands it so it presses against the sides of the hole, and friction holds the load) - https://en.wikipedia.org/wiki/Wall_plug",
+    "fischer, \"Nylon plug SX\" technical documentation (the plug expands as the screw is driven in; the screw diameter must match the plug so it spreads properly; anti-rotation ribs stop the plug turning; the screw should reach about one screw diameter past the plug's end) - https://www.fischer-international.com"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Wall plug\"; fischer nylon plug documentation. Simplified: the plug and hole are drawn much larger and the gap around a loose plug is exaggerated so it can be seen; real plugs have extra ribs and fins against turning; the screw's tip pokes past the plug into the empty end of the hole, still without touching the wall; in hollow walls other anchors work differently.",
+  "thumbnail": { "cue": "payoff:holds", "offset": 0.3 }
+}

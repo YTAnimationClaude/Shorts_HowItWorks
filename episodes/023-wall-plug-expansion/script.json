@@ -1,0 +1,19 @@
+{
+  "id": "023-wall-plug-expansion",
+  "title": "Your shelf screw never touches the wall",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.25,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",   "text": "Your shelf screw never even touches the wall.", "emph": { "never": "accent" } },
+    { "id": "part",   "text": "It only touches a plastic wall plug. On its own, the plug slides right out.", "emph": { "wall plug": "hot" } },
+    { "id": "split",  "text": "The plug is split down the middle, and its hole is thinner than the screw.", "emph": { "split": "accent", "thinner": "accent" } },
+    { "id": "drive",  "text": "Drive the screw in, and its thread cuts into the plastic.", "emph": { "thread": "accent" } },
+    { "id": "wedge",  "text": "Every turn wedges the two halves further apart.", "emph": { "two halves": "hot" } },
+    { "id": "press",  "text": "They press out against the wall, like a foot jammed in a door.", "emph": { "press": "accent" } },
+    { "id": "payoff", "text": "That squeeze is what holds your shelf.", "emph": { "squeeze": "go" } },
+    { "id": "twist",  "text": "Use a screw that's too thin, and the plug never spreads. It pulls straight out.", "emph": { "too thin": "stop", "pulls straight out": "stop" } },
+    { "id": "loop",   "text": "Because no matter how hard you tighten it,", "gap_after": 0.0 }
+  ]
+}
