@@ -56,3 +56,12 @@ Named parts in the narration: arm (the object), pump, holes. Labels: PUMP, HOLES
 | payoff | tub (whip) | The arm speeds up; a green ring with arrowheads on "spins itself"; camera rises to see the sprinkler pattern |
 | twist | arm (whip), then tub (whip) | Food drops onto the outer holes (red rings), those jets die, the yellow pushes shrink; back in the tub the arm slows (red ring), dirt on the plates, red rims on "dirty" |
 | loop | tub | The food flies off, the jets come back, the arm spins up; the tub turns solid -> frame 0 |
+
+## QA record
+- Automated checks (final build, 2026-12-17, ElevenLabs "Tyler", one take, every line heard word-for-word): 34.70 s,
+  179.8 wpm (104 words), -14.6 LUFS / -1.6 dBTP, 42/42 captions in sync, loop, motion, captions safe, speech in mix 99.0 %
+  (in the mix the recogniser heard "Flog" for "Clog"; the voice alone was heard word-for-word): ALL AUTOMATED CHECKS
+  PASSED. The free-voice draft (34.97 s) passed the same checks first.
+- Fact review: none (owner's automatic flow, 2026-12-05)
+- Frames looked at: stills of the free-voice timings, QA contact sheets of the draft and the final, thumbnail (2026-12-17)
+- Posting slot: 2026-12-19 14:00 Europe/Berlin (next free slot, reserved on the board)
