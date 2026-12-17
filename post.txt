@@ -1,0 +1,12 @@
+TITLE
+Your dishwasher arm has no motor
+
+DESCRIPTION
+Nothing drives a dishwasher's spray arm. A pump shoves water into the hollow arm, and its holes are tilted to the side: each jet kicks water one way and the arm back the other, so the arm spins itself, like a garden sprinkler.
+
+Sources: Wikipedia, "Dishwasher" (a pump forces water through rotating spray arms under the racks; the arms are turned by the water jets themselves, not by a motor) - https://en.wikipedia.org/wiki/Dishwasher; Wikipedia, "Hero's engine" / reaction turbines (a rotor turned by the reaction of jets leaving it at an angle, Newton's third law; the lawn sprinkler works the same way) - https://en.wikipedia.org/wiki/Aeolipile
+
+#howitworks #engineering #dishwasher
+
+PINNED COMMENT
+Sources: Wikipedia "Dishwasher"; Wikipedia "Aeolipile" (Hero's reaction turbine, the same idea as a lawn sprinkler). Simplified: the arm is drawn much larger and in glass in the close-ups; real arms have more holes of several angles, some aimed straight at the dishes and a few drive jets near the ends; the pump also has a motor, but nothing touches the arm itself; the water is slowed down so it can be seen.
