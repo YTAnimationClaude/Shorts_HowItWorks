@@ -1,0 +1,729 @@
+{
+ "episode": "023-cats-eye-self-cleaning",
+ "fps": 30,
+ "frames": 992,
+ "duration": 33.06666666666667,
+ "words": 100,
+ "wpm": 181.5,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.54,
+  "hook:you're": 0.0,
+  "hook:not": 0.14,
+  "hook:crushing": 0.28,
+  "hook:cat's": 0.68,
+  "hook:eyes": 1.18,
+  "hook:you're#2": 1.82,
+  "hook:washing": 1.94,
+  "hook:them": 2.24,
+  "part": 2.79,
+  "part.end": 7.64,
+  "part:each": 2.79,
+  "part:glowing": 3.01,
+  "part:road": 3.49,
+  "part:stud": 3.91,
+  "part:is": 4.27,
+  "part:two": 4.59,
+  "part:pairs": 4.85,
+  "part:of": 5.17,
+  "part:glass": 5.41,
+  "part:eyes": 5.79,
+  "part:in": 6.21,
+  "part:a": 6.45,
+  "part:soft": 6.59,
+  "part:rubber": 6.89,
+  "part:pad": 7.25,
+  "problem": 7.89,
+  "problem.end": 12.32,
+  "problem:road": 7.89,
+  "problem:grime": 8.15,
+  "problem:splashes": 8.51,
+  "problem:onto": 9.07,
+  "problem:the": 9.39,
+  "problem:glass": 9.57,
+  "problem:and": 10.43,
+  "problem:dirty": 10.57,
+  "problem:glass#2": 10.83,
+  "problem:can't": 11.25,
+  "problem:shine": 11.71,
+  "problem:back": 11.89,
+  "problem:at": 12.15,
+  "problem:you": 12.29,
+  "squash": 12.57,
+  "squash.end": 15.3,
+  "squash:your": 12.57,
+  "squash:tire": 12.69,
+  "squash:rolls": 12.99,
+  "squash:on": 13.27,
+  "squash:and": 13.59,
+  "squash:pushes": 13.91,
+  "squash:the": 14.17,
+  "squash:rubber": 14.43,
+  "squash:pad": 14.63,
+  "squash:down": 14.95,
+  "sink": 15.55,
+  "sink.end": 19.06,
+  "sink:the": 15.55,
+  "sink:glass": 15.65,
+  "sink:eyes": 15.95,
+  "sink:sink": 16.51,
+  "sink:down": 16.89,
+  "sink:out": 17.83,
+  "sink:of": 18.05,
+  "sink:the#2": 18.27,
+  "sink:tire's": 18.39,
+  "sink:way": 18.79,
+  "wipe": 19.31,
+  "wipe.end": 24.08,
+  "wipe:on": 19.31,
+  "wipe:the": 19.43,
+  "wipe:way": 19.53,
+  "wipe:down": 19.69,
+  "wipe:they": 20.25,
+  "wipe:slide": 20.37,
+  "wipe:past": 20.67,
+  "wipe:rubber": 21.05,
+  "wipe:wipers": 21.39,
+  "wipe:wet": 22.33,
+  "wipe:with": 22.61,
+  "wipe:rainwater": 22.85,
+  "wipe:from": 23.37,
+  "wipe:below": 23.65,
+  "payoff": 24.33,
+  "payoff.end": 26.91,
+  "payoff:the": 24.33,
+  "payoff:tire": 24.45,
+  "payoff:rolls": 24.71,
+  "payoff:off": 24.95,
+  "payoff:and": 25.43,
+  "payoff:they": 25.45,
+  "payoff:pop": 25.61,
+  "payoff:back": 25.83,
+  "payoff:up": 26.09,
+  "payoff:clean": 26.67,
+  "twist": 27.16,
+  "twist.end": 30.94,
+  "twist:every": 27.16,
+  "twist:car": 27.42,
+  "twist:makes": 27.7,
+  "twist:them": 27.94,
+  "twist:blink": 28.14,
+  "twist:and": 28.72,
+  "twist:every#2": 28.84,
+  "twist:single": 29.2,
+  "twist:blink#2": 29.62,
+  "twist:wipes": 30.02,
+  "twist:them#2": 30.4,
+  "twist:clean": 30.64,
+  "loop": 31.19,
+  "loop.end": 33.06,
+  "loop:so": 31.19,
+  "loop:when": 31.41,
+  "loop:your": 31.73,
+  "loop:tires": 31.89,
+  "loop:thump": 32.23,
+  "loop:over": 32.55,
+  "loop:one": 32.75
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "You're not crushing cat's eyes. You're washing them.",
+   "start": 0.0,
+   "end": 2.54,
+   "words": [
+    {
+     "text": "You're",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "text": "not",
+     "start": 0.14,
+     "end": 0.28
+    },
+    {
+     "text": "crushing",
+     "start": 0.28,
+     "end": 0.68
+    },
+    {
+     "text": "cat's",
+     "start": 0.68,
+     "end": 1.18
+    },
+    {
+     "text": "eyes.",
+     "start": 1.18,
+     "end": 1.44
+    },
+    {
+     "text": "You're",
+     "start": 1.82,
+     "end": 1.94
+    },
+    {
+     "text": "washing",
+     "start": 1.94,
+     "end": 2.24
+    },
+    {
+     "text": "them.",
+     "start": 2.24,
+     "end": 2.52
+    }
+   ],
+   "emph": {
+    "washing": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Each glowing road stud is two pairs of glass eyes in a soft rubber pad.",
+   "start": 2.79,
+   "end": 7.64,
+   "words": [
+    {
+     "text": "Each",
+     "start": 2.79,
+     "end": 3.01
+    },
+    {
+     "text": "glowing",
+     "start": 3.01,
+     "end": 3.49
+    },
+    {
+     "text": "road",
+     "start": 3.49,
+     "end": 3.91
+    },
+    {
+     "text": "stud",
+     "start": 3.91,
+     "end": 4.27
+    },
+    {
+     "text": "is",
+     "start": 4.27,
+     "end": 4.59
+    },
+    {
+     "text": "two",
+     "start": 4.59,
+     "end": 4.85
+    },
+    {
+     "text": "pairs",
+     "start": 4.85,
+     "end": 5.17
+    },
+    {
+     "text": "of",
+     "start": 5.17,
+     "end": 5.41
+    },
+    {
+     "text": "glass",
+     "start": 5.41,
+     "end": 5.79
+    },
+    {
+     "text": "eyes",
+     "start": 5.79,
+     "end": 6.21
+    },
+    {
+     "text": "in",
+     "start": 6.21,
+     "end": 6.45
+    },
+    {
+     "text": "a",
+     "start": 6.45,
+     "end": 6.59
+    },
+    {
+     "text": "soft",
+     "start": 6.59,
+     "end": 6.89
+    },
+    {
+     "text": "rubber",
+     "start": 6.89,
+     "end": 7.25
+    },
+    {
+     "text": "pad.",
+     "start": 7.25,
+     "end": 7.61
+    }
+   ],
+   "emph": {
+    "glass eyes": "accent",
+    "rubber pad": "hot"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "Road grime splashes onto the glass, and dirty glass can't shine back at you.",
+   "start": 7.89,
+   "end": 12.32,
+   "words": [
+    {
+     "text": "Road",
+     "start": 7.89,
+     "end": 8.15
+    },
+    {
+     "text": "grime",
+     "start": 8.15,
+     "end": 8.51
+    },
+    {
+     "text": "splashes",
+     "start": 8.51,
+     "end": 9.07
+    },
+    {
+     "text": "onto",
+     "start": 9.07,
+     "end": 9.39
+    },
+    {
+     "text": "the",
+     "start": 9.39,
+     "end": 9.57
+    },
+    {
+     "text": "glass,",
+     "start": 9.57,
+     "end": 9.95
+    },
+    {
+     "text": "and",
+     "start": 10.43,
+     "end": 10.57
+    },
+    {
+     "text": "dirty",
+     "start": 10.57,
+     "end": 10.83
+    },
+    {
+     "text": "glass",
+     "start": 10.83,
+     "end": 11.25
+    },
+    {
+     "text": "can't",
+     "start": 11.25,
+     "end": 11.71
+    },
+    {
+     "text": "shine",
+     "start": 11.71,
+     "end": 11.89
+    },
+    {
+     "text": "back",
+     "start": 11.89,
+     "end": 12.15
+    },
+    {
+     "text": "at",
+     "start": 12.15,
+     "end": 12.29
+    },
+    {
+     "text": "you.",
+     "start": 12.29,
+     "end": 12.32
+    }
+   ],
+   "emph": {
+    "can't shine": "stop"
+   }
+  },
+  {
+   "id": "squash",
+   "text": "Your tire rolls on and pushes the rubber pad down.",
+   "start": 12.57,
+   "end": 15.3,
+   "words": [
+    {
+     "text": "Your",
+     "start": 12.57,
+     "end": 12.69
+    },
+    {
+     "text": "tire",
+     "start": 12.69,
+     "end": 12.99
+    },
+    {
+     "text": "rolls",
+     "start": 12.99,
+     "end": 13.27
+    },
+    {
+     "text": "on",
+     "start": 13.27,
+     "end": 13.59
+    },
+    {
+     "text": "and",
+     "start": 13.59,
+     "end": 13.91
+    },
+    {
+     "text": "pushes",
+     "start": 13.91,
+     "end": 14.17
+    },
+    {
+     "text": "the",
+     "start": 14.17,
+     "end": 14.43
+    },
+    {
+     "text": "rubber",
+     "start": 14.43,
+     "end": 14.63
+    },
+    {
+     "text": "pad",
+     "start": 14.63,
+     "end": 14.95
+    },
+    {
+     "text": "down.",
+     "start": 14.95,
+     "end": 15.21
+    }
+   ],
+   "emph": {
+    "down": "accent"
+   }
+  },
+  {
+   "id": "sink",
+   "text": "The glass eyes sink down, out of the tire's way.",
+   "start": 15.55,
+   "end": 19.06,
+   "words": [
+    {
+     "text": "The",
+     "start": 15.55,
+     "end": 15.65
+    },
+    {
+     "text": "glass",
+     "start": 15.65,
+     "end": 15.95
+    },
+    {
+     "text": "eyes",
+     "start": 15.95,
+     "end": 16.51
+    },
+    {
+     "text": "sink",
+     "start": 16.51,
+     "end": 16.89
+    },
+    {
+     "text": "down,",
+     "start": 16.89,
+     "end": 17.29
+    },
+    {
+     "text": "out",
+     "start": 17.83,
+     "end": 18.05
+    },
+    {
+     "text": "of",
+     "start": 18.05,
+     "end": 18.27
+    },
+    {
+     "text": "the",
+     "start": 18.27,
+     "end": 18.39
+    },
+    {
+     "text": "tire's",
+     "start": 18.39,
+     "end": 18.79
+    },
+    {
+     "text": "way.",
+     "start": 18.79,
+     "end": 19.03
+    }
+   ],
+   "emph": {
+    "out of the tire's way": "go"
+   }
+  },
+  {
+   "id": "wipe",
+   "text": "On the way down, they slide past rubber wipers, wet with rainwater from below.",
+   "start": 19.31,
+   "end": 24.08,
+   "words": [
+    {
+     "text": "On",
+     "start": 19.31,
+     "end": 19.43
+    },
+    {
+     "text": "the",
+     "start": 19.43,
+     "end": 19.53
+    },
+    {
+     "text": "way",
+     "start": 19.53,
+     "end": 19.69
+    },
+    {
+     "text": "down,",
+     "start": 19.69,
+     "end": 19.99
+    },
+    {
+     "text": "they",
+     "start": 20.25,
+     "end": 20.37
+    },
+    {
+     "text": "slide",
+     "start": 20.37,
+     "end": 20.67
+    },
+    {
+     "text": "past",
+     "start": 20.67,
+     "end": 21.05
+    },
+    {
+     "text": "rubber",
+     "start": 21.05,
+     "end": 21.39
+    },
+    {
+     "text": "wipers,",
+     "start": 21.39,
+     "end": 22.03
+    },
+    {
+     "text": "wet",
+     "start": 22.33,
+     "end": 22.61
+    },
+    {
+     "text": "with",
+     "start": 22.61,
+     "end": 22.85
+    },
+    {
+     "text": "rainwater",
+     "start": 22.85,
+     "end": 23.37
+    },
+    {
+     "text": "from",
+     "start": 23.37,
+     "end": 23.65
+    },
+    {
+     "text": "below.",
+     "start": 23.65,
+     "end": 23.95
+    }
+   ],
+   "emph": {
+    "rubber wipers": "cold",
+    "rainwater": "cold"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "The tire rolls off, and they pop back up, clean.",
+   "start": 24.33,
+   "end": 26.91,
+   "words": [
+    {
+     "text": "The",
+     "start": 24.33,
+     "end": 24.45
+    },
+    {
+     "text": "tire",
+     "start": 24.45,
+     "end": 24.71
+    },
+    {
+     "text": "rolls",
+     "start": 24.71,
+     "end": 24.95
+    },
+    {
+     "text": "off,",
+     "start": 24.95,
+     "end": 25.23
+    },
+    {
+     "text": "and",
+     "start": 25.43,
+     "end": 25.47
+    },
+    {
+     "text": "they",
+     "start": 25.45,
+     "end": 25.61
+    },
+    {
+     "text": "pop",
+     "start": 25.61,
+     "end": 25.83
+    },
+    {
+     "text": "back",
+     "start": 25.83,
+     "end": 26.09
+    },
+    {
+     "text": "up,",
+     "start": 26.09,
+     "end": 26.39
+    },
+    {
+     "text": "clean.",
+     "start": 26.67,
+     "end": 26.89
+    }
+   ],
+   "emph": {
+    "clean": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Every car makes them blink, and every single blink wipes them clean.",
+   "start": 27.16,
+   "end": 30.94,
+   "words": [
+    {
+     "text": "Every",
+     "start": 27.16,
+     "end": 27.42
+    },
+    {
+     "text": "car",
+     "start": 27.42,
+     "end": 27.7
+    },
+    {
+     "text": "makes",
+     "start": 27.7,
+     "end": 27.94
+    },
+    {
+     "text": "them",
+     "start": 27.94,
+     "end": 28.14
+    },
+    {
+     "text": "blink,",
+     "start": 28.14,
+     "end": 28.42
+    },
+    {
+     "text": "and",
+     "start": 28.72,
+     "end": 28.84
+    },
+    {
+     "text": "every",
+     "start": 28.84,
+     "end": 29.2
+    },
+    {
+     "text": "single",
+     "start": 29.2,
+     "end": 29.62
+    },
+    {
+     "text": "blink",
+     "start": 29.62,
+     "end": 30.02
+    },
+    {
+     "text": "wipes",
+     "start": 30.02,
+     "end": 30.4
+    },
+    {
+     "text": "them",
+     "start": 30.4,
+     "end": 30.64
+    },
+    {
+     "text": "clean.",
+     "start": 30.64,
+     "end": 30.92
+    }
+   ],
+   "emph": {
+    "blink": "accent"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So when your tires thump over one,",
+   "start": 31.19,
+   "end": 33.06,
+   "words": [
+    {
+     "text": "So",
+     "start": 31.19,
+     "end": 31.41
+    },
+    {
+     "text": "when",
+     "start": 31.41,
+     "end": 31.73
+    },
+    {
+     "text": "your",
+     "start": 31.73,
+     "end": 31.89
+    },
+    {
+     "text": "tires",
+     "start": 31.89,
+     "end": 32.23
+    },
+    {
+     "text": "thump",
+     "start": 32.23,
+     "end": 32.55
+    },
+    {
+     "text": "over",
+     "start": 32.55,
+     "end": 32.75
+    },
+    {
+     "text": "one,",
+     "start": 32.75,
+     "end": 32.95
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

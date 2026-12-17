@@ -1,0 +1,836 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "You're",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "not",
+    "start": 0.14,
+    "end": 0.28
+   }
+  ],
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "crushing",
+    "start": 0.28,
+    "end": 0.68
+   },
+   {
+    "text": "cat's",
+    "start": 0.68,
+    "end": 1.18
+   }
+  ],
+  "start": 0.28,
+  "end": 1.18
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "eyes",
+    "start": 1.18,
+    "end": 1.44
+   }
+  ],
+  "start": 1.18,
+  "end": 1.82
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "You're",
+    "start": 1.82,
+    "end": 1.94
+   },
+   {
+    "text": "washing",
+    "start": 1.94,
+    "end": 2.24,
+    "emph": "accent"
+   }
+  ],
+  "start": 1.82,
+  "end": 2.24
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "them",
+    "start": 2.24,
+    "end": 2.52
+   }
+  ],
+  "start": 2.24,
+  "end": 2.79
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Each",
+    "start": 2.79,
+    "end": 3.01
+   },
+   {
+    "text": "glowing",
+    "start": 3.01,
+    "end": 3.49
+   }
+  ],
+  "start": 2.79,
+  "end": 3.49
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "road",
+    "start": 3.49,
+    "end": 3.91
+   },
+   {
+    "text": "stud",
+    "start": 3.91,
+    "end": 4.27
+   },
+   {
+    "text": "is",
+    "start": 4.27,
+    "end": 4.59
+   }
+  ],
+  "start": 3.49,
+  "end": 4.59
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "two",
+    "start": 4.59,
+    "end": 4.85
+   },
+   {
+    "text": "pairs",
+    "start": 4.85,
+    "end": 5.17
+   },
+   {
+    "text": "of",
+    "start": 5.17,
+    "end": 5.41
+   }
+  ],
+  "start": 4.59,
+  "end": 5.41
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "glass",
+    "start": 5.41,
+    "end": 5.79,
+    "emph": "accent"
+   },
+   {
+    "text": "eyes",
+    "start": 5.79,
+    "end": 6.21,
+    "emph": "accent"
+   },
+   {
+    "text": "in",
+    "start": 6.21,
+    "end": 6.45
+   }
+  ],
+  "start": 5.41,
+  "end": 6.45
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "a",
+    "start": 6.45,
+    "end": 6.59
+   },
+   {
+    "text": "soft",
+    "start": 6.59,
+    "end": 6.89
+   }
+  ],
+  "start": 6.45,
+  "end": 6.89
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "rubber",
+    "start": 6.89,
+    "end": 7.25,
+    "emph": "hot"
+   },
+   {
+    "text": "pad",
+    "start": 7.25,
+    "end": 7.61,
+    "emph": "hot"
+   }
+  ],
+  "start": 6.89,
+  "end": 7.89
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "Road",
+    "start": 7.89,
+    "end": 8.15
+   },
+   {
+    "text": "grime",
+    "start": 8.15,
+    "end": 8.51
+   }
+  ],
+  "start": 7.89,
+  "end": 8.51
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "splashes",
+    "start": 8.51,
+    "end": 9.07
+   },
+   {
+    "text": "onto",
+    "start": 9.07,
+    "end": 9.39
+   }
+  ],
+  "start": 8.51,
+  "end": 9.39
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "the",
+    "start": 9.39,
+    "end": 9.57
+   },
+   {
+    "text": "glass",
+    "start": 9.57,
+    "end": 9.95
+   }
+  ],
+  "start": 9.39,
+  "end": 10.15
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "and",
+    "start": 10.43,
+    "end": 10.57
+   },
+   {
+    "text": "dirty",
+    "start": 10.57,
+    "end": 10.83
+   },
+   {
+    "text": "glass",
+    "start": 10.83,
+    "end": 11.25
+   }
+  ],
+  "start": 10.43,
+  "end": 11.25
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "can't",
+    "start": 11.25,
+    "end": 11.71,
+    "emph": "stop"
+   },
+   {
+    "text": "shine",
+    "start": 11.71,
+    "end": 11.89,
+    "emph": "stop"
+   },
+   {
+    "text": "back",
+    "start": 11.89,
+    "end": 12.15
+   }
+  ],
+  "start": 11.25,
+  "end": 12.15
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "at",
+    "start": 12.15,
+    "end": 12.29
+   },
+   {
+    "text": "you",
+    "start": 12.29,
+    "end": 12.32
+   }
+  ],
+  "start": 12.15,
+  "end": 12.57
+ },
+ {
+  "line": "squash",
+  "words": [
+   {
+    "text": "Your",
+    "start": 12.57,
+    "end": 12.69
+   },
+   {
+    "text": "tire",
+    "start": 12.69,
+    "end": 12.99
+   },
+   {
+    "text": "rolls",
+    "start": 12.99,
+    "end": 13.27
+   }
+  ],
+  "start": 12.57,
+  "end": 13.27
+ },
+ {
+  "line": "squash",
+  "words": [
+   {
+    "text": "on",
+    "start": 13.27,
+    "end": 13.59
+   },
+   {
+    "text": "and",
+    "start": 13.59,
+    "end": 13.91
+   },
+   {
+    "text": "pushes",
+    "start": 13.91,
+    "end": 14.17
+   }
+  ],
+  "start": 13.27,
+  "end": 14.17
+ },
+ {
+  "line": "squash",
+  "words": [
+   {
+    "text": "the",
+    "start": 14.17,
+    "end": 14.43
+   },
+   {
+    "text": "rubber",
+    "start": 14.43,
+    "end": 14.63
+   },
+   {
+    "text": "pad",
+    "start": 14.63,
+    "end": 14.95
+   }
+  ],
+  "start": 14.17,
+  "end": 14.95
+ },
+ {
+  "line": "squash",
+  "words": [
+   {
+    "text": "down",
+    "start": 14.95,
+    "end": 15.21,
+    "emph": "accent"
+   }
+  ],
+  "start": 14.95,
+  "end": 15.55
+ },
+ {
+  "line": "sink",
+  "words": [
+   {
+    "text": "The",
+    "start": 15.55,
+    "end": 15.65
+   },
+   {
+    "text": "glass",
+    "start": 15.65,
+    "end": 15.95
+   },
+   {
+    "text": "eyes",
+    "start": 15.95,
+    "end": 16.51
+   }
+  ],
+  "start": 15.55,
+  "end": 16.51
+ },
+ {
+  "line": "sink",
+  "words": [
+   {
+    "text": "sink",
+    "start": 16.51,
+    "end": 16.89
+   },
+   {
+    "text": "down",
+    "start": 16.89,
+    "end": 17.29
+   }
+  ],
+  "start": 16.51,
+  "end": 17.49
+ },
+ {
+  "line": "sink",
+  "words": [
+   {
+    "text": "out",
+    "start": 17.83,
+    "end": 18.05,
+    "emph": "go"
+   },
+   {
+    "text": "of",
+    "start": 18.05,
+    "end": 18.27,
+    "emph": "go"
+   },
+   {
+    "text": "the",
+    "start": 18.27,
+    "end": 18.39,
+    "emph": "go"
+   }
+  ],
+  "start": 17.83,
+  "end": 18.39
+ },
+ {
+  "line": "sink",
+  "words": [
+   {
+    "text": "tire's",
+    "start": 18.39,
+    "end": 18.79,
+    "emph": "go"
+   },
+   {
+    "text": "way",
+    "start": 18.79,
+    "end": 19.03,
+    "emph": "go"
+   }
+  ],
+  "start": 18.39,
+  "end": 19.31
+ },
+ {
+  "line": "wipe",
+  "words": [
+   {
+    "text": "On",
+    "start": 19.31,
+    "end": 19.43
+   },
+   {
+    "text": "the",
+    "start": 19.43,
+    "end": 19.53
+   },
+   {
+    "text": "way",
+    "start": 19.53,
+    "end": 19.69
+   }
+  ],
+  "start": 19.31,
+  "end": 19.69
+ },
+ {
+  "line": "wipe",
+  "words": [
+   {
+    "text": "down",
+    "start": 19.69,
+    "end": 19.99
+   }
+  ],
+  "start": 19.69,
+  "end": 20.25
+ },
+ {
+  "line": "wipe",
+  "words": [
+   {
+    "text": "they",
+    "start": 20.25,
+    "end": 20.37
+   },
+   {
+    "text": "slide",
+    "start": 20.37,
+    "end": 20.67
+   },
+   {
+    "text": "past",
+    "start": 20.67,
+    "end": 21.05
+   }
+  ],
+  "start": 20.25,
+  "end": 21.05
+ },
+ {
+  "line": "wipe",
+  "words": [
+   {
+    "text": "rubber",
+    "start": 21.05,
+    "end": 21.39,
+    "emph": "cold"
+   },
+   {
+    "text": "wipers",
+    "start": 21.39,
+    "end": 22.03,
+    "emph": "cold"
+   }
+  ],
+  "start": 21.05,
+  "end": 22.33
+ },
+ {
+  "line": "wipe",
+  "words": [
+   {
+    "text": "wet",
+    "start": 22.33,
+    "end": 22.61
+   },
+   {
+    "text": "with",
+    "start": 22.61,
+    "end": 22.85
+   }
+  ],
+  "start": 22.33,
+  "end": 22.85
+ },
+ {
+  "line": "wipe",
+  "words": [
+   {
+    "text": "rainwater",
+    "start": 22.85,
+    "end": 23.37,
+    "emph": "cold"
+   },
+   {
+    "text": "from",
+    "start": 23.37,
+    "end": 23.65
+   }
+  ],
+  "start": 22.85,
+  "end": 23.65
+ },
+ {
+  "line": "wipe",
+  "words": [
+   {
+    "text": "below",
+    "start": 23.65,
+    "end": 23.95
+   }
+  ],
+  "start": 23.65,
+  "end": 24.33
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "The",
+    "start": 24.33,
+    "end": 24.45
+   },
+   {
+    "text": "tire",
+    "start": 24.45,
+    "end": 24.71
+   },
+   {
+    "text": "rolls",
+    "start": 24.71,
+    "end": 24.95
+   }
+  ],
+  "start": 24.33,
+  "end": 24.95
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "off",
+    "start": 24.95,
+    "end": 25.23
+   }
+  ],
+  "start": 24.95,
+  "end": 25.43
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "and",
+    "start": 25.43,
+    "end": 25.47
+   },
+   {
+    "text": "they",
+    "start": 25.45,
+    "end": 25.61
+   },
+   {
+    "text": "pop",
+    "start": 25.61,
+    "end": 25.83
+   }
+  ],
+  "start": 25.43,
+  "end": 25.83
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "back",
+    "start": 25.83,
+    "end": 26.09
+   },
+   {
+    "text": "up",
+    "start": 26.09,
+    "end": 26.39
+   }
+  ],
+  "start": 25.83,
+  "end": 26.67
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "clean",
+    "start": 26.67,
+    "end": 26.89,
+    "emph": "go"
+   }
+  ],
+  "start": 26.67,
+  "end": 27.16
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Every",
+    "start": 27.16,
+    "end": 27.42
+   },
+   {
+    "text": "car",
+    "start": 27.42,
+    "end": 27.7
+   },
+   {
+    "text": "makes",
+    "start": 27.7,
+    "end": 27.94
+   }
+  ],
+  "start": 27.16,
+  "end": 27.94
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "them",
+    "start": 27.94,
+    "end": 28.14
+   },
+   {
+    "text": "blink",
+    "start": 28.14,
+    "end": 28.42,
+    "emph": "accent"
+   }
+  ],
+  "start": 27.94,
+  "end": 28.72
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "and",
+    "start": 28.72,
+    "end": 28.84
+   },
+   {
+    "text": "every",
+    "start": 28.84,
+    "end": 29.2
+   },
+   {
+    "text": "single",
+    "start": 29.2,
+    "end": 29.62
+   }
+  ],
+  "start": 28.72,
+  "end": 29.62
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "blink",
+    "start": 29.62,
+    "end": 30.02,
+    "emph": "accent"
+   },
+   {
+    "text": "wipes",
+    "start": 30.02,
+    "end": 30.4
+   },
+   {
+    "text": "them",
+    "start": 30.4,
+    "end": 30.64
+   }
+  ],
+  "start": 29.62,
+  "end": 30.64
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "clean",
+    "start": 30.64,
+    "end": 30.92
+   }
+  ],
+  "start": 30.64,
+  "end": 31.19
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 31.19,
+    "end": 31.41
+   },
+   {
+    "text": "when",
+    "start": 31.41,
+    "end": 31.73
+   },
+   {
+    "text": "your",
+    "start": 31.73,
+    "end": 31.89
+   }
+  ],
+  "start": 31.19,
+  "end": 31.89
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "tires",
+    "start": 31.89,
+    "end": 32.23
+   },
+   {
+    "text": "thump",
+    "start": 32.23,
+    "end": 32.55
+   },
+   {
+    "text": "over",
+    "start": 32.55,
+    "end": 32.75
+   }
+  ],
+  "start": 31.89,
+  "end": 32.75
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "one",
+    "start": 32.75,
+    "end": 32.95
+   }
+  ],
+  "start": 32.75,
+  "end": 33.2
+ }
+]

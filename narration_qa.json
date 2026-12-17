@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "You're not crushing cat's eyes. You're washing them.",
+  "heard": "You're not crushing cat's eyes. You're washing them.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Each glowing road stud is two pairs of glass eyes in a soft rubber pad.",
+  "heard": "Each glowing road stud is two pairs of glass eyes in a soft rubber pad.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "Road grime splashes onto the glass, and dirty glass can't shine back at you.",
+  "heard": "Road grime splashes onto the glass, and dirty glass can't shine back at you.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "squash",
+  "script": "Your tire rolls on and pushes the rubber pad down.",
+  "heard": "Your tire rolls on and pushes the rubber pad down.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "sink",
+  "script": "The glass eyes sink down, out of the tire's way.",
+  "heard": "The glass eyes sink down, out of the tire's way.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "wipe",
+  "script": "On the way down, they slide past rubber wipers, wet with rainwater from below.",
+  "heard": "On the way down, they slide past rubber wipers, wet with rainwater from below.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "The tire rolls off, and they pop back up, clean.",
+  "heard": "The tire rolls off, and they pop back up, clean.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Every car makes them blink, and every single blink wipes them clean.",
+  "heard": "Every car makes them blink, and every single blink wipes them clean.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So when your tires thump over one,",
+  "heard": "So when your tires thump over one,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
