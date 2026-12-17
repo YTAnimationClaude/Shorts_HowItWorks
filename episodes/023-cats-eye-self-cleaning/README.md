@@ -58,6 +58,9 @@ Named parts in the narration: glass eyes, rubber pad, rubber wipers. Labels: GLA
 | loop | side, wide (whip) | The next tire rolls in and thumps onto the stud; the near half turns solid -> frame 0 |
 
 ## QA record
-- Automated checks: …
+- Automated checks (final build, 2026-12-17, ElevenLabs "Tyler", one take, every line heard word-for-word): 33.07 s,
+  181.5 wpm (100 words), -14.2 LUFS / -1.8 dBTP, captions safe, speech in mix 98.0 %: ALL AUTOMATED CHECKS PASSED.
+  The free-voice draft (34.37 s, 174.6 wpm) passed the same checks first.
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: …
+- Frames looked at: stills of the free-voice timings, QA contact sheets of the draft and the final, thumbnail (moved from
+  the payoff, where the frame was mostly empty, to the tire pressing the pad on "pad") (2026-12-17)
