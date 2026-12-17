@@ -65,6 +65,9 @@ Named parts in the narration: motor, electric magnet, counterweight. Labels: MOT
 | loop | opening view (whip) | Gate up; the lights start flashing on "lights"; the magnet lets go and the arm starts down; the housing turns solid -> frame 0 |
 
 ## QA record
-- Automated checks: see below (filled in after the final build).
+- Automated checks (final, Tyler, one take): ALL AUTOMATED CHECKS PASSED — 29.30 s, 196.6 wpm (96 words; Tyler's natural
+  pace, approved as it is), -14.2 LUFS / -1.7 dBTP, 41/41 captions in sync, loop, motion, captions safe, speech in mix 100 %.
 - Fact review: none (owner's automatic flow, "no checker").
-- Frames looked at: stills every 0.5 s of the free-voice timing; one contact sheet of the build.
+- Frames looked at: stills every 0.5 s of the free-voice timing; the draft's contact sheet; the final's sheet 3 and the
+  thumbnail (frame at 'fall:weight').
+- Voice take saved on branch `voice/023-level-crossing-falling-gate`.
