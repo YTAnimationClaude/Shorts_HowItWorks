@@ -1,8 +1,11 @@
 {
-  "title": "A framed hook, 40 characters or fewer",
-  "description": "One or two sentences stating the principle the video shows.",
-  "hashtags": ["#howitworks", "#engineering", "#topic"],
-  "sources": ["Source 1 — URL", "Source 2 — URL"],
-  "pinned_comment": "Sources: …  Simplified: …",
-  "thumbnail": { "cue": "payoff", "offset": 0.3 }
+  "title": "Your tires are washing cat's eyes",
+  "description": "A cat's eye road stud is glass reflectors set in a rubber pad inside an iron shell. When a tire rolls over it, the pad is pushed down, the glass sinks out of the tire's way and slides past rubber wipers wet with rainwater from the base, so every car wipes it clean.",
+  "hashtags": ["#howitworks", "#engineering", "#roads"],
+  "sources": [
+    "Wikipedia, \"Cat's eye (road)\": invented by Percy Shaw (patented 1934); two pairs of reflective glass spheres set in a white rubber dome, mounted in a cast-iron housing; when a vehicle passes over, the rubber dome is pushed down and a rubber wiper cleans the reflectors, helped by rainwater that collects in the base - https://en.wikipedia.org/wiki/Cat%27s_eye_(road)",
+    "Science Museum Group, Percy Shaw cat's eye road stud (object record and story): the self-cleaning reflecting road stud; the rubber pad sinks into its iron base when a wheel runs over it, wiping the glass lenses as they pass the rubber and protecting them from the traffic - https://collection.sciencemuseumgroup.org.uk"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Cat's eye (road)\"; Science Museum Group, Percy Shaw's cat's eye road stud. Simplified: the stud is drawn much bigger than real and the pad as a plain block (the real rubber insert is a shaped dome); the glass eyes are drawn as plain spheres (real ones are lenses with a mirrored back); the press is slowed down so it can be seen; many newer road studs are solid plastic or solar-powered and do not wipe themselves.",
+  "thumbnail": { "cue": "payoff:clean", "offset": 0.5 }
 }
