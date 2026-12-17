@@ -1,0 +1,12 @@
+TITLE
+No skyscraper ever stands still
+
+DESCRIPTION
+Every tall tower sways in the wind. Some hang a huge steel ball near the top, on cables cut so it swings at the tower's own pace; it lags behind the tower, pulls the top back, and shock absorbers under it turn the motion into heat.
+
+Sources: Wikipedia, "Tuned mass damper" (a mass on springs or a pendulum, tuned to the structure's natural frequency, moves out of phase with the structure and reduces its swaying; dampers turn the motion into heat; used in tall buildings such as Taipei 101 to keep occupants comfortable) - https://en.wikipedia.org/wiki/Tuned_mass_damper; Wikipedia, "Taipei 101" (a 660-tonne steel sphere hangs from the 92nd to the 87th floor as a pendulum on steel cables, with hydraulic dampers under it; it reduces the tower's sway in strong winds) - https://en.wikipedia.org/wiki/Taipei_101
+
+#howitworks #engineering #skyscraper
+
+PINNED COMMENT
+Sources: Wikipedia "Tuned mass damper"; Wikipedia "Taipei 101". Simplified: the sway is drawn far bigger and faster than a real tower's (a real one takes several seconds per sway and moves a fraction of a meter at the top); the ball is drawn on four cables and four shock absorbers (Taipei 101's 660-tonne ball hangs on steel cables, with eight hydraulic dampers under it); only some towers use a hanging ball, others use sliding masses, water tanks or none.
