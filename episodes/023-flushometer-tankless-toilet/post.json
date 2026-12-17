@@ -1,0 +1,11 @@
+{
+  "title": "You never flush an office toilet",
+  "description": "An office toilet's flush valve has no tank and no timer. Your push only tips a tiny valve that lets out the water holding a rubber seal shut; the pipe's own pressure throws the seal open, and a pinhole in the seal refills it and decides how long the flush lasts.",
+  "hashtags": ["#howitworks", "#engineering", "#plumbing"],
+  "sources": [
+    "Wikipedia, \"Flushometer\" (a tankless flush valve on the supply pipe; a rubber diaphragm held shut by water pressure in the chamber above it; the handle tilts a relief valve, the chamber empties, line pressure lifts the diaphragm and water flows to the bowl; a small bypass hole refills the chamber and closes the valve, which sets the flush volume) - https://en.wikipedia.org/wiki/Flushometer",
+    "Sloan Valve Company, Royal flushometer installation and maintenance guide (diaphragm with a bypass orifice and filter, relief valve and guide, handle plunger; the bypass orifice controls the refill of the upper chamber and so the length of the flush) - https://www.sloan.com"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Flushometer\"; Sloan Royal flushometer installation and maintenance guide. Simplified: the valve is drawn much larger than it is and cut in half; the water on top of the seal is drawn fading as it drains (in the real valve the chamber stays wet: its pressure drops, and the rising seal pushes most of that water out); the handle's plunger is drawn as a straight rod; the water is slowed down so it can be seen. Sensor-flush toilets do the same with a small solenoid in place of the handle.",
+  "thumbnail": { "cue": "hook:pipe", "offset": 0.1 }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "023-flushometer-tankless-toilet",
+  "title": "You never flush an office toilet",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.28,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "You never flush an office toilet. The pipe does.", "emph": { "pipe": "accent" } },
+    { "id": "part",    "text": "Inside, a rubber seal blocks the water pipe.", "emph": { "rubber seal": "hot" } },
+    { "id": "problem", "text": "Water trapped above it presses it shut, harder than the pipe pushes.", "emph": { "presses it shut": "stop" } },
+    { "id": "push",    "text": "Your push just tips a tiny valve, and that water drains away.", "emph": { "tiny valve": "air", "drains away": "cold" } },
+    { "id": "open",    "text": "Now nothing holds the seal down. The pipe's pressure throws it open.", "emph": { "throws it open": "go" } },
+    { "id": "rush",    "text": "Water rushes into the bowl. No tank needed.", "emph": { "no tank": "accent" } },
+    { "id": "pinhole", "text": "But a pinhole in the seal lets water sneak back on top.", "emph": { "pinhole": "accent" } },
+    { "id": "timer",   "text": "It refills slowly, like sand in an egg timer.", "emph": { "egg timer": "accent" } },
+    { "id": "shut",    "text": "When it's full, the seal is pushed shut again.", "emph": { "shut": "stop" } },
+    { "id": "payoff",  "text": "That pinhole decides how long you flush.", "emph": { "pinhole": "accent", "how long": "accent" } },
+    { "id": "loop",    "text": "So every time you hear that roar,", "gap_after": 0.0 }
+  ]
+}
