@@ -1,0 +1,79 @@
+[
+ {
+  "id": "hook",
+  "script": "You never flush an office toilet. The pipe does.",
+  "heard": "You never flush an office toilet. The pipe does.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Inside, a rubber seal blocks the water pipe.",
+  "heard": "Inside, a rubber seal blocks the water pipe.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "Water trapped above it presses it shut, harder than the pipe pushes.",
+  "heard": "Water trapped above it presses it shut, harder than the pipe pushes.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "push",
+  "script": "Your push just tips a tiny valve, and that water drains away.",
+  "heard": "Your push just tips a tiny valve, and that water drains away.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "open",
+  "script": "Now nothing holds the seal down. The pipe's pressure throws it open.",
+  "heard": "Now nothing holds the seal down. The pipe's pressure throws it open.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "rush",
+  "script": "Water rushes into the bowl. No tank needed.",
+  "heard": "Water rushes into the bowl. No tank needed.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "pinhole",
+  "script": "But a pinhole in the seal lets water sneak back on top.",
+  "heard": "But a pinhole in the seal lets water sneak back on top.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "timer",
+  "script": "It refills slowly, like sand in an egg timer.",
+  "heard": "It refills slowly, like sand in an egg timer.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "shut",
+  "script": "When it's full, the seal is pushed shut again.",
+  "heard": "When it's full, the seal is pushed shut again.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "That pinhole decides how long you flush.",
+  "heard": "That pinhole decides how long you flush.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So every time you hear that roar,",
+  "heard": "So every time you hear that roar,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
