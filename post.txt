@@ -1,0 +1,12 @@
+TITLE
+Your office chair floats on gas
+
+DESCRIPTION
+Your office chair has no coil spring holding you up: its column is a sealed tube of squeezed gas, split by a piston. The lever opens a tiny valve that lets the gas cross the piston; let go, the valve shuts, the gas is trapped and your height is locked.
+
+Sources: Wikipedia, "Gas spring" (a gas spring is a cylinder of compressed nitrogen with a piston and rod; the gas pushes the rod out with a force of pressure times the rod's area; lockable gas springs have a valve that, when closed, stops the gas moving between the two sides of the piston and so holds the rod in place; office chairs use them for height adjustment) - https://en.wikipedia.org/wiki/Gas_spring; Stabilus (gas spring maker), lockable gas spring / Bloc-O-Lift technical description (a release pin opens a valve that connects the chambers on either side of the piston; with the valve open the spring extends or can be pushed in, with it closed the position is locked; in a gas-filled lockable spring the lock is slightly springy) - https://www.stabilus.com
+
+#howitworks #engineering #officechair
+
+PINNED COMMENT
+Sources: Wikipedia "Gas spring"; Stabilus lockable gas spring documentation. Simplified: the gas is nitrogen at many times air pressure, with a little oil; the passage from the valve to the far side of the piston runs between an inner and an outer tube, as drawn, but real layouts vary by maker; locked with gas alone the seat still gives a little, which is why the piston "can barely move"; the parts are drawn much larger and the gas is drawn as dots.
