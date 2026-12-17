@@ -21,7 +21,7 @@ Collection `ideas`, one document per idea, id = the idea's **slug** (lowercase l
 | `priority` | owner | `true` when starred (built first) |
 | `note` | owner | Free text for Claude: an angle, a change, why it was dropped. **Read it before making the video.** |
 | `note_at` | page | When the owner last saved `note` |
-| `kept_by` | Claude | `"auto"` when the `check` job kept it (from 2026-12-12); absent when the owner did |
+| `kept_by` | Claude | `"auto"` when the automation kept it (from 2026-12-12; the `check` job until 2026-12-17, the daily round since); absent when the owner did |
 | `decided`, `updated` | page / Claude | ISO times |
 | `error` | Claude | Anything the owner must read or decide, in plain words (shown on the card) |
 | `episode` | Claude | The episode folder, `NNN-<slug>` (`episodes/` and `videos/`) |
@@ -30,6 +30,6 @@ Collection `ideas`, one document per idea, id = the idea's **slug** (lowercase l
 | `youtube_id`, `video_url`, `yt_title`, `thumbnail_note` | Claude | The YouTube video, its title, and what the hub said if the custom thumbnail was refused |
 
 **Status flow:** `new` → owner: Keep (the consent for the video's one ElevenLabs take and the yes to publish it) or Drop → `kept` → automatic: `in_production` (made, voiced, handed to the hub) → `published` (shown as Scheduled until `publish_at_utc`).
-- Only the owner keeps, stars, drops or restores ideas, except the `check` job's automatic keep from 2026-12-12 (owner, 2026-12-05). Never delete documents.
+- Only the owner keeps, stars, drops or restores ideas, except the automatic keep from 2026-12-12 (owner, 2026-12-05; done by the daily round since 2026-12-17). Never delete documents.
 - If a video cannot be made, write the reason in `error` and set the idea back to `kept` without `job`.
 - **Every idea is new:** check the board (dropped included), the videos made and `ideas/youtube_uploads.sh` before adding ideas and again before making one.
