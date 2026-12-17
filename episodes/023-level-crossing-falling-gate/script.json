@@ -1,0 +1,20 @@
+{
+  "id": "023-level-crossing-falling-gate",
+  "title": "No motor ever closes a crossing gate",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.25,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "A crossing gate's motor never closes it.", "emph": { "never": "accent" } },
+    { "id": "part",    "text": "The motor only lifts the arm. Then an electric magnet holds it up.", "emph": { "motor": "air", "electric magnet": "cold" } },
+    { "id": "problem", "text": "A heavy counterweight almost balances the arm, but not quite.", "emph": { "heavy counterweight": "hot" } },
+    { "id": "heavy",   "text": "The arm is left a little heavier, on purpose.", "emph": { "heavier": "accent" } },
+    { "id": "cut",     "text": "When a train comes, the power to the magnet is cut.", "emph": { "power": "stop" } },
+    { "id": "fall",    "text": "The magnet lets go, and the arm's own weight swings it down.", "emph": { "lets go": "go", "own weight": "accent" } },
+    { "id": "brake",   "text": "The motor now works as a brake, so it lands gently.", "emph": { "brake": "air" } },
+    { "id": "payoff",  "text": "Gravity closes the gate.", "emph": { "gravity": "accent" } },
+    { "id": "twist",   "text": "And if all the power ever fails, the gate still comes down.", "emph": { "power": "stop", "still comes down": "go" } },
+    { "id": "loop",    "text": "So the moment the lights start flashing,", "gap_after": 0.0 }
+  ]
+}
