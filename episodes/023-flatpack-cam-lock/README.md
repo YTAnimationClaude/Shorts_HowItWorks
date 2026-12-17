@@ -62,6 +62,11 @@ Named parts in the narration: cam, bolt (its head), spiral (the cam's wall). Lab
 | loop | the corner (whip) | The front turns solid; the panel starts sliding in again -> frame 0 |
 
 ## QA record
-- Automated checks: …
+- Automated checks (final build, 2026-12-17, ElevenLabs "Tyler", one take, every line heard word-for-word): 30.93 s,
+  192.0 wpm (99 words), -14.3 LUFS / -1.7 dBTP, 41/41 captions in sync, loop, motion, captions safe, speech in mix 99.0 %
+  (in the mix the recogniser heard "fishing reef" for "fishing reel"; the voice alone was heard word-for-word):
+  ALL AUTOMATED CHECKS PASSED. The free-voice draft (30.97 s) passed the same checks first.
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: …
+- Frames looked at: stills of the free-voice timings, QA contact sheets of the draft and the final, thumbnail (2026-12-17).
+  One fix round: the cap's opacity fade did not render, so the cap now swaps to glass on "inside"; the green "shut" seam
+  was made thicker.
