@@ -35,6 +35,17 @@ tools, household electronics at the level of moving parts and flows.
 advice, weapons mechanics, anything we cannot verify from two reliable sources, news, opinion, and topics
 whose mechanism is invisible or abstract (software, finance).
 
+**Topic mix from the numbers (learn, 2026-12-18; 41 videos, public view counts):** tools, locks and
+safety devices (median about 2,000 views, n=10) and household electronics (about 1,900, n=5) do best;
+home appliances (about 1,400, n=11) and the city (about 1,300, n=8, but the escalator comb's 23,800 is the
+channel's one breakout) are middling; **transport is weakest** (cars, trains, planes: about 1,200, n=6,
+none above 1,300, and the oxygen-mask video got 7 views in 8 days). The winners share one thing: **a
+hidden safety trick in something the viewer touches or walks past every day**, that acts by itself
+(escalator comb, childproof cap, safe relocker, extinguisher dip tube, door deadlatch, locking pliers).
+So `refill` and the automatic keep favour that, rank transport ideas lower, and avoid naming chemicals,
+oxidisers or explosives in narration and captions (the oxygen-mask video named "sodium chlorate";
+whether that is why YouTube gave it no reach is unknown, confidence low).
+
 **Topic test — all four must be yes:**
 1. Has nearly everyone used or seen it?
 2. Is there one specific clever part most people have never seen?

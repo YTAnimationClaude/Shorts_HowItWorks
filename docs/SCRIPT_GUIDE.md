@@ -1,7 +1,10 @@
 # Script guide
 
 A Glass Gearbox script is 95–110 words, spoken in 28–36 seconds, and shaped so the picture always has
-something new to do. Write the script and the shot list together.
+something new to do. Write the script and the shot list together. **Aim for 95–104 words and a finished
+video of 30–33 seconds** (learn, 2026-12-18: videos of 31–33 s had a median of about 1,800 views, those
+of 34–36 s about 1,270, 18 against 15 videos; cut the twist or a mechanism sentence before going over 104).
+The 28–36 s and 95–110 word limits stay what QA allows.
 
 ## The shape
 
@@ -45,7 +48,20 @@ The owner: "raise hook appeal by 50% even by making it almost not true, even if 
 - **Absolutes, no hedges in the hook.** "Never", "every", "always", "nothing", "no one" are allowed; "most", "probably", "in one study" move to the second line or later.
 - **Accuse and confront.** The object is lying, faking, fooling or working against the viewer; the viewer has been doing it wrong, or believing a lie, for years. Danger, money and being tricked beat curiosity.
 - **The strongest reading of the fact.** When the mechanism can be read as the dramatic version, say the dramatic version.
-- **4 to 9 words**, one short sentence (two very short ones at most), everyday words.
+- **Point at it, then give it a secret job** (learn, 2026-12-18: the channel's numbers). The hook names a
+  specific thing the viewer has seen with their own eyes ("That metal comb at the top of the escalator",
+  "That little plunger beside your door latch", "your medicine cap") and accuses it of doing something on
+  purpose behind their back: watching, fighting back, locking itself harder, defeating you. A bare negation
+  ("X isn't Y", "X doesn't Z", "X has no Y") is not enough on its own: the 29 videos whose hook was a
+  negation had a median of about 1,300 views, the 12 without one about 1,700, and the channel's two
+  breakouts were "That metal comb at the top of the escalator is watching your shoes." (23,800 views,
+  18 times the median) and "Your medicine cap isn't broken. It's spinning on purpose." (5,200). A negation
+  may stay when the same hook also gives the secret job ("isn't broken. It's spinning on purpose.").
+  "On purpose", "is watching", "was designed to" are the words that worked. Confidence: medium (41 videos,
+  public view counts only).
+- **4 to 12 words**, one short sentence (two very short ones at most), everyday words; the extra words are
+  for pointing at the visible thing (learn, 2026-12-18: the breakout hook had 13 words; 4–9 was the rule
+  of 2026-12-16).
 - **The floor is "almost true".** The hook may stretch, exaggerate and drop every qualifier, but the video must back it up: within its first 10 seconds the script gives the real version, and the payoff shows the hook was fair in spirit. Never an invented fact, a made-up number, or a claim the video itself contradicts. Why: a hook the video does not pay off loses the viewer at second five, which costs more than a weak hook, and YouTube treats titles and thumbnails that mislead about what is in the video as spam (removal and strikes).
 - Write ten candidates, keep the one a stranger scrolling past would most want to argue with in the comments, then sharpen it once more. The title and the hook card say the same thing, card shorter (3–5 words), and the title states the same aggressive claim.
 
@@ -53,6 +69,8 @@ Old hook → new hook:
 - "That tab on your rearview mirror isn't for adjusting it." → "You've been using your rearview mirror wrong for years."
 - "Your medicine cap isn't broken. It's spinning on purpose." → "Your medicine cap was designed to defeat you."
 - "Your kettle has no idea your water is boiling." → "Your kettle has never once seen your water boil."
+- "Your tyre's cap isn't what holds the air in." → "The air in your tyre is locking itself in." (learn, 2026-12-18: point + secret job)
+- "Your car jack doesn't need a strong arm at all." → "That little car jack turns one arm into two tonnes."
 - New: "The close-door button in your elevator is fake." (in most US elevators it does nothing in normal service; the video says so in line two)
 
 ## Strong hook, easy explanation (owner, 2026-12-09)
@@ -64,7 +82,8 @@ chosen from four levels: explainer, surprising fact, "you're wrong", punch. This
 it sharpens the bullets that stood here before, and wins where they differ.)
 - **Goes straight against what the viewer assumes about the object.** It names the thing the viewer
   believes (the kettle checks the water, the tab adjusts the mirror, the cap is broken) and says it is not
-  so. Usually a negation: "isn't", "doesn't", "has no idea", "never".
+  so, and gives the thing its secret job ("Aggressive hooks" above, "Point at it, then give it a secret
+  job"; learn, 2026-12-18: a bare negation underperformed).
 - **True.** Narrow it where needed ("most", "many", "your" for the common kind). A contradiction that is
   false for the object the viewer owns is not allowed.
 - **Never gives away the trick and never names the parts.** It says what the object is *not* doing; the

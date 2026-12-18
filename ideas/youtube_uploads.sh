@@ -20,6 +20,15 @@ repo="${1:-$(git remote get-url origin | sed -E 's#.*github.com[:/]##; s#\.git$#
 wf=publish.yml
 runs="repos/$repo/actions/workflows/$wf/runs?event=workflow_dispatch&per_page=1"
 
+why() {   # $1 = run id: GitHub's own reason when the job never started (learn, 2026-12-18: from 2026-12-17 20:27 UTC
+          # every run failed with "recent account payments have failed or your spending limit needs to be increased")
+  local j m
+  j=$(gh api "repos/$repo/actions/runs/$1/jobs" --jq '.jobs[0].id' 2>/dev/null) || return 0
+  m=$(gh api "repos/$repo/check-runs/$j/annotations" --jq '.[].message' 2>/dev/null | head -2 | tr '\n' ' ') || return 0
+  [ -n "$m" ] && printf ' GitHub says: %s' "$m"
+  case "$m" in *payments*|*spending\ limit*|*billing*|*Billing*) printf ' OWNER ACTION: GitHub Actions billing (Settings, Billing and plans); the hub cannot post or read until it is fixed.' ;; esac
+}
+
 attempt() {   # $1 = 4-second checks while waiting for the run to start, $2 = 5-second checks while it runs
   local before run st="" job out
   before=$(gh api "$runs" --jq '.workflow_runs[0].id // 0') || return 1
@@ -29,7 +38,7 @@ attempt() {   # $1 = 4-second checks while waiting for the run to start, $2 = 5-
   [ "$run" != "$before" ] || { echo "The uploads run did not start." >&2; return 1; }
   for _ in $(seq 1 "$2"); do st=$(gh api "repos/$repo/actions/runs/$run" --jq .status) || st=""; [ "$st" = completed ] && break; sleep 5; done
   [ "$st" = completed ] || { echo "The uploads run $run did not finish in time." >&2; return 1; }
-  [ "$(gh api "repos/$repo/actions/runs/$run" --jq .conclusion)" = success ] || { echo "The uploads run $run did not succeed." >&2; return 1; }
+  [ "$(gh api "repos/$repo/actions/runs/$run" --jq .conclusion)" = success ] || { echo "The uploads run $run did not succeed.$(why "$run")" >&2; return 1; }
   job=$(gh api "repos/$repo/actions/runs/$run/jobs" --jq '.jobs[0].id') || return 1
   out=$(gh api "repos/$repo/actions/jobs/$job/logs" | grep -E "UPLOAD|STATS|TEXT|videos$|not set up|ERROR" | sed -E 's/^[0-9TZ:.-]+ //') || true
   [ -n "$out" ] || { echo "The uploads run $run printed no list." >&2; return 1; }
