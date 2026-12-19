@@ -1,0 +1,1 @@
+A MacBook trackpad has no button: force sensors and an electromagnet fake the click

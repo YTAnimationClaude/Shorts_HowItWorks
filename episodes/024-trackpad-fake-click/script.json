@@ -1,0 +1,19 @@
+{
+  "id": "024-trackpad-fake-click",
+  "title": "Your MacBook trackpad fakes every click",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.35,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "That glass trackpad on your MacBook is faking every single click.", "emph": { "faking": "accent" } },
+    { "id": "part",    "text": "There's no button under the glass. The pad barely moves at all.", "emph": { "no button": "stop", "barely moves": "accent" } },
+    { "id": "problem", "text": "Yet every press feels like a button snapping down.", "emph": { "snapping down": "accent" } },
+    { "id": "sensors", "text": "Instead, four force sensors underneath feel exactly how hard you press.", "emph": { "force sensors": "cold", "how hard": "accent" } },
+    { "id": "magnet",  "text": "Press hard enough, and the trackpad fires a tiny electromagnet.", "emph": { "hard enough": "accent", "electromagnet": "hot" } },
+    { "id": "jolt",    "text": "It yanks the whole pad sideways, a fraction of a millimeter, in a blink.", "emph": { "sideways": "accent" } },
+    { "id": "payoff",  "text": "Your fingertip can't tell sideways from down. It feels a click.", "emph": { "click": "go" } },
+    { "id": "twist",   "text": "Switch the laptop off and press. Nothing. The glass just sits there, dead.", "emph": { "off": "stop", "nothing": "stop", "dead": "stop" } },
+    { "id": "loop",    "text": "So no matter how hard you press,", "gap_after": 0.0 }
+  ]
+}
