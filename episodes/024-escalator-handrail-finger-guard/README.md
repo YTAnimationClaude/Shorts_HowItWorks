@@ -57,7 +57,11 @@ Made by the automatic Idea Board worker (automatic keep, 2026-12-19): no reviewe
 - The mitten stands for "a glove, a sleeve, a finger" (no hands are drawn, per the style guide).
 
 ## QA record
-- Automated checks: (filled in after the final build)
+- Automated checks (final build, 2026-12-19, ElevenLabs "Tyler", one take, every line heard word-for-word): 33.10 s,
+  179.5 wpm (99 words), -14.3 LUFS / -1.8 dBTP, 44/44 captions in sync, loop, motion, captions safe, speech in mix
+  99.0 %: ALL AUTOMATED CHECKS PASSED.
 - Fact review: none (owner's automatic flow, 2026-12-05)
 - Frames looked at: stills every few seconds while building (two framing rounds: steps hidden in wide shots, the opening
-  rail under the hook card, the twist close-up blocked by the mitten).
+  rail under the hook card, the twist close-up blocked by the mitten); the draft contact sheets before the paid take (one fix round: the stop marker
+  moved onto "stops", the return-loop line made thicker); the final contact sheet of payoff, twist and loop; the thumbnail
+  (the handrail diving into the ring with the hook card, no reveal).
