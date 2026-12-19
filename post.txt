@@ -1,0 +1,12 @@
+TITLE
+Your stapler is hiding a secret setting
+
+DESCRIPTION
+The metal plate under your stapler, the anvil, has two pairs of grooves. One pair bends the staple's legs inward so they lock. Turn the anvil round and the other pair bends them outward, so the staple pulls straight out by hand.
+
+Sources: Wikipedia, "Stapler" (the anvil under the head bends the staple's legs; many desk staplers have a rotating anvil that switches between a permanent clinch, legs bent inward, and a temporary or 'pinning' clinch, legs bent outward, which is easy to remove) - https://en.wikipedia.org/wiki/Stapler; Swingline / ACCO Brands desk stapler instructions (turn the anvil for permanent stapling or for temporary pinning; pinned staples are removed without a staple remover) - https://www.swingline.com
+
+#howitworks #engineering #office
+
+PINNED COMMENT
+Sources: Wikipedia "Stapler"; Swingline desk stapler instructions. Simplified: the staple, the grooves and the paper are drawn much larger; the stapler's driver and spring are drawn simply; on some staplers the anvil slides or flips instead of turning, and not every stapler has the second setting.
