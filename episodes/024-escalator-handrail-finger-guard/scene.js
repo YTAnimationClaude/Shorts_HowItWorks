@@ -40,7 +40,7 @@ export default {
     const tPress = cue('switch:presses') + 0.08;
     const tSwitch = cue('switch:switch') - 0.05;
     const tCuts = cue('payoff:cuts') + 0.05;
-    const tStops = cue('payoff:dead') + 0.15;
+    const tStops = cue('payoff:stops') + 0.25;
     const tButton = cue('twist:button');
     const tTrapped = cue('twist:trapped');
 
@@ -285,7 +285,7 @@ export default {
     const retPts = [[rail[rail.length - 1][0], rail[rail.length - 1][1], ZB], [0.45, -0.52, ZB]];
     for (const p of pathPts(0.2, -6.5, -0.62, 50)) retPts.push([p[0], p[1], ZB]);
     const retMat = mat.glow();
-    const ret = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(retPts.map((p) => V3(...p))), 300, 0.012, 10, false), retMat); ret.renderOrder = 10; scene.add(ret);
+    const ret = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(retPts.map((p) => V3(...p))), 300, 0.02, 10, false), retMat); ret.renderOrder = 10; scene.add(ret);
     const arrowMat = (c) => { const m = mat.emissive(c, 2.0); m.transparent = true; return m; };
     const mIn = arrowMat(C.accent), mDrag = arrowMat(C.stop), mPush = arrowMat(C.accent), mOut = arrowMat(C.accent), mBack = arrowMat(C.accent);
     const aIn = P.arrow(mIn, { shaft: 0.01, head: 0.03, headLength: 0.065 }); scene.add(aIn);
