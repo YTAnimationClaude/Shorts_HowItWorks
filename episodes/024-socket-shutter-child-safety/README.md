@@ -59,4 +59,11 @@ SHUTTER, SPRING, SLOPE, FORK, STOP.
 | loop | wide (whip) | The plug comes back toward the holes; the housing turns solid -> frame 0 |
 
 ## QA record
-(filled in after the final build)
+- Automated checks (final, Tyler, one ElevenLabs take, 509 characters, every line heard word-for-word; take saved on
+  branch `voice/024-socket-shutter-child-safety`): 33.10 s, 177.6 wpm (98 words), -14.2 LUFS / -1.9 dBTP, 39/39 caption
+  cards in sync, loop difference 0.24 (normal step p90 2.94), speech in mix 99 %: ALL AUTOMATED CHECKS PASSED.
+- Free-voice draft (Kokoro) before the take: 32.30 s, 182 wpm, all checks passed.
+- Fact review: none (owner's automatic flow, 2026-12-05).
+- Frames looked at: stills while building (one fix round: wider close-ups, the fork shot from higher up so its tines
+  show, a yellow "aside" arrow and a FORK label), the draft's and the final's contact sheets, and the thumbnail
+  (2026-12-19). Known small flaw: the faceplate shows faint seams where its pieces meet in the face view.
