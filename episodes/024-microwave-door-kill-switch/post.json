@@ -1,0 +1,11 @@
+{
+  "title": "Your microwave door is a kill switch",
+  "description": "Two hooks on a microwave door press hidden switches when it shuts. Opening it lifts the hooks first, so the power is cut before the door moves, and if a switch ever sticks, a third switch blows the fuse on purpose.",
+  "hashtags": ["#howitworks", "#engineering", "#microwave"],
+  "sources": [
+    "US FDA, 21 CFR 1030.10, Performance standard for microwave and radio frequency emitting products: at least two operational safety interlocks (one concealed) must stop microwave generation when the door is opened, and a monitoring system must make the oven inoperative if an interlock fails - https://www.ecfr.gov/current/title-21/chapter-I/subchapter-J/part-1030",
+    "Microwave oven service manuals (e.g. Panasonic and Samsung countertop ovens), 'door interlock system': the door's latch hooks operate the primary and secondary interlock switches; opening the door releases them before the latch frees the door; the monitor switch closes when the door opens and, if the primary switch's contacts have welded, short-circuits the line so the fuse blows - https://en.wikipedia.org/wiki/Microwave_oven"
+  ],
+  "pinned_comment": "Sources: FDA 21 CFR 1030.10 (microwave oven performance standard: two interlocks and a monitor); microwave oven service manuals (door interlock and monitor switch). Simplified: real latches differ by maker (often a lever between the hooks and the switches, and a release button instead of a pull handle), the motion is slowed and exaggerated, the wiring is drawn as a simple loop, and the short that blows the fuse is drawn as one bright path. The monitor switch only matters when another switch has failed: the oven is then dead until it is repaired.",
+  "thumbnail": { "cue": "hook:hooks", "offset": 0.35 }
+}

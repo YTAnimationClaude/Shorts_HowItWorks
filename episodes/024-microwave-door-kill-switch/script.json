@@ -1,0 +1,19 @@
+{
+  "id": "024-microwave-door-kill-switch",
+  "title": "Your microwave door is a kill switch",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "Those two hooks on your microwave door are secret kill switches.", "emph": { "kill switches": "accent" } },
+    { "id": "part",    "text": "Shut the door, and they slide into slots beside it.", "emph": { "slots": "accent" } },
+    { "id": "press",   "text": "Inside, each hook pushes a hidden switch closed. Only then can power flow.", "emph": { "hook": "cold", "switch": "hot", "power": "accent" } },
+    { "id": "problem", "text": "If the door opened while it ran, microwaves would pour out onto you.", "emph": { "pour out": "stop" } },
+    { "id": "lift",    "text": "So the moment you open it, the hooks lift first.", "emph": { "hooks": "cold", "first": "accent" } },
+    { "id": "cut",     "text": "They let go of the switches, and the power is cut.", "emph": { "switches": "hot", "cut": "stop" } },
+    { "id": "payoff",  "text": "It's off before the door even opens.", "emph": { "before": "go" } },
+    { "id": "twist",   "text": "And if a switch ever sticks shut, a third one blows the fuse on purpose.", "emph": { "sticks shut": "stop", "fuse": "air", "on purpose": "accent" } },
+    { "id": "loop",    "text": "So every time you grab your food,", "gap_after": 0.0 }
+  ]
+}
