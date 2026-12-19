@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "Those two hooks on your microwave door are secret kill switches.",
+  "heard": "Those two hooks on your microwave door are secret kill switches.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Shut the door, and they slide into slots beside it.",
+  "heard": "Shut the door, and they slide into slots beside it.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "press",
+  "script": "Inside, each hook pushes a hidden switch closed. Only then can power flow.",
+  "heard": "Inside, each hook pushes a hidden switch closed. Only then can power flow.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "If the door opened while it ran, microwaves would pour out onto you.",
+  "heard": "If the door opened while it ran, microwaves would pour out onto you.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "lift",
+  "script": "So the moment you open it, the hooks lift first.",
+  "heard": "So the moment you open it, the hooks lift first.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "cut",
+  "script": "They let go of the switches, and the power is cut.",
+  "heard": "They let go of the switches, and the power is cut.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "It's off before the door even opens.",
+  "heard": "It's off before the door even opens.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "And if a switch ever sticks shut, a third one blows the fuse on purpose.",
+  "heard": "And if a switch ever sticks shut, a third one blows the fuse on purpose.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So every time you grab your food,",
+  "heard": "So every time you grab your food,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
