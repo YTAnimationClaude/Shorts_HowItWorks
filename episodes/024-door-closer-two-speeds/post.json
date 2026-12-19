@@ -1,0 +1,11 @@
+{
+  "title": "That door box is guarding your fingers",
+  "description": "The box above a heavy door has no motor: opening the door squeezes a spring, and the spring can only shut it by pushing oil through a tiny hole, so the door swings slowly. Near the end that hole is covered and the oil takes a looser one, so the door speeds up and latches.",
+  "hashtags": ["#howitworks", "#engineering", "#doorcloser"],
+  "sources": [
+    "Wikipedia, \"Door closer\" (a door closer is a mechanical device that closes a door after it is opened; a spring is compressed when the door is opened and closes it, and hydraulic oil forced through valves damps the closing; most have adjustable valves that set the closing speed over most of the swing and a separate latch speed for the last few degrees) - https://en.wikipedia.org/wiki/Door_closer",
+    "LCN / Allegion and dormakaba door closer installation instructions (rack-and-pinion closers: the arm turns a pinion that drives a rack piston and compresses the spring; on closing, oil displaced by the piston flows through the sweep-speed valve for most of the swing and through the latch-speed valve over the final 5 to 15 degrees; the latch speed is usually set a little faster so the door overcomes the latch) - https://www.allegion.com"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"Door closer\"; LCN and dormakaba closer installation instructions. Simplified: the speed of each stage is set by a small adjusting screw (a needle valve) on each oil passage; the video draws that as the size of each hole. The pinion's shaft really points down to the arm; the close-up draws the gear turned toward you. During the slow swing a little oil can also pass the latch valve in some designs, and the piston covering the first hole takes a moment, drawn slowed down. Real closers can also have a backcheck and delayed-action valves.",
+  "thumbnail": { "cue": "oil:tiny", "offset": 0.4 }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "024-door-closer-two-speeds",
+  "title": "That door box is guarding your fingers",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.25,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "That box above heavy doors is guarding your fingers.", "emph": { "fingers": "accent" } },
+    { "id": "part",    "text": "There's no motor inside. Opening the door squeezes a strong spring.", "emph": { "spring": "cold" } },
+    { "id": "problem", "text": "Let go, and that spring would slam the door like a trap.", "emph": { "slam": "stop" } },
+    { "id": "oil",     "text": "But to push back, the spring has to shove oil through a tiny hole.", "emph": { "oil": "hot", "tiny hole": "accent" } },
+    { "id": "slow",    "text": "The oil can only trickle, so the door swings shut slowly.", "emph": { "slowly": "go" } },
+    { "id": "switch",  "text": "Near the end, that hole gets covered, and the oil takes a second one.", "emph": { "covered": "stop", "second one": "accent" } },
+    { "id": "payoff",  "text": "It's looser. The door speeds up and clicks shut.", "emph": { "clicks shut": "go" } },
+    { "id": "twist",   "text": "Too slow at the end, and the door would never quite lock.", "emph": { "never": "stop" } },
+    { "id": "loop",    "text": "So every time a heavy door shuts behind you,", "gap_after": 0.0 }
+  ]
+}
