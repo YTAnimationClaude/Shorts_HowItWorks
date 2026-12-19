@@ -351,7 +351,7 @@ export default {
         if (t >= T.problem && t < T.oil) { ghost = window01(t, tLet, tTrap + 0.6, 0.25, 0.4); gth = ghostSlam(t); }
         if (t >= T.twist && t < T.loop) { ghost = 1; gth = ghostCreep(t); }
         ghostG.visible = ghost > 0.01; ghostG.rotation.y = gth * DEG;
-        ghostMat.uniforms.uOpacity.value = (t >= T.twist ? 0.15 : 0.1) * ghost; ghostMat.uniforms.uRim.value = 0.7 * ghost;
+        ghostMat.uniforms.uOpacity.value = (t >= T.twist ? 0.07 : 0.1) * ghost; ghostMat.uniforms.uRim.value = 0.7 * ghost;
         // the real door fades back while the twist's ghost shows the stalled finish
         // the twist is its own shot (whip-pans in and out): the real door is swapped for the red one that stalls short
         const twistShot = t >= T.twist && t < T.loop;
