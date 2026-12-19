@@ -37,6 +37,12 @@ known.
 | loop | top (whip) | Back to frame 0; the glass turns solid |
 
 ## QA record
-- Automated checks: (pending)
+- Automated checks (final, Tyler, one ElevenLabs take, 553 characters, every line heard word-for-word): the take came
+  out at 36.93 s with 0.35 s line gaps, over the 36 s limit, so the same take was re-spaced (line gaps 0.35 -> 0.20 s,
+  no new synthesis; the raw take is on branch `voice/024-trackpad-fake-click`). 35.73 s, 164.6 wpm (98 words),
+  -14.2 LUFS / -1.8 dBTP, 47/47 caption cards in sync, loop difference 0.25 (normal step p90 1.86), speech in mix 99 %:
+  ALL AUTOMATED CHECKS PASSED.
 - Fact review: none (owner's automatic flow, 2026-12-05).
-- Frames looked at: (pending)
+- Frames looked at: stills of the free-voice timings (one fix round: the electromagnet turned so its orange coil reads
+  from the front and from above, a larger sideways jolt), the QA contact sheets of the draft and of the final, and the
+  thumbnail (2026-12-19). Known: at 35.7 s it is longer than the 30-33 s aim (Tyler read this script slowly).

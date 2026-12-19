@@ -1,0 +1,13 @@
+{
+  "approved": true,
+  "publish_at": "2026-12-22 02:00",
+  "youtube": {
+    "title": "Your MacBook trackpad fakes every click",
+    "description": "A MacBook's Force Touch trackpad has no button under the glass. Force sensors measure how hard you press, and past a set force an electromagnet jolts the pad sideways for an instant. Your fingertip reads that jolt as a click; switch the laptop off and it does not click at all.\n\n#howitworks #engineering #macbook",
+    "tags": [],
+    "category_id": "28",
+    "made_for_kids": false,
+    "synthetic_media": false,
+    "thumbnail": "thumbnail.jpg"
+  }
+}
