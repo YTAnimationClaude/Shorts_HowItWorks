@@ -25,11 +25,11 @@ export default {
     const TOP = YP + PT;                    // top of the glass
     const SX = 1.22, SZ = 0.72;             // sensor positions (+-SX, +-SZ)
     const PRESS = [0.55, 0.38];             // where the finger presses (pad-local x, z)
-    const JOLT = 0.1;                       // the sideways jolt (drawn far larger than the real one)
+    const JOLT = 0.14;                      // the sideways jolt (drawn far larger than the real one)
     const DIP = 0.014;                      // how far the pad sinks at full force (barely)
     const FT = 0.7;                         // force threshold
     // the electromagnet: core and coil fixed on the base, steel armature hanging from the pad
-    const CORE = { x0: 0.16, x1: 0.74, y0: 0.15, y1: 0.31, z0: -0.33, z1: -0.09 };
+    const CORE = { x0: 0.2, x1: 0.74, y0: 0.15, y1: 0.31, z0: -0.33, z1: -0.09 };
     const ARM = { x0: -0.08, x1: 0.04, y0: 0.1, y1: YP, z0: -0.4, z1: -0.02 };
 
     // ------------------------------------------------------------------ timeline (all from narration cues)
