@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "That rubber ring where the escalator handrail vanishes is watching your fingers.",
+  "heard": "That rubber ring where the escalator handrail vanishes is watching your fingers.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Your handrail is one giant rubber loop, and it dives back inside right here.",
+  "heard": "Your handrail is one giant rubber loop, and it dives back inside right here.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "Anything riding on it gets dragged toward that hole: a glove, a sleeve, a finger.",
+  "heard": "Anything riding on it gets dragged toward that hole, a glove, a sleeve, a finger.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "float",
+  "script": "So the rubber ring isn't fixed. It floats on springs.",
+  "heard": "So the rubber ring isn't fixed. It floats on springs.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "shove",
+  "script": "When something jams in it, the pull shoves the ring inward.",
+  "heard": "When something jams in it, the pull shoves the ring inward.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "switch",
+  "script": "That push presses a hidden switch.",
+  "heard": "That push presses a hidden switch.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Power cuts, and the whole escalator stops dead.",
+  "heard": "Power cuts, and the whole escalator stops dead.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "That ring is a button, and only a trapped finger is meant to press it.",
+  "heard": "That ring is a button, and only a trapped finger is meant to press it.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So the next time you reach the top,",
+  "heard": "So the next time you reach the top,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
