@@ -1,0 +1,20 @@
+{
+  "id": "024-socket-shutter-child-safety",
+  "title": "Your wall socket only unlocks for plugs",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.25,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",   "text": "Those holes in your wall socket only unlock for a plug.", "emph": { "unlock": "accent" } },
+    { "id": "part",   "text": "Behind them, newer sockets hide a plastic shutter that blocks both holes.", "emph": { "shutter": "cold" } },
+    { "id": "shut",   "text": "It stays pushed shut, so nothing can reach the power inside.", "emph": { "shut": "stop" } },
+    { "id": "slope",  "text": "Under each hole, the shutter has a slope.", "emph": { "slope": "accent" } },
+    { "id": "push",   "text": "Push a plug in, and its two prongs hit both slopes at once.", "emph": { "at once": "accent" } },
+    { "id": "slide",  "text": "Together they shove the whole shutter aside, and both holes open.", "emph": { "open": "go" } },
+    { "id": "payoff", "text": "Now the prongs reach the power.", "emph": { "power": "go" } },
+    { "id": "fork",   "text": "Push a fork into one hole, and only one slope gets pushed.", "emph": { "one slope": "stop" } },
+    { "id": "jam",    "text": "The shutter tips over and jams.", "emph": { "jams": "stop" } },
+    { "id": "loop",   "text": "So whatever else you try to push in,", "gap_after": 0.0 }
+  ]
+}

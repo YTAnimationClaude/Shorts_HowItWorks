@@ -1,0 +1,11 @@
+{
+  "title": "Your wall socket only unlocks for plugs",
+  "description": "Newer wall sockets hide a spring-loaded plastic shutter behind the holes. A plug's two prongs press its two slopes at the same moment and slide it aside; a fork or key in one hole pushes only one slope, so the shutter tips and jams.",
+  "hashtags": ["#howitworks", "#engineering", "#safety"],
+  "sources": [
+    "Wikipedia, \"AC power plugs and sockets\" (tamper-resistant receptacles: shutters over the slots open only when both prongs are inserted at the same time; required in new US homes by the National Electrical Code since 2008; shuttered sockets are standard in the UK) - https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets",
+    "NFPA / Electrical Safety Foundation International, tamper-resistant receptacle guidance (spring-loaded shutters close off the contact openings; equal pressure applied to both shutters at once, as by a plug, opens them; an object pushed into one slot does not) - https://www.esfi.org"
+  ],
+  "pinned_comment": "Sources: Wikipedia \"AC power plugs and sockets\"; ESFI / NFPA guidance on tamper-resistant receptacles. Simplified: the socket is drawn much larger and simpler, with the holes one above the other; real shutters differ by maker (some use two shutter halves, UK sockets open theirs with the earth pin), and the stop that catches a tipped shutter is drawn as one plain block. Never push anything but a plug into a socket.",
+  "thumbnail": { "cue": "fork:hole", "offset": 0.2 }
+}
