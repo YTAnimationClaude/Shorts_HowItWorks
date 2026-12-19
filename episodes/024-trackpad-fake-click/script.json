@@ -3,7 +3,7 @@
   "title": "Your MacBook trackpad fakes every click",
   "voice": "am_michael",
   "speed": 1.0,
-  "gap": 0.35,
+  "gap": 0.2,
   "tail": 0.0,
   "lines": [
     { "id": "hook",    "text": "That glass trackpad on your MacBook is faking every single click.", "emph": { "faking": "accent" } },
