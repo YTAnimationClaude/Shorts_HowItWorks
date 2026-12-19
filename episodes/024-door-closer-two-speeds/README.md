@@ -61,4 +61,8 @@ Named parts in the narration: spring, oil, hole. Labels: SPRING, OIL, TINY HOLE,
 | loop | the door (whip) | The door is pushed open again toward frame 0; the closer's front turns solid; hook card back for the last frames |
 
 ## QA record
-(filled in after the final build)
+Final build 2026-12-19, ElevenLabs Tyler (one take, 516 characters; every line heard word-for-word), rebuilt `--from sounds`:
+ALL AUTOMATED CHECKS PASSED — 32.37 s, 101 words, 187 wpm, -14.4 LUFS / -1.8 dBTP, longest still stretch 0.00 s, loop
+difference 0.22 (p90 step 2.81), 42/42 caption cards in sync, captions inside the safe zone, speech in mix 100%.
+Contact sheets looked at by the worker (draft and final): one fix round (the twist's red door made fainter). Not done (owner's
+automatic flow): independent reviewer, fact-check.
