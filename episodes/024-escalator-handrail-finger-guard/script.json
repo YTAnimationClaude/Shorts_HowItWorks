@@ -1,0 +1,55 @@
+{
+  "id": "024-escalator-handrail-finger-guard",
+  "title": "This escalator ring is watching you",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "That rubber ring where the escalator handrail vanishes is watching your fingers.",
+      "emph": { "watching": "accent" }
+    },
+    {
+      "id": "part",
+      "text": "Your handrail is one giant rubber loop, and it dives back inside right here.",
+      "emph": { "handrail": "hot", "loop": "hot" }
+    },
+    {
+      "id": "problem",
+      "text": "Anything riding on it gets dragged toward that hole: a glove, a sleeve, a finger.",
+      "emph": { "dragged": "stop", "finger": "stop" }
+    },
+    {
+      "id": "float",
+      "text": "So the rubber ring isn't fixed. It floats on springs.",
+      "emph": { "rubber ring": "cold", "springs": "accent" }
+    },
+    {
+      "id": "shove",
+      "text": "When something jams in it, the pull shoves the ring inward.",
+      "emph": { "jams": "stop", "inward": "accent" }
+    },
+    {
+      "id": "switch",
+      "text": "That push presses a hidden switch.",
+      "emph": { "switch": "air" }
+    },
+    {
+      "id": "payoff",
+      "text": "Power cuts, and the whole escalator stops dead.",
+      "emph": { "stops dead": "stop" }
+    },
+    {
+      "id": "twist",
+      "text": "That ring is a button, and only a trapped finger is meant to press it.",
+      "emph": { "button": "accent", "trapped finger": "stop" }
+    },
+    {
+      "id": "loop",
+      "text": "So the next time you reach the top,",
+      "gap_after": 0.0
+    }
+  ]
+}

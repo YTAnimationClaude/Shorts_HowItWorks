@@ -1,0 +1,11 @@
+{
+  "title": "This escalator ring is watching you",
+  "description": "Where an escalator's handrail dives back inside, it passes through a rubber ring that floats on springs. If anything is dragged into it, the ring is pushed in, presses a safety switch, and the whole escalator stops.",
+  "hashtags": ["#howitworks", "#engineering", "#escalator"],
+  "sources": [
+    "ASME A17.1 / CSA B44, Safety Code for Elevators and Escalators, section 6.1 (escalators): handrail guards where the handrail enters the newel, with a handrail entry device that removes power from the driving machine and applies the brake when an object is caught at the entry",
+    "EN 115-1, Safety of escalators and moving walks: at the handrail inlet into the newel, a guard to prevent fingers and hands being trapped, and a safety device that stops the escalator when something is drawn into the inlet — https://en.wikipedia.org/wiki/Escalator"
+  ],
+  "pinned_comment": "Sources: ASME A17.1 / CSA B44 (escalator section, handrail entry device); EN 115-1 (safety of escalators, handrail inlet guard and safety device). Simplified: the ring's travel is exaggerated so it can be seen (real guards move a few millimeters before the switch opens); designs differ by maker (a brush collar, a rubber boot or a hinged flap, some with a switch on each side); the handrail's real cross-section is a flat C shape, drawn here as a flat belt; the switch opens the safety circuit, which cuts the motor and sets the brake.",
+  "thumbnail": { "cue": "part:inside", "offset": 0.35 }
+}
