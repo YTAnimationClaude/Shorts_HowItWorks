@@ -58,3 +58,13 @@ ANVIL, LEGS, GROOVES, SECOND PAIR.
 | loop | the whole stapler (whip) | The head closes again; the shell turns solid -> frame 0 |
 
 ## QA record
+- Automated checks (final, Tyler, one ElevenLabs take, 542 characters, every line heard word-for-word): 33.73 s, 174.3 wpm
+  (98 words), -14.4 LUFS / -1.9 dBTP, 43/43 caption cards in sync, loop difference 0.30 (normal step p90 4.56), captions
+  safe, speech in mix 100 %: ALL AUTOMATED CHECKS PASSED. The free-voice draft (34.70 s, 169.5 wpm) passed the same checks
+  first. The raw take is on branch `voice/024-stapler-anvil-pinning`.
+- Fact review: none (owner's automatic flow, 2026-12-05).
+- Frames looked at: stills of the free-voice timings (one fix round: the cross-section shots pushed in closer, the head
+  leaves the frame for the pull-out so the staple no longer seems to go back into it, the sheets shown alone and fanning
+  earlier in the twist, the driver's cut face darkened), a contact sheet of the draft, contact sheets 3 and 4 of the final
+  and the thumbnail (2026-12-19).
+- Posting: 2026-12-21 20:00 Europe/Berlin (next free slot).
