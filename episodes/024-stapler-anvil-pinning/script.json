@@ -1,0 +1,19 @@
+{
+  "id": "024-stapler-anvil-pinning",
+  "title": "Your stapler is hiding a secret setting",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.3,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "That metal plate under your stapler is hiding a secret setting.", "emph": { "secret": "accent" } },
+    { "id": "part",    "text": "It's called the anvil. Press down, and the staple's two legs punch through your paper.", "emph": { "anvil": "cold", "two legs": "hot" } },
+    { "id": "grooves", "text": "Then they slam into two curved grooves in the anvil.", "emph": { "curved grooves": "accent" } },
+    { "id": "inward",  "text": "Each groove bends its leg inward, so the legs lock flat under the paper.", "emph": { "inward": "accent", "lock flat": "accent" } },
+    { "id": "spin",    "text": "Now twist the anvil halfway around.", "emph": { "twist": "accent" } },
+    { "id": "outward", "text": "A second pair of grooves slides under, and the legs curl outward instead.", "emph": { "second pair": "accent", "outward": "go" } },
+    { "id": "payoff",  "text": "The staple still holds, but it pulls straight out by hand.", "emph": { "pulls straight out": "go" } },
+    { "id": "twist",   "text": "No staple remover, no torn corners, for pages you'll split up later.", "emph": { "no torn corners": "go" } },
+    { "id": "loop",    "text": "So before you staple anything else,", "gap_after": 0.0 }
+  ]
+}
