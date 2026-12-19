@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "Those holes in your wall socket only unlock for a plug.",
+  "heard": "Those holes in your wall socket only unlock for a plug.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Behind them, newer sockets hide a plastic shutter that blocks both holes.",
+  "heard": "Behind them, newer sockets hide a plastic shutter that blocks both holes.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "shut",
+  "script": "It stays pushed shut, so nothing can reach the power inside.",
+  "heard": "It stays pushed shut, so nothing can reach the power inside.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "slope",
+  "script": "Under each hole, the shutter has a slope.",
+  "heard": "Under each hole, the shutter has a slope.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "push",
+  "script": "Push a plug in, and its two prongs hit both slopes at once.",
+  "heard": "Push a plug in, and its two prongs hit both slopes at once.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "slide",
+  "script": "Together they shove the whole shutter aside, and both holes open.",
+  "heard": "Together they shove the whole shutter aside, and both holes open.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Now the prongs reach the power.",
+  "heard": "Now the prongs reach the power.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "fork",
+  "script": "Push a fork into one hole, and only one slope gets pushed.",
+  "heard": "Push a fork into one hole, and only one slope gets pushed.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "jam",
+  "script": "The shutter tips over and jams.",
+  "heard": "The shutter tips over and jams.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So whatever else you try to push in,",
+  "heard": "so whatever else you try to push in,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

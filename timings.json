@@ -1,0 +1,728 @@
+{
+ "episode": "024-socket-shutter-child-safety",
+ "fps": 30,
+ "frames": 993,
+ "duration": 33.1,
+ "words": 98,
+ "wpm": 177.6,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.15,
+  "hook:those": 0.0,
+  "hook:holes": 0.18,
+  "hook:in": 0.42,
+  "hook:your": 0.62,
+  "hook:wall": 0.76,
+  "hook:socket": 0.98,
+  "hook:only": 1.34,
+  "hook:unlock": 1.96,
+  "hook:for": 2.4,
+  "hook:a": 2.7,
+  "hook:plug": 2.86,
+  "part": 3.4,
+  "part.end": 8.47,
+  "part:behind": 3.4,
+  "part:them": 3.68,
+  "part:newer": 4.4,
+  "part:sockets": 4.72,
+  "part:hide": 5.22,
+  "part:a": 5.54,
+  "part:plastic": 5.76,
+  "part:shutter": 6.14,
+  "part:that": 6.56,
+  "part:blocks": 7.14,
+  "part:both": 7.54,
+  "part:holes": 7.92,
+  "shut": 8.72,
+  "shut.end": 12.59,
+  "shut:it": 8.72,
+  "shut:stays": 8.84,
+  "shut:pushed": 9.16,
+  "shut:shut": 9.64,
+  "shut:so": 10.54,
+  "shut:nothing": 10.82,
+  "shut:can": 11.08,
+  "shut:reach": 11.3,
+  "shut:the": 11.48,
+  "shut:power": 11.72,
+  "shut:inside": 12.0,
+  "slope": 12.84,
+  "slope.end": 14.74,
+  "slope:under": 12.84,
+  "slope:each": 13.04,
+  "slope:hole": 13.26,
+  "slope:the": 13.7,
+  "slope:shutter": 13.78,
+  "slope:has": 14.02,
+  "slope:a": 14.24,
+  "slope:slope": 14.38,
+  "push": 14.99,
+  "push.end": 18.62,
+  "push:push": 14.99,
+  "push:a": 15.17,
+  "push:plug": 15.31,
+  "push:in": 15.51,
+  "push:and": 16.07,
+  "push:its": 16.27,
+  "push:two": 16.41,
+  "push:prongs": 16.67,
+  "push:hit": 17.15,
+  "push:both": 17.39,
+  "push:slopes": 17.69,
+  "push:at": 18.03,
+  "push:once": 18.21,
+  "slide": 18.87,
+  "slide.end": 22.97,
+  "slide:together": 18.87,
+  "slide:they": 19.23,
+  "slide:shove": 19.55,
+  "slide:the": 19.89,
+  "slide:whole": 20.17,
+  "slide:shutter": 20.51,
+  "slide:aside": 20.87,
+  "slide:and": 21.75,
+  "slide:both": 21.97,
+  "slide:holes": 22.21,
+  "slide:open": 22.55,
+  "payoff": 23.22,
+  "payoff.end": 24.85,
+  "payoff:now": 23.22,
+  "payoff:the": 23.46,
+  "payoff:prongs": 23.66,
+  "payoff:reach": 24.06,
+  "payoff:the#2": 24.3,
+  "payoff:power": 24.54,
+  "fork": 25.1,
+  "fork.end": 28.99,
+  "fork:push": 25.1,
+  "fork:a": 25.28,
+  "fork:fork": 25.42,
+  "fork:into": 25.78,
+  "fork:one": 26.1,
+  "fork:hole": 26.38,
+  "fork:and": 27.1,
+  "fork:only": 27.24,
+  "fork:one#2": 27.48,
+  "fork:slope": 27.88,
+  "fork:gets": 28.28,
+  "fork:pushed": 28.54,
+  "jam": 29.24,
+  "jam.end": 30.91,
+  "jam:the": 29.24,
+  "jam:shutter": 29.36,
+  "jam:tips": 29.62,
+  "jam:over": 29.92,
+  "jam:and": 30.28,
+  "jam:jams": 30.56,
+  "loop": 31.16,
+  "loop.end": 33.1,
+  "loop:so": 31.16,
+  "loop:whatever": 31.38,
+  "loop:else": 31.74,
+  "loop:you": 32.02,
+  "loop:try": 32.2,
+  "loop:to": 32.38,
+  "loop:push": 32.52,
+  "loop:in": 32.72
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Those holes in your wall socket only unlock for a plug.",
+   "start": 0.0,
+   "end": 3.15,
+   "words": [
+    {
+     "text": "Those",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "text": "holes",
+     "start": 0.18,
+     "end": 0.42
+    },
+    {
+     "text": "in",
+     "start": 0.42,
+     "end": 0.62
+    },
+    {
+     "text": "your",
+     "start": 0.62,
+     "end": 0.76
+    },
+    {
+     "text": "wall",
+     "start": 0.76,
+     "end": 0.98
+    },
+    {
+     "text": "socket",
+     "start": 0.98,
+     "end": 1.34
+    },
+    {
+     "text": "only",
+     "start": 1.34,
+     "end": 1.96
+    },
+    {
+     "text": "unlock",
+     "start": 1.96,
+     "end": 2.4
+    },
+    {
+     "text": "for",
+     "start": 2.4,
+     "end": 2.7
+    },
+    {
+     "text": "a",
+     "start": 2.7,
+     "end": 2.86
+    },
+    {
+     "text": "plug.",
+     "start": 2.86,
+     "end": 3.04
+    }
+   ],
+   "emph": {
+    "unlock": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Behind them, newer sockets hide a plastic shutter that blocks both holes.",
+   "start": 3.4,
+   "end": 8.47,
+   "words": [
+    {
+     "text": "Behind",
+     "start": 3.4,
+     "end": 3.68
+    },
+    {
+     "text": "them,",
+     "start": 3.68,
+     "end": 3.98
+    },
+    {
+     "text": "newer",
+     "start": 4.4,
+     "end": 4.72
+    },
+    {
+     "text": "sockets",
+     "start": 4.72,
+     "end": 5.22
+    },
+    {
+     "text": "hide",
+     "start": 5.22,
+     "end": 5.54
+    },
+    {
+     "text": "a",
+     "start": 5.54,
+     "end": 5.76
+    },
+    {
+     "text": "plastic",
+     "start": 5.76,
+     "end": 6.14
+    },
+    {
+     "text": "shutter",
+     "start": 6.14,
+     "end": 6.56
+    },
+    {
+     "text": "that",
+     "start": 6.56,
+     "end": 7.14
+    },
+    {
+     "text": "blocks",
+     "start": 7.14,
+     "end": 7.54
+    },
+    {
+     "text": "both",
+     "start": 7.54,
+     "end": 7.92
+    },
+    {
+     "text": "holes.",
+     "start": 7.92,
+     "end": 8.28
+    }
+   ],
+   "emph": {
+    "shutter": "cold"
+   }
+  },
+  {
+   "id": "shut",
+   "text": "It stays pushed shut, so nothing can reach the power inside.",
+   "start": 8.72,
+   "end": 12.59,
+   "words": [
+    {
+     "text": "It",
+     "start": 8.72,
+     "end": 8.84
+    },
+    {
+     "text": "stays",
+     "start": 8.84,
+     "end": 9.16
+    },
+    {
+     "text": "pushed",
+     "start": 9.16,
+     "end": 9.64
+    },
+    {
+     "text": "shut,",
+     "start": 9.64,
+     "end": 10.06
+    },
+    {
+     "text": "so",
+     "start": 10.54,
+     "end": 10.82
+    },
+    {
+     "text": "nothing",
+     "start": 10.82,
+     "end": 11.08
+    },
+    {
+     "text": "can",
+     "start": 11.08,
+     "end": 11.3
+    },
+    {
+     "text": "reach",
+     "start": 11.3,
+     "end": 11.48
+    },
+    {
+     "text": "the",
+     "start": 11.48,
+     "end": 11.72
+    },
+    {
+     "text": "power",
+     "start": 11.72,
+     "end": 12.0
+    },
+    {
+     "text": "inside.",
+     "start": 12.0,
+     "end": 12.44
+    }
+   ],
+   "emph": {
+    "shut": "stop"
+   }
+  },
+  {
+   "id": "slope",
+   "text": "Under each hole, the shutter has a slope.",
+   "start": 12.84,
+   "end": 14.74,
+   "words": [
+    {
+     "text": "Under",
+     "start": 12.84,
+     "end": 13.04
+    },
+    {
+     "text": "each",
+     "start": 13.04,
+     "end": 13.26
+    },
+    {
+     "text": "hole,",
+     "start": 13.26,
+     "end": 13.54
+    },
+    {
+     "text": "the",
+     "start": 13.7,
+     "end": 13.78
+    },
+    {
+     "text": "shutter",
+     "start": 13.78,
+     "end": 14.02
+    },
+    {
+     "text": "has",
+     "start": 14.02,
+     "end": 14.24
+    },
+    {
+     "text": "a",
+     "start": 14.24,
+     "end": 14.38
+    },
+    {
+     "text": "slope.",
+     "start": 14.38,
+     "end": 14.66
+    }
+   ],
+   "emph": {
+    "slope": "accent"
+   }
+  },
+  {
+   "id": "push",
+   "text": "Push a plug in, and its two prongs hit both slopes at once.",
+   "start": 14.99,
+   "end": 18.62,
+   "words": [
+    {
+     "text": "Push",
+     "start": 14.99,
+     "end": 15.17
+    },
+    {
+     "text": "a",
+     "start": 15.17,
+     "end": 15.31
+    },
+    {
+     "text": "plug",
+     "start": 15.31,
+     "end": 15.51
+    },
+    {
+     "text": "in,",
+     "start": 15.51,
+     "end": 15.83
+    },
+    {
+     "text": "and",
+     "start": 16.07,
+     "end": 16.27
+    },
+    {
+     "text": "its",
+     "start": 16.27,
+     "end": 16.41
+    },
+    {
+     "text": "two",
+     "start": 16.41,
+     "end": 16.67
+    },
+    {
+     "text": "prongs",
+     "start": 16.67,
+     "end": 17.15
+    },
+    {
+     "text": "hit",
+     "start": 17.15,
+     "end": 17.39
+    },
+    {
+     "text": "both",
+     "start": 17.39,
+     "end": 17.69
+    },
+    {
+     "text": "slopes",
+     "start": 17.69,
+     "end": 18.03
+    },
+    {
+     "text": "at",
+     "start": 18.03,
+     "end": 18.21
+    },
+    {
+     "text": "once.",
+     "start": 18.21,
+     "end": 18.47
+    }
+   ],
+   "emph": {
+    "at once": "accent"
+   }
+  },
+  {
+   "id": "slide",
+   "text": "Together they shove the whole shutter aside, and both holes open.",
+   "start": 18.87,
+   "end": 22.97,
+   "words": [
+    {
+     "text": "Together",
+     "start": 18.87,
+     "end": 19.23
+    },
+    {
+     "text": "they",
+     "start": 19.23,
+     "end": 19.55
+    },
+    {
+     "text": "shove",
+     "start": 19.55,
+     "end": 19.89
+    },
+    {
+     "text": "the",
+     "start": 19.89,
+     "end": 20.17
+    },
+    {
+     "text": "whole",
+     "start": 20.17,
+     "end": 20.51
+    },
+    {
+     "text": "shutter",
+     "start": 20.51,
+     "end": 20.87
+    },
+    {
+     "text": "aside,",
+     "start": 20.87,
+     "end": 21.31
+    },
+    {
+     "text": "and",
+     "start": 21.75,
+     "end": 21.97
+    },
+    {
+     "text": "both",
+     "start": 21.97,
+     "end": 22.21
+    },
+    {
+     "text": "holes",
+     "start": 22.21,
+     "end": 22.55
+    },
+    {
+     "text": "open.",
+     "start": 22.55,
+     "end": 22.89
+    }
+   ],
+   "emph": {
+    "open": "go"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Now the prongs reach the power.",
+   "start": 23.22,
+   "end": 24.85,
+   "words": [
+    {
+     "text": "Now",
+     "start": 23.22,
+     "end": 23.46
+    },
+    {
+     "text": "the",
+     "start": 23.46,
+     "end": 23.66
+    },
+    {
+     "text": "prongs",
+     "start": 23.66,
+     "end": 24.06
+    },
+    {
+     "text": "reach",
+     "start": 24.06,
+     "end": 24.3
+    },
+    {
+     "text": "the",
+     "start": 24.3,
+     "end": 24.54
+    },
+    {
+     "text": "power.",
+     "start": 24.54,
+     "end": 24.74
+    }
+   ],
+   "emph": {
+    "power": "go"
+   }
+  },
+  {
+   "id": "fork",
+   "text": "Push a fork into one hole, and only one slope gets pushed.",
+   "start": 25.1,
+   "end": 28.99,
+   "words": [
+    {
+     "text": "Push",
+     "start": 25.1,
+     "end": 25.28
+    },
+    {
+     "text": "a",
+     "start": 25.28,
+     "end": 25.42
+    },
+    {
+     "text": "fork",
+     "start": 25.42,
+     "end": 25.78
+    },
+    {
+     "text": "into",
+     "start": 25.78,
+     "end": 26.1
+    },
+    {
+     "text": "one",
+     "start": 26.1,
+     "end": 26.38
+    },
+    {
+     "text": "hole,",
+     "start": 26.38,
+     "end": 26.72
+    },
+    {
+     "text": "and",
+     "start": 27.1,
+     "end": 27.24
+    },
+    {
+     "text": "only",
+     "start": 27.24,
+     "end": 27.48
+    },
+    {
+     "text": "one",
+     "start": 27.48,
+     "end": 27.88
+    },
+    {
+     "text": "slope",
+     "start": 27.88,
+     "end": 28.28
+    },
+    {
+     "text": "gets",
+     "start": 28.28,
+     "end": 28.54
+    },
+    {
+     "text": "pushed.",
+     "start": 28.54,
+     "end": 28.84
+    }
+   ],
+   "emph": {
+    "one slope": "stop"
+   }
+  },
+  {
+   "id": "jam",
+   "text": "The shutter tips over and jams.",
+   "start": 29.24,
+   "end": 30.91,
+   "words": [
+    {
+     "text": "The",
+     "start": 29.24,
+     "end": 29.36
+    },
+    {
+     "text": "shutter",
+     "start": 29.36,
+     "end": 29.62
+    },
+    {
+     "text": "tips",
+     "start": 29.62,
+     "end": 29.92
+    },
+    {
+     "text": "over",
+     "start": 29.92,
+     "end": 30.28
+    },
+    {
+     "text": "and",
+     "start": 30.28,
+     "end": 30.56
+    },
+    {
+     "text": "jams.",
+     "start": 30.56,
+     "end": 30.8
+    }
+   ],
+   "emph": {
+    "jams": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So whatever else you try to push in,",
+   "start": 31.16,
+   "end": 33.1,
+   "words": [
+    {
+     "text": "So",
+     "start": 31.16,
+     "end": 31.38
+    },
+    {
+     "text": "whatever",
+     "start": 31.38,
+     "end": 31.74
+    },
+    {
+     "text": "else",
+     "start": 31.74,
+     "end": 32.02
+    },
+    {
+     "text": "you",
+     "start": 32.02,
+     "end": 32.2
+    },
+    {
+     "text": "try",
+     "start": 32.2,
+     "end": 32.38
+    },
+    {
+     "text": "to",
+     "start": 32.38,
+     "end": 32.52
+    },
+    {
+     "text": "push",
+     "start": 32.52,
+     "end": 32.72
+    },
+    {
+     "text": "in,",
+     "start": 32.72,
+     "end": 32.98
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
