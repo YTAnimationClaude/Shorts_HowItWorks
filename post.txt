@@ -1,0 +1,12 @@
+TITLE
+Your MacBook trackpad fakes every click
+
+DESCRIPTION
+A MacBook's Force Touch trackpad has no button under the glass. Force sensors measure how hard you press, and past a set force an electromagnet jolts the pad sideways for an instant. Your fingertip reads that jolt as a click; switch the laptop off and it does not click at all.
+
+Sources: Apple Support, "Use the Force Touch trackpad" / "About the Force Touch trackpad" (force sensors detect how much pressure you apply; the Taptic Engine gives haptic feedback in place of a mechanical click) - https://support.apple.com/en-us/102395; iFixit, MacBook Pro 13" Retina Early 2015 Force Touch trackpad teardown (strain-gauge force sensors at the four corners; the Taptic Engine, an electromagnet with a steel armature, moves the trackpad laterally; it does not click when the laptop is off) - https://www.ifixit.com/Teardown/Retina+Macbook+Pro+13-Inch+Early+2015+Teardown/38300
+
+#howitworks #engineering #macbook
+
+PINNED COMMENT
+Sources: Apple Support, "About the Force Touch trackpad"; iFixit's Early 2015 MacBook Pro teardown. Simplified: the sideways jolt is drawn hundreds of times larger and slowed down (the real movement is a tiny fraction of a millimeter); the parts' shapes and places are simplified; real trackpads also click for a deeper 'force click', and the click you hear comes from the same jolt. Applies to MacBooks with a Force Touch trackpad (2015 and later).
