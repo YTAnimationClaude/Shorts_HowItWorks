@@ -1,0 +1,718 @@
+{
+ "episode": "024-stapler-anvil-pinning",
+ "fps": 30,
+ "frames": 1012,
+ "duration": 33.733333333333334,
+ "words": 98,
+ "wpm": 174.3,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.94,
+  "hook:that": 0.0,
+  "hook:metal": 0.18,
+  "hook:plate": 0.4,
+  "hook:under": 0.68,
+  "hook:your": 0.92,
+  "hook:stapler": 1.08,
+  "hook:is": 1.52,
+  "hook:hiding": 1.76,
+  "hook:a": 2.02,
+  "hook:secret": 2.26,
+  "hook:setting": 2.56,
+  "part": 3.24,
+  "part.end": 8.69,
+  "part:it's": 3.24,
+  "part:called": 3.44,
+  "part:the": 3.7,
+  "part:anvil": 4.04,
+  "part:press": 5.0,
+  "part:down": 5.24,
+  "part:and": 6.26,
+  "part:the#2": 6.32,
+  "part:staple's": 6.48,
+  "part:two": 6.98,
+  "part:legs": 7.16,
+  "part:punch": 7.46,
+  "part:through": 7.86,
+  "part:your": 8.12,
+  "part:paper": 8.26,
+  "grooves": 8.99,
+  "grooves.end": 12.0,
+  "grooves:then": 8.99,
+  "grooves:they": 9.13,
+  "grooves:slam": 9.27,
+  "grooves:into": 9.61,
+  "grooves:two": 9.91,
+  "grooves:curved": 10.25,
+  "grooves:grooves": 10.79,
+  "grooves:in": 11.35,
+  "grooves:the": 11.53,
+  "grooves:anvil": 11.63,
+  "inward": 12.3,
+  "inward.end": 16.72,
+  "inward:each": 12.3,
+  "inward:groove": 12.5,
+  "inward:bends": 12.78,
+  "inward:its": 13.14,
+  "inward:leg": 13.42,
+  "inward:inward": 13.7,
+  "inward:so": 14.46,
+  "inward:the": 14.66,
+  "inward:legs": 14.8,
+  "inward:lock": 15.04,
+  "inward:flat": 15.36,
+  "inward:under": 15.8,
+  "inward:the#2": 16.24,
+  "inward:paper": 16.4,
+  "spin": 17.02,
+  "spin.end": 18.82,
+  "spin:now": 17.02,
+  "spin:twist": 17.18,
+  "spin:the": 17.5,
+  "spin:anvil": 17.68,
+  "spin:halfway": 18.0,
+  "spin:around": 18.28,
+  "outward": 19.12,
+  "outward.end": 23.37,
+  "outward:a": 19.12,
+  "outward:second": 19.28,
+  "outward:pair": 19.56,
+  "outward:of": 19.78,
+  "outward:grooves": 19.9,
+  "outward:slides": 20.38,
+  "outward:under": 20.78,
+  "outward:and": 21.4,
+  "outward:the": 21.44,
+  "outward:legs": 21.54,
+  "outward:curl": 21.88,
+  "outward:outward": 22.24,
+  "outward:instead": 22.7,
+  "payoff": 23.67,
+  "payoff.end": 26.38,
+  "payoff:the": 23.67,
+  "payoff:staple": 23.79,
+  "payoff:still": 24.11,
+  "payoff:holds": 24.45,
+  "payoff:but": 24.93,
+  "payoff:it": 25.01,
+  "payoff:pulls": 25.15,
+  "payoff:straight": 25.39,
+  "payoff:out": 25.69,
+  "payoff:by": 25.87,
+  "payoff:hand": 26.07,
+  "twist": 26.68,
+  "twist.end": 30.98,
+  "twist:no": 26.68,
+  "twist:staple": 26.84,
+  "twist:remover": 27.14,
+  "twist:no#2": 27.88,
+  "twist:torn": 28.04,
+  "twist:corners": 28.3,
+  "twist:for": 29.28,
+  "twist:pages": 29.44,
+  "twist:you'll": 29.8,
+  "twist:split": 30.3,
+  "twist:up": 30.5,
+  "twist:later": 30.66,
+  "loop": 31.28,
+  "loop.end": 33.73,
+  "loop:so": 31.28,
+  "loop:before": 31.56,
+  "loop:you": 32.34,
+  "loop:staple": 32.52,
+  "loop:anything": 32.86,
+  "loop:else": 33.3
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "That metal plate under your stapler is hiding a secret setting.",
+   "start": 0.0,
+   "end": 2.94,
+   "words": [
+    {
+     "text": "That",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "text": "metal",
+     "start": 0.18,
+     "end": 0.4
+    },
+    {
+     "text": "plate",
+     "start": 0.4,
+     "end": 0.68
+    },
+    {
+     "text": "under",
+     "start": 0.68,
+     "end": 0.92
+    },
+    {
+     "text": "your",
+     "start": 0.92,
+     "end": 1.08
+    },
+    {
+     "text": "stapler",
+     "start": 1.08,
+     "end": 1.52
+    },
+    {
+     "text": "is",
+     "start": 1.52,
+     "end": 1.76
+    },
+    {
+     "text": "hiding",
+     "start": 1.76,
+     "end": 2.02
+    },
+    {
+     "text": "a",
+     "start": 2.02,
+     "end": 2.26
+    },
+    {
+     "text": "secret",
+     "start": 2.26,
+     "end": 2.56
+    },
+    {
+     "text": "setting.",
+     "start": 2.56,
+     "end": 2.86
+    }
+   ],
+   "emph": {
+    "secret": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "It's called the anvil. Press down, and the staple's two legs punch through your paper.",
+   "start": 3.24,
+   "end": 8.69,
+   "words": [
+    {
+     "text": "It's",
+     "start": 3.24,
+     "end": 3.44
+    },
+    {
+     "text": "called",
+     "start": 3.44,
+     "end": 3.7
+    },
+    {
+     "text": "the",
+     "start": 3.7,
+     "end": 4.04
+    },
+    {
+     "text": "anvil.",
+     "start": 4.04,
+     "end": 4.56
+    },
+    {
+     "text": "Press",
+     "start": 5.0,
+     "end": 5.24
+    },
+    {
+     "text": "down,",
+     "start": 5.24,
+     "end": 5.58
+    },
+    {
+     "text": "and",
+     "start": 6.26,
+     "end": 6.32
+    },
+    {
+     "text": "the",
+     "start": 6.32,
+     "end": 6.48
+    },
+    {
+     "text": "staple's",
+     "start": 6.48,
+     "end": 6.98
+    },
+    {
+     "text": "two",
+     "start": 6.98,
+     "end": 7.16
+    },
+    {
+     "text": "legs",
+     "start": 7.16,
+     "end": 7.46
+    },
+    {
+     "text": "punch",
+     "start": 7.46,
+     "end": 7.86
+    },
+    {
+     "text": "through",
+     "start": 7.86,
+     "end": 8.12
+    },
+    {
+     "text": "your",
+     "start": 8.12,
+     "end": 8.26
+    },
+    {
+     "text": "paper.",
+     "start": 8.26,
+     "end": 8.48
+    }
+   ],
+   "emph": {
+    "anvil": "cold",
+    "two legs": "hot"
+   }
+  },
+  {
+   "id": "grooves",
+   "text": "Then they slam into two curved grooves in the anvil.",
+   "start": 8.99,
+   "end": 12.0,
+   "words": [
+    {
+     "text": "Then",
+     "start": 8.99,
+     "end": 9.13
+    },
+    {
+     "text": "they",
+     "start": 9.13,
+     "end": 9.27
+    },
+    {
+     "text": "slam",
+     "start": 9.27,
+     "end": 9.61
+    },
+    {
+     "text": "into",
+     "start": 9.61,
+     "end": 9.91
+    },
+    {
+     "text": "two",
+     "start": 9.91,
+     "end": 10.25
+    },
+    {
+     "text": "curved",
+     "start": 10.25,
+     "end": 10.79
+    },
+    {
+     "text": "grooves",
+     "start": 10.79,
+     "end": 11.35
+    },
+    {
+     "text": "in",
+     "start": 11.35,
+     "end": 11.53
+    },
+    {
+     "text": "the",
+     "start": 11.53,
+     "end": 11.63
+    },
+    {
+     "text": "anvil.",
+     "start": 11.63,
+     "end": 11.97
+    }
+   ],
+   "emph": {
+    "curved grooves": "accent"
+   }
+  },
+  {
+   "id": "inward",
+   "text": "Each groove bends its leg inward, so the legs lock flat under the paper.",
+   "start": 12.3,
+   "end": 16.72,
+   "words": [
+    {
+     "text": "Each",
+     "start": 12.3,
+     "end": 12.5
+    },
+    {
+     "text": "groove",
+     "start": 12.5,
+     "end": 12.78
+    },
+    {
+     "text": "bends",
+     "start": 12.78,
+     "end": 13.14
+    },
+    {
+     "text": "its",
+     "start": 13.14,
+     "end": 13.42
+    },
+    {
+     "text": "leg",
+     "start": 13.42,
+     "end": 13.7
+    },
+    {
+     "text": "inward,",
+     "start": 13.7,
+     "end": 14.1
+    },
+    {
+     "text": "so",
+     "start": 14.46,
+     "end": 14.66
+    },
+    {
+     "text": "the",
+     "start": 14.66,
+     "end": 14.8
+    },
+    {
+     "text": "legs",
+     "start": 14.8,
+     "end": 15.04
+    },
+    {
+     "text": "lock",
+     "start": 15.04,
+     "end": 15.36
+    },
+    {
+     "text": "flat",
+     "start": 15.36,
+     "end": 15.8
+    },
+    {
+     "text": "under",
+     "start": 15.8,
+     "end": 16.24
+    },
+    {
+     "text": "the",
+     "start": 16.24,
+     "end": 16.4
+    },
+    {
+     "text": "paper.",
+     "start": 16.4,
+     "end": 16.62
+    }
+   ],
+   "emph": {
+    "inward": "accent",
+    "lock flat": "accent"
+   }
+  },
+  {
+   "id": "spin",
+   "text": "Now twist the anvil halfway around.",
+   "start": 17.02,
+   "end": 18.82,
+   "words": [
+    {
+     "text": "Now",
+     "start": 17.02,
+     "end": 17.18
+    },
+    {
+     "text": "twist",
+     "start": 17.18,
+     "end": 17.5
+    },
+    {
+     "text": "the",
+     "start": 17.5,
+     "end": 17.68
+    },
+    {
+     "text": "anvil",
+     "start": 17.68,
+     "end": 18.0
+    },
+    {
+     "text": "halfway",
+     "start": 18.0,
+     "end": 18.28
+    },
+    {
+     "text": "around.",
+     "start": 18.28,
+     "end": 18.74
+    }
+   ],
+   "emph": {
+    "twist": "accent"
+   }
+  },
+  {
+   "id": "outward",
+   "text": "A second pair of grooves slides under, and the legs curl outward instead.",
+   "start": 19.12,
+   "end": 23.37,
+   "words": [
+    {
+     "text": "A",
+     "start": 19.12,
+     "end": 19.28
+    },
+    {
+     "text": "second",
+     "start": 19.28,
+     "end": 19.56
+    },
+    {
+     "text": "pair",
+     "start": 19.56,
+     "end": 19.78
+    },
+    {
+     "text": "of",
+     "start": 19.78,
+     "end": 19.9
+    },
+    {
+     "text": "grooves",
+     "start": 19.9,
+     "end": 20.38
+    },
+    {
+     "text": "slides",
+     "start": 20.38,
+     "end": 20.78
+    },
+    {
+     "text": "under,",
+     "start": 20.78,
+     "end": 21.16
+    },
+    {
+     "text": "and",
+     "start": 21.4,
+     "end": 21.44
+    },
+    {
+     "text": "the",
+     "start": 21.44,
+     "end": 21.54
+    },
+    {
+     "text": "legs",
+     "start": 21.54,
+     "end": 21.88
+    },
+    {
+     "text": "curl",
+     "start": 21.88,
+     "end": 22.24
+    },
+    {
+     "text": "outward",
+     "start": 22.24,
+     "end": 22.7
+    },
+    {
+     "text": "instead.",
+     "start": 22.7,
+     "end": 23.24
+    }
+   ],
+   "emph": {
+    "second pair": "accent",
+    "outward": "go"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "The staple still holds, but it pulls straight out by hand.",
+   "start": 23.67,
+   "end": 26.38,
+   "words": [
+    {
+     "text": "The",
+     "start": 23.67,
+     "end": 23.79
+    },
+    {
+     "text": "staple",
+     "start": 23.79,
+     "end": 24.11
+    },
+    {
+     "text": "still",
+     "start": 24.11,
+     "end": 24.45
+    },
+    {
+     "text": "holds,",
+     "start": 24.45,
+     "end": 24.81
+    },
+    {
+     "text": "but",
+     "start": 24.93,
+     "end": 25.01
+    },
+    {
+     "text": "it",
+     "start": 25.01,
+     "end": 25.15
+    },
+    {
+     "text": "pulls",
+     "start": 25.15,
+     "end": 25.39
+    },
+    {
+     "text": "straight",
+     "start": 25.39,
+     "end": 25.69
+    },
+    {
+     "text": "out",
+     "start": 25.69,
+     "end": 25.87
+    },
+    {
+     "text": "by",
+     "start": 25.87,
+     "end": 26.07
+    },
+    {
+     "text": "hand.",
+     "start": 26.07,
+     "end": 26.35
+    }
+   ],
+   "emph": {
+    "pulls straight out": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "No staple remover, no torn corners, for pages you'll split up later.",
+   "start": 26.68,
+   "end": 30.98,
+   "words": [
+    {
+     "text": "No",
+     "start": 26.68,
+     "end": 26.84
+    },
+    {
+     "text": "staple",
+     "start": 26.84,
+     "end": 27.14
+    },
+    {
+     "text": "remover,",
+     "start": 27.14,
+     "end": 27.62
+    },
+    {
+     "text": "no",
+     "start": 27.88,
+     "end": 28.04
+    },
+    {
+     "text": "torn",
+     "start": 28.04,
+     "end": 28.3
+    },
+    {
+     "text": "corners,",
+     "start": 28.3,
+     "end": 28.76
+    },
+    {
+     "text": "for",
+     "start": 29.28,
+     "end": 29.44
+    },
+    {
+     "text": "pages",
+     "start": 29.44,
+     "end": 29.8
+    },
+    {
+     "text": "you'll",
+     "start": 29.8,
+     "end": 30.3
+    },
+    {
+     "text": "split",
+     "start": 30.3,
+     "end": 30.5
+    },
+    {
+     "text": "up",
+     "start": 30.5,
+     "end": 30.66
+    },
+    {
+     "text": "later.",
+     "start": 30.66,
+     "end": 30.86
+    }
+   ],
+   "emph": {
+    "no torn corners": "go"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So before you staple anything else,",
+   "start": 31.28,
+   "end": 33.73,
+   "words": [
+    {
+     "text": "So",
+     "start": 31.28,
+     "end": 31.56
+    },
+    {
+     "text": "before",
+     "start": 31.56,
+     "end": 32.34
+    },
+    {
+     "text": "you",
+     "start": 32.34,
+     "end": 32.52
+    },
+    {
+     "text": "staple",
+     "start": 32.52,
+     "end": 32.86
+    },
+    {
+     "text": "anything",
+     "start": 32.86,
+     "end": 33.3
+    },
+    {
+     "text": "else,",
+     "start": 33.3,
+     "end": 33.54
+    }
+   ],
+   "emph": null
+  }
+ ]
+}

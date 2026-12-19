@@ -1,0 +1,819 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "That",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "text": "metal",
+    "start": 0.18,
+    "end": 0.4
+   },
+   {
+    "text": "plate",
+    "start": 0.4,
+    "end": 0.68
+   }
+  ],
+  "start": 0.0,
+  "end": 0.68
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "under",
+    "start": 0.68,
+    "end": 0.92
+   },
+   {
+    "text": "your",
+    "start": 0.92,
+    "end": 1.08
+   }
+  ],
+  "start": 0.68,
+  "end": 1.08
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "stapler",
+    "start": 1.08,
+    "end": 1.52
+   },
+   {
+    "text": "is",
+    "start": 1.52,
+    "end": 1.76
+   }
+  ],
+  "start": 1.08,
+  "end": 1.76
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "hiding",
+    "start": 1.76,
+    "end": 2.02
+   },
+   {
+    "text": "a",
+    "start": 2.02,
+    "end": 2.26
+   },
+   {
+    "text": "secret",
+    "start": 2.26,
+    "end": 2.56,
+    "emph": "accent"
+   }
+  ],
+  "start": 1.76,
+  "end": 2.56
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "setting",
+    "start": 2.56,
+    "end": 2.86
+   }
+  ],
+  "start": 2.56,
+  "end": 3.24
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "It's",
+    "start": 3.24,
+    "end": 3.44
+   },
+   {
+    "text": "called",
+    "start": 3.44,
+    "end": 3.7
+   },
+   {
+    "text": "the",
+    "start": 3.7,
+    "end": 4.04
+   }
+  ],
+  "start": 3.24,
+  "end": 4.04
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "anvil",
+    "start": 4.04,
+    "end": 4.56,
+    "emph": "cold"
+   }
+  ],
+  "start": 4.04,
+  "end": 5.0
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Press",
+    "start": 5.0,
+    "end": 5.24
+   },
+   {
+    "text": "down",
+    "start": 5.24,
+    "end": 5.58
+   }
+  ],
+  "start": 5.0,
+  "end": 5.78
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "and",
+    "start": 6.26,
+    "end": 6.32
+   },
+   {
+    "text": "the",
+    "start": 6.32,
+    "end": 6.48
+   },
+   {
+    "text": "staple's",
+    "start": 6.48,
+    "end": 6.98
+   }
+  ],
+  "start": 6.26,
+  "end": 6.98
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "two",
+    "start": 6.98,
+    "end": 7.16,
+    "emph": "hot"
+   },
+   {
+    "text": "legs",
+    "start": 7.16,
+    "end": 7.46,
+    "emph": "hot"
+   },
+   {
+    "text": "punch",
+    "start": 7.46,
+    "end": 7.86
+   }
+  ],
+  "start": 6.98,
+  "end": 7.86
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "through",
+    "start": 7.86,
+    "end": 8.12
+   },
+   {
+    "text": "your",
+    "start": 8.12,
+    "end": 8.26
+   }
+  ],
+  "start": 7.86,
+  "end": 8.26
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "paper",
+    "start": 8.26,
+    "end": 8.48
+   }
+  ],
+  "start": 8.26,
+  "end": 8.68
+ },
+ {
+  "line": "grooves",
+  "words": [
+   {
+    "text": "Then",
+    "start": 8.99,
+    "end": 9.13
+   },
+   {
+    "text": "they",
+    "start": 9.13,
+    "end": 9.27
+   },
+   {
+    "text": "slam",
+    "start": 9.27,
+    "end": 9.61
+   }
+  ],
+  "start": 8.99,
+  "end": 9.61
+ },
+ {
+  "line": "grooves",
+  "words": [
+   {
+    "text": "into",
+    "start": 9.61,
+    "end": 9.91
+   },
+   {
+    "text": "two",
+    "start": 9.91,
+    "end": 10.25
+   }
+  ],
+  "start": 9.61,
+  "end": 10.25
+ },
+ {
+  "line": "grooves",
+  "words": [
+   {
+    "text": "curved",
+    "start": 10.25,
+    "end": 10.79,
+    "emph": "accent"
+   },
+   {
+    "text": "grooves",
+    "start": 10.79,
+    "end": 11.35,
+    "emph": "accent"
+   }
+  ],
+  "start": 10.25,
+  "end": 11.35
+ },
+ {
+  "line": "grooves",
+  "words": [
+   {
+    "text": "in",
+    "start": 11.35,
+    "end": 11.53
+   },
+   {
+    "text": "the",
+    "start": 11.53,
+    "end": 11.63
+   },
+   {
+    "text": "anvil",
+    "start": 11.63,
+    "end": 11.97
+   }
+  ],
+  "start": 11.35,
+  "end": 12.3
+ },
+ {
+  "line": "inward",
+  "words": [
+   {
+    "text": "Each",
+    "start": 12.3,
+    "end": 12.5
+   },
+   {
+    "text": "groove",
+    "start": 12.5,
+    "end": 12.78
+   }
+  ],
+  "start": 12.3,
+  "end": 12.78
+ },
+ {
+  "line": "inward",
+  "words": [
+   {
+    "text": "bends",
+    "start": 12.78,
+    "end": 13.14
+   },
+   {
+    "text": "its",
+    "start": 13.14,
+    "end": 13.42
+   },
+   {
+    "text": "leg",
+    "start": 13.42,
+    "end": 13.7
+   }
+  ],
+  "start": 12.78,
+  "end": 13.7
+ },
+ {
+  "line": "inward",
+  "words": [
+   {
+    "text": "inward",
+    "start": 13.7,
+    "end": 14.1,
+    "emph": "accent"
+   }
+  ],
+  "start": 13.7,
+  "end": 14.46
+ },
+ {
+  "line": "inward",
+  "words": [
+   {
+    "text": "so",
+    "start": 14.46,
+    "end": 14.66
+   },
+   {
+    "text": "the",
+    "start": 14.66,
+    "end": 14.8
+   },
+   {
+    "text": "legs",
+    "start": 14.8,
+    "end": 15.04
+   }
+  ],
+  "start": 14.46,
+  "end": 15.04
+ },
+ {
+  "line": "inward",
+  "words": [
+   {
+    "text": "lock",
+    "start": 15.04,
+    "end": 15.36,
+    "emph": "accent"
+   },
+   {
+    "text": "flat",
+    "start": 15.36,
+    "end": 15.8,
+    "emph": "accent"
+   },
+   {
+    "text": "under",
+    "start": 15.8,
+    "end": 16.24
+   }
+  ],
+  "start": 15.04,
+  "end": 16.24
+ },
+ {
+  "line": "inward",
+  "words": [
+   {
+    "text": "the",
+    "start": 16.24,
+    "end": 16.4
+   },
+   {
+    "text": "paper",
+    "start": 16.4,
+    "end": 16.62
+   }
+  ],
+  "start": 16.24,
+  "end": 17.02
+ },
+ {
+  "line": "spin",
+  "words": [
+   {
+    "text": "Now",
+    "start": 17.02,
+    "end": 17.18
+   },
+   {
+    "text": "twist",
+    "start": 17.18,
+    "end": 17.5,
+    "emph": "accent"
+   },
+   {
+    "text": "the",
+    "start": 17.5,
+    "end": 17.68
+   }
+  ],
+  "start": 17.02,
+  "end": 17.68
+ },
+ {
+  "line": "spin",
+  "words": [
+   {
+    "text": "anvil",
+    "start": 17.68,
+    "end": 18.0
+   },
+   {
+    "text": "halfway",
+    "start": 18.0,
+    "end": 18.28
+   }
+  ],
+  "start": 17.68,
+  "end": 18.28
+ },
+ {
+  "line": "spin",
+  "words": [
+   {
+    "text": "around",
+    "start": 18.28,
+    "end": 18.74
+   }
+  ],
+  "start": 18.28,
+  "end": 19.12
+ },
+ {
+  "line": "outward",
+  "words": [
+   {
+    "text": "A",
+    "start": 19.12,
+    "end": 19.28
+   },
+   {
+    "text": "second",
+    "start": 19.28,
+    "end": 19.56,
+    "emph": "accent"
+   },
+   {
+    "text": "pair",
+    "start": 19.56,
+    "end": 19.78,
+    "emph": "accent"
+   }
+  ],
+  "start": 19.12,
+  "end": 19.78
+ },
+ {
+  "line": "outward",
+  "words": [
+   {
+    "text": "of",
+    "start": 19.78,
+    "end": 19.9
+   },
+   {
+    "text": "grooves",
+    "start": 19.9,
+    "end": 20.38
+   }
+  ],
+  "start": 19.78,
+  "end": 20.38
+ },
+ {
+  "line": "outward",
+  "words": [
+   {
+    "text": "slides",
+    "start": 20.38,
+    "end": 20.78
+   },
+   {
+    "text": "under",
+    "start": 20.78,
+    "end": 21.16
+   }
+  ],
+  "start": 20.38,
+  "end": 21.4
+ },
+ {
+  "line": "outward",
+  "words": [
+   {
+    "text": "and",
+    "start": 21.4,
+    "end": 21.44
+   },
+   {
+    "text": "the",
+    "start": 21.44,
+    "end": 21.54
+   },
+   {
+    "text": "legs",
+    "start": 21.54,
+    "end": 21.88
+   }
+  ],
+  "start": 21.4,
+  "end": 21.88
+ },
+ {
+  "line": "outward",
+  "words": [
+   {
+    "text": "curl",
+    "start": 21.88,
+    "end": 22.24
+   },
+   {
+    "text": "outward",
+    "start": 22.24,
+    "end": 22.7,
+    "emph": "go"
+   }
+  ],
+  "start": 21.88,
+  "end": 22.7
+ },
+ {
+  "line": "outward",
+  "words": [
+   {
+    "text": "instead",
+    "start": 22.7,
+    "end": 23.24
+   }
+  ],
+  "start": 22.7,
+  "end": 23.67
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "The",
+    "start": 23.67,
+    "end": 23.79
+   },
+   {
+    "text": "staple",
+    "start": 23.79,
+    "end": 24.11
+   },
+   {
+    "text": "still",
+    "start": 24.11,
+    "end": 24.45
+   }
+  ],
+  "start": 23.67,
+  "end": 24.45
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "holds",
+    "start": 24.45,
+    "end": 24.81
+   }
+  ],
+  "start": 24.45,
+  "end": 24.93
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "but",
+    "start": 24.93,
+    "end": 25.01
+   },
+   {
+    "text": "it",
+    "start": 25.01,
+    "end": 25.15
+   }
+  ],
+  "start": 24.93,
+  "end": 25.15
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "pulls",
+    "start": 25.15,
+    "end": 25.39,
+    "emph": "go"
+   },
+   {
+    "text": "straight",
+    "start": 25.39,
+    "end": 25.69,
+    "emph": "go"
+   }
+  ],
+  "start": 25.15,
+  "end": 25.69
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "out",
+    "start": 25.69,
+    "end": 25.87,
+    "emph": "go"
+   },
+   {
+    "text": "by",
+    "start": 25.87,
+    "end": 26.07
+   },
+   {
+    "text": "hand",
+    "start": 26.07,
+    "end": 26.35
+   }
+  ],
+  "start": 25.69,
+  "end": 26.68
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "No",
+    "start": 26.68,
+    "end": 26.84
+   },
+   {
+    "text": "staple",
+    "start": 26.84,
+    "end": 27.14
+   }
+  ],
+  "start": 26.68,
+  "end": 27.14
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "remover",
+    "start": 27.14,
+    "end": 27.62
+   }
+  ],
+  "start": 27.14,
+  "end": 27.88
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "no",
+    "start": 27.88,
+    "end": 28.04,
+    "emph": "go"
+   },
+   {
+    "text": "torn",
+    "start": 28.04,
+    "end": 28.3,
+    "emph": "go"
+   },
+   {
+    "text": "corners",
+    "start": 28.3,
+    "end": 28.76,
+    "emph": "go"
+   }
+  ],
+  "start": 27.88,
+  "end": 28.96
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "for",
+    "start": 29.28,
+    "end": 29.44
+   },
+   {
+    "text": "pages",
+    "start": 29.44,
+    "end": 29.8
+   },
+   {
+    "text": "you'll",
+    "start": 29.8,
+    "end": 30.3
+   }
+  ],
+  "start": 29.28,
+  "end": 30.3
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "split",
+    "start": 30.3,
+    "end": 30.5
+   },
+   {
+    "text": "up",
+    "start": 30.5,
+    "end": 30.66
+   },
+   {
+    "text": "later",
+    "start": 30.66,
+    "end": 30.86
+   }
+  ],
+  "start": 30.3,
+  "end": 31.28
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 31.28,
+    "end": 31.56
+   },
+   {
+    "text": "before",
+    "start": 31.56,
+    "end": 32.34
+   },
+   {
+    "text": "you",
+    "start": 32.34,
+    "end": 32.52
+   }
+  ],
+  "start": 31.28,
+  "end": 32.52
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "staple",
+    "start": 32.52,
+    "end": 32.86
+   },
+   {
+    "text": "anything",
+    "start": 32.86,
+    "end": 33.3
+   }
+  ],
+  "start": 32.52,
+  "end": 33.3
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "else",
+    "start": 33.3,
+    "end": 33.54
+   }
+  ],
+  "start": 33.3,
+  "end": 33.79
+ }
+]

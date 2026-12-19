@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "That metal plate under your stapler is hiding a secret setting.",
+  "heard": "That metal plate under your stapler is hiding a secret setting.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "It's called the anvil. Press down, and the staple's two legs punch through your paper.",
+  "heard": "It's called the anvil. Press down, and the staple's two legs punch through your paper.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "grooves",
+  "script": "Then they slam into two curved grooves in the anvil.",
+  "heard": "Then they slam into two curved grooves in the anvil.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "inward",
+  "script": "Each groove bends its leg inward, so the legs lock flat under the paper.",
+  "heard": "Each groove bends its leg inward, so the legs lock flat under the paper.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "spin",
+  "script": "Now twist the anvil halfway around.",
+  "heard": "Now twist the anvil halfway around.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "outward",
+  "script": "A second pair of grooves slides under, and the legs curl outward instead.",
+  "heard": "A second pair of grooves slides under, and the legs curl outward instead.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "The staple still holds, but it pulls straight out by hand.",
+  "heard": "The staple still holds, but it pulls straight out by hand.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "No staple remover, no torn corners, for pages you'll split up later.",
+  "heard": "No staple remover, no torn corners, for pages you'll split up later.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So before you staple anything else,",
+  "heard": "So before you staple anything else,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
