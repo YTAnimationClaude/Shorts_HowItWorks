@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "That glass trackpad on your MacBook is faking every single click.",
+  "heard": "That glass trackpad on your MacBook is faking every single click.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "There's no button under the glass. The pad barely moves at all.",
+  "heard": "There's no button under the glass. The pad barely moves at all.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "Yet every press feels like a button snapping down.",
+  "heard": "Yet every press feels like a button snapping down.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "sensors",
+  "script": "Instead, four force sensors underneath feel exactly how hard you press.",
+  "heard": "Instead, four force sensors underneath feel exactly how hard you press.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "magnet",
+  "script": "Press hard enough, and the trackpad fires a tiny electromagnet.",
+  "heard": "Press hard enough, and the trackpad fires a tiny electromagnet.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "jolt",
+  "script": "It yanks the whole pad sideways, a fraction of a millimeter, in a blink.",
+  "heard": "It yanks the whole pad sideways, a fraction of a millimeter, in a blink.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Your fingertip can't tell sideways from down. It feels a click.",
+  "heard": "Your fingertip can't tell sideways from down. It feels a click.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Switch the laptop off and press. Nothing. The glass just sits there, dead.",
+  "heard": "Switch the laptop off and press. Nothing. The glass just sits there, dead.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So no matter how hard you press,",
+  "heard": "so no matter how hard you press,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

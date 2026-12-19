@@ -1,0 +1,847 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "That",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "text": "glass",
+    "start": 0.2,
+    "end": 0.52
+   }
+  ],
+  "start": 0.0,
+  "end": 0.52
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "trackpad",
+    "start": 0.52,
+    "end": 1.14
+   },
+   {
+    "text": "on",
+    "start": 1.14,
+    "end": 1.34
+   },
+   {
+    "text": "your",
+    "start": 1.34,
+    "end": 1.46
+   }
+  ],
+  "start": 0.52,
+  "end": 1.46
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "MacBook",
+    "start": 1.46,
+    "end": 1.86
+   },
+   {
+    "text": "is",
+    "start": 1.86,
+    "end": 2.2
+   }
+  ],
+  "start": 1.46,
+  "end": 2.2
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "faking",
+    "start": 2.2,
+    "end": 2.62,
+    "emph": "accent"
+   },
+   {
+    "text": "every",
+    "start": 2.62,
+    "end": 3.16
+   }
+  ],
+  "start": 2.2,
+  "end": 3.16
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "single",
+    "start": 3.16,
+    "end": 3.52
+   },
+   {
+    "text": "click",
+    "start": 3.52,
+    "end": 3.82
+   }
+  ],
+  "start": 3.16,
+  "end": 4.2
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "There's",
+    "start": 4.2,
+    "end": 4.4
+   },
+   {
+    "text": "no",
+    "start": 4.4,
+    "end": 4.56,
+    "emph": "stop"
+   }
+  ],
+  "start": 4.2,
+  "end": 4.56
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "button",
+    "start": 4.56,
+    "end": 4.92,
+    "emph": "stop"
+   },
+   {
+    "text": "under",
+    "start": 4.92,
+    "end": 5.18
+   },
+   {
+    "text": "the",
+    "start": 5.18,
+    "end": 5.32
+   }
+  ],
+  "start": 4.56,
+  "end": 5.32
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "glass",
+    "start": 5.32,
+    "end": 5.62
+   }
+  ],
+  "start": 5.32,
+  "end": 5.82
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "The",
+    "start": 6.28,
+    "end": 6.46
+   },
+   {
+    "text": "pad",
+    "start": 6.46,
+    "end": 6.8
+   }
+  ],
+  "start": 6.28,
+  "end": 6.8
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "barely",
+    "start": 6.8,
+    "end": 7.34,
+    "emph": "accent"
+   },
+   {
+    "text": "moves",
+    "start": 7.34,
+    "end": 7.78,
+    "emph": "accent"
+   },
+   {
+    "text": "at",
+    "start": 7.78,
+    "end": 8.06
+   }
+  ],
+  "start": 6.8,
+  "end": 8.06
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "all",
+    "start": 8.06,
+    "end": 8.16
+   }
+  ],
+  "start": 8.06,
+  "end": 8.54
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "Yet",
+    "start": 8.54,
+    "end": 8.72
+   },
+   {
+    "text": "every",
+    "start": 8.72,
+    "end": 9.12
+   },
+   {
+    "text": "press",
+    "start": 9.12,
+    "end": 9.48
+   }
+  ],
+  "start": 8.54,
+  "end": 9.48
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "feels",
+    "start": 9.48,
+    "end": 9.8
+   },
+   {
+    "text": "like",
+    "start": 9.8,
+    "end": 10.04
+   },
+   {
+    "text": "a",
+    "start": 10.04,
+    "end": 10.2
+   }
+  ],
+  "start": 9.48,
+  "end": 10.2
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "button",
+    "start": 10.2,
+    "end": 10.46
+   },
+   {
+    "text": "snapping",
+    "start": 10.46,
+    "end": 10.88,
+    "emph": "accent"
+   }
+  ],
+  "start": 10.2,
+  "end": 10.88
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "down",
+    "start": 10.88,
+    "end": 11.2,
+    "emph": "accent"
+   }
+  ],
+  "start": 10.88,
+  "end": 11.58
+ },
+ {
+  "line": "sensors",
+  "words": [
+   {
+    "text": "Instead",
+    "start": 11.58,
+    "end": 12.04
+   }
+  ],
+  "start": 11.58,
+  "end": 12.44
+ },
+ {
+  "line": "sensors",
+  "words": [
+   {
+    "text": "four",
+    "start": 12.44,
+    "end": 12.52
+   },
+   {
+    "text": "force",
+    "start": 12.52,
+    "end": 12.84,
+    "emph": "cold"
+   }
+  ],
+  "start": 12.44,
+  "end": 12.84
+ },
+ {
+  "line": "sensors",
+  "words": [
+   {
+    "text": "sensors",
+    "start": 12.84,
+    "end": 13.34,
+    "emph": "cold"
+   }
+  ],
+  "start": 12.84,
+  "end": 13.34
+ },
+ {
+  "line": "sensors",
+  "words": [
+   {
+    "text": "underneath",
+    "start": 13.34,
+    "end": 13.94
+   },
+   {
+    "text": "feel",
+    "start": 13.94,
+    "end": 14.46
+   }
+  ],
+  "start": 13.34,
+  "end": 14.46
+ },
+ {
+  "line": "sensors",
+  "words": [
+   {
+    "text": "exactly",
+    "start": 14.46,
+    "end": 15.1
+   },
+   {
+    "text": "how",
+    "start": 15.1,
+    "end": 15.56,
+    "emph": "accent"
+   },
+   {
+    "text": "hard",
+    "start": 15.56,
+    "end": 15.88,
+    "emph": "accent"
+   }
+  ],
+  "start": 14.46,
+  "end": 15.88
+ },
+ {
+  "line": "sensors",
+  "words": [
+   {
+    "text": "you",
+    "start": 15.88,
+    "end": 16.12
+   },
+   {
+    "text": "press",
+    "start": 16.12,
+    "end": 16.36
+   }
+  ],
+  "start": 15.88,
+  "end": 16.56
+ },
+ {
+  "line": "magnet",
+  "words": [
+   {
+    "text": "Press",
+    "start": 16.91,
+    "end": 17.13
+   },
+   {
+    "text": "hard",
+    "start": 17.13,
+    "end": 17.33,
+    "emph": "accent"
+   }
+  ],
+  "start": 16.91,
+  "end": 17.33
+ },
+ {
+  "line": "magnet",
+  "words": [
+   {
+    "text": "enough",
+    "start": 17.33,
+    "end": 17.57,
+    "emph": "accent"
+   }
+  ],
+  "start": 17.33,
+  "end": 17.87
+ },
+ {
+  "line": "magnet",
+  "words": [
+   {
+    "text": "and",
+    "start": 17.87,
+    "end": 17.93
+   },
+   {
+    "text": "the",
+    "start": 17.93,
+    "end": 18.05
+   },
+   {
+    "text": "trackpad",
+    "start": 18.05,
+    "end": 18.55
+   }
+  ],
+  "start": 17.87,
+  "end": 18.55
+ },
+ {
+  "line": "magnet",
+  "words": [
+   {
+    "text": "fires",
+    "start": 18.55,
+    "end": 18.95
+   },
+   {
+    "text": "a",
+    "start": 18.95,
+    "end": 19.27
+   },
+   {
+    "text": "tiny",
+    "start": 19.27,
+    "end": 19.65
+   }
+  ],
+  "start": 18.55,
+  "end": 19.65
+ },
+ {
+  "line": "magnet",
+  "words": [
+   {
+    "text": "electromagnet",
+    "start": 19.65,
+    "end": 20.45,
+    "emph": "hot"
+   }
+  ],
+  "start": 19.65,
+  "end": 20.83
+ },
+ {
+  "line": "jolt",
+  "words": [
+   {
+    "text": "It",
+    "start": 20.83,
+    "end": 20.97
+   },
+   {
+    "text": "yanks",
+    "start": 20.97,
+    "end": 21.37
+   },
+   {
+    "text": "the",
+    "start": 21.37,
+    "end": 21.49
+   }
+  ],
+  "start": 20.83,
+  "end": 21.49
+ },
+ {
+  "line": "jolt",
+  "words": [
+   {
+    "text": "whole",
+    "start": 21.49,
+    "end": 21.73
+   },
+   {
+    "text": "pad",
+    "start": 21.73,
+    "end": 22.07
+   }
+  ],
+  "start": 21.49,
+  "end": 22.07
+ },
+ {
+  "line": "jolt",
+  "words": [
+   {
+    "text": "sideways",
+    "start": 22.07,
+    "end": 22.53,
+    "emph": "accent"
+   }
+  ],
+  "start": 22.07,
+  "end": 22.73
+ },
+ {
+  "line": "jolt",
+  "words": [
+   {
+    "text": "a",
+    "start": 23.23,
+    "end": 23.35
+   },
+   {
+    "text": "fraction",
+    "start": 23.35,
+    "end": 23.67
+   },
+   {
+    "text": "of",
+    "start": 23.67,
+    "end": 23.89
+   }
+  ],
+  "start": 23.23,
+  "end": 23.89
+ },
+ {
+  "line": "jolt",
+  "words": [
+   {
+    "text": "a",
+    "start": 23.89,
+    "end": 24.01
+   },
+   {
+    "text": "millimeter",
+    "start": 24.01,
+    "end": 24.47
+   }
+  ],
+  "start": 23.89,
+  "end": 24.75
+ },
+ {
+  "line": "jolt",
+  "words": [
+   {
+    "text": "in",
+    "start": 24.75,
+    "end": 24.93
+   },
+   {
+    "text": "a",
+    "start": 24.93,
+    "end": 25.05
+   },
+   {
+    "text": "blink",
+    "start": 25.05,
+    "end": 25.23
+   }
+  ],
+  "start": 24.75,
+  "end": 25.61
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Your",
+    "start": 25.61,
+    "end": 25.77
+   },
+   {
+    "text": "fingertip",
+    "start": 25.77,
+    "end": 26.43
+   }
+  ],
+  "start": 25.61,
+  "end": 26.43
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "can't",
+    "start": 26.43,
+    "end": 26.73
+   },
+   {
+    "text": "tell",
+    "start": 26.73,
+    "end": 26.89
+   }
+  ],
+  "start": 26.43,
+  "end": 26.89
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "sideways",
+    "start": 26.89,
+    "end": 27.37
+   },
+   {
+    "text": "from",
+    "start": 27.37,
+    "end": 27.69
+   }
+  ],
+  "start": 26.89,
+  "end": 27.69
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "down",
+    "start": 27.69,
+    "end": 28.03
+   }
+  ],
+  "start": 27.69,
+  "end": 28.23
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "It",
+    "start": 28.51,
+    "end": 28.61
+   },
+   {
+    "text": "feels",
+    "start": 28.61,
+    "end": 28.81
+   },
+   {
+    "text": "a",
+    "start": 28.81,
+    "end": 29.03
+   }
+  ],
+  "start": 28.51,
+  "end": 29.03
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "click",
+    "start": 29.03,
+    "end": 29.23,
+    "emph": "go"
+   }
+  ],
+  "start": 29.03,
+  "end": 29.65
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Switch",
+    "start": 29.65,
+    "end": 29.95
+   },
+   {
+    "text": "the",
+    "start": 29.95,
+    "end": 30.19
+   }
+  ],
+  "start": 29.65,
+  "end": 30.19
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "laptop",
+    "start": 30.19,
+    "end": 30.57
+   },
+   {
+    "text": "off",
+    "start": 30.57,
+    "end": 30.97,
+    "emph": "stop"
+   },
+   {
+    "text": "and",
+    "start": 30.97,
+    "end": 31.27
+   }
+  ],
+  "start": 30.19,
+  "end": 31.27
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "press",
+    "start": 31.27,
+    "end": 31.55
+   }
+  ],
+  "start": 31.27,
+  "end": 31.75
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Nothing",
+    "start": 32.03,
+    "end": 32.09,
+    "emph": "stop"
+   }
+  ],
+  "start": 32.03,
+  "end": 32.49
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "The",
+    "start": 32.49,
+    "end": 32.57
+   },
+   {
+    "text": "glass",
+    "start": 32.57,
+    "end": 32.87
+   },
+   {
+    "text": "just",
+    "start": 32.87,
+    "end": 33.23
+   }
+  ],
+  "start": 32.49,
+  "end": 33.23
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "sits",
+    "start": 33.23,
+    "end": 33.47
+   },
+   {
+    "text": "there",
+    "start": 33.47,
+    "end": 33.95
+   }
+  ],
+  "start": 33.23,
+  "end": 34.33
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "dead",
+    "start": 34.33,
+    "end": 34.61,
+    "emph": "stop"
+   }
+  ],
+  "start": 34.33,
+  "end": 35.04
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 35.04,
+    "end": 35.32
+   },
+   {
+    "text": "no",
+    "start": 35.32,
+    "end": 35.78
+   },
+   {
+    "text": "matter",
+    "start": 35.78,
+    "end": 35.94
+   }
+  ],
+  "start": 35.04,
+  "end": 35.94
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "how",
+    "start": 35.94,
+    "end": 36.12
+   },
+   {
+    "text": "hard",
+    "start": 36.12,
+    "end": 36.32
+   },
+   {
+    "text": "you",
+    "start": 36.32,
+    "end": 36.48
+   }
+  ],
+  "start": 35.94,
+  "end": 36.48
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "press",
+    "start": 36.48,
+    "end": 36.68
+   }
+  ],
+  "start": 36.48,
+  "end": 36.93
+ }
+]
