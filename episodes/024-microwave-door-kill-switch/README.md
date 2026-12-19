@@ -59,4 +59,10 @@ Made by the automatic Idea Board worker (automatic keep, 2026-12-19): no reviewe
 - The hook lift and plunger travel are exaggerated so they can be seen.
 
 ## QA record
-- (filled in after the final build)
+- Automated checks (final build, 2026-12-19, ElevenLabs "Tyler", one take, every line heard word-for-word): 32.03 s,
+  182 wpm (97 words), -14.2 LUFS / -1.8 dBTP, 40/40 captions in sync, loop, motion, captions safe, speech in mix
+  100 %: ALL AUTOMATED CHECKS PASSED.
+- Fact review: none (owner's automatic flow, 2026-12-05)
+- Frames looked at: stills every 0.5–1 s while building (one fix round: wide shots framed too small, the pull arrow
+  left the frame and was replaced by a glowing handle, the payoff door opened too late); the draft contact sheet before
+  the paid take; the final contact sheets 3–4 and the thumbnail (the open door with the blue hooks, no reveal).
