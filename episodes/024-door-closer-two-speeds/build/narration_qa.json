@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "That box above heavy doors is guarding your fingers.",
+  "heard": "That box above heavy doors is guarding your fingers.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "There's no motor inside. Opening the door squeezes a strong spring.",
+  "heard": "There's no motor inside. Opening the door squeezes a strong spring.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "Let go, and that spring would slam the door like a trap.",
+  "heard": "Let go, and that spring would slam the door like a trap.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "oil",
+  "script": "But to push back, the spring has to shove oil through a tiny hole.",
+  "heard": "But to push back, the spring has to shove oil through a tiny hole.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "slow",
+  "script": "The oil can only trickle, so the door swings shut slowly.",
+  "heard": "The oil can only trickle, so the door swings shut slowly.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "switch",
+  "script": "Near the end, that hole gets covered, and the oil takes a second one.",
+  "heard": "Near the end, that hole gets covered, and the oil takes a second one.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "It's looser. The door speeds up and clicks shut.",
+  "heard": "It's looser. The door speeds up and clicks shut.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Too slow at the end, and the door would never quite lock.",
+  "heard": "Too slow at the end, and the door would never quite lock.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So every time a heavy door shuts behind you,",
+  "heard": "so every time a heavy door shuts behind you,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
