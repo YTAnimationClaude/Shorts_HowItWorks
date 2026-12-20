@@ -1,0 +1,20 @@
+{
+  "id": "025-polarized-plug-fat-prong",
+  "title": "That fat prong is guarding your fingers",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.25,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",   "text": "That one fat prong on your plug is guarding your fingers on purpose.", "emph": { "fat prong": "cold", "fingers": "accent" } },
+    { "id": "part",   "text": "Your socket has one wide slot, so it fits only one way.", "emph": { "one way": "accent" } },
+    { "id": "wires",  "text": "One of the two wires carries danger. The other is safe.", "emph": { "danger": "hot", "safe": "cold" } },
+    { "id": "lands",  "text": "The fat prong always lands on the safe wire.", "emph": { "fat prong": "cold", "safe wire": "cold" } },
+    { "id": "switch", "text": "So the danger has to pass your lamp's switch first.", "emph": { "danger": "hot", "switch": "accent" } },
+    { "id": "bottom", "text": "Then it only touches the very bottom of the bulb.", "emph": { "bottom": "hot" } },
+    { "id": "rim",    "text": "The metal rim your fingers touch gets the safe wire.", "emph": { "metal rim": "accent", "safe wire": "cold" } },
+    { "id": "payoff", "text": "Click it off, and the whole bulb goes dead.", "emph": { "dead": "go" } },
+    { "id": "twist",  "text": "Old plugs could go in flipped, putting danger on that rim.", "emph": { "flipped": "stop", "danger": "stop" } },
+    { "id": "loop",   "text": "So when it only goes in one way,", "gap_after": 0.0 }
+  ]
+}
