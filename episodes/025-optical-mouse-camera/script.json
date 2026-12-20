@@ -1,0 +1,19 @@
+{
+  "id": "025-optical-mouse-camera",
+  "title": "Your mouse is watching your desk",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "That red glow under your mouse is a camera flash.", "emph": { "camera flash": "accent" } },
+    { "id": "part",    "text": "It lights up your desk for a tiny camera, snapping thousands of photos a second.", "emph": { "tiny camera": "cold", "thousands": "accent" } },
+    { "id": "problem", "text": "But your desk looks plain. There's nothing to track.", "emph": { "plain": "accent", "nothing to track": "stop" } },
+    { "id": "specks",  "text": "Under the camera, it's full of tiny specks and fibers.", "emph": { "specks": "accent", "fibers": "accent" } },
+    { "id": "slide",   "text": "Move the mouse, and those specks slide across the next photo.", "emph": { "slide": "accent" } },
+    { "id": "compare", "text": "A chip lines up the two photos and measures how far the pattern slid.", "emph": { "chip": "air", "how far": "accent" } },
+    { "id": "payoff",  "text": "Your cursor moves exactly that far, in that direction.", "emph": { "exactly that far": "go" } },
+    { "id": "twist",   "text": "Try it on clean glass. No specks, no pattern, and your cursor just freezes.", "emph": { "clean glass": "accent", "freezes": "stop" } },
+    { "id": "loop",    "text": "So every time your cursor moves,", "gap_after": 0.0 }
+  ]
+}
