@@ -465,7 +465,7 @@ export default {
     S(cue('hook:photographing') + 0.12, 'click', -6, { pitch: 1.35 });
     S(cue('part:red') + 0.05, 'pop', -13);
     S(cue('part:camera') - 0.1, 'pop', -12);
-    { const a = cue('part:snapping'), b = cue('part.end') + 0.1; let n = 0;
+    { const a = cue('part:snapping'), b = cue('part:second') - 0.12; let n = 0; // stop before "second" so no tick masks it
       for (let k = Math.ceil(a * FR); k / FR < b; k++, n++) S(k / FR, 'tick', -15, { pitch: 1.0 + 0.06 * n }); }
     cutWhoosh(T.problem);
     S(cue('problem:plain') + 0.1, 'tick', -14, { pitch: 0.95 });

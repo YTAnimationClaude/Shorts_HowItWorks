@@ -39,6 +39,17 @@ known. Not a repeat: `005-mouse-click-snap-leaf` is about the click switch, this
 | loop | A (whip) | Back to frame 0; the shell turns solid |
 
 ## QA record
-- Automated checks: …
+- Automated checks (final, Tyler, one ElevenLabs take, 504 characters, every line heard word-for-word in the narrate
+  step; the take is on branch `voice/025-optical-mouse-camera`): 31.37 s, 172 wpm (90 words), -14.3 LUFS / -1.8 dBTP,
+  39/39 caption cards in sync, loop difference 0.44 (normal step p90 2.20), speech in mix 98.9 %: ALL AUTOMATED CHECKS
+  PASSED. The first final failed speech_in_mix at 96.7 %: the recogniser wrote "specs" for "specks" (twice) and "a sec"
+  for "a second". "a sec" comes from the voice track alone too (same model on `voice.wav`), so it is the recogniser,
+  not the mix; "specs"/"specks" added to the same-word table in `pipeline/qa.py` (as "disc"/"disk"). The tick run of
+  the photo flashes now stops before "second" anyway.
+- Hook changed from the card's "That red glow under your mouse is a camera flash." to "Your mouse is secretly
+  photographing your desk." (the two videos scheduled before it opened with "That ...", learn 2026-12-20); script cut
+  from 98 to 90 words after the free voice ran 33.9 s.
 - Fact review: none (owner's automatic flow, 2026-12-05).
-- Frames looked at: …
+- Frames looked at: stills every half second of the free-voice timings (one fix round: closer side shot, see-through
+  circuit board, the photo moved behind the mouse so the chip shows, clear-glass desk), the draft's QA contact sheets,
+  the final's first contact sheet and the thumbnail (2026-12-20).

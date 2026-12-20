@@ -22,7 +22,8 @@ from .common import FPS, WIDTH, HEIGHT, MASTER_LUFS, MASTER_TP, ROOT, build_dir,
 SAFE = {"left": 60, "right": 940, "top": 1180, "bottom": 1440}     # caption zone, px (engine/brand.js)
 # Spellings the recogniser picks freely for the same spoken word (it wrote "disk" for Kokoro and "disc" for
 # ElevenLabs Tyler on episode 013): count them as one word, so a spelling choice cannot fail speech_in_mix.
-_SAME_WORD = {"disc": "disk", "discs": "disks"}
+# Same for "specs"/"specks" (Whisper wrote "specs" for Tyler's "specks", episode 025).
+_SAME_WORD = {"disc": "disk", "discs": "disks", "specs": "specks"}
 _norm = lambda w: (lambda x: _SAME_WORD.get(x, x))(re.sub(r"[^a-z0-9']", "", w.lower().replace("’", "'")))
 
 
