@@ -1,0 +1,55 @@
+{
+  "id": "025-lawn-mower-blade-brake",
+  "title": "Your lawn mower is watching your hands",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "That bar on your lawn mower is watching your hands.",
+      "emph": { "watching": "accent" }
+    },
+    {
+      "id": "part",
+      "text": "Under the deck, a steel blade spins about fifty times a second.",
+      "emph": { "blade": "accent", "fifty times": "accent" }
+    },
+    {
+      "id": "problem",
+      "text": "If you slip and let go, that blade has to stop, and fast.",
+      "emph": { "let go": "stop", "stop": "stop" }
+    },
+    {
+      "id": "squeeze",
+      "text": "So while you squeeze the bar, it pulls a cable.",
+      "emph": { "bar": "air", "cable": "cold" }
+    },
+    {
+      "id": "hold",
+      "text": "The cable holds a brake pad off a wheel on the blade's shaft.",
+      "emph": { "cable": "cold", "brake pad": "hot", "off": "go" }
+    },
+    {
+      "id": "release",
+      "text": "Let go, and a spring slams the brake on. The engine dies.",
+      "emph": { "spring": "accent", "brake": "hot", "dies": "stop" }
+    },
+    {
+      "id": "payoff",
+      "text": "The blade stops within three seconds.",
+      "emph": { "three seconds": "accent" }
+    },
+    {
+      "id": "twist",
+      "text": "Your hands aren't just pushing the mower. They're the only thing keeping it running.",
+      "emph": { "hands": "accent", "keeping it running": "go" }
+    },
+    {
+      "id": "loop",
+      "text": "So the second you let go,",
+      "gap_after": 0.0
+    }
+  ]
+}
