@@ -284,10 +284,10 @@ export default {
     curStop.rotation.x = 0; curStopCore.rotation.x = 0;
 
     // ------------------------------------------------------------------ overlay: hook card + labels
-    const hookLines = [["IT'S ", ['WATCHING', 'accent']], ['YOUR DESK']];
+    const hookLines = [['YOUR DESK IS'], ['ON ', ['CAMERA', 'accent']]];
     overlay.card({ lines: hookLines, from: 0, to: 2.55, size: 104, instant: true });
     overlay.card({ lines: hookLines, from: T.end - 0.34, to: T.end + 5, size: 104 });
-    overlay.label({ text: 'LED', color: C.hot, anchor: aLED, at: [250, 560], from: cue('part:lights') - 0.1, to: T.problem - 0.12 });
+    overlay.label({ text: 'LED', color: C.hot, anchor: aLED, at: [250, 560], from: cue('part:red') - 0.1, to: T.problem - 0.12 });
     overlay.label({ text: 'Camera', color: C.cold, anchor: aEye, at: [700, 1110], from: cue('part:camera') - 0.1, to: T.problem - 0.12 });
     overlay.label({ text: 'Chip', color: C.air, anchor: aDie, at: [260, 1130], from: cue('compare:chip') - 0.1, to: T.payoff - 0.12 });
 
@@ -363,7 +363,7 @@ export default {
 
       // light: the LED flickers, one photo per flash
       const fl = flick(t);
-      const bigFlash = pulse(t, cue('hook:flash') + 0.12, 0.35);
+      const bigFlash = pulse(t, cue('hook:photographing') + 0.12, 0.35);
       const onGlass = 1 - 0.75 * g;
       ledMat.emissiveIntensity = 0.5 + 0.9 * fl + 1.2 * bigFlash;
       haloMat.opacity = Math.min(1, 0.78 + 0.22 * fl + 0.5 * bigFlash) * onGlass;
@@ -373,12 +373,12 @@ export default {
       spotMat.color.copy(HOT).multiplyScalar(1.6 + 0.6 * bigFlash);
       const led0 = [mx + LED.x, LED.y - 0.04, mz + LED.z + 0.07];
       placeBar(beam, led0, [mx, 0.01, mz]);
-      beamMat.opacity = inside * (set === 'A' ? 0.45 + 0.4 * fl : 0.25 + 0.25 * fl) * (1 + 0.6 * pulse(t, cue('part:lights') + 0.1, 0.5));
+      beamMat.opacity = inside * (set === 'A' ? 0.45 + 0.4 * fl : 0.25 + 0.25 * fl) * (1 + 0.6 * pulse(t, cue('part:red') + 0.1, 0.5));
       placeBar(upBeam, [mx, 0.012, mz], [mx, 0.075, mz]);
       upMat.opacity = inside * (set === 'A' ? window01(t, cue('part:camera') - 0.1, T.problem, 0.15, 0.1) * (0.35 + 0.65 * fl) : 0);
       eyeMat.emissiveIntensity = 0.2 + 0.9 * fl * (set === 'C' ? 0.5 : 1) + 0.6 * pulse(t, cue('part:camera') + 0.1, 0.4);
       dieMat.emissiveIntensity = 0.12 + 1.0 * window01(t, cue('compare:chip') - 0.05, T.payoff, 0.15, 0.1) * (0.7 + 0.3 * fl);
-      { const u = clamp((t - cue('hook:flash') - 0.05) / 0.6); const a = t > cue('hook:flash') - 0.05 ? (1 - u) : 0;
+      { const u = clamp((t - cue('hook:photographing') - 0.05) / 0.6); const a = t > cue('hook:photographing') - 0.05 ? (1 - u) : 0;
         flashRing.position.set(mx, 0.02, mz); flashRing.scale.setScalar(0.15 + 0.85 * Math.pow(u, 0.6)); flashMat.opacity = a * 0.9; flashRing.visible = a > 0.01; }
 
       // the camera's field on the desk (photo set)
@@ -461,9 +461,9 @@ export default {
     const S = (t, sfx, gain = 0, extra = {}) => sounds.push({ t: +Math.max(0, t).toFixed(3), sfx, gain, ...extra });
     const cutWhoosh = (t) => S(t - 0.16, 'whoosh', -11, { dur: 0.45 });
     S(0.0, 'shimmer', -8);
-    S(cue('hook:glow') + 0.05, 'tick', -15, { pitch: 1.1 });
-    S(cue('hook:flash') + 0.12, 'click', -6, { pitch: 1.35 });
-    S(cue('part:lights') + 0.05, 'pop', -13);
+    S(cue('hook:mouse') + 0.05, 'tick', -15, { pitch: 1.1 });
+    S(cue('hook:photographing') + 0.12, 'click', -6, { pitch: 1.35 });
+    S(cue('part:red') + 0.05, 'pop', -13);
     S(cue('part:camera') - 0.1, 'pop', -12);
     { const a = cue('part:snapping'), b = cue('part.end') + 0.1; let n = 0;
       for (let k = Math.ceil(a * FR); k / FR < b; k++, n++) S(k / FR, 'tick', -15, { pitch: 1.0 + 0.06 * n }); }
