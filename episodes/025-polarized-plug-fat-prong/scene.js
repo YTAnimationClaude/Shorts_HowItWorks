@@ -25,12 +25,12 @@ export default {
       loop: cue('loop') - 0.05, end: duration,
     };
     const w = (c) => cue(c) - 0.05;
-    const tFatH = w('hook:fat'), tGuard = w('hook:guarding'), tFingers = w('hook:fingers'), tPurpose = w('hook:purpose');
+    const tFatH = w('hook:fat'), tGuard = w('hook:guard'), tFingers = w('hook:fingers'), tPurpose = w('hook:designed');
     const tSo = w('part:so'), tSocket = w('part:socket'), tWide = w('part:wide'), tSlot = w('part:slot'), tFits = w('part:fits'), tOnly = w('part:only'), tWay = w('part:way');
     const tDanger = w('wires:danger'), tOther = w('wires:other'), tSafe = w('wires:safe');
     const tFatL = w('lands:fat'), tLandsW = w('lands:lands'), tSafeW = w('lands:safe');
     const tPass = w('switch:pass'), tSwitchW = w('switch:switch'), tFirst = w('switch:first');
-    const tTouches = w('bottom:touches'), tBottomW = w('bottom:bottom'), tBulbB = w('bottom:bulb');
+    const tTouches = w('bottom:touches'), tBottomW = w('bottom:bottom');
     const tMetal = w('rim:metal'), tRimW = w('rim:rim'), tTouch = w('rim:touch'), tSafeR = w('rim:safe');
     const tClick = w('payoff:click'), tOff = w('payoff:off'), tWhole = w('payoff:whole'), tDead = w('payoff:dead');
     const tOld = w('twist:old'), tFlipped = w('twist:flipped'), tPutting = w('twist:putting'), tDangerT = w('twist:danger'), tRimT = w('twist:rim');

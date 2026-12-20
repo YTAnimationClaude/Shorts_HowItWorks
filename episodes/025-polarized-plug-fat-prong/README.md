@@ -1,7 +1,7 @@
 # 025 — Polarized plug: the fat prong
 
 **Title:** That fat prong is guarding your fingers  
-**Hook (first line):** That one fat prong on your plug is guarding your fingers on purpose.  
+**Hook (first line):** Your plug's fat prong was designed to guard your fingers.  
 **Hook card:** IT GUARDS YOUR / FINGERS  
 **Description:** On a polarized plug one blade is wider, so it fits the socket only one way. The wide blade always
 meets the safe neutral wire, so the lamp's switch cuts the dangerous wire and the threaded metal rim you can touch
