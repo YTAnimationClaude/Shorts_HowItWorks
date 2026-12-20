@@ -1,0 +1,790 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "That",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "little",
+    "start": 0.14,
+    "end": 0.32
+   },
+   {
+    "text": "car",
+    "start": 0.32,
+    "end": 0.62
+   }
+  ],
+  "start": 0.0,
+  "end": 0.62
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "jack",
+    "start": 0.62,
+    "end": 0.92
+   },
+   {
+    "text": "turns",
+    "start": 0.92,
+    "end": 1.2
+   },
+   {
+    "text": "your",
+    "start": 1.2,
+    "end": 1.38
+   }
+  ],
+  "start": 0.62,
+  "end": 1.38
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "arm",
+    "start": 1.38,
+    "end": 1.72
+   },
+   {
+    "text": "into",
+    "start": 1.72,
+    "end": 2.12
+   }
+  ],
+  "start": 1.38,
+  "end": 2.12
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "two",
+    "start": 2.12,
+    "end": 2.38,
+    "emph": "accent"
+   },
+   {
+    "text": "tons",
+    "start": 2.38,
+    "end": 2.66,
+    "emph": "accent"
+   }
+  ],
+  "start": 2.12,
+  "end": 2.86
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "No",
+    "start": 3.17,
+    "end": 3.31
+   },
+   {
+    "text": "motor",
+    "start": 3.31,
+    "end": 3.63
+   },
+   {
+    "text": "inside",
+    "start": 3.63,
+    "end": 4.07
+   }
+  ],
+  "start": 3.17,
+  "end": 4.27
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Each",
+    "start": 4.75,
+    "end": 4.91
+   },
+   {
+    "text": "pump",
+    "start": 4.91,
+    "end": 5.21
+   },
+   {
+    "text": "of",
+    "start": 5.21,
+    "end": 5.45
+   }
+  ],
+  "start": 4.75,
+  "end": 5.45
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "the",
+    "start": 5.45,
+    "end": 5.57
+   },
+   {
+    "text": "handle",
+    "start": 5.57,
+    "end": 5.93
+   }
+  ],
+  "start": 5.45,
+  "end": 5.93
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "pushes",
+    "start": 5.93,
+    "end": 6.39
+   },
+   {
+    "text": "a",
+    "start": 6.39,
+    "end": 6.85
+   },
+   {
+    "text": "little",
+    "start": 6.85,
+    "end": 7.09
+   }
+  ],
+  "start": 5.93,
+  "end": 7.09
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "oil",
+    "start": 7.09,
+    "end": 7.47,
+    "emph": "hot"
+   }
+  ],
+  "start": 7.09,
+  "end": 7.85
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "But",
+    "start": 7.85,
+    "end": 7.97
+   },
+   {
+    "text": "your",
+    "start": 7.97,
+    "end": 8.09
+   },
+   {
+    "text": "arm",
+    "start": 8.09,
+    "end": 8.35
+   }
+  ],
+  "start": 7.85,
+  "end": 8.35
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "alone",
+    "start": 8.35,
+    "end": 8.65
+   },
+   {
+    "text": "could",
+    "start": 8.65,
+    "end": 9.05
+   }
+  ],
+  "start": 8.35,
+  "end": 9.05
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "never",
+    "start": 9.05,
+    "end": 9.25,
+    "emph": "stop"
+   },
+   {
+    "text": "lift",
+    "start": 9.25,
+    "end": 9.47
+   },
+   {
+    "text": "a",
+    "start": 9.47,
+    "end": 9.61
+   }
+  ],
+  "start": 9.05,
+  "end": 9.61
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "whole",
+    "start": 9.61,
+    "end": 9.79
+   },
+   {
+    "text": "car",
+    "start": 9.79,
+    "end": 10.05
+   }
+  ],
+  "start": 9.61,
+  "end": 10.44
+ },
+ {
+  "line": "valve",
+  "words": [
+   {
+    "text": "That",
+    "start": 10.44,
+    "end": 10.64
+   },
+   {
+    "text": "oil",
+    "start": 10.64,
+    "end": 10.96
+   }
+  ],
+  "start": 10.44,
+  "end": 10.96
+ },
+ {
+  "line": "valve",
+  "words": [
+   {
+    "text": "squeezes",
+    "start": 10.96,
+    "end": 11.52
+   },
+   {
+    "text": "through",
+    "start": 11.52,
+    "end": 11.72
+   }
+  ],
+  "start": 10.96,
+  "end": 11.72
+ },
+ {
+  "line": "valve",
+  "words": [
+   {
+    "text": "a",
+    "start": 11.72,
+    "end": 11.88
+   },
+   {
+    "text": "one-way",
+    "start": 11.88,
+    "end": 12.2,
+    "emph": "accent"
+   },
+   {
+    "text": "valve",
+    "start": 12.2,
+    "end": 12.58,
+    "emph": "accent"
+   }
+  ],
+  "start": 11.72,
+  "end": 12.78
+ },
+ {
+  "line": "valve",
+  "words": [
+   {
+    "text": "under",
+    "start": 12.78,
+    "end": 13.2
+   },
+   {
+    "text": "a",
+    "start": 13.2,
+    "end": 13.4
+   },
+   {
+    "text": "much",
+    "start": 13.4,
+    "end": 13.52
+   }
+  ],
+  "start": 12.78,
+  "end": 13.52
+ },
+ {
+  "line": "valve",
+  "words": [
+   {
+    "text": "wider",
+    "start": 13.52,
+    "end": 14.04,
+    "emph": "cold"
+   },
+   {
+    "text": "piston",
+    "start": 14.04,
+    "end": 14.34,
+    "emph": "cold"
+   }
+  ],
+  "start": 13.52,
+  "end": 14.77
+ },
+ {
+  "line": "equal",
+  "words": [
+   {
+    "text": "Trapped",
+    "start": 14.77,
+    "end": 15.17
+   },
+   {
+    "text": "oil",
+    "start": 15.17,
+    "end": 15.45
+   }
+  ],
+  "start": 14.77,
+  "end": 15.45
+ },
+ {
+  "line": "equal",
+  "words": [
+   {
+    "text": "pushes",
+    "start": 15.45,
+    "end": 15.89
+   },
+   {
+    "text": "equally",
+    "start": 15.89,
+    "end": 16.49,
+    "emph": "accent"
+   }
+  ],
+  "start": 15.45,
+  "end": 16.49
+ },
+ {
+  "line": "equal",
+  "words": [
+   {
+    "text": "hard",
+    "start": 16.49,
+    "end": 16.85,
+    "emph": "accent"
+   },
+   {
+    "text": "on",
+    "start": 16.85,
+    "end": 17.19
+   }
+  ],
+  "start": 16.49,
+  "end": 17.19
+ },
+ {
+  "line": "equal",
+  "words": [
+   {
+    "text": "everything",
+    "start": 17.19,
+    "end": 17.85
+   },
+   {
+    "text": "it",
+    "start": 17.85,
+    "end": 18.31
+   }
+  ],
+  "start": 17.19,
+  "end": 18.31
+ },
+ {
+  "line": "equal",
+  "words": [
+   {
+    "text": "touches",
+    "start": 18.31,
+    "end": 18.59
+   }
+  ],
+  "start": 18.31,
+  "end": 18.79
+ },
+ {
+  "line": "area",
+  "words": [
+   {
+    "text": "The",
+    "start": 19.11,
+    "end": 19.23
+   },
+   {
+    "text": "wide",
+    "start": 19.23,
+    "end": 19.49
+   },
+   {
+    "text": "piston",
+    "start": 19.49,
+    "end": 19.91
+   }
+  ],
+  "start": 19.11,
+  "end": 19.91
+ },
+ {
+  "line": "area",
+  "words": [
+   {
+    "text": "has",
+    "start": 19.91,
+    "end": 20.19
+   },
+   {
+    "text": "many",
+    "start": 20.19,
+    "end": 20.55
+   },
+   {
+    "text": "times",
+    "start": 20.55,
+    "end": 20.95
+   }
+  ],
+  "start": 19.91,
+  "end": 20.95
+ },
+ {
+  "line": "area",
+  "words": [
+   {
+    "text": "more",
+    "start": 20.95,
+    "end": 21.25
+   },
+   {
+    "text": "area",
+    "start": 21.25,
+    "end": 21.67
+   }
+  ],
+  "start": 20.95,
+  "end": 21.87
+ },
+ {
+  "line": "area",
+  "words": [
+   {
+    "text": "so",
+    "start": 22.13,
+    "end": 22.33
+   },
+   {
+    "text": "it",
+    "start": 22.33,
+    "end": 22.49
+   },
+   {
+    "text": "pushes",
+    "start": 22.49,
+    "end": 22.77
+   }
+  ],
+  "start": 22.13,
+  "end": 22.77
+ },
+ {
+  "line": "area",
+  "words": [
+   {
+    "text": "many",
+    "start": 22.77,
+    "end": 23.09,
+    "emph": "go"
+   },
+   {
+    "text": "times",
+    "start": 23.09,
+    "end": 23.41,
+    "emph": "go"
+   }
+  ],
+  "start": 22.77,
+  "end": 23.41
+ },
+ {
+  "line": "area",
+  "words": [
+   {
+    "text": "harder",
+    "start": 23.41,
+    "end": 23.65,
+    "emph": "go"
+   }
+  ],
+  "start": 23.41,
+  "end": 23.98
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "So",
+    "start": 23.98,
+    "end": 24.24
+   },
+   {
+    "text": "your",
+    "start": 24.24,
+    "end": 24.6
+   },
+   {
+    "text": "arm",
+    "start": 24.6,
+    "end": 24.84
+   }
+  ],
+  "start": 23.98,
+  "end": 24.84
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "lifts",
+    "start": 24.84,
+    "end": 25.06,
+    "emph": "go"
+   },
+   {
+    "text": "the",
+    "start": 25.06,
+    "end": 25.22
+   },
+   {
+    "text": "car",
+    "start": 25.22,
+    "end": 25.46
+   }
+  ],
+  "start": 24.84,
+  "end": 25.83
+ },
+ {
+  "line": "catch",
+  "words": [
+   {
+    "text": "The",
+    "start": 25.83,
+    "end": 25.93
+   },
+   {
+    "text": "catch",
+    "start": 25.93,
+    "end": 26.25
+   }
+  ],
+  "start": 25.83,
+  "end": 26.45
+ },
+ {
+  "line": "catch",
+  "words": [
+   {
+    "text": "each",
+    "start": 26.87,
+    "end": 27.17
+   },
+   {
+    "text": "pump",
+    "start": 27.17,
+    "end": 27.59
+   },
+   {
+    "text": "lifts",
+    "start": 27.59,
+    "end": 27.99
+   }
+  ],
+  "start": 26.87,
+  "end": 27.99
+ },
+ {
+  "line": "catch",
+  "words": [
+   {
+    "text": "it",
+    "start": 27.99,
+    "end": 28.19
+   },
+   {
+    "text": "just",
+    "start": 28.19,
+    "end": 28.45
+   }
+  ],
+  "start": 27.99,
+  "end": 28.45
+ },
+ {
+  "line": "catch",
+  "words": [
+   {
+    "text": "a",
+    "start": 28.45,
+    "end": 28.63,
+    "emph": "accent"
+   },
+   {
+    "text": "hair",
+    "start": 28.63,
+    "end": 28.87,
+    "emph": "accent"
+   }
+  ],
+  "start": 28.45,
+  "end": 29.07
+ },
+ {
+  "line": "catch",
+  "words": [
+   {
+    "text": "like",
+    "start": 29.07,
+    "end": 29.21
+   },
+   {
+    "text": "a",
+    "start": 29.21,
+    "end": 29.37
+   },
+   {
+    "text": "bike's",
+    "start": 29.37,
+    "end": 29.73
+   }
+  ],
+  "start": 29.07,
+  "end": 29.73
+ },
+ {
+  "line": "catch",
+  "words": [
+   {
+    "text": "lowest",
+    "start": 29.73,
+    "end": 29.95
+   },
+   {
+    "text": "gear",
+    "start": 29.95,
+    "end": 30.29
+   }
+  ],
+  "start": 29.73,
+  "end": 30.57
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 30.57,
+    "end": 30.81
+   },
+   {
+    "text": "next",
+    "start": 30.81,
+    "end": 31.21
+   },
+   {
+    "text": "time",
+    "start": 31.21,
+    "end": 31.41
+   }
+  ],
+  "start": 30.57,
+  "end": 31.41
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you",
+    "start": 31.41,
+    "end": 31.53
+   },
+   {
+    "text": "see",
+    "start": 31.53,
+    "end": 31.65
+   },
+   {
+    "text": "a",
+    "start": 31.65,
+    "end": 31.77
+   }
+  ],
+  "start": 31.41,
+  "end": 31.77
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "jack",
+    "start": 31.77,
+    "end": 32.03
+   },
+   {
+    "text": "under",
+    "start": 32.03,
+    "end": 32.29
+   },
+   {
+    "text": "a",
+    "start": 32.29,
+    "end": 32.47
+   }
+  ],
+  "start": 31.77,
+  "end": 32.47
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "car",
+    "start": 32.47,
+    "end": 32.71
+   }
+  ],
+  "start": 32.47,
+  "end": 32.96
+ }
+]

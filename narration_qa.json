@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "That little car jack turns your arm into two tons.",
+  "heard": "That little car jack turns your arm into two tons.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "No motor inside. Each pump of the handle pushes a little oil.",
+  "heard": "No motor inside. Each pump of the handle pushes a little oil.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "But your arm alone could never lift a whole car.",
+  "heard": "But your arm alone could never lift a whole car.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "valve",
+  "script": "That oil squeezes through a one-way valve, under a much wider piston.",
+  "heard": "That oil squeezes through a one-way valve, under a much wider piston.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "equal",
+  "script": "Trapped oil pushes equally hard on everything it touches.",
+  "heard": "Trapped oil pushes equally hard on everything it touches.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "area",
+  "script": "The wide piston has many times more area, so it pushes many times harder.",
+  "heard": "The wide piston has many times more area, so it pushes many times harder.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "So your arm lifts the car.",
+  "heard": "So your arm lifts the car.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "catch",
+  "script": "The catch: each pump lifts it just a hair, like a bike's lowest gear.",
+  "heard": "The catch, each pump lifts it just a hair, like a bike's lowest gear.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So next time you see a jack under a car,",
+  "heard": "so next time you see a jack under a car,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

@@ -1,0 +1,710 @@
+{
+ "episode": "025-hydraulic-jack-pistons",
+ "fps": 30,
+ "frames": 987,
+ "duration": 32.9,
+ "words": 97,
+ "wpm": 176.9,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.92,
+  "hook:that": 0.0,
+  "hook:little": 0.14,
+  "hook:car": 0.32,
+  "hook:jack": 0.62,
+  "hook:turns": 0.92,
+  "hook:your": 1.2,
+  "hook:arm": 1.38,
+  "hook:into": 1.72,
+  "hook:two": 2.12,
+  "hook:tons": 2.38,
+  "part": 3.17,
+  "part.end": 7.6,
+  "part:no": 3.17,
+  "part:motor": 3.31,
+  "part:inside": 3.63,
+  "part:each": 4.75,
+  "part:pump": 4.91,
+  "part:of": 5.21,
+  "part:the": 5.45,
+  "part:handle": 5.57,
+  "part:pushes": 5.93,
+  "part:a": 6.39,
+  "part:little": 6.85,
+  "part:oil": 7.09,
+  "problem": 7.85,
+  "problem.end": 10.19,
+  "problem:but": 7.85,
+  "problem:your": 7.97,
+  "problem:arm": 8.09,
+  "problem:alone": 8.35,
+  "problem:could": 8.65,
+  "problem:never": 9.05,
+  "problem:lift": 9.25,
+  "problem:a": 9.47,
+  "problem:whole": 9.61,
+  "problem:car": 9.79,
+  "valve": 10.44,
+  "valve.end": 14.52,
+  "valve:that": 10.44,
+  "valve:oil": 10.64,
+  "valve:squeezes": 10.96,
+  "valve:through": 11.52,
+  "valve:a": 11.72,
+  "valve:oneway": 11.88,
+  "valve:valve": 12.2,
+  "valve:under": 12.78,
+  "valve:a#2": 13.2,
+  "valve:much": 13.4,
+  "valve:wider": 13.52,
+  "valve:piston": 14.04,
+  "equal": 14.77,
+  "equal.end": 18.86,
+  "equal:trapped": 14.77,
+  "equal:oil": 15.17,
+  "equal:pushes": 15.45,
+  "equal:equally": 15.89,
+  "equal:hard": 16.49,
+  "equal:on": 16.85,
+  "equal:everything": 17.19,
+  "equal:it": 17.85,
+  "equal:touches": 18.31,
+  "area": 19.11,
+  "area.end": 23.73,
+  "area:the": 19.11,
+  "area:wide": 19.23,
+  "area:piston": 19.49,
+  "area:has": 19.91,
+  "area:many": 20.19,
+  "area:times": 20.55,
+  "area:more": 20.95,
+  "area:area": 21.25,
+  "area:so": 22.13,
+  "area:it": 22.33,
+  "area:pushes": 22.49,
+  "area:many#2": 22.77,
+  "area:times#2": 23.09,
+  "area:harder": 23.41,
+  "payoff": 23.98,
+  "payoff.end": 25.58,
+  "payoff:so": 23.98,
+  "payoff:your": 24.24,
+  "payoff:arm": 24.6,
+  "payoff:lifts": 24.84,
+  "payoff:the": 25.06,
+  "payoff:car": 25.22,
+  "catch": 25.83,
+  "catch.end": 30.32,
+  "catch:the": 25.83,
+  "catch:catch": 25.93,
+  "catch:each": 26.87,
+  "catch:pump": 27.17,
+  "catch:lifts": 27.59,
+  "catch:it": 27.99,
+  "catch:just": 28.19,
+  "catch:a": 28.45,
+  "catch:hair": 28.63,
+  "catch:like": 29.07,
+  "catch:a#2": 29.21,
+  "catch:bike's": 29.37,
+  "catch:lowest": 29.73,
+  "catch:gear": 29.95,
+  "loop": 30.57,
+  "loop.end": 32.87,
+  "loop:so": 30.57,
+  "loop:next": 30.81,
+  "loop:time": 31.21,
+  "loop:you": 31.41,
+  "loop:see": 31.53,
+  "loop:a": 31.65,
+  "loop:jack": 31.77,
+  "loop:under": 32.03,
+  "loop:a#2": 32.29,
+  "loop:car": 32.47
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "That little car jack turns your arm into two tons.",
+   "start": 0.0,
+   "end": 2.92,
+   "words": [
+    {
+     "text": "That",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "text": "little",
+     "start": 0.14,
+     "end": 0.32
+    },
+    {
+     "text": "car",
+     "start": 0.32,
+     "end": 0.62
+    },
+    {
+     "text": "jack",
+     "start": 0.62,
+     "end": 0.92
+    },
+    {
+     "text": "turns",
+     "start": 0.92,
+     "end": 1.2
+    },
+    {
+     "text": "your",
+     "start": 1.2,
+     "end": 1.38
+    },
+    {
+     "text": "arm",
+     "start": 1.38,
+     "end": 1.72
+    },
+    {
+     "text": "into",
+     "start": 1.72,
+     "end": 2.12
+    },
+    {
+     "text": "two",
+     "start": 2.12,
+     "end": 2.38
+    },
+    {
+     "text": "tons.",
+     "start": 2.38,
+     "end": 2.66
+    }
+   ],
+   "emph": {
+    "two tons": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "No motor inside. Each pump of the handle pushes a little oil.",
+   "start": 3.17,
+   "end": 7.6,
+   "words": [
+    {
+     "text": "No",
+     "start": 3.17,
+     "end": 3.31
+    },
+    {
+     "text": "motor",
+     "start": 3.31,
+     "end": 3.63
+    },
+    {
+     "text": "inside.",
+     "start": 3.63,
+     "end": 4.07
+    },
+    {
+     "text": "Each",
+     "start": 4.75,
+     "end": 4.91
+    },
+    {
+     "text": "pump",
+     "start": 4.91,
+     "end": 5.21
+    },
+    {
+     "text": "of",
+     "start": 5.21,
+     "end": 5.45
+    },
+    {
+     "text": "the",
+     "start": 5.45,
+     "end": 5.57
+    },
+    {
+     "text": "handle",
+     "start": 5.57,
+     "end": 5.93
+    },
+    {
+     "text": "pushes",
+     "start": 5.93,
+     "end": 6.39
+    },
+    {
+     "text": "a",
+     "start": 6.39,
+     "end": 6.85
+    },
+    {
+     "text": "little",
+     "start": 6.85,
+     "end": 7.09
+    },
+    {
+     "text": "oil.",
+     "start": 7.09,
+     "end": 7.47
+    }
+   ],
+   "emph": {
+    "oil": "hot"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "But your arm alone could never lift a whole car.",
+   "start": 7.85,
+   "end": 10.19,
+   "words": [
+    {
+     "text": "But",
+     "start": 7.85,
+     "end": 7.97
+    },
+    {
+     "text": "your",
+     "start": 7.97,
+     "end": 8.09
+    },
+    {
+     "text": "arm",
+     "start": 8.09,
+     "end": 8.35
+    },
+    {
+     "text": "alone",
+     "start": 8.35,
+     "end": 8.65
+    },
+    {
+     "text": "could",
+     "start": 8.65,
+     "end": 9.05
+    },
+    {
+     "text": "never",
+     "start": 9.05,
+     "end": 9.25
+    },
+    {
+     "text": "lift",
+     "start": 9.25,
+     "end": 9.47
+    },
+    {
+     "text": "a",
+     "start": 9.47,
+     "end": 9.61
+    },
+    {
+     "text": "whole",
+     "start": 9.61,
+     "end": 9.79
+    },
+    {
+     "text": "car.",
+     "start": 9.79,
+     "end": 10.05
+    }
+   ],
+   "emph": {
+    "never": "stop"
+   }
+  },
+  {
+   "id": "valve",
+   "text": "That oil squeezes through a one-way valve, under a much wider piston.",
+   "start": 10.44,
+   "end": 14.52,
+   "words": [
+    {
+     "text": "That",
+     "start": 10.44,
+     "end": 10.64
+    },
+    {
+     "text": "oil",
+     "start": 10.64,
+     "end": 10.96
+    },
+    {
+     "text": "squeezes",
+     "start": 10.96,
+     "end": 11.52
+    },
+    {
+     "text": "through",
+     "start": 11.52,
+     "end": 11.72
+    },
+    {
+     "text": "a",
+     "start": 11.72,
+     "end": 11.88
+    },
+    {
+     "text": "one-way",
+     "start": 11.88,
+     "end": 12.2
+    },
+    {
+     "text": "valve,",
+     "start": 12.2,
+     "end": 12.58
+    },
+    {
+     "text": "under",
+     "start": 12.78,
+     "end": 13.2
+    },
+    {
+     "text": "a",
+     "start": 13.2,
+     "end": 13.4
+    },
+    {
+     "text": "much",
+     "start": 13.4,
+     "end": 13.52
+    },
+    {
+     "text": "wider",
+     "start": 13.52,
+     "end": 14.04
+    },
+    {
+     "text": "piston.",
+     "start": 14.04,
+     "end": 14.34
+    }
+   ],
+   "emph": {
+    "one-way valve": "accent",
+    "wider piston": "cold"
+   }
+  },
+  {
+   "id": "equal",
+   "text": "Trapped oil pushes equally hard on everything it touches.",
+   "start": 14.77,
+   "end": 18.86,
+   "words": [
+    {
+     "text": "Trapped",
+     "start": 14.77,
+     "end": 15.17
+    },
+    {
+     "text": "oil",
+     "start": 15.17,
+     "end": 15.45
+    },
+    {
+     "text": "pushes",
+     "start": 15.45,
+     "end": 15.89
+    },
+    {
+     "text": "equally",
+     "start": 15.89,
+     "end": 16.49
+    },
+    {
+     "text": "hard",
+     "start": 16.49,
+     "end": 16.85
+    },
+    {
+     "text": "on",
+     "start": 16.85,
+     "end": 17.19
+    },
+    {
+     "text": "everything",
+     "start": 17.19,
+     "end": 17.85
+    },
+    {
+     "text": "it",
+     "start": 17.85,
+     "end": 18.31
+    },
+    {
+     "text": "touches.",
+     "start": 18.31,
+     "end": 18.59
+    }
+   ],
+   "emph": {
+    "equally hard": "accent"
+   }
+  },
+  {
+   "id": "area",
+   "text": "The wide piston has many times more area, so it pushes many times harder.",
+   "start": 19.11,
+   "end": 23.73,
+   "words": [
+    {
+     "text": "The",
+     "start": 19.11,
+     "end": 19.23
+    },
+    {
+     "text": "wide",
+     "start": 19.23,
+     "end": 19.49
+    },
+    {
+     "text": "piston",
+     "start": 19.49,
+     "end": 19.91
+    },
+    {
+     "text": "has",
+     "start": 19.91,
+     "end": 20.19
+    },
+    {
+     "text": "many",
+     "start": 20.19,
+     "end": 20.55
+    },
+    {
+     "text": "times",
+     "start": 20.55,
+     "end": 20.95
+    },
+    {
+     "text": "more",
+     "start": 20.95,
+     "end": 21.25
+    },
+    {
+     "text": "area,",
+     "start": 21.25,
+     "end": 21.67
+    },
+    {
+     "text": "so",
+     "start": 22.13,
+     "end": 22.33
+    },
+    {
+     "text": "it",
+     "start": 22.33,
+     "end": 22.49
+    },
+    {
+     "text": "pushes",
+     "start": 22.49,
+     "end": 22.77
+    },
+    {
+     "text": "many",
+     "start": 22.77,
+     "end": 23.09
+    },
+    {
+     "text": "times",
+     "start": 23.09,
+     "end": 23.41
+    },
+    {
+     "text": "harder.",
+     "start": 23.41,
+     "end": 23.65
+    }
+   ],
+   "emph": {
+    "many times harder": "go"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "So your arm lifts the car.",
+   "start": 23.98,
+   "end": 25.58,
+   "words": [
+    {
+     "text": "So",
+     "start": 23.98,
+     "end": 24.24
+    },
+    {
+     "text": "your",
+     "start": 24.24,
+     "end": 24.6
+    },
+    {
+     "text": "arm",
+     "start": 24.6,
+     "end": 24.84
+    },
+    {
+     "text": "lifts",
+     "start": 24.84,
+     "end": 25.06
+    },
+    {
+     "text": "the",
+     "start": 25.06,
+     "end": 25.22
+    },
+    {
+     "text": "car.",
+     "start": 25.22,
+     "end": 25.46
+    }
+   ],
+   "emph": {
+    "lifts": "go"
+   }
+  },
+  {
+   "id": "catch",
+   "text": "The catch: each pump lifts it just a hair, like a bike's lowest gear.",
+   "start": 25.83,
+   "end": 30.32,
+   "words": [
+    {
+     "text": "The",
+     "start": 25.83,
+     "end": 25.93
+    },
+    {
+     "text": "catch:",
+     "start": 25.93,
+     "end": 26.25
+    },
+    {
+     "text": "each",
+     "start": 26.87,
+     "end": 27.17
+    },
+    {
+     "text": "pump",
+     "start": 27.17,
+     "end": 27.59
+    },
+    {
+     "text": "lifts",
+     "start": 27.59,
+     "end": 27.99
+    },
+    {
+     "text": "it",
+     "start": 27.99,
+     "end": 28.19
+    },
+    {
+     "text": "just",
+     "start": 28.19,
+     "end": 28.45
+    },
+    {
+     "text": "a",
+     "start": 28.45,
+     "end": 28.63
+    },
+    {
+     "text": "hair,",
+     "start": 28.63,
+     "end": 28.87
+    },
+    {
+     "text": "like",
+     "start": 29.07,
+     "end": 29.21
+    },
+    {
+     "text": "a",
+     "start": 29.21,
+     "end": 29.37
+    },
+    {
+     "text": "bike's",
+     "start": 29.37,
+     "end": 29.73
+    },
+    {
+     "text": "lowest",
+     "start": 29.73,
+     "end": 29.95
+    },
+    {
+     "text": "gear.",
+     "start": 29.95,
+     "end": 30.29
+    }
+   ],
+   "emph": {
+    "a hair": "accent"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So next time you see a jack under a car,",
+   "start": 30.57,
+   "end": 32.87,
+   "words": [
+    {
+     "text": "So",
+     "start": 30.57,
+     "end": 30.81
+    },
+    {
+     "text": "next",
+     "start": 30.81,
+     "end": 31.21
+    },
+    {
+     "text": "time",
+     "start": 31.21,
+     "end": 31.41
+    },
+    {
+     "text": "you",
+     "start": 31.41,
+     "end": 31.53
+    },
+    {
+     "text": "see",
+     "start": 31.53,
+     "end": 31.65
+    },
+    {
+     "text": "a",
+     "start": 31.65,
+     "end": 31.77
+    },
+    {
+     "text": "jack",
+     "start": 31.77,
+     "end": 32.03
+    },
+    {
+     "text": "under",
+     "start": 32.03,
+     "end": 32.29
+    },
+    {
+     "text": "a",
+     "start": 32.29,
+     "end": 32.47
+    },
+    {
+     "text": "car,",
+     "start": 32.47,
+     "end": 32.71
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
