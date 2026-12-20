@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "Your mouse is secretly photographing your desk.",
+  "heard": "Your mouse is secretly photographing your desk.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "A red light flashes for a tiny camera, snapping thousands of photos a second.",
+  "heard": "A red light flashes for a tiny camera, snapping thousands of photos a second.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "But your desk looks plain. There's nothing to track.",
+  "heard": "But your desk looks plain. There's nothing to track.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "specks",
+  "script": "Under the camera, it's full of tiny specks and fibers.",
+  "heard": "Under the camera, it's full of tiny specks and fibers.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "slide",
+  "script": "Move the mouse, and the specks slide across the photo.",
+  "heard": "Move the mouse, and the specks slide across the photo.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "compare",
+  "script": "A chip lines up the two photos and measures how far the pattern slid.",
+  "heard": "A chip lines up the two photos and measures how far the pattern slid.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Your cursor moves exactly that far, in that direction.",
+  "heard": "Your cursor moves exactly that far, in that direction.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "On clean glass, there's no pattern, and your cursor just freezes.",
+  "heard": "On clean glass, there's no pattern, and your cursor just freezes.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So every time your cursor moves,",
+  "heard": "So every time your cursor moves,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

@@ -1,0 +1,754 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "mouse",
+    "start": 0.12,
+    "end": 0.46
+   },
+   {
+    "text": "is",
+    "start": 0.46,
+    "end": 1.2
+   }
+  ],
+  "start": 0.0,
+  "end": 1.2
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "secretly",
+    "start": 1.2,
+    "end": 1.68
+   }
+  ],
+  "start": 1.2,
+  "end": 1.68
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "photographing",
+    "start": 1.68,
+    "end": 2.6,
+    "emph": "accent"
+   }
+  ],
+  "start": 1.68,
+  "end": 2.6
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "your",
+    "start": 2.6,
+    "end": 2.8
+   },
+   {
+    "text": "desk",
+    "start": 2.8,
+    "end": 3.08
+   }
+  ],
+  "start": 2.6,
+  "end": 3.48
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "A",
+    "start": 3.48,
+    "end": 3.62
+   },
+   {
+    "text": "red",
+    "start": 3.62,
+    "end": 3.86,
+    "emph": "hot"
+   },
+   {
+    "text": "light",
+    "start": 3.86,
+    "end": 4.14,
+    "emph": "hot"
+   }
+  ],
+  "start": 3.48,
+  "end": 4.14
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "flashes",
+    "start": 4.14,
+    "end": 4.6
+   },
+   {
+    "text": "for",
+    "start": 4.6,
+    "end": 4.94
+   },
+   {
+    "text": "a",
+    "start": 4.94,
+    "end": 5.1
+   }
+  ],
+  "start": 4.14,
+  "end": 5.1
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "tiny",
+    "start": 5.1,
+    "end": 5.26,
+    "emph": "cold"
+   },
+   {
+    "text": "camera",
+    "start": 5.26,
+    "end": 5.78,
+    "emph": "cold"
+   }
+  ],
+  "start": 5.1,
+  "end": 6.12
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "snapping",
+    "start": 6.12,
+    "end": 6.56
+   }
+  ],
+  "start": 6.12,
+  "end": 6.56
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "thousands",
+    "start": 6.56,
+    "end": 7.12,
+    "emph": "accent"
+   },
+   {
+    "text": "of",
+    "start": 7.12,
+    "end": 7.56
+   }
+  ],
+  "start": 6.56,
+  "end": 7.56
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "photos",
+    "start": 7.56,
+    "end": 7.94
+   },
+   {
+    "text": "a",
+    "start": 7.94,
+    "end": 8.34
+   },
+   {
+    "text": "second",
+    "start": 8.34,
+    "end": 8.68
+   }
+  ],
+  "start": 7.56,
+  "end": 8.91
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "But",
+    "start": 8.91,
+    "end": 9.03
+   },
+   {
+    "text": "your",
+    "start": 9.03,
+    "end": 9.15
+   },
+   {
+    "text": "desk",
+    "start": 9.15,
+    "end": 9.51
+   }
+  ],
+  "start": 8.91,
+  "end": 9.51
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "looks",
+    "start": 9.51,
+    "end": 9.77
+   },
+   {
+    "text": "plain",
+    "start": 9.77,
+    "end": 10.15,
+    "emph": "accent"
+   }
+  ],
+  "start": 9.51,
+  "end": 10.35
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "There's",
+    "start": 10.63,
+    "end": 10.85
+   }
+  ],
+  "start": 10.63,
+  "end": 10.85
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "nothing",
+    "start": 10.85,
+    "end": 10.99,
+    "emph": "stop"
+   },
+   {
+    "text": "to",
+    "start": 10.99,
+    "end": 11.19,
+    "emph": "stop"
+   },
+   {
+    "text": "track",
+    "start": 11.19,
+    "end": 11.49,
+    "emph": "stop"
+   }
+  ],
+  "start": 10.85,
+  "end": 11.71
+ },
+ {
+  "line": "specks",
+  "words": [
+   {
+    "text": "Under",
+    "start": 11.71,
+    "end": 11.89
+   },
+   {
+    "text": "the",
+    "start": 11.89,
+    "end": 12.03
+   },
+   {
+    "text": "camera",
+    "start": 12.03,
+    "end": 12.37
+   }
+  ],
+  "start": 11.71,
+  "end": 12.71
+ },
+ {
+  "line": "specks",
+  "words": [
+   {
+    "text": "it's",
+    "start": 12.71,
+    "end": 12.91
+   },
+   {
+    "text": "full",
+    "start": 12.91,
+    "end": 13.07
+   },
+   {
+    "text": "of",
+    "start": 13.07,
+    "end": 13.27
+   }
+  ],
+  "start": 12.71,
+  "end": 13.27
+ },
+ {
+  "line": "specks",
+  "words": [
+   {
+    "text": "tiny",
+    "start": 13.27,
+    "end": 13.61
+   },
+   {
+    "text": "specks",
+    "start": 13.61,
+    "end": 14.23,
+    "emph": "accent"
+   },
+   {
+    "text": "and",
+    "start": 14.23,
+    "end": 14.39
+   }
+  ],
+  "start": 13.27,
+  "end": 14.39
+ },
+ {
+  "line": "specks",
+  "words": [
+   {
+    "text": "fibers",
+    "start": 14.39,
+    "end": 14.71,
+    "emph": "accent"
+   }
+  ],
+  "start": 14.39,
+  "end": 14.91
+ },
+ {
+  "line": "slide",
+  "words": [
+   {
+    "text": "Move",
+    "start": 15.2,
+    "end": 15.46
+   },
+   {
+    "text": "the",
+    "start": 15.46,
+    "end": 15.62
+   },
+   {
+    "text": "mouse",
+    "start": 15.62,
+    "end": 15.92
+   }
+  ],
+  "start": 15.2,
+  "end": 16.12
+ },
+ {
+  "line": "slide",
+  "words": [
+   {
+    "text": "and",
+    "start": 16.4,
+    "end": 16.6
+   },
+   {
+    "text": "the",
+    "start": 16.6,
+    "end": 16.72
+   },
+   {
+    "text": "specks",
+    "start": 16.72,
+    "end": 17.18
+   }
+  ],
+  "start": 16.4,
+  "end": 17.18
+ },
+ {
+  "line": "slide",
+  "words": [
+   {
+    "text": "slide",
+    "start": 17.18,
+    "end": 17.52,
+    "emph": "accent"
+   },
+   {
+    "text": "across",
+    "start": 17.52,
+    "end": 17.88
+   },
+   {
+    "text": "the",
+    "start": 17.88,
+    "end": 18.22
+   }
+  ],
+  "start": 17.18,
+  "end": 18.22
+ },
+ {
+  "line": "slide",
+  "words": [
+   {
+    "text": "photo",
+    "start": 18.22,
+    "end": 18.38
+   }
+  ],
+  "start": 18.22,
+  "end": 18.68
+ },
+ {
+  "line": "compare",
+  "words": [
+   {
+    "text": "A",
+    "start": 18.68,
+    "end": 18.82
+   },
+   {
+    "text": "chip",
+    "start": 18.82,
+    "end": 19.06,
+    "emph": "air"
+   },
+   {
+    "text": "lines",
+    "start": 19.06,
+    "end": 19.52
+   }
+  ],
+  "start": 18.68,
+  "end": 19.52
+ },
+ {
+  "line": "compare",
+  "words": [
+   {
+    "text": "up",
+    "start": 19.52,
+    "end": 19.7
+   },
+   {
+    "text": "the",
+    "start": 19.7,
+    "end": 19.86
+   },
+   {
+    "text": "two",
+    "start": 19.86,
+    "end": 20.04
+   }
+  ],
+  "start": 19.52,
+  "end": 20.04
+ },
+ {
+  "line": "compare",
+  "words": [
+   {
+    "text": "photos",
+    "start": 20.04,
+    "end": 20.38
+   },
+   {
+    "text": "and",
+    "start": 20.38,
+    "end": 20.76
+   }
+  ],
+  "start": 20.04,
+  "end": 20.76
+ },
+ {
+  "line": "compare",
+  "words": [
+   {
+    "text": "measures",
+    "start": 20.76,
+    "end": 21.1
+   },
+   {
+    "text": "how",
+    "start": 21.1,
+    "end": 21.42,
+    "emph": "accent"
+   },
+   {
+    "text": "far",
+    "start": 21.42,
+    "end": 21.7,
+    "emph": "accent"
+   }
+  ],
+  "start": 20.76,
+  "end": 21.7
+ },
+ {
+  "line": "compare",
+  "words": [
+   {
+    "text": "the",
+    "start": 21.7,
+    "end": 21.92
+   },
+   {
+    "text": "pattern",
+    "start": 21.92,
+    "end": 22.22
+   },
+   {
+    "text": "slid",
+    "start": 22.22,
+    "end": 22.54
+   }
+  ],
+  "start": 21.7,
+  "end": 22.82
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Your",
+    "start": 22.82,
+    "end": 22.94
+   },
+   {
+    "text": "cursor",
+    "start": 22.94,
+    "end": 23.3
+   }
+  ],
+  "start": 22.82,
+  "end": 23.3
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "moves",
+    "start": 23.3,
+    "end": 23.76
+   }
+  ],
+  "start": 23.3,
+  "end": 23.76
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "exactly",
+    "start": 23.76,
+    "end": 24.12,
+    "emph": "go"
+   },
+   {
+    "text": "that",
+    "start": 24.12,
+    "end": 24.44,
+    "emph": "go"
+   },
+   {
+    "text": "far",
+    "start": 24.44,
+    "end": 24.7,
+    "emph": "go"
+   }
+  ],
+  "start": 23.76,
+  "end": 24.9
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "in",
+    "start": 24.9,
+    "end": 25.04
+   },
+   {
+    "text": "that",
+    "start": 25.04,
+    "end": 25.18
+   }
+  ],
+  "start": 24.9,
+  "end": 25.18
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "direction",
+    "start": 25.18,
+    "end": 25.4
+   }
+  ],
+  "start": 25.18,
+  "end": 25.76
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "On",
+    "start": 25.76,
+    "end": 25.94
+   },
+   {
+    "text": "clean",
+    "start": 25.94,
+    "end": 26.26,
+    "emph": "accent"
+   },
+   {
+    "text": "glass",
+    "start": 26.26,
+    "end": 26.64,
+    "emph": "accent"
+   }
+  ],
+  "start": 25.76,
+  "end": 26.88
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "there's",
+    "start": 26.88,
+    "end": 26.98
+   },
+   {
+    "text": "no",
+    "start": 26.98,
+    "end": 27.12
+   }
+  ],
+  "start": 26.88,
+  "end": 27.12
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "pattern",
+    "start": 27.12,
+    "end": 27.46
+   }
+  ],
+  "start": 27.12,
+  "end": 27.82
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "and",
+    "start": 27.82,
+    "end": 27.9
+   },
+   {
+    "text": "your",
+    "start": 27.9,
+    "end": 28.04
+   },
+   {
+    "text": "cursor",
+    "start": 28.04,
+    "end": 28.38
+   }
+  ],
+  "start": 27.82,
+  "end": 28.38
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "just",
+    "start": 28.38,
+    "end": 28.82
+   },
+   {
+    "text": "freezes",
+    "start": 28.82,
+    "end": 29.16,
+    "emph": "stop"
+   }
+  ],
+  "start": 28.38,
+  "end": 29.36
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 29.65,
+    "end": 29.81
+   },
+   {
+    "text": "every",
+    "start": 29.81,
+    "end": 30.11
+   },
+   {
+    "text": "time",
+    "start": 30.11,
+    "end": 30.31
+   }
+  ],
+  "start": 29.65,
+  "end": 30.31
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "your",
+    "start": 30.31,
+    "end": 30.49
+   },
+   {
+    "text": "cursor",
+    "start": 30.49,
+    "end": 30.79
+   }
+  ],
+  "start": 30.31,
+  "end": 30.79
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "moves",
+    "start": 30.79,
+    "end": 31.15
+   }
+  ],
+  "start": 30.79,
+  "end": 31.4
+ }
+]

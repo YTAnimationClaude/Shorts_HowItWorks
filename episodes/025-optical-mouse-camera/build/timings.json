@@ -1,0 +1,673 @@
+{
+ "episode": "025-optical-mouse-camera",
+ "fps": 30,
+ "frames": 941,
+ "duration": 31.366666666666667,
+ "words": 90,
+ "wpm": 172.2,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.28,
+  "hook:your": 0.0,
+  "hook:mouse": 0.12,
+  "hook:is": 0.46,
+  "hook:secretly": 1.2,
+  "hook:photographing": 1.68,
+  "hook:your#2": 2.6,
+  "hook:desk": 2.8,
+  "part": 3.48,
+  "part.end": 8.71,
+  "part:a": 3.48,
+  "part:red": 3.62,
+  "part:light": 3.86,
+  "part:flashes": 4.14,
+  "part:for": 4.6,
+  "part:a#2": 4.94,
+  "part:tiny": 5.1,
+  "part:camera": 5.26,
+  "part:snapping": 6.12,
+  "part:thousands": 6.56,
+  "part:of": 7.12,
+  "part:photos": 7.56,
+  "part:a#3": 7.94,
+  "part:second": 8.34,
+  "problem": 8.91,
+  "problem.end": 11.51,
+  "problem:but": 8.91,
+  "problem:your": 9.03,
+  "problem:desk": 9.15,
+  "problem:looks": 9.51,
+  "problem:plain": 9.77,
+  "problem:there's": 10.63,
+  "problem:nothing": 10.85,
+  "problem:to": 10.99,
+  "problem:track": 11.19,
+  "specks": 11.71,
+  "specks.end": 15.0,
+  "specks:under": 11.71,
+  "specks:the": 11.89,
+  "specks:camera": 12.03,
+  "specks:it's": 12.71,
+  "specks:full": 12.91,
+  "specks:of": 13.07,
+  "specks:tiny": 13.27,
+  "specks:specks": 13.61,
+  "specks:and": 14.23,
+  "specks:fibers": 14.39,
+  "slide": 15.2,
+  "slide.end": 18.48,
+  "slide:move": 15.2,
+  "slide:the": 15.46,
+  "slide:mouse": 15.62,
+  "slide:and": 16.4,
+  "slide:the#2": 16.6,
+  "slide:specks": 16.72,
+  "slide:slide": 17.18,
+  "slide:across": 17.52,
+  "slide:the#3": 17.88,
+  "slide:photo": 18.22,
+  "compare": 18.68,
+  "compare.end": 22.62,
+  "compare:a": 18.68,
+  "compare:chip": 18.82,
+  "compare:lines": 19.06,
+  "compare:up": 19.52,
+  "compare:the": 19.7,
+  "compare:two": 19.86,
+  "compare:photos": 20.04,
+  "compare:and": 20.38,
+  "compare:measures": 20.76,
+  "compare:how": 21.1,
+  "compare:far": 21.42,
+  "compare:the#2": 21.7,
+  "compare:pattern": 21.92,
+  "compare:slid": 22.22,
+  "payoff": 22.82,
+  "payoff.end": 25.56,
+  "payoff:your": 22.82,
+  "payoff:cursor": 22.94,
+  "payoff:moves": 23.3,
+  "payoff:exactly": 23.76,
+  "payoff:that": 24.12,
+  "payoff:far": 24.44,
+  "payoff:in": 24.9,
+  "payoff:that#2": 25.04,
+  "payoff:direction": 25.18,
+  "twist": 25.76,
+  "twist.end": 29.45,
+  "twist:on": 25.76,
+  "twist:clean": 25.94,
+  "twist:glass": 26.26,
+  "twist:there's": 26.88,
+  "twist:no": 26.98,
+  "twist:pattern": 27.12,
+  "twist:and": 27.82,
+  "twist:your": 27.9,
+  "twist:cursor": 28.04,
+  "twist:just": 28.38,
+  "twist:freezes": 28.82,
+  "loop": 29.65,
+  "loop.end": 31.36,
+  "loop:so": 29.65,
+  "loop:every": 29.81,
+  "loop:time": 30.11,
+  "loop:your": 30.31,
+  "loop:cursor": 30.49,
+  "loop:moves": 30.79
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your mouse is secretly photographing your desk.",
+   "start": 0.0,
+   "end": 3.28,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "text": "mouse",
+     "start": 0.12,
+     "end": 0.46
+    },
+    {
+     "text": "is",
+     "start": 0.46,
+     "end": 1.2
+    },
+    {
+     "text": "secretly",
+     "start": 1.2,
+     "end": 1.68
+    },
+    {
+     "text": "photographing",
+     "start": 1.68,
+     "end": 2.6
+    },
+    {
+     "text": "your",
+     "start": 2.6,
+     "end": 2.8
+    },
+    {
+     "text": "desk.",
+     "start": 2.8,
+     "end": 3.08
+    }
+   ],
+   "emph": {
+    "photographing": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "A red light flashes for a tiny camera, snapping thousands of photos a second.",
+   "start": 3.48,
+   "end": 8.71,
+   "words": [
+    {
+     "text": "A",
+     "start": 3.48,
+     "end": 3.62
+    },
+    {
+     "text": "red",
+     "start": 3.62,
+     "end": 3.86
+    },
+    {
+     "text": "light",
+     "start": 3.86,
+     "end": 4.14
+    },
+    {
+     "text": "flashes",
+     "start": 4.14,
+     "end": 4.6
+    },
+    {
+     "text": "for",
+     "start": 4.6,
+     "end": 4.94
+    },
+    {
+     "text": "a",
+     "start": 4.94,
+     "end": 5.1
+    },
+    {
+     "text": "tiny",
+     "start": 5.1,
+     "end": 5.26
+    },
+    {
+     "text": "camera,",
+     "start": 5.26,
+     "end": 5.78
+    },
+    {
+     "text": "snapping",
+     "start": 6.12,
+     "end": 6.56
+    },
+    {
+     "text": "thousands",
+     "start": 6.56,
+     "end": 7.12
+    },
+    {
+     "text": "of",
+     "start": 7.12,
+     "end": 7.56
+    },
+    {
+     "text": "photos",
+     "start": 7.56,
+     "end": 7.94
+    },
+    {
+     "text": "a",
+     "start": 7.94,
+     "end": 8.34
+    },
+    {
+     "text": "second.",
+     "start": 8.34,
+     "end": 8.68
+    }
+   ],
+   "emph": {
+    "red light": "hot",
+    "tiny camera": "cold",
+    "thousands": "accent"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "But your desk looks plain. There's nothing to track.",
+   "start": 8.91,
+   "end": 11.51,
+   "words": [
+    {
+     "text": "But",
+     "start": 8.91,
+     "end": 9.03
+    },
+    {
+     "text": "your",
+     "start": 9.03,
+     "end": 9.15
+    },
+    {
+     "text": "desk",
+     "start": 9.15,
+     "end": 9.51
+    },
+    {
+     "text": "looks",
+     "start": 9.51,
+     "end": 9.77
+    },
+    {
+     "text": "plain.",
+     "start": 9.77,
+     "end": 10.15
+    },
+    {
+     "text": "There's",
+     "start": 10.63,
+     "end": 10.85
+    },
+    {
+     "text": "nothing",
+     "start": 10.85,
+     "end": 10.99
+    },
+    {
+     "text": "to",
+     "start": 10.99,
+     "end": 11.19
+    },
+    {
+     "text": "track.",
+     "start": 11.19,
+     "end": 11.49
+    }
+   ],
+   "emph": {
+    "plain": "accent",
+    "nothing to track": "stop"
+   }
+  },
+  {
+   "id": "specks",
+   "text": "Under the camera, it's full of tiny specks and fibers.",
+   "start": 11.71,
+   "end": 15.0,
+   "words": [
+    {
+     "text": "Under",
+     "start": 11.71,
+     "end": 11.89
+    },
+    {
+     "text": "the",
+     "start": 11.89,
+     "end": 12.03
+    },
+    {
+     "text": "camera,",
+     "start": 12.03,
+     "end": 12.37
+    },
+    {
+     "text": "it's",
+     "start": 12.71,
+     "end": 12.91
+    },
+    {
+     "text": "full",
+     "start": 12.91,
+     "end": 13.07
+    },
+    {
+     "text": "of",
+     "start": 13.07,
+     "end": 13.27
+    },
+    {
+     "text": "tiny",
+     "start": 13.27,
+     "end": 13.61
+    },
+    {
+     "text": "specks",
+     "start": 13.61,
+     "end": 14.23
+    },
+    {
+     "text": "and",
+     "start": 14.23,
+     "end": 14.39
+    },
+    {
+     "text": "fibers.",
+     "start": 14.39,
+     "end": 14.71
+    }
+   ],
+   "emph": {
+    "specks": "accent",
+    "fibers": "accent"
+   }
+  },
+  {
+   "id": "slide",
+   "text": "Move the mouse, and the specks slide across the photo.",
+   "start": 15.2,
+   "end": 18.48,
+   "words": [
+    {
+     "text": "Move",
+     "start": 15.2,
+     "end": 15.46
+    },
+    {
+     "text": "the",
+     "start": 15.46,
+     "end": 15.62
+    },
+    {
+     "text": "mouse,",
+     "start": 15.62,
+     "end": 15.92
+    },
+    {
+     "text": "and",
+     "start": 16.4,
+     "end": 16.6
+    },
+    {
+     "text": "the",
+     "start": 16.6,
+     "end": 16.72
+    },
+    {
+     "text": "specks",
+     "start": 16.72,
+     "end": 17.18
+    },
+    {
+     "text": "slide",
+     "start": 17.18,
+     "end": 17.52
+    },
+    {
+     "text": "across",
+     "start": 17.52,
+     "end": 17.88
+    },
+    {
+     "text": "the",
+     "start": 17.88,
+     "end": 18.22
+    },
+    {
+     "text": "photo.",
+     "start": 18.22,
+     "end": 18.38
+    }
+   ],
+   "emph": {
+    "slide": "accent"
+   }
+  },
+  {
+   "id": "compare",
+   "text": "A chip lines up the two photos and measures how far the pattern slid.",
+   "start": 18.68,
+   "end": 22.62,
+   "words": [
+    {
+     "text": "A",
+     "start": 18.68,
+     "end": 18.82
+    },
+    {
+     "text": "chip",
+     "start": 18.82,
+     "end": 19.06
+    },
+    {
+     "text": "lines",
+     "start": 19.06,
+     "end": 19.52
+    },
+    {
+     "text": "up",
+     "start": 19.52,
+     "end": 19.7
+    },
+    {
+     "text": "the",
+     "start": 19.7,
+     "end": 19.86
+    },
+    {
+     "text": "two",
+     "start": 19.86,
+     "end": 20.04
+    },
+    {
+     "text": "photos",
+     "start": 20.04,
+     "end": 20.38
+    },
+    {
+     "text": "and",
+     "start": 20.38,
+     "end": 20.76
+    },
+    {
+     "text": "measures",
+     "start": 20.76,
+     "end": 21.1
+    },
+    {
+     "text": "how",
+     "start": 21.1,
+     "end": 21.42
+    },
+    {
+     "text": "far",
+     "start": 21.42,
+     "end": 21.7
+    },
+    {
+     "text": "the",
+     "start": 21.7,
+     "end": 21.92
+    },
+    {
+     "text": "pattern",
+     "start": 21.92,
+     "end": 22.22
+    },
+    {
+     "text": "slid.",
+     "start": 22.22,
+     "end": 22.54
+    }
+   ],
+   "emph": {
+    "chip": "air",
+    "how far": "accent"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Your cursor moves exactly that far, in that direction.",
+   "start": 22.82,
+   "end": 25.56,
+   "words": [
+    {
+     "text": "Your",
+     "start": 22.82,
+     "end": 22.94
+    },
+    {
+     "text": "cursor",
+     "start": 22.94,
+     "end": 23.3
+    },
+    {
+     "text": "moves",
+     "start": 23.3,
+     "end": 23.76
+    },
+    {
+     "text": "exactly",
+     "start": 23.76,
+     "end": 24.12
+    },
+    {
+     "text": "that",
+     "start": 24.12,
+     "end": 24.44
+    },
+    {
+     "text": "far,",
+     "start": 24.44,
+     "end": 24.7
+    },
+    {
+     "text": "in",
+     "start": 24.9,
+     "end": 25.04
+    },
+    {
+     "text": "that",
+     "start": 25.04,
+     "end": 25.18
+    },
+    {
+     "text": "direction.",
+     "start": 25.18,
+     "end": 25.4
+    }
+   ],
+   "emph": {
+    "exactly that far": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "On clean glass, there's no pattern, and your cursor just freezes.",
+   "start": 25.76,
+   "end": 29.45,
+   "words": [
+    {
+     "text": "On",
+     "start": 25.76,
+     "end": 25.94
+    },
+    {
+     "text": "clean",
+     "start": 25.94,
+     "end": 26.26
+    },
+    {
+     "text": "glass,",
+     "start": 26.26,
+     "end": 26.64
+    },
+    {
+     "text": "there's",
+     "start": 26.88,
+     "end": 26.98
+    },
+    {
+     "text": "no",
+     "start": 26.98,
+     "end": 27.12
+    },
+    {
+     "text": "pattern,",
+     "start": 27.12,
+     "end": 27.46
+    },
+    {
+     "text": "and",
+     "start": 27.82,
+     "end": 27.9
+    },
+    {
+     "text": "your",
+     "start": 27.9,
+     "end": 28.04
+    },
+    {
+     "text": "cursor",
+     "start": 28.04,
+     "end": 28.38
+    },
+    {
+     "text": "just",
+     "start": 28.38,
+     "end": 28.82
+    },
+    {
+     "text": "freezes.",
+     "start": 28.82,
+     "end": 29.16
+    }
+   ],
+   "emph": {
+    "clean glass": "accent",
+    "freezes": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So every time your cursor moves,",
+   "start": 29.65,
+   "end": 31.36,
+   "words": [
+    {
+     "text": "So",
+     "start": 29.65,
+     "end": 29.81
+    },
+    {
+     "text": "every",
+     "start": 29.81,
+     "end": 30.11
+    },
+    {
+     "text": "time",
+     "start": 30.11,
+     "end": 30.31
+    },
+    {
+     "text": "your",
+     "start": 30.31,
+     "end": 30.49
+    },
+    {
+     "text": "cursor",
+     "start": 30.49,
+     "end": 30.79
+    },
+    {
+     "text": "moves,",
+     "start": 30.79,
+     "end": 31.15
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
