@@ -59,6 +59,10 @@ Made by the automatic Idea Board worker (automatic keep, 2026-12-20): no reviewe
 - No hands are drawn (style guide); the grip glows where the hands would be.
 
 ## QA record
-- Automated checks: …
+- Automated checks (final build, 2026-12-20, ElevenLabs "Tyler", one take, every line heard word-for-word): 29.47 s,
+  195.5 wpm (96 words), -14.3 LUFS / -1.8 dBTP, 40/40 captions in sync, loop, motion, captions safe, speech in mix
+  97.4 %: ALL AUTOMATED CHECKS PASSED.
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: …
+- Frames looked at: stills while building (framing rounds: the handle shots turned side-on so the bar's swing reads,
+  labels moved off the parts); the draft contact sheets (one fix round: a push-in and a cable pulse in the twist);
+  the final contact sheets and the thumbnail (whole mower with the hook card, no reveal).
