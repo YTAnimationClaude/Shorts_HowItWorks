@@ -1,0 +1,12 @@
+TITLE
+This jack turns one arm into two tons
+
+DESCRIPTION
+A bottle jack has no motor: each pump of the handle pushes a little oil through a one-way valve under a much wider piston. Trapped oil pushes equally hard everywhere, so the wide piston pushes many times harder, lifting a car a hair per pump.
+
+Sources: Wikipedia, "Hydraulic jack" and "Pascal's law" (a small lever-worked pump plunger forces oil through a check valve under a larger ram; pressure in the confined oil is the same everywhere, so the ram's force is the pump force times the area ratio; a release valve returns the oil to lower the load) - https://en.wikipedia.org/wiki/Jack_(device)#Hydraulic_jack; Bottle jack operating manuals, e.g. Torin / Big Red and Craftsman 2-ton bottle jacks (pump the handle to raise the ram a little per stroke; turn the release valve with the handle to lower the load; check valves keep the oil going one way) - https://www.torin-usa.com
+
+#howitworks #engineering #tools
+
+PINNED COMMENT
+Sources: Wikipedia "Hydraulic jack" and "Pascal's law"; bottle jack operating manuals (Torin, Craftsman). Simplified: the ram's rise per pump is drawn several times larger than real (a millimetre or two per stroke). A second one-way valve lets the plunger draw oil back in from the reservoir; it is drawn but not named. At the end the release valve opens and the car's weight pushes the oil back. The handle's link is drawn as a slot.
