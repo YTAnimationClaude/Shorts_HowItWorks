@@ -1,0 +1,19 @@
+{
+  "id": "025-hydraulic-jack-pistons",
+  "title": "This jack turns one arm into two tons",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.25,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook",    "text": "That little car jack turns your arm into two tons.", "emph": { "two tons": "accent" } },
+    { "id": "part",    "text": "No motor inside. Each pump of the handle pushes a little oil.", "emph": { "oil": "hot" } },
+    { "id": "problem", "text": "But your arm alone could never lift a whole car.", "emph": { "never": "stop" } },
+    { "id": "valve",   "text": "That oil squeezes through a one-way valve, under a much wider piston.", "emph": { "one-way valve": "accent", "wider piston": "cold" } },
+    { "id": "equal",   "text": "Trapped oil pushes equally hard on everything it touches.", "emph": { "equally hard": "accent" } },
+    { "id": "area",    "text": "The wide piston has many times more area, so it pushes many times harder.", "emph": { "many times harder": "go" } },
+    { "id": "payoff",  "text": "So your arm lifts the car.", "emph": { "lifts": "go" } },
+    { "id": "catch",   "text": "The catch: each pump lifts it just a hair, like a bike's lowest gear.", "emph": { "a hair": "accent" } },
+    { "id": "loop",    "text": "So next time you see a jack under a car,", "gap_after": 0.0 }
+  ]
+}
