@@ -62,4 +62,8 @@ Named parts in the narration: oil, one-way valve, piston. Labels: OIL, ONE-WAY V
 | loop | low on the base (whip), back to frame 0 | The release needle opens (green trace and ring), the ram sinks back; the front turns solid; hook card back |
 
 ## QA record
-(filled in after the final build)
+Final build 2026-12-20, ElevenLabs Tyler (one take, 493 characters; every line heard word-for-word), rebuilt `--from sounds`:
+ALL AUTOMATED CHECKS PASSED — 32.90 s, 97 words, 177 wpm, -14.3 LUFS / -1.8 dBTP, longest still stretch 0.00 s, loop
+difference 1.50 (p90 step 5.99), 40/40 caption cards in sync, captions inside the safe zone, speech in mix 100%.
+Contact sheets looked at by the worker (stills, draft and final): one fix round (framing of the catch and "equal" shots,
+release needle shortened). Not done (owner's automatic flow): independent reviewer, fact-check.
