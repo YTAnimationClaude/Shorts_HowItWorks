@@ -10,7 +10,7 @@ Read `CLAUDE.md` first (standing rules), then this file.
 |---|---|---|
 | 0. Setup | `bash tools/setup.sh && . .venv/bin/activate && python -m pipeline.selftest` | venv, models, node modules; proof that this machine draws the approved look |
 | 1. Start the episode | `python -m pipeline.new <slug> "<one-line topic>"` | `episodes/NNN-slug/` from the template |
-| 2. Research and script | write `README.md` (sources) and `script.json` | fact-checked script, 95–110 words |
+| 2. Research and script | write `README.md` (sources) and `script.json` | fact-checked script, 88–110 words (aim 90–98) |
 | 3. Scene | write `scene.js` | the animation, timed from narration cues |
 | 4. Free-voice draft | `python -m pipeline.build <ep> --draft` | `final/<ep>.draft.mp4` + QA report |
 | 5. Review and revise | reviewer subagent, fix, rebuild draft | draft with no blockers |
@@ -33,7 +33,7 @@ and report why; do not bend the topic to fit.
 1. Find at least two reliable sources for the mechanism. Write them into the episode `README.md` with
    the exact claims each supports, plus a "Simplifications" list.
 2. Write `script.json` following `docs/SCRIPT_GUIDE.md` (hook, part, problem, mechanism, payoff, twist,
-   loop; 95–110 words; second person, present tense; voice and speed from `channel/voice.json` → `free`).
+   loop; 88–110 words, aim 90–98 for 30–33 s; second person, present tense; voice and speed from `channel/voice.json` → `free`).
 3. Run `python -m pipeline.narrate <ep>`. Done when: every line is heard word-for-word (no `CHECK`
    flags), pace is 175–195 wpm, duration 28–36 s. Fix misreadings with a line's `"say"` field.
 

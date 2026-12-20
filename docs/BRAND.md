@@ -35,16 +35,21 @@ tools, household electronics at the level of moving parts and flows.
 advice, weapons mechanics, anything we cannot verify from two reliable sources, news, opinion, and topics
 whose mechanism is invisible or abstract (software, finance).
 
-**Topic mix from the numbers (learn, 2026-12-18; 41 videos, public view counts):** tools, locks and
-safety devices (median about 2,000 views, n=10) and household electronics (about 1,900, n=5) do best;
-home appliances (about 1,400, n=11) and the city (about 1,300, n=8, but the escalator comb's 23,800 is the
-channel's one breakout) are middling; **transport is weakest** (cars, trains, planes: about 1,200, n=6,
-none above 1,300, and the oxygen-mask video got 7 views in 8 days). The winners share one thing: **a
-hidden safety trick in something the viewer touches or walks past every day**, that acts by itself
-(escalator comb, childproof cap, safe relocker, extinguisher dip tube, door deadlatch, locking pliers).
-So `refill` and the automatic keep favour that, rank transport ideas lower, and avoid naming chemicals,
-oxidisers or explosives in narration and captions (the oxygen-mask video named "sodium chlorate";
-whether that is why YouTube gave it no reach is unknown, confidence low).
+**Topic mix from the numbers (learn, 2026-12-20; 51 videos at least a day old, public view counts):**
+**household electronics do best** (remote, mouse, laptop keys, receipt printer, phone lens: median about
+1,860 views, n=5; put them first); safety devices and tools about 1,430 (n=15) and home appliances about
+1,420 (n=10) are middling; the city about 1,320 (n=10, with the two biggest hits: escalator comb 23,800 and
+revolving door 3,400); **transport is weakest** (about 1,180, n=11; the oxygen-mask video got 7 views). The
+hits share one thing: **a hidden trick in something the viewer touches or walks past every day that works
+against them or protects them by itself** (escalator comb, childproof cap, revolving door, safe relocker,
+extinguisher, door deadlatch, locking pliers). **Locks only with a thief or a danger in the picture**
+(learn, 2026-12-20): the safe relocker (2,800) and the door deadlatch (2,500) beat a burglar; the padlock
+(1,100) and the combination dial (480) only explained how a code or key works, and flopped. Two videos got
+almost no reach (oxygen mask 7 views, wall plug 82 views; no chemical in the second, so the cause is
+unknown): avoid naming chemicals, oxidisers or explosives all the same. So `refill` and the automatic keep
+favour electronics and the everyday protective trick, and rank transport ideas last (at most 6 of 50).
+(Was, learn 2026-12-18 with 41 videos: tools, locks and safety first at about 2,000; two lock flops since
+moved them down.)
 
 **Topic test — all four must be yes:**
 1. Has nearly everyone used or seen it?
@@ -72,7 +77,8 @@ fire sprinkler bulb, train wheels (why they are cones), bicycle freewheel, click
     branch `voice-samples-2`).
     - Pace: Tyler's natural pace is approved by the owner as it is (2026-12-09, "Its fine his speed is
       fine dont worry"): no speed-up or slow-down for pace (pauses trimmed as usual); the 175–195 wpm range
-      no longer forces an adjustment for Tyler. The word count stays 95–110.
+      no longer forces an adjustment for Tyler. The word count is 88–110, aim 90–98 for a 30–33 s video
+      (learn, 2026-12-20: Tyler runs at the free voice's pace; `docs/SCRIPT_GUIDE.md`).
     - A library voice can be withdrawn by its owner. If a call fails with voice-not-found, stop and tell
       the owner; do not substitute another voice.
     - Cost: Brian's pilot (539 characters) was billed 238 credits; expect about the same.

@@ -1,10 +1,16 @@
 # Script guide
 
-A Glass Gearbox script is 95–110 words, spoken in 28–36 seconds, and shaped so the picture always has
-something new to do. Write the script and the shot list together. **Aim for 95–104 words and a finished
-video of 30–33 seconds** (learn, 2026-12-18: videos of 31–33 s had a median of about 1,800 views, those
-of 34–36 s about 1,270, 18 against 15 videos; cut the twist or a mechanism sentence before going over 104).
-The 28–36 s and 95–110 word limits stay what QA allows.
+A Glass Gearbox script is 88–110 words, spoken in 28–36 seconds, and shaped so the picture always has
+something new to do. Write the script and the shot list together. **Aim for 90–98 words and a finished
+video of 29.5–32.5 seconds** (YouTube then shows 30–33 s). Why (learn, 2026-12-20, 51 videos at least a day
+old): videos YouTube lists at 31 s or less had a median of about 1,480 views, 32–33 s about 1,400, 34–36 s
+about 1,290; 9 of the 10 videos above 2,000 views ran 33 s or less. Tyler speaks at about 182–187 wpm, the same
+as the free voice, so 97–101 words with 0.2 s gaps make about 32 s and 104+ words make 34–36 s: the old aim of
+95–104 words could not land at 30–33 s, and half the videos built after it ran 34–36 s. Check the length on the
+free-voice narration (`pipeline.narrate` prints it and warns above 32.5 s) and cut a mechanism sentence or the
+twist **before** the paid take; use `"gap": 0.2`. If a paid take still runs long, tighten the gaps of that same
+take (never below 0.15 s) and rebuild `--from sounds`; never re-narrate.
+The 28–36 s and 88–110 word limits stay what QA allows.
 
 ## The shape
 
@@ -13,9 +19,9 @@ The 28–36 s and 95–110 word limits stay what QA allows.
 | **Hook** | 0–3 s | 6–10 | The mechanism is already moving in frame 0. First line names the object and says that what the viewer assumes about it is not so: the "You're wrong" hook ("Strong hook, easy explanation" below). A 3–5 word card (top of frame) adds a second curiosity, it does not repeat the voice. |
 | **The part** | 3–8 s | 12–16 | Name the one part that matters and what it is for. |
 | **The problem** | 8–12 s | 10–14 | What stops it / what it must overcome. |
-| **Mechanism** | 12–24 s | 35–45 | Two or three steps, one idea per sentence, each with its own visual event. Name parts as they light up. |
+| **Mechanism** | 12–24 s | 32–40 | Two or three steps, one idea per sentence, each with its own visual event. Name parts as they light up. |
 | **Payoff** | 24–27 s | 8–10 | The "aha": the thing happens. Shortest sentence in the script. |
-| **Twist** | 27–31 s | 12–16 | The contrast that proves it (the wrong key, the myth, the failure case). |
+| **Twist** | 27–31 s | 10–14 | The contrast that proves it (the wrong key, the myth, the failure case). |
 | **Loop** | last 1.5 s | 5–8 | A dangling clause that the first line completes. |
 
 Not every topic needs the twist; every topic needs the hook, the payoff and the loop.
@@ -58,7 +64,22 @@ The owner: "raise hook appeal by 50% even by making it almost not true, even if 
   18 times the median) and "Your medicine cap isn't broken. It's spinning on purpose." (5,200). A negation
   may stay when the same hook also gives the secret job ("isn't broken. It's spinning on purpose.").
   "On purpose", "is watching", "was designed to" are the words that worked. Confidence: medium (41 videos,
-  public view counts only).
+  public view counts only; on 2026-12-20, with 51 videos, still about 1,310 for the 40 negation hooks against
+  1,630 for the 11 without).
+  **Or a paradox the viewer can feel** (learn, 2026-12-20, 51 videos): the third breakout, "Revolving doors
+  are never open, even while you walk through." (3,400 views, 2.5 times the median), and "You let go of these
+  pliers, and they keep squeezing." (2,300) contradict something the viewer does with their own hands or
+  body. What flops is a claim about an invisible inside the viewer cannot picture or test: "Your fridge
+  doesn't make cold at all." (650), "Your combination lock's right-left-right isn't there to confuse you."
+  (480), "Your toaster has no idea how brown your toast is." (1,100), "Your padlock's key has never once
+  locked it." (1,100). Test every hook: does it name something the viewer has seen or touched, and does it
+  give it a secret job or contradict what their hands know? If neither, rewrite it.
+  **Vary the wording.** The words are the tool, not a template: do not open with "That …"/"Those …" when either of
+  the two videos scheduled before it did (all six builds of 2026-12-19 opened "That/Those … is/are …", two
+  with "is watching your"); look at the hooks of the last scheduled videos (`videos/*/post.json` on main,
+  newest `publish_at`, and their `episodes/*/script.json`) first; "on purpose",
+  "was designed to", "is faking", "only pretends", a paradox, or a direct dare ("Cut the hinges off a safe.
+  It was designed for that.") all carry the same secret job.
 - **4 to 12 words**, one short sentence (two very short ones at most), everyday words; the extra words are
   for pointing at the visible thing (learn, 2026-12-18: the breakout hook had 13 words; 4–9 was the rule
   of 2026-12-16).

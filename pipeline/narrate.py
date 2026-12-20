@@ -22,6 +22,7 @@ from scipy.signal import resample_poly
 from .common import SR, FPS, MODELS, VOICE_LUFS, build_dir, ep_dir, load_json, save_json, run
 
 KOKORO_SR = 24000
+LENGTH_TARGET = 32.5   # seconds; the finished file (YouTube shows it as 33 s at most). learn, 2026-12-20
 MAX_WORDS, MAX_CHARS = 3, 16      # caption card limits (docs/STYLE_GUIDE.md § Captions)
 
 _norm = lambda w: re.sub(r"[^a-z0-9']", "", w.lower().replace("’", "'"))
@@ -303,6 +304,10 @@ def main(ep, engine="kokoro", approval=""):
     save_json(out / "captions.json", make_captions(lines))
     save_json(out / "narration_qa.json", qa)
     print(f"[narrate] duration {duration:.2f}s ({frames} frames), {nwords} words, {nwords / duration * 60:.0f} wpm")
+    if duration > LENGTH_TARGET:   # learn, 2026-12-20: videos of 31 s or less on YouTube did best, 34-36 s worst
+        print(f"[narrate] LENGTH: {duration:.2f}s is over the channel's {LENGTH_TARGET} s target (docs/SCRIPT_GUIDE.md). "
+              + ("Cut words or a sentence now: Tyler runs at about the free voice's pace, so the paid take will be as long."
+                 if engine == "kokoro" else "Tighten the line gaps of this same take (gap 0.2, never below 0.15) and rebuild --from sounds; never re-narrate."))
     bad = [q["id"] for q in qa if q["match"] < 0.999]
     if bad:
         print(f"[narrate] WARNING: the recogniser did not hear these lines word-for-word: {bad} — listen/inspect, respell with \"say\" if needed")

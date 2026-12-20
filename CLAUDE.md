@@ -56,8 +56,8 @@ What "the same standard" means in numbers (the pilot's own):
 
 | | Pilot | Allowed |
 |---|---|---|
-| Length | 33.6 s | 28–36 s; aim 30–33 s (learn, 2026-12-18: 31–33 s videos got ~40% more views than 34–36 s) |
-| Script | 107 words, 8 lines | 95–110 words; aim 95–104 |
+| Length | 33.6 s | 28–36 s; aim 29.5–32.5 s, which YouTube shows as 30–33 s (learn, 2026-12-20: ≤31 s videos ~1,480 views, 34–36 s ~1,290; 9 of the 10 above 2,000 ran ≤33 s) |
+| Script | 107 words, 8 lines | 88–110 words; aim 90–98 (learn, 2026-12-20: Tyler at 182–187 wpm needs ≤98 words for ≤32.5 s; check the free-voice length before the paid take) |
 | Pace | 191 wpm (Brian) / 184 wpm (free voice) | 175–195; Tyler's natural pace approved as it is (2026-12-09) |
 | Shots | 9, joined by 6 whip-pans between 2 sets | a new shot or clear move every 3–5 s |
 | Visual events | one every 1.5–2.5 s, none longer than 2.5 s apart | same |
@@ -69,7 +69,7 @@ What "the same standard" means in numbers (the pilot's own):
 
 **Tyler's pace (owner, 2026-12-09: "Its fine his speed is fine dont worry").** Tyler's natural pace is
 approved as it is: no speed-up or slow-down for pace (pauses trimmed as usual), and the 175–195 wpm range no
-longer forces an adjustment for Tyler. The word count stays 95–110. Never a second take and never a settings
+longer forces an adjustment for Tyler. The word count is 88–110, aim 90–98 (learn, 2026-12-20). Never a second take and never a settings
 change for one episode.
 
 How it was made, and how every video is made (`docs/RUNBOOK.md` has the commands):
@@ -149,7 +149,7 @@ Read in this order before starting an episode (after `docs/RUNBOOK.md`):
   part doing something it does not do. A reviewer subagent (`docs/REVIEWER_BRIEF.md`) fact-checks the
   draft before the final render.
 - **One idea.** One object, one mechanism, one payoff. If the script needs "also", cut it.
-- **Aggressive hooks** (owner, 2026-12-16: "raise hook appeal by 50% even by making it almost not true, even if its almost fake, much more aggressive"): from 2026-12-16 every hook is pushed half again further: absolutes, no hedges, an accusation ("Your medicine cap was designed to defeat you."); the floor is "almost true": the video backs it up within 10 seconds, never an invented fact or a claim the video contradicts. Wins over the "You're wrong" rule below where they differ. **Point at it, then give it a secret job** (learn, 2026-12-18, from the channel's numbers): name a thing the viewer has seen and accuse it of doing something on purpose ("That metal comb at the top of the escalator is watching your shoes.", 23,800 views, the channel's breakout); a bare negation ("X isn't Y") is not enough on its own (median ~1,300 views against ~1,700); 4–12 words. Full rule: `docs/SCRIPT_GUIDE.md`, "Aggressive hooks". The learner may change this rule, its floor included, at any time (owner, 2026-12-17: "whatever they want full power"); what stays is YouTube's policy: the video backs up its hook (`ideas/AUTOMATION.md`, `learn` step 6).
+- **Aggressive hooks** (owner, 2026-12-16: "raise hook appeal by 50% even by making it almost not true, even if its almost fake, much more aggressive"): from 2026-12-16 every hook is pushed half again further: absolutes, no hedges, an accusation ("Your medicine cap was designed to defeat you."); the floor is "almost true": the video backs it up within 10 seconds, never an invented fact or a claim the video contradicts. Wins over the "You're wrong" rule below where they differ. **Point at it, then give it a secret job** (learn, 2026-12-18, from the channel's numbers): name a thing the viewer has seen and accuse it of doing something on purpose ("That metal comb at the top of the escalator is watching your shoes.", 23,800 views, the channel's breakout); a bare negation ("X isn't Y") is not enough on its own (median ~1,300 views against ~1,700); 4–12 words. Or a paradox the viewer can feel ("Revolving doors are never open, even while you walk through.", 3,400); never a claim about an invisible inside the viewer cannot picture ("Your fridge doesn't make cold at all.", 650); and vary the opening: not "That …" twice in a row (learn, 2026-12-20). Full rule: `docs/SCRIPT_GUIDE.md`, "Aggressive hooks". The learner may change this rule, its floor included, at any time (owner, 2026-12-17: "whatever they want full power"); what stays is YouTube's policy: the video backs up its hook (`ideas/AUTOMATION.md`, `learn` step 6).
 - **Strong hook, easy explanation** (owner, 2026-12-09: "hook needs to be stronger and explanations a bit
   easier, sometimes they get complicated"). The hook is in the **"You're wrong" style** (owner's choice,
   2026-12-09): it names what the viewer assumes about the object and says it is not so ("Your kettle has
@@ -165,7 +165,7 @@ Read in this order before starting an episode (after `docs/RUNBOOK.md`):
 - **Everything is timed from the narration.** Animation, captions and sound read cue times from
   `build/timings.json`. Never hand-type a time that depends on the voice.
 - **Frames are pure functions of time.** No state between frames, no `Math.random()`, no timers.
-- **28–36 seconds, 95–110 words, loops.** No intro, no outro, no spoken call to action.
+- **28–36 seconds, 88–110 words (aim 30–33 s, 90–98 words), loops.** No intro, no outro, no spoken call to action.
 - **Nothing important outside the safe zones** (`engine/brand.js` → `safe`).
 - **QA is not optional.** `python -m pipeline.qa` must pass and the contact sheets must be looked at,
   every frame region, before the MP4 goes to the owner.
