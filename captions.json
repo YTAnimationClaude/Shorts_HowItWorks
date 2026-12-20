@@ -1,0 +1,781 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "plug's",
+    "start": 0.14,
+    "end": 0.58
+   }
+  ],
+  "start": 0.0,
+  "end": 0.58
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "fat",
+    "start": 0.58,
+    "end": 0.84,
+    "emph": "cold"
+   },
+   {
+    "text": "prong",
+    "start": 0.84,
+    "end": 1.26,
+    "emph": "cold"
+   },
+   {
+    "text": "was",
+    "start": 1.26,
+    "end": 1.44
+   }
+  ],
+  "start": 0.58,
+  "end": 1.44
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "designed",
+    "start": 1.44,
+    "end": 1.84
+   },
+   {
+    "text": "to",
+    "start": 1.84,
+    "end": 2.08
+   }
+  ],
+  "start": 1.44,
+  "end": 2.08
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "guard",
+    "start": 2.08,
+    "end": 2.3
+   },
+   {
+    "text": "your",
+    "start": 2.3,
+    "end": 2.48
+   }
+  ],
+  "start": 2.08,
+  "end": 2.48
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "fingers",
+    "start": 2.48,
+    "end": 2.74,
+    "emph": "accent"
+   }
+  ],
+  "start": 2.48,
+  "end": 2.94
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Your",
+    "start": 3.22,
+    "end": 3.36
+   },
+   {
+    "text": "socket",
+    "start": 3.36,
+    "end": 3.74
+   },
+   {
+    "text": "has",
+    "start": 3.74,
+    "end": 4.16
+   }
+  ],
+  "start": 3.22,
+  "end": 4.16
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "one",
+    "start": 4.16,
+    "end": 4.58
+   },
+   {
+    "text": "wide",
+    "start": 4.58,
+    "end": 5.08
+   },
+   {
+    "text": "slot",
+    "start": 5.08,
+    "end": 5.52
+   }
+  ],
+  "start": 4.16,
+  "end": 5.72
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "so",
+    "start": 6.1,
+    "end": 6.14
+   },
+   {
+    "text": "it",
+    "start": 6.14,
+    "end": 6.28
+   },
+   {
+    "text": "fits",
+    "start": 6.28,
+    "end": 6.5
+   }
+  ],
+  "start": 6.1,
+  "end": 6.5
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "only",
+    "start": 6.5,
+    "end": 6.98
+   },
+   {
+    "text": "one",
+    "start": 6.98,
+    "end": 7.34,
+    "emph": "accent"
+   },
+   {
+    "text": "way",
+    "start": 7.34,
+    "end": 7.56,
+    "emph": "accent"
+   }
+  ],
+  "start": 6.5,
+  "end": 7.78
+ },
+ {
+  "line": "wires",
+  "words": [
+   {
+    "text": "One",
+    "start": 7.78,
+    "end": 7.92
+   },
+   {
+    "text": "of",
+    "start": 7.92,
+    "end": 8.0
+   },
+   {
+    "text": "the",
+    "start": 8.0,
+    "end": 8.14
+   }
+  ],
+  "start": 7.78,
+  "end": 8.14
+ },
+ {
+  "line": "wires",
+  "words": [
+   {
+    "text": "two",
+    "start": 8.14,
+    "end": 8.34
+   },
+   {
+    "text": "wires",
+    "start": 8.34,
+    "end": 8.76
+   }
+  ],
+  "start": 8.14,
+  "end": 8.76
+ },
+ {
+  "line": "wires",
+  "words": [
+   {
+    "text": "carries",
+    "start": 8.76,
+    "end": 9.16
+   },
+   {
+    "text": "danger",
+    "start": 9.16,
+    "end": 9.66,
+    "emph": "hot"
+   }
+  ],
+  "start": 8.76,
+  "end": 9.86
+ },
+ {
+  "line": "wires",
+  "words": [
+   {
+    "text": "The",
+    "start": 10.2,
+    "end": 10.34
+   },
+   {
+    "text": "other",
+    "start": 10.34,
+    "end": 10.56
+   },
+   {
+    "text": "is",
+    "start": 10.56,
+    "end": 10.94
+   }
+  ],
+  "start": 10.2,
+  "end": 10.94
+ },
+ {
+  "line": "wires",
+  "words": [
+   {
+    "text": "safe",
+    "start": 10.94,
+    "end": 11.18,
+    "emph": "cold"
+   }
+  ],
+  "start": 10.94,
+  "end": 11.44
+ },
+ {
+  "line": "lands",
+  "words": [
+   {
+    "text": "The",
+    "start": 11.44,
+    "end": 11.56
+   },
+   {
+    "text": "fat",
+    "start": 11.56,
+    "end": 11.8,
+    "emph": "cold"
+   },
+   {
+    "text": "prong",
+    "start": 11.8,
+    "end": 12.22,
+    "emph": "cold"
+   }
+  ],
+  "start": 11.44,
+  "end": 12.22
+ },
+ {
+  "line": "lands",
+  "words": [
+   {
+    "text": "always",
+    "start": 12.22,
+    "end": 12.64
+   },
+   {
+    "text": "lands",
+    "start": 12.64,
+    "end": 12.98
+   },
+   {
+    "text": "on",
+    "start": 12.98,
+    "end": 13.26
+   }
+  ],
+  "start": 12.22,
+  "end": 13.26
+ },
+ {
+  "line": "lands",
+  "words": [
+   {
+    "text": "the",
+    "start": 13.26,
+    "end": 13.38
+   },
+   {
+    "text": "safe",
+    "start": 13.38,
+    "end": 13.58,
+    "emph": "cold"
+   },
+   {
+    "text": "wire",
+    "start": 13.58,
+    "end": 13.86,
+    "emph": "cold"
+   }
+  ],
+  "start": 13.26,
+  "end": 14.14
+ },
+ {
+  "line": "switch",
+  "words": [
+   {
+    "text": "So",
+    "start": 14.14,
+    "end": 14.4
+   },
+   {
+    "text": "the",
+    "start": 14.4,
+    "end": 14.72
+   },
+   {
+    "text": "danger",
+    "start": 14.72,
+    "end": 14.96,
+    "emph": "hot"
+   }
+  ],
+  "start": 14.14,
+  "end": 14.96
+ },
+ {
+  "line": "switch",
+  "words": [
+   {
+    "text": "must",
+    "start": 14.96,
+    "end": 15.24
+   },
+   {
+    "text": "pass",
+    "start": 15.24,
+    "end": 15.56
+   },
+   {
+    "text": "your",
+    "start": 15.56,
+    "end": 15.76
+   }
+  ],
+  "start": 14.96,
+  "end": 15.76
+ },
+ {
+  "line": "switch",
+  "words": [
+   {
+    "text": "lamp's",
+    "start": 15.76,
+    "end": 16.12
+   },
+   {
+    "text": "switch",
+    "start": 16.12,
+    "end": 16.36,
+    "emph": "accent"
+   }
+  ],
+  "start": 15.76,
+  "end": 16.36
+ },
+ {
+  "line": "switch",
+  "words": [
+   {
+    "text": "first",
+    "start": 16.36,
+    "end": 16.76
+   }
+  ],
+  "start": 16.36,
+  "end": 17.17
+ },
+ {
+  "line": "bottom",
+  "words": [
+   {
+    "text": "Then",
+    "start": 17.17,
+    "end": 17.41
+   },
+   {
+    "text": "it",
+    "start": 17.41,
+    "end": 17.65
+   },
+   {
+    "text": "only",
+    "start": 17.65,
+    "end": 17.91
+   }
+  ],
+  "start": 17.17,
+  "end": 17.91
+ },
+ {
+  "line": "bottom",
+  "words": [
+   {
+    "text": "touches",
+    "start": 17.91,
+    "end": 18.21
+   },
+   {
+    "text": "the",
+    "start": 18.21,
+    "end": 18.49
+   }
+  ],
+  "start": 17.91,
+  "end": 18.49
+ },
+ {
+  "line": "bottom",
+  "words": [
+   {
+    "text": "bulb's",
+    "start": 18.49,
+    "end": 18.95
+   },
+   {
+    "text": "very",
+    "start": 18.95,
+    "end": 19.29
+   }
+  ],
+  "start": 18.49,
+  "end": 19.29
+ },
+ {
+  "line": "bottom",
+  "words": [
+   {
+    "text": "bottom",
+    "start": 19.29,
+    "end": 19.59,
+    "emph": "hot"
+   }
+  ],
+  "start": 19.29,
+  "end": 19.89
+ },
+ {
+  "line": "rim",
+  "words": [
+   {
+    "text": "The",
+    "start": 19.89,
+    "end": 20.01
+   },
+   {
+    "text": "metal",
+    "start": 20.01,
+    "end": 20.21,
+    "emph": "accent"
+   },
+   {
+    "text": "rim",
+    "start": 20.21,
+    "end": 20.55,
+    "emph": "accent"
+   }
+  ],
+  "start": 19.89,
+  "end": 20.55
+ },
+ {
+  "line": "rim",
+  "words": [
+   {
+    "text": "your",
+    "start": 20.55,
+    "end": 20.87
+   },
+   {
+    "text": "fingers",
+    "start": 20.87,
+    "end": 21.19
+   }
+  ],
+  "start": 20.55,
+  "end": 21.19
+ },
+ {
+  "line": "rim",
+  "words": [
+   {
+    "text": "touch",
+    "start": 21.19,
+    "end": 21.53
+   },
+   {
+    "text": "gets",
+    "start": 21.53,
+    "end": 21.91
+   },
+   {
+    "text": "the",
+    "start": 21.91,
+    "end": 22.11
+   }
+  ],
+  "start": 21.19,
+  "end": 22.11
+ },
+ {
+  "line": "rim",
+  "words": [
+   {
+    "text": "safe",
+    "start": 22.11,
+    "end": 22.29,
+    "emph": "cold"
+   },
+   {
+    "text": "wire",
+    "start": 22.29,
+    "end": 22.55,
+    "emph": "cold"
+   }
+  ],
+  "start": 22.11,
+  "end": 22.87
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Click",
+    "start": 22.87,
+    "end": 23.03
+   },
+   {
+    "text": "it",
+    "start": 23.03,
+    "end": 23.15
+   },
+   {
+    "text": "off",
+    "start": 23.15,
+    "end": 23.39
+   }
+  ],
+  "start": 22.87,
+  "end": 23.75
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "and",
+    "start": 23.75,
+    "end": 23.85
+   },
+   {
+    "text": "the",
+    "start": 23.85,
+    "end": 23.95
+   },
+   {
+    "text": "whole",
+    "start": 23.95,
+    "end": 24.15
+   }
+  ],
+  "start": 23.75,
+  "end": 24.15
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "bulb",
+    "start": 24.15,
+    "end": 24.57
+   },
+   {
+    "text": "goes",
+    "start": 24.57,
+    "end": 24.97
+   },
+   {
+    "text": "dead",
+    "start": 24.97,
+    "end": 25.27,
+    "emph": "go"
+   }
+  ],
+  "start": 24.15,
+  "end": 25.5
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Old",
+    "start": 25.5,
+    "end": 25.7
+   },
+   {
+    "text": "plugs",
+    "start": 25.7,
+    "end": 26.06
+   },
+   {
+    "text": "could",
+    "start": 26.06,
+    "end": 26.28
+   }
+  ],
+  "start": 25.5,
+  "end": 26.28
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "go",
+    "start": 26.28,
+    "end": 26.46
+   },
+   {
+    "text": "in",
+    "start": 26.46,
+    "end": 26.58
+   },
+   {
+    "text": "flipped",
+    "start": 26.58,
+    "end": 26.86,
+    "emph": "stop"
+   }
+  ],
+  "start": 26.28,
+  "end": 27.24
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "putting",
+    "start": 27.24,
+    "end": 27.42
+   },
+   {
+    "text": "danger",
+    "start": 27.42,
+    "end": 27.74,
+    "emph": "stop"
+   }
+  ],
+  "start": 27.24,
+  "end": 27.74
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "on",
+    "start": 27.74,
+    "end": 28.04
+   },
+   {
+    "text": "that",
+    "start": 28.04,
+    "end": 28.18
+   },
+   {
+    "text": "rim",
+    "start": 28.18,
+    "end": 28.4
+   }
+  ],
+  "start": 27.74,
+  "end": 28.62
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 28.62,
+    "end": 28.86
+   },
+   {
+    "text": "when",
+    "start": 28.86,
+    "end": 29.52
+   },
+   {
+    "text": "it",
+    "start": 29.52,
+    "end": 29.68
+   }
+  ],
+  "start": 28.62,
+  "end": 29.68
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "only",
+    "start": 29.68,
+    "end": 30.04
+   },
+   {
+    "text": "goes",
+    "start": 30.04,
+    "end": 30.4
+   },
+   {
+    "text": "in",
+    "start": 30.4,
+    "end": 30.64
+   }
+  ],
+  "start": 29.68,
+  "end": 30.64
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "one",
+    "start": 30.64,
+    "end": 31.02
+   },
+   {
+    "text": "way",
+    "start": 31.02,
+    "end": 31.34
+   }
+  ],
+  "start": 30.64,
+  "end": 31.59
+ }
+]

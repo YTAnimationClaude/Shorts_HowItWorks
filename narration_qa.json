@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "script": "Your plug's fat prong was designed to guard your fingers.",
+  "heard": "Your plug's fat prong was designed to guard your fingers.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Your socket has one wide slot, so it fits only one way.",
+  "heard": "Your socket has one wide slot, so it fits only one way.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "wires",
+  "script": "One of the two wires carries danger. The other is safe.",
+  "heard": "One of the two wires carries danger. The other is safe.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "lands",
+  "script": "The fat prong always lands on the safe wire.",
+  "heard": "The fat prong always lands on the safe wire.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "switch",
+  "script": "So the danger must pass your lamp's switch first.",
+  "heard": "So the danger must pass your lamp's switch first.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "bottom",
+  "script": "Then it only touches the bulb's very bottom.",
+  "heard": "Then it only touches the bulb's very bottom.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "rim",
+  "script": "The metal rim your fingers touch gets the safe wire.",
+  "heard": "The metal rim your fingers touch gets the safe wire.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Click it off, and the whole bulb goes dead.",
+  "heard": "Click it off, and the whole bulb goes dead.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Old plugs could go in flipped, putting danger on that rim.",
+  "heard": "Old plugs could go in flipped, putting danger on that rim.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So when it only goes in one way,",
+  "heard": "So when it only goes in one way,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

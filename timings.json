@@ -1,0 +1,728 @@
+{
+ "episode": "025-polarized-plug-fat-prong",
+ "fps": 30,
+ "frames": 943,
+ "duration": 31.433333333333334,
+ "words": 97,
+ "wpm": 185.2,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.02,
+  "hook:your": 0.0,
+  "hook:plug's": 0.14,
+  "hook:fat": 0.58,
+  "hook:prong": 0.84,
+  "hook:was": 1.26,
+  "hook:designed": 1.44,
+  "hook:to": 1.84,
+  "hook:guard": 2.08,
+  "hook:your#2": 2.3,
+  "hook:fingers": 2.48,
+  "part": 3.22,
+  "part.end": 7.58,
+  "part:your": 3.22,
+  "part:socket": 3.36,
+  "part:has": 3.74,
+  "part:one": 4.16,
+  "part:wide": 4.58,
+  "part:slot": 5.08,
+  "part:so": 6.1,
+  "part:it": 6.14,
+  "part:fits": 6.28,
+  "part:only": 6.5,
+  "part:one#2": 6.98,
+  "part:way": 7.34,
+  "wires": 7.78,
+  "wires.end": 11.24,
+  "wires:one": 7.78,
+  "wires:of": 7.92,
+  "wires:the": 8.0,
+  "wires:two": 8.14,
+  "wires:wires": 8.34,
+  "wires:carries": 8.76,
+  "wires:danger": 9.16,
+  "wires:the#2": 10.2,
+  "wires:other": 10.34,
+  "wires:is": 10.56,
+  "wires:safe": 10.94,
+  "lands": 11.44,
+  "lands.end": 13.94,
+  "lands:the": 11.44,
+  "lands:fat": 11.56,
+  "lands:prong": 11.8,
+  "lands:always": 12.22,
+  "lands:lands": 12.64,
+  "lands:on": 12.98,
+  "lands:the#2": 13.26,
+  "lands:safe": 13.38,
+  "lands:wire": 13.58,
+  "switch": 14.14,
+  "switch.end": 16.97,
+  "switch:so": 14.14,
+  "switch:the": 14.4,
+  "switch:danger": 14.72,
+  "switch:must": 14.96,
+  "switch:pass": 15.24,
+  "switch:your": 15.56,
+  "switch:lamp's": 15.76,
+  "switch:switch": 16.12,
+  "switch:first": 16.36,
+  "bottom": 17.17,
+  "bottom.end": 19.69,
+  "bottom:then": 17.17,
+  "bottom:it": 17.41,
+  "bottom:only": 17.65,
+  "bottom:touches": 17.91,
+  "bottom:the": 18.21,
+  "bottom:bulb's": 18.49,
+  "bottom:very": 18.95,
+  "bottom:bottom": 19.29,
+  "rim": 19.89,
+  "rim.end": 22.67,
+  "rim:the": 19.89,
+  "rim:metal": 20.01,
+  "rim:rim": 20.21,
+  "rim:your": 20.55,
+  "rim:fingers": 20.87,
+  "rim:touch": 21.19,
+  "rim:gets": 21.53,
+  "rim:the#2": 21.91,
+  "rim:safe": 22.11,
+  "rim:wire": 22.29,
+  "payoff": 22.87,
+  "payoff.end": 25.3,
+  "payoff:click": 22.87,
+  "payoff:it": 23.03,
+  "payoff:off": 23.15,
+  "payoff:and": 23.75,
+  "payoff:the": 23.85,
+  "payoff:whole": 23.95,
+  "payoff:bulb": 24.15,
+  "payoff:goes": 24.57,
+  "payoff:dead": 24.97,
+  "twist": 25.5,
+  "twist.end": 28.42,
+  "twist:old": 25.5,
+  "twist:plugs": 25.7,
+  "twist:could": 26.06,
+  "twist:go": 26.28,
+  "twist:in": 26.46,
+  "twist:flipped": 26.58,
+  "twist:putting": 27.24,
+  "twist:danger": 27.42,
+  "twist:on": 27.74,
+  "twist:that": 28.04,
+  "twist:rim": 28.18,
+  "loop": 28.62,
+  "loop.end": 31.43,
+  "loop:so": 28.62,
+  "loop:when": 28.86,
+  "loop:it": 29.52,
+  "loop:only": 29.68,
+  "loop:goes": 30.04,
+  "loop:in": 30.4,
+  "loop:one": 30.64,
+  "loop:way": 31.02
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your plug's fat prong was designed to guard your fingers.",
+   "start": 0.0,
+   "end": 3.02,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "text": "plug's",
+     "start": 0.14,
+     "end": 0.58
+    },
+    {
+     "text": "fat",
+     "start": 0.58,
+     "end": 0.84
+    },
+    {
+     "text": "prong",
+     "start": 0.84,
+     "end": 1.26
+    },
+    {
+     "text": "was",
+     "start": 1.26,
+     "end": 1.44
+    },
+    {
+     "text": "designed",
+     "start": 1.44,
+     "end": 1.84
+    },
+    {
+     "text": "to",
+     "start": 1.84,
+     "end": 2.08
+    },
+    {
+     "text": "guard",
+     "start": 2.08,
+     "end": 2.3
+    },
+    {
+     "text": "your",
+     "start": 2.3,
+     "end": 2.48
+    },
+    {
+     "text": "fingers.",
+     "start": 2.48,
+     "end": 2.74
+    }
+   ],
+   "emph": {
+    "fat prong": "cold",
+    "fingers": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Your socket has one wide slot, so it fits only one way.",
+   "start": 3.22,
+   "end": 7.58,
+   "words": [
+    {
+     "text": "Your",
+     "start": 3.22,
+     "end": 3.36
+    },
+    {
+     "text": "socket",
+     "start": 3.36,
+     "end": 3.74
+    },
+    {
+     "text": "has",
+     "start": 3.74,
+     "end": 4.16
+    },
+    {
+     "text": "one",
+     "start": 4.16,
+     "end": 4.58
+    },
+    {
+     "text": "wide",
+     "start": 4.58,
+     "end": 5.08
+    },
+    {
+     "text": "slot,",
+     "start": 5.08,
+     "end": 5.52
+    },
+    {
+     "text": "so",
+     "start": 6.1,
+     "end": 6.14
+    },
+    {
+     "text": "it",
+     "start": 6.14,
+     "end": 6.28
+    },
+    {
+     "text": "fits",
+     "start": 6.28,
+     "end": 6.5
+    },
+    {
+     "text": "only",
+     "start": 6.5,
+     "end": 6.98
+    },
+    {
+     "text": "one",
+     "start": 6.98,
+     "end": 7.34
+    },
+    {
+     "text": "way.",
+     "start": 7.34,
+     "end": 7.56
+    }
+   ],
+   "emph": {
+    "one way": "accent"
+   }
+  },
+  {
+   "id": "wires",
+   "text": "One of the two wires carries danger. The other is safe.",
+   "start": 7.78,
+   "end": 11.24,
+   "words": [
+    {
+     "text": "One",
+     "start": 7.78,
+     "end": 7.92
+    },
+    {
+     "text": "of",
+     "start": 7.92,
+     "end": 8.0
+    },
+    {
+     "text": "the",
+     "start": 8.0,
+     "end": 8.14
+    },
+    {
+     "text": "two",
+     "start": 8.14,
+     "end": 8.34
+    },
+    {
+     "text": "wires",
+     "start": 8.34,
+     "end": 8.76
+    },
+    {
+     "text": "carries",
+     "start": 8.76,
+     "end": 9.16
+    },
+    {
+     "text": "danger.",
+     "start": 9.16,
+     "end": 9.66
+    },
+    {
+     "text": "The",
+     "start": 10.2,
+     "end": 10.34
+    },
+    {
+     "text": "other",
+     "start": 10.34,
+     "end": 10.56
+    },
+    {
+     "text": "is",
+     "start": 10.56,
+     "end": 10.94
+    },
+    {
+     "text": "safe.",
+     "start": 10.94,
+     "end": 11.18
+    }
+   ],
+   "emph": {
+    "danger": "hot",
+    "safe": "cold"
+   }
+  },
+  {
+   "id": "lands",
+   "text": "The fat prong always lands on the safe wire.",
+   "start": 11.44,
+   "end": 13.94,
+   "words": [
+    {
+     "text": "The",
+     "start": 11.44,
+     "end": 11.56
+    },
+    {
+     "text": "fat",
+     "start": 11.56,
+     "end": 11.8
+    },
+    {
+     "text": "prong",
+     "start": 11.8,
+     "end": 12.22
+    },
+    {
+     "text": "always",
+     "start": 12.22,
+     "end": 12.64
+    },
+    {
+     "text": "lands",
+     "start": 12.64,
+     "end": 12.98
+    },
+    {
+     "text": "on",
+     "start": 12.98,
+     "end": 13.26
+    },
+    {
+     "text": "the",
+     "start": 13.26,
+     "end": 13.38
+    },
+    {
+     "text": "safe",
+     "start": 13.38,
+     "end": 13.58
+    },
+    {
+     "text": "wire.",
+     "start": 13.58,
+     "end": 13.86
+    }
+   ],
+   "emph": {
+    "fat prong": "cold",
+    "safe wire": "cold"
+   }
+  },
+  {
+   "id": "switch",
+   "text": "So the danger must pass your lamp's switch first.",
+   "start": 14.14,
+   "end": 16.97,
+   "words": [
+    {
+     "text": "So",
+     "start": 14.14,
+     "end": 14.4
+    },
+    {
+     "text": "the",
+     "start": 14.4,
+     "end": 14.72
+    },
+    {
+     "text": "danger",
+     "start": 14.72,
+     "end": 14.96
+    },
+    {
+     "text": "must",
+     "start": 14.96,
+     "end": 15.24
+    },
+    {
+     "text": "pass",
+     "start": 15.24,
+     "end": 15.56
+    },
+    {
+     "text": "your",
+     "start": 15.56,
+     "end": 15.76
+    },
+    {
+     "text": "lamp's",
+     "start": 15.76,
+     "end": 16.12
+    },
+    {
+     "text": "switch",
+     "start": 16.12,
+     "end": 16.36
+    },
+    {
+     "text": "first.",
+     "start": 16.36,
+     "end": 16.76
+    }
+   ],
+   "emph": {
+    "danger": "hot",
+    "switch": "accent"
+   }
+  },
+  {
+   "id": "bottom",
+   "text": "Then it only touches the bulb's very bottom.",
+   "start": 17.17,
+   "end": 19.69,
+   "words": [
+    {
+     "text": "Then",
+     "start": 17.17,
+     "end": 17.41
+    },
+    {
+     "text": "it",
+     "start": 17.41,
+     "end": 17.65
+    },
+    {
+     "text": "only",
+     "start": 17.65,
+     "end": 17.91
+    },
+    {
+     "text": "touches",
+     "start": 17.91,
+     "end": 18.21
+    },
+    {
+     "text": "the",
+     "start": 18.21,
+     "end": 18.49
+    },
+    {
+     "text": "bulb's",
+     "start": 18.49,
+     "end": 18.95
+    },
+    {
+     "text": "very",
+     "start": 18.95,
+     "end": 19.29
+    },
+    {
+     "text": "bottom.",
+     "start": 19.29,
+     "end": 19.59
+    }
+   ],
+   "emph": {
+    "bottom": "hot"
+   }
+  },
+  {
+   "id": "rim",
+   "text": "The metal rim your fingers touch gets the safe wire.",
+   "start": 19.89,
+   "end": 22.67,
+   "words": [
+    {
+     "text": "The",
+     "start": 19.89,
+     "end": 20.01
+    },
+    {
+     "text": "metal",
+     "start": 20.01,
+     "end": 20.21
+    },
+    {
+     "text": "rim",
+     "start": 20.21,
+     "end": 20.55
+    },
+    {
+     "text": "your",
+     "start": 20.55,
+     "end": 20.87
+    },
+    {
+     "text": "fingers",
+     "start": 20.87,
+     "end": 21.19
+    },
+    {
+     "text": "touch",
+     "start": 21.19,
+     "end": 21.53
+    },
+    {
+     "text": "gets",
+     "start": 21.53,
+     "end": 21.91
+    },
+    {
+     "text": "the",
+     "start": 21.91,
+     "end": 22.11
+    },
+    {
+     "text": "safe",
+     "start": 22.11,
+     "end": 22.29
+    },
+    {
+     "text": "wire.",
+     "start": 22.29,
+     "end": 22.55
+    }
+   ],
+   "emph": {
+    "metal rim": "accent",
+    "safe wire": "cold"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "Click it off, and the whole bulb goes dead.",
+   "start": 22.87,
+   "end": 25.3,
+   "words": [
+    {
+     "text": "Click",
+     "start": 22.87,
+     "end": 23.03
+    },
+    {
+     "text": "it",
+     "start": 23.03,
+     "end": 23.15
+    },
+    {
+     "text": "off,",
+     "start": 23.15,
+     "end": 23.39
+    },
+    {
+     "text": "and",
+     "start": 23.75,
+     "end": 23.85
+    },
+    {
+     "text": "the",
+     "start": 23.85,
+     "end": 23.95
+    },
+    {
+     "text": "whole",
+     "start": 23.95,
+     "end": 24.15
+    },
+    {
+     "text": "bulb",
+     "start": 24.15,
+     "end": 24.57
+    },
+    {
+     "text": "goes",
+     "start": 24.57,
+     "end": 24.97
+    },
+    {
+     "text": "dead.",
+     "start": 24.97,
+     "end": 25.27
+    }
+   ],
+   "emph": {
+    "dead": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Old plugs could go in flipped, putting danger on that rim.",
+   "start": 25.5,
+   "end": 28.42,
+   "words": [
+    {
+     "text": "Old",
+     "start": 25.5,
+     "end": 25.7
+    },
+    {
+     "text": "plugs",
+     "start": 25.7,
+     "end": 26.06
+    },
+    {
+     "text": "could",
+     "start": 26.06,
+     "end": 26.28
+    },
+    {
+     "text": "go",
+     "start": 26.28,
+     "end": 26.46
+    },
+    {
+     "text": "in",
+     "start": 26.46,
+     "end": 26.58
+    },
+    {
+     "text": "flipped,",
+     "start": 26.58,
+     "end": 26.86
+    },
+    {
+     "text": "putting",
+     "start": 27.24,
+     "end": 27.42
+    },
+    {
+     "text": "danger",
+     "start": 27.42,
+     "end": 27.74
+    },
+    {
+     "text": "on",
+     "start": 27.74,
+     "end": 28.04
+    },
+    {
+     "text": "that",
+     "start": 28.04,
+     "end": 28.18
+    },
+    {
+     "text": "rim.",
+     "start": 28.18,
+     "end": 28.4
+    }
+   ],
+   "emph": {
+    "flipped": "stop",
+    "danger": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So when it only goes in one way,",
+   "start": 28.62,
+   "end": 31.43,
+   "words": [
+    {
+     "text": "So",
+     "start": 28.62,
+     "end": 28.86
+    },
+    {
+     "text": "when",
+     "start": 28.86,
+     "end": 29.52
+    },
+    {
+     "text": "it",
+     "start": 29.52,
+     "end": 29.68
+    },
+    {
+     "text": "only",
+     "start": 29.68,
+     "end": 30.04
+    },
+    {
+     "text": "goes",
+     "start": 30.04,
+     "end": 30.4
+    },
+    {
+     "text": "in",
+     "start": 30.4,
+     "end": 30.64
+    },
+    {
+     "text": "one",
+     "start": 30.64,
+     "end": 31.02
+    },
+    {
+     "text": "way,",
+     "start": 31.02,
+     "end": 31.34
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
