@@ -1,0 +1,12 @@
+TITLE
+Your mouse is watching your desk
+
+DESCRIPTION
+An optical mouse lights the desk with an LED and photographs it thousands of times a second with a tiny camera. A chip lines up each photo with the last one and moves your cursor by however far the pattern of specks slid; on clean glass there is no pattern, so the cursor freezes.
+
+Sources: Avago Technologies (Agilent), ADNS-2610 optical mouse sensor datasheet (an LED lights the surface, a lens images it onto an 18 x 18 pixel image sensor taking about 1,500 frames per second, and a built-in processor works out the direction and distance of motion by comparing successive images) - https://www.alldatasheet.com/view.jsp?Searchword=ADNS-2610; Wikipedia, "Optical mouse" (an LED illuminates the surface at a low angle so its texture casts shadows; an image sensor takes thousands of pictures per second and digital image correlation of consecutive frames gives the movement; ordinary optical mice do not work on clear glass, which has no visible texture) - https://en.wikipedia.org/wiki/Optical_mouse
+
+#howitworks #engineering #mouse
+
+PINNED COMMENT
+Sources: the Avago/Agilent ADNS-2610 optical mouse sensor datasheet; Wikipedia, "Optical mouse". Simplified: the patch of desk the camera sees is drawn hundreds of times larger (the real one is about a millimeter across) and the photos are slowed down from thousands per second; the camera and the chip that compares the photos are really one sensor package; many mice use an invisible infrared LED or a laser instead of a red LED, and a few (such as Logitech Darkfield) are built to track on glass.
