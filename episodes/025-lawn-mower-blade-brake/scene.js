@@ -331,6 +331,8 @@ export default {
       [T.twist - 0.2, { ...BLADE, az: 12, width: 1.3 }, 'linear'],
       ...whipOut(T.twist, { ...BLADE, az: 12, width: 1.3 }, 40),
       ...whipIn(T.twist, TW, -45),
+      [tOnly - 0.15, { center: [-0.78, 0.74, 0.08], width: 1.4, az: 50, el: 20 }, 'inOut'],
+      [tRunning - 0.12, { ...TW, width: 1.85, az: 58 }, 'inOut'],
       [T.loop - 0.2, { ...TW, az: 56 }, 'linear'],
       ...whipOut(T.loop, { ...TW, az: 56 }, -40, 0.16),
       ...whipIn(T.loop, { ...A_OPEN, az: 50, width: 1.97 }, 45),
@@ -380,7 +382,7 @@ export default {
       const pullIn = Math.max(window01(t, tPulls - 0.25, T.hold + 0.6, 0.2, 0.3), window01(t, tHands - 0.1, tOnly + 0.3, 0.15, 0.3));
       const slack = window01(t, tLet - 0.02, tSlams + 0.2, 0.08, 0.2);
       flowBeads.update(t, { speed: slack > 0.01 ? -0.9 : 0.6, amount: Math.max(pullIn, slack) });
-      M.cable.emissiveIntensity = 0.05 + 0.8 * pulse(t, tCable + 0.15, 0.5) + 0.3 * window01(t, tCable, T.hold + 0.8, 0.2, 0.3) + 0.4 * pulse(t, cue('hold:cable') + 0.1, 0.45) + 0.5 * pulse(t, tLet + 0.1, 0.4);
+      M.cable.emissiveIntensity = 0.05 + 0.8 * pulse(t, tCable + 0.15, 0.5) + 0.3 * window01(t, tCable, T.hold + 0.8, 0.2, 0.3) + 0.4 * pulse(t, cue('hold:cable') + 0.1, 0.45) + 0.5 * pulse(t, tLet + 0.1, 0.4) + 0.7 * pulse(t, tOnly + 0.1, 0.5);
       M.wire.emissiveIntensity = 0.6 * window01(t, cue('hold:cable') - 0.1, tOff + 0.4, 0.15, 0.3);
 
       // part colours

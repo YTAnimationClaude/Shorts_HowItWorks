@@ -1,8 +1,11 @@
 {
-  "title": "A framed hook, 40 characters or fewer",
-  "description": "One or two sentences stating the principle the video shows.",
-  "hashtags": ["#howitworks", "#engineering", "#topic"],
-  "sources": ["Source 1 — URL", "Source 2 — URL"],
-  "pinned_comment": "Sources: …  Simplified: …",
-  "thumbnail": { "cue": "payoff", "offset": 0.3 }
+  "title": "Your lawn mower is watching your hands",
+  "description": "The bar you squeeze on a walk-behind mower pulls a cable that holds a brake off the engine's flywheel. Let go, and a spring slams the brake on, the engine is cut, and the blade stops within three seconds.",
+  "hashtags": ["#howitworks", "#engineering", "#lawnmower"],
+  "sources": [
+    "US CPSC, 16 CFR Part 1205, Safety Standard for Walk-Behind Power Lawn Mowers: a blade control that the operator must hold continuously for the blade to be driven; when it is released the blade must stop within 3 seconds — https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1205",
+    "Briggs & Stratton engine repair manuals (vertical-shaft engines, flywheel brake): the operator presence control cable holds the brake pad away from the flywheel; when the control is released, the brake spring pushes the pad against the flywheel and the stop switch grounds the ignition, stopping engine and blade"
+  ],
+  "pinned_comment": "Sources: US CPSC 16 CFR 1205 (walk-behind mower safety standard: the blade must stop within 3 seconds after the control is released); Briggs & Stratton repair manuals (flywheel brake and stop switch). Simplified: the blade is drawn spinning far slower than its real ~50 turns a second so the camera can follow it; brake layouts differ by maker (a pad on the flywheel's rim, or a band), and some mowers keep the engine running and only declutch and brake the blade; the brake is shown slamming just after the bar flies out, where in reality it is almost instant.",
+  "thumbnail": { "cue": "hook:watching", "offset": 0.3 }
 }
