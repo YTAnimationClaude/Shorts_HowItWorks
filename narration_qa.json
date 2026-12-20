@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "That bar on your lawn mower is watching your hands.",
+  "heard": "That bar on your lawn mower is watching your hands.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Under the deck, a steel blade spins about fifty times a second.",
+  "heard": "Under the deck, a steel blade spins about fifty times a second.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "If you slip and let go, that blade has to stop, and fast.",
+  "heard": "If you slip and let go, that blade has to stop, and fast.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "squeeze",
+  "script": "So while you squeeze the bar, it pulls a cable.",
+  "heard": "So while you squeeze the bar, it pulls a cable.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "hold",
+  "script": "The cable holds a brake pad off a wheel on the blade's shaft.",
+  "heard": "The cable holds a brake pad off a wheel on the blade's shaft.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "release",
+  "script": "Let go, and a spring slams the brake on. The engine dies.",
+  "heard": "Let go, and a spring slams the brake on. The engine dies.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "The blade stops within three seconds.",
+  "heard": "The blade stops within three seconds.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Your hands aren't just pushing the mower. They're the only thing keeping it running.",
+  "heard": "Your hands aren't just pushing the mower. They're the only thing keeping it running.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So the second you let go,",
+  "heard": "so the second you let go,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

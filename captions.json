@@ -1,0 +1,791 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "That",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "bar",
+    "start": 0.16,
+    "end": 0.4
+   },
+   {
+    "text": "on",
+    "start": 0.4,
+    "end": 0.56
+   }
+  ],
+  "start": 0.0,
+  "end": 0.56
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "your",
+    "start": 0.56,
+    "end": 0.68
+   },
+   {
+    "text": "lawn",
+    "start": 0.68,
+    "end": 0.92
+   },
+   {
+    "text": "mower",
+    "start": 0.92,
+    "end": 1.26
+   }
+  ],
+  "start": 0.56,
+  "end": 1.26
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "is",
+    "start": 1.26,
+    "end": 1.56
+   },
+   {
+    "text": "watching",
+    "start": 1.56,
+    "end": 1.88,
+    "emph": "accent"
+   },
+   {
+    "text": "your",
+    "start": 1.88,
+    "end": 2.12
+   }
+  ],
+  "start": 1.26,
+  "end": 2.12
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "hands",
+    "start": 2.12,
+    "end": 2.42
+   }
+  ],
+  "start": 2.12,
+  "end": 2.62
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Under",
+    "start": 2.87,
+    "end": 3.09
+   },
+   {
+    "text": "the",
+    "start": 3.09,
+    "end": 3.25
+   },
+   {
+    "text": "deck",
+    "start": 3.25,
+    "end": 3.55
+   }
+  ],
+  "start": 2.87,
+  "end": 3.83
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "a",
+    "start": 3.83,
+    "end": 3.89
+   },
+   {
+    "text": "steel",
+    "start": 3.89,
+    "end": 4.21
+   },
+   {
+    "text": "blade",
+    "start": 4.21,
+    "end": 4.55,
+    "emph": "accent"
+   }
+  ],
+  "start": 3.83,
+  "end": 4.55
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "spins",
+    "start": 4.55,
+    "end": 5.05
+   },
+   {
+    "text": "about",
+    "start": 5.05,
+    "end": 5.91
+   }
+  ],
+  "start": 4.55,
+  "end": 5.91
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "fifty",
+    "start": 5.91,
+    "end": 6.33,
+    "emph": "accent"
+   },
+   {
+    "text": "times",
+    "start": 6.33,
+    "end": 6.81,
+    "emph": "accent"
+   },
+   {
+    "text": "a",
+    "start": 6.81,
+    "end": 7.05
+   }
+  ],
+  "start": 5.91,
+  "end": 7.05
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "second",
+    "start": 7.05,
+    "end": 7.31
+   }
+  ],
+  "start": 7.05,
+  "end": 7.61
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "If",
+    "start": 7.61,
+    "end": 7.77
+   },
+   {
+    "text": "you",
+    "start": 7.77,
+    "end": 7.97
+   },
+   {
+    "text": "slip",
+    "start": 7.97,
+    "end": 8.21
+   }
+  ],
+  "start": 7.61,
+  "end": 8.21
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "and",
+    "start": 8.21,
+    "end": 8.41
+   },
+   {
+    "text": "let",
+    "start": 8.41,
+    "end": 8.55,
+    "emph": "stop"
+   },
+   {
+    "text": "go",
+    "start": 8.55,
+    "end": 8.87,
+    "emph": "stop"
+   }
+  ],
+  "start": 8.21,
+  "end": 9.09
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "that",
+    "start": 9.09,
+    "end": 9.25
+   },
+   {
+    "text": "blade",
+    "start": 9.25,
+    "end": 9.47
+   },
+   {
+    "text": "has",
+    "start": 9.47,
+    "end": 9.69
+   }
+  ],
+  "start": 9.09,
+  "end": 9.69
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "to",
+    "start": 9.69,
+    "end": 9.85
+   },
+   {
+    "text": "stop",
+    "start": 9.85,
+    "end": 10.19,
+    "emph": "stop"
+   }
+  ],
+  "start": 9.69,
+  "end": 10.47
+ },
+ {
+  "line": "problem",
+  "words": [
+   {
+    "text": "and",
+    "start": 10.47,
+    "end": 10.65
+   },
+   {
+    "text": "fast",
+    "start": 10.65,
+    "end": 10.97
+   }
+  ],
+  "start": 10.47,
+  "end": 11.38
+ },
+ {
+  "line": "squeeze",
+  "words": [
+   {
+    "text": "So",
+    "start": 11.38,
+    "end": 11.62
+   },
+   {
+    "text": "while",
+    "start": 11.62,
+    "end": 12.02
+   },
+   {
+    "text": "you",
+    "start": 12.02,
+    "end": 12.16
+   }
+  ],
+  "start": 11.38,
+  "end": 12.16
+ },
+ {
+  "line": "squeeze",
+  "words": [
+   {
+    "text": "squeeze",
+    "start": 12.16,
+    "end": 12.38
+   },
+   {
+    "text": "the",
+    "start": 12.38,
+    "end": 12.56
+   },
+   {
+    "text": "bar",
+    "start": 12.56,
+    "end": 12.86,
+    "emph": "air"
+   }
+  ],
+  "start": 12.16,
+  "end": 13.28
+ },
+ {
+  "line": "squeeze",
+  "words": [
+   {
+    "text": "it",
+    "start": 13.28,
+    "end": 13.5
+   },
+   {
+    "text": "pulls",
+    "start": 13.5,
+    "end": 13.7
+   },
+   {
+    "text": "a",
+    "start": 13.7,
+    "end": 13.86
+   }
+  ],
+  "start": 13.28,
+  "end": 13.86
+ },
+ {
+  "line": "squeeze",
+  "words": [
+   {
+    "text": "cable",
+    "start": 13.86,
+    "end": 13.98,
+    "emph": "cold"
+   }
+  ],
+  "start": 13.86,
+  "end": 14.26
+ },
+ {
+  "line": "hold",
+  "words": [
+   {
+    "text": "The",
+    "start": 14.26,
+    "end": 14.44
+   },
+   {
+    "text": "cable",
+    "start": 14.44,
+    "end": 14.62,
+    "emph": "cold"
+   },
+   {
+    "text": "holds",
+    "start": 14.62,
+    "end": 15.02
+   }
+  ],
+  "start": 14.26,
+  "end": 15.02
+ },
+ {
+  "line": "hold",
+  "words": [
+   {
+    "text": "a",
+    "start": 15.02,
+    "end": 15.24
+   },
+   {
+    "text": "brake",
+    "start": 15.24,
+    "end": 15.5,
+    "emph": "hot"
+   },
+   {
+    "text": "pad",
+    "start": 15.5,
+    "end": 15.84,
+    "emph": "hot"
+   }
+  ],
+  "start": 15.02,
+  "end": 15.84
+ },
+ {
+  "line": "hold",
+  "words": [
+   {
+    "text": "off",
+    "start": 15.84,
+    "end": 16.14,
+    "emph": "go"
+   },
+   {
+    "text": "a",
+    "start": 16.14,
+    "end": 16.32
+   },
+   {
+    "text": "wheel",
+    "start": 16.32,
+    "end": 16.56
+   }
+  ],
+  "start": 15.84,
+  "end": 16.56
+ },
+ {
+  "line": "hold",
+  "words": [
+   {
+    "text": "on",
+    "start": 16.56,
+    "end": 16.9
+   },
+   {
+    "text": "the",
+    "start": 16.9,
+    "end": 17.04
+   },
+   {
+    "text": "blade's",
+    "start": 17.04,
+    "end": 17.5
+   }
+  ],
+  "start": 16.56,
+  "end": 17.5
+ },
+ {
+  "line": "hold",
+  "words": [
+   {
+    "text": "shaft",
+    "start": 17.5,
+    "end": 17.84
+   }
+  ],
+  "start": 17.5,
+  "end": 18.11
+ },
+ {
+  "line": "release",
+  "words": [
+   {
+    "text": "Let",
+    "start": 18.11,
+    "end": 18.27
+   },
+   {
+    "text": "go",
+    "start": 18.27,
+    "end": 18.53
+   }
+  ],
+  "start": 18.11,
+  "end": 18.77
+ },
+ {
+  "line": "release",
+  "words": [
+   {
+    "text": "and",
+    "start": 18.77,
+    "end": 18.85
+   },
+   {
+    "text": "a",
+    "start": 18.85,
+    "end": 18.95
+   },
+   {
+    "text": "spring",
+    "start": 18.95,
+    "end": 19.25,
+    "emph": "accent"
+   }
+  ],
+  "start": 18.77,
+  "end": 19.25
+ },
+ {
+  "line": "release",
+  "words": [
+   {
+    "text": "slams",
+    "start": 19.25,
+    "end": 19.75
+   },
+   {
+    "text": "the",
+    "start": 19.75,
+    "end": 19.95
+   },
+   {
+    "text": "brake",
+    "start": 19.95,
+    "end": 20.15,
+    "emph": "hot"
+   }
+  ],
+  "start": 19.25,
+  "end": 20.15
+ },
+ {
+  "line": "release",
+  "words": [
+   {
+    "text": "on",
+    "start": 20.15,
+    "end": 20.41
+   }
+  ],
+  "start": 20.15,
+  "end": 20.61
+ },
+ {
+  "line": "release",
+  "words": [
+   {
+    "text": "The",
+    "start": 20.93,
+    "end": 21.05
+   },
+   {
+    "text": "engine",
+    "start": 21.05,
+    "end": 21.25
+   },
+   {
+    "text": "dies",
+    "start": 21.25,
+    "end": 21.59,
+    "emph": "stop"
+   }
+  ],
+  "start": 20.93,
+  "end": 21.93
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "The",
+    "start": 21.93,
+    "end": 22.05
+   },
+   {
+    "text": "blade",
+    "start": 22.05,
+    "end": 22.29
+   },
+   {
+    "text": "stops",
+    "start": 22.29,
+    "end": 22.67
+   }
+  ],
+  "start": 21.93,
+  "end": 22.67
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "within",
+    "start": 22.67,
+    "end": 23.03
+   },
+   {
+    "text": "three",
+    "start": 23.03,
+    "end": 23.35,
+    "emph": "accent"
+   }
+  ],
+  "start": 22.67,
+  "end": 23.35
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "seconds",
+    "start": 23.35,
+    "end": 23.59,
+    "emph": "accent"
+   }
+  ],
+  "start": 23.35,
+  "end": 23.82
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Your",
+    "start": 23.82,
+    "end": 23.94
+   },
+   {
+    "text": "hands",
+    "start": 23.94,
+    "end": 24.26,
+    "emph": "accent"
+   }
+  ],
+  "start": 23.82,
+  "end": 24.26
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "aren't",
+    "start": 24.26,
+    "end": 24.58
+   },
+   {
+    "text": "just",
+    "start": 24.58,
+    "end": 24.76
+   }
+  ],
+  "start": 24.26,
+  "end": 24.76
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "pushing",
+    "start": 24.76,
+    "end": 25.06
+   },
+   {
+    "text": "the",
+    "start": 25.06,
+    "end": 25.3
+   }
+  ],
+  "start": 24.76,
+  "end": 25.3
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "mower",
+    "start": 25.3,
+    "end": 25.58
+   }
+  ],
+  "start": 25.3,
+  "end": 25.78
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "They're",
+    "start": 26.08,
+    "end": 26.22
+   },
+   {
+    "text": "the",
+    "start": 26.22,
+    "end": 26.34
+   },
+   {
+    "text": "only",
+    "start": 26.34,
+    "end": 26.58
+   }
+  ],
+  "start": 26.08,
+  "end": 26.58
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "thing",
+    "start": 26.58,
+    "end": 26.92
+   }
+  ],
+  "start": 26.58,
+  "end": 26.92
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "keeping",
+    "start": 26.92,
+    "end": 27.32,
+    "emph": "go"
+   },
+   {
+    "text": "it",
+    "start": 27.32,
+    "end": 27.54,
+    "emph": "go"
+   }
+  ],
+  "start": 26.92,
+  "end": 27.54
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "running",
+    "start": 27.54,
+    "end": 27.72,
+    "emph": "go"
+   }
+  ],
+  "start": 27.54,
+  "end": 27.94
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 27.94,
+    "end": 28.18
+   },
+   {
+    "text": "the",
+    "start": 28.18,
+    "end": 28.54
+   },
+   {
+    "text": "second",
+    "start": 28.54,
+    "end": 28.74
+   }
+  ],
+  "start": 27.94,
+  "end": 28.74
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you",
+    "start": 28.74,
+    "end": 28.92
+   },
+   {
+    "text": "let",
+    "start": 28.92,
+    "end": 29.06
+   },
+   {
+    "text": "go",
+    "start": 29.06,
+    "end": 29.3
+   }
+  ],
+  "start": 28.74,
+  "end": 29.55
+ }
+]

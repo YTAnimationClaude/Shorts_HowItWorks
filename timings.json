@@ -1,0 +1,711 @@
+{
+ "episode": "025-lawn-mower-blade-brake",
+ "fps": 30,
+ "frames": 884,
+ "duration": 29.466666666666665,
+ "words": 96,
+ "wpm": 195.5,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 2.67,
+  "hook:that": 0.0,
+  "hook:bar": 0.16,
+  "hook:on": 0.4,
+  "hook:your": 0.56,
+  "hook:lawn": 0.68,
+  "hook:mower": 0.92,
+  "hook:is": 1.26,
+  "hook:watching": 1.56,
+  "hook:your#2": 1.88,
+  "hook:hands": 2.12,
+  "part": 2.87,
+  "part.end": 7.41,
+  "part:under": 2.87,
+  "part:the": 3.09,
+  "part:deck": 3.25,
+  "part:a": 3.83,
+  "part:steel": 3.89,
+  "part:blade": 4.21,
+  "part:spins": 4.55,
+  "part:about": 5.05,
+  "part:fifty": 5.91,
+  "part:times": 6.33,
+  "part:a#2": 6.81,
+  "part:second": 7.05,
+  "problem": 7.61,
+  "problem.end": 11.18,
+  "problem:if": 7.61,
+  "problem:you": 7.77,
+  "problem:slip": 7.97,
+  "problem:and": 8.21,
+  "problem:let": 8.41,
+  "problem:go": 8.55,
+  "problem:that": 9.09,
+  "problem:blade": 9.25,
+  "problem:has": 9.47,
+  "problem:to": 9.69,
+  "problem:stop": 9.85,
+  "problem:and#2": 10.47,
+  "problem:fast": 10.65,
+  "squeeze": 11.38,
+  "squeeze.end": 14.06,
+  "squeeze:so": 11.38,
+  "squeeze:while": 11.62,
+  "squeeze:you": 12.02,
+  "squeeze:squeeze": 12.16,
+  "squeeze:the": 12.38,
+  "squeeze:bar": 12.56,
+  "squeeze:it": 13.28,
+  "squeeze:pulls": 13.5,
+  "squeeze:a": 13.7,
+  "squeeze:cable": 13.86,
+  "hold": 14.26,
+  "hold.end": 17.91,
+  "hold:the": 14.26,
+  "hold:cable": 14.44,
+  "hold:holds": 14.62,
+  "hold:a": 15.02,
+  "hold:brake": 15.24,
+  "hold:pad": 15.5,
+  "hold:off": 15.84,
+  "hold:a#2": 16.14,
+  "hold:wheel": 16.32,
+  "hold:on": 16.56,
+  "hold:the#2": 16.9,
+  "hold:blade's": 17.04,
+  "hold:shaft": 17.5,
+  "release": 18.11,
+  "release.end": 21.73,
+  "release:let": 18.11,
+  "release:go": 18.27,
+  "release:and": 18.77,
+  "release:a": 18.85,
+  "release:spring": 18.95,
+  "release:slams": 19.25,
+  "release:the": 19.75,
+  "release:brake": 19.95,
+  "release:on": 20.15,
+  "release:the#2": 20.93,
+  "release:engine": 21.05,
+  "release:dies": 21.25,
+  "payoff": 21.93,
+  "payoff.end": 23.62,
+  "payoff:the": 21.93,
+  "payoff:blade": 22.05,
+  "payoff:stops": 22.29,
+  "payoff:within": 22.67,
+  "payoff:three": 23.03,
+  "payoff:seconds": 23.35,
+  "twist": 23.82,
+  "twist.end": 27.74,
+  "twist:your": 23.82,
+  "twist:hands": 23.94,
+  "twist:aren't": 24.26,
+  "twist:just": 24.58,
+  "twist:pushing": 24.76,
+  "twist:the": 25.06,
+  "twist:mower": 25.3,
+  "twist:they're": 26.08,
+  "twist:the#2": 26.22,
+  "twist:only": 26.34,
+  "twist:thing": 26.58,
+  "twist:keeping": 26.92,
+  "twist:it": 27.32,
+  "twist:running": 27.54,
+  "loop": 27.94,
+  "loop.end": 29.46,
+  "loop:so": 27.94,
+  "loop:the": 28.18,
+  "loop:second": 28.54,
+  "loop:you": 28.74,
+  "loop:let": 28.92,
+  "loop:go": 29.06
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "That bar on your lawn mower is watching your hands.",
+   "start": 0.0,
+   "end": 2.67,
+   "words": [
+    {
+     "text": "That",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "text": "bar",
+     "start": 0.16,
+     "end": 0.4
+    },
+    {
+     "text": "on",
+     "start": 0.4,
+     "end": 0.56
+    },
+    {
+     "text": "your",
+     "start": 0.56,
+     "end": 0.68
+    },
+    {
+     "text": "lawn",
+     "start": 0.68,
+     "end": 0.92
+    },
+    {
+     "text": "mower",
+     "start": 0.92,
+     "end": 1.26
+    },
+    {
+     "text": "is",
+     "start": 1.26,
+     "end": 1.56
+    },
+    {
+     "text": "watching",
+     "start": 1.56,
+     "end": 1.88
+    },
+    {
+     "text": "your",
+     "start": 1.88,
+     "end": 2.12
+    },
+    {
+     "text": "hands.",
+     "start": 2.12,
+     "end": 2.42
+    }
+   ],
+   "emph": {
+    "watching": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Under the deck, a steel blade spins about fifty times a second.",
+   "start": 2.87,
+   "end": 7.41,
+   "words": [
+    {
+     "text": "Under",
+     "start": 2.87,
+     "end": 3.09
+    },
+    {
+     "text": "the",
+     "start": 3.09,
+     "end": 3.25
+    },
+    {
+     "text": "deck,",
+     "start": 3.25,
+     "end": 3.55
+    },
+    {
+     "text": "a",
+     "start": 3.83,
+     "end": 3.89
+    },
+    {
+     "text": "steel",
+     "start": 3.89,
+     "end": 4.21
+    },
+    {
+     "text": "blade",
+     "start": 4.21,
+     "end": 4.55
+    },
+    {
+     "text": "spins",
+     "start": 4.55,
+     "end": 5.05
+    },
+    {
+     "text": "about",
+     "start": 5.05,
+     "end": 5.91
+    },
+    {
+     "text": "fifty",
+     "start": 5.91,
+     "end": 6.33
+    },
+    {
+     "text": "times",
+     "start": 6.33,
+     "end": 6.81
+    },
+    {
+     "text": "a",
+     "start": 6.81,
+     "end": 7.05
+    },
+    {
+     "text": "second.",
+     "start": 7.05,
+     "end": 7.31
+    }
+   ],
+   "emph": {
+    "blade": "accent",
+    "fifty times": "accent"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "If you slip and let go, that blade has to stop, and fast.",
+   "start": 7.61,
+   "end": 11.18,
+   "words": [
+    {
+     "text": "If",
+     "start": 7.61,
+     "end": 7.77
+    },
+    {
+     "text": "you",
+     "start": 7.77,
+     "end": 7.97
+    },
+    {
+     "text": "slip",
+     "start": 7.97,
+     "end": 8.21
+    },
+    {
+     "text": "and",
+     "start": 8.21,
+     "end": 8.41
+    },
+    {
+     "text": "let",
+     "start": 8.41,
+     "end": 8.55
+    },
+    {
+     "text": "go,",
+     "start": 8.55,
+     "end": 8.87
+    },
+    {
+     "text": "that",
+     "start": 9.09,
+     "end": 9.25
+    },
+    {
+     "text": "blade",
+     "start": 9.25,
+     "end": 9.47
+    },
+    {
+     "text": "has",
+     "start": 9.47,
+     "end": 9.69
+    },
+    {
+     "text": "to",
+     "start": 9.69,
+     "end": 9.85
+    },
+    {
+     "text": "stop,",
+     "start": 9.85,
+     "end": 10.19
+    },
+    {
+     "text": "and",
+     "start": 10.47,
+     "end": 10.65
+    },
+    {
+     "text": "fast.",
+     "start": 10.65,
+     "end": 10.97
+    }
+   ],
+   "emph": {
+    "let go": "stop",
+    "stop": "stop"
+   }
+  },
+  {
+   "id": "squeeze",
+   "text": "So while you squeeze the bar, it pulls a cable.",
+   "start": 11.38,
+   "end": 14.06,
+   "words": [
+    {
+     "text": "So",
+     "start": 11.38,
+     "end": 11.62
+    },
+    {
+     "text": "while",
+     "start": 11.62,
+     "end": 12.02
+    },
+    {
+     "text": "you",
+     "start": 12.02,
+     "end": 12.16
+    },
+    {
+     "text": "squeeze",
+     "start": 12.16,
+     "end": 12.38
+    },
+    {
+     "text": "the",
+     "start": 12.38,
+     "end": 12.56
+    },
+    {
+     "text": "bar,",
+     "start": 12.56,
+     "end": 12.86
+    },
+    {
+     "text": "it",
+     "start": 13.28,
+     "end": 13.5
+    },
+    {
+     "text": "pulls",
+     "start": 13.5,
+     "end": 13.7
+    },
+    {
+     "text": "a",
+     "start": 13.7,
+     "end": 13.86
+    },
+    {
+     "text": "cable.",
+     "start": 13.86,
+     "end": 13.98
+    }
+   ],
+   "emph": {
+    "bar": "air",
+    "cable": "cold"
+   }
+  },
+  {
+   "id": "hold",
+   "text": "The cable holds a brake pad off a wheel on the blade's shaft.",
+   "start": 14.26,
+   "end": 17.91,
+   "words": [
+    {
+     "text": "The",
+     "start": 14.26,
+     "end": 14.44
+    },
+    {
+     "text": "cable",
+     "start": 14.44,
+     "end": 14.62
+    },
+    {
+     "text": "holds",
+     "start": 14.62,
+     "end": 15.02
+    },
+    {
+     "text": "a",
+     "start": 15.02,
+     "end": 15.24
+    },
+    {
+     "text": "brake",
+     "start": 15.24,
+     "end": 15.5
+    },
+    {
+     "text": "pad",
+     "start": 15.5,
+     "end": 15.84
+    },
+    {
+     "text": "off",
+     "start": 15.84,
+     "end": 16.14
+    },
+    {
+     "text": "a",
+     "start": 16.14,
+     "end": 16.32
+    },
+    {
+     "text": "wheel",
+     "start": 16.32,
+     "end": 16.56
+    },
+    {
+     "text": "on",
+     "start": 16.56,
+     "end": 16.9
+    },
+    {
+     "text": "the",
+     "start": 16.9,
+     "end": 17.04
+    },
+    {
+     "text": "blade's",
+     "start": 17.04,
+     "end": 17.5
+    },
+    {
+     "text": "shaft.",
+     "start": 17.5,
+     "end": 17.84
+    }
+   ],
+   "emph": {
+    "cable": "cold",
+    "brake pad": "hot",
+    "off": "go"
+   }
+  },
+  {
+   "id": "release",
+   "text": "Let go, and a spring slams the brake on. The engine dies.",
+   "start": 18.11,
+   "end": 21.73,
+   "words": [
+    {
+     "text": "Let",
+     "start": 18.11,
+     "end": 18.27
+    },
+    {
+     "text": "go,",
+     "start": 18.27,
+     "end": 18.53
+    },
+    {
+     "text": "and",
+     "start": 18.77,
+     "end": 18.85
+    },
+    {
+     "text": "a",
+     "start": 18.85,
+     "end": 18.95
+    },
+    {
+     "text": "spring",
+     "start": 18.95,
+     "end": 19.25
+    },
+    {
+     "text": "slams",
+     "start": 19.25,
+     "end": 19.75
+    },
+    {
+     "text": "the",
+     "start": 19.75,
+     "end": 19.95
+    },
+    {
+     "text": "brake",
+     "start": 19.95,
+     "end": 20.15
+    },
+    {
+     "text": "on.",
+     "start": 20.15,
+     "end": 20.41
+    },
+    {
+     "text": "The",
+     "start": 20.93,
+     "end": 21.05
+    },
+    {
+     "text": "engine",
+     "start": 21.05,
+     "end": 21.25
+    },
+    {
+     "text": "dies.",
+     "start": 21.25,
+     "end": 21.59
+    }
+   ],
+   "emph": {
+    "spring": "accent",
+    "brake": "hot",
+    "dies": "stop"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "The blade stops within three seconds.",
+   "start": 21.93,
+   "end": 23.62,
+   "words": [
+    {
+     "text": "The",
+     "start": 21.93,
+     "end": 22.05
+    },
+    {
+     "text": "blade",
+     "start": 22.05,
+     "end": 22.29
+    },
+    {
+     "text": "stops",
+     "start": 22.29,
+     "end": 22.67
+    },
+    {
+     "text": "within",
+     "start": 22.67,
+     "end": 23.03
+    },
+    {
+     "text": "three",
+     "start": 23.03,
+     "end": 23.35
+    },
+    {
+     "text": "seconds.",
+     "start": 23.35,
+     "end": 23.59
+    }
+   ],
+   "emph": {
+    "three seconds": "accent"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Your hands aren't just pushing the mower. They're the only thing keeping it running.",
+   "start": 23.82,
+   "end": 27.74,
+   "words": [
+    {
+     "text": "Your",
+     "start": 23.82,
+     "end": 23.94
+    },
+    {
+     "text": "hands",
+     "start": 23.94,
+     "end": 24.26
+    },
+    {
+     "text": "aren't",
+     "start": 24.26,
+     "end": 24.58
+    },
+    {
+     "text": "just",
+     "start": 24.58,
+     "end": 24.76
+    },
+    {
+     "text": "pushing",
+     "start": 24.76,
+     "end": 25.06
+    },
+    {
+     "text": "the",
+     "start": 25.06,
+     "end": 25.3
+    },
+    {
+     "text": "mower.",
+     "start": 25.3,
+     "end": 25.58
+    },
+    {
+     "text": "They're",
+     "start": 26.08,
+     "end": 26.22
+    },
+    {
+     "text": "the",
+     "start": 26.22,
+     "end": 26.34
+    },
+    {
+     "text": "only",
+     "start": 26.34,
+     "end": 26.58
+    },
+    {
+     "text": "thing",
+     "start": 26.58,
+     "end": 26.92
+    },
+    {
+     "text": "keeping",
+     "start": 26.92,
+     "end": 27.32
+    },
+    {
+     "text": "it",
+     "start": 27.32,
+     "end": 27.54
+    },
+    {
+     "text": "running.",
+     "start": 27.54,
+     "end": 27.72
+    }
+   ],
+   "emph": {
+    "hands": "accent",
+    "keeping it running": "go"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So the second you let go,",
+   "start": 27.94,
+   "end": 29.46,
+   "words": [
+    {
+     "text": "So",
+     "start": 27.94,
+     "end": 28.18
+    },
+    {
+     "text": "the",
+     "start": 28.18,
+     "end": 28.54
+    },
+    {
+     "text": "second",
+     "start": 28.54,
+     "end": 28.74
+    },
+    {
+     "text": "you",
+     "start": 28.74,
+     "end": 28.92
+    },
+    {
+     "text": "let",
+     "start": 28.92,
+     "end": 29.06
+    },
+    {
+     "text": "go,",
+     "start": 29.06,
+     "end": 29.3
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
