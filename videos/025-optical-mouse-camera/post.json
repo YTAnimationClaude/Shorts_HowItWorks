@@ -1,0 +1,13 @@
+{
+  "approved": true,
+  "publish_at": "2026-12-22 14:00",
+  "youtube": {
+    "title": "Your mouse is watching your desk",
+    "description": "An optical mouse lights the desk with an LED and photographs it thousands of times a second with a tiny camera. A chip lines up each photo with the last one and moves your cursor by however far the pattern of specks slid; on clean glass there is no pattern, so the cursor freezes.\n\n#howitworks #engineering #mouse",
+    "tags": [],
+    "category_id": "28",
+    "made_for_kids": false,
+    "synthetic_media": false,
+    "thumbnail": "thumbnail.jpg"
+  }
+}
