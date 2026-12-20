@@ -1,11 +1,18 @@
 {
-  "title": "That fat prong is guarding your fingers",
+  "title": "This plug prong is fat on purpose",
   "description": "On a polarized plug one blade is wider, so it fits the socket only one way. The wide blade always meets the safe neutral wire, so the lamp's switch cuts the dangerous wire and the threaded metal rim you can touch stays on the safe side.",
-  "hashtags": ["#howitworks", "#engineering", "#electricity"],
+  "hashtags": [
+    "#howitworks",
+    "#engineering",
+    "#electricity"
+  ],
   "sources": [
     "Wikipedia, \"NEMA connector\" (NEMA 1-15P/1-15R: on polarized plugs the neutral blade is wider than the hot blade, so the plug enters the receptacle only one way) - https://en.wikipedia.org/wiki/NEMA_connector",
     "Wikipedia, \"Edison screw\" and US National Electrical Code 410.50 (polarization of luminaires: the screw shell of a lampholder is connected to the grounded/neutral conductor, the centre contact to the hot conductor, so the switch interrupts the hot wire) - https://en.wikipedia.org/wiki/Edison_screw"
   ],
   "pinned_comment": "Sources: Wikipedia \"NEMA connector\" (polarized NEMA 1-15 plugs and sockets); Wikipedia \"Edison screw\" and NEC 410.50 (lampholder screw shell on the neutral wire). Simplified: the blades and slots are drawn larger and the width difference a little bigger than real (about 8 mm against 6.4 mm); the wiring is drawn as two plain wires and a simple switch; it only works if the socket itself is wired correctly. Never touch the inside of a lamp socket while it is plugged in.",
-  "thumbnail": { "cue": "hook:fat", "offset": 0.35 }
+  "thumbnail": {
+    "cue": "hook:fat",
+    "offset": 0.35
+  }
 }

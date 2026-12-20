@@ -1,6 +1,6 @@
 # 025 — Polarized plug: the fat prong
 
-**Title:** That fat prong is guarding your fingers  
+**Title:** This plug prong is fat on purpose  
 **Hook (first line):** Your plug's fat prong was designed to guard your fingers.  
 **Hook card:** IT GUARDS YOUR / FINGERS  
 **Description:** On a polarized plug one blade is wider, so it fits the socket only one way. The wide blade always
@@ -47,4 +47,16 @@ written from what is known (owner, 2026-12-05).
 | loop | plug set (whip) | The polarized plug comes back toward the socket; everything turns solid -> frame 0 |
 
 ## QA record
-- pending
+- Automated checks (final, Tyler, one ElevenLabs take, 489 characters, every line heard word-for-word; take saved on
+  branch `voice/025-polarized-plug-fat-prong`): 31.43 s, 185.2 wpm (97 words), -14.2 LUFS / -1.8 dBTP, 38/38 caption
+  cards in sync, loop difference 0.23 (normal step p90 4.60), speech in mix 99.0 %: ALL AUTOMATED CHECKS PASSED.
+- Free-voice draft (Kokoro, the first 103-word script) before the take: 32.40 s, 191 wpm, all checks passed; the
+  script was then cut to 97 words and the hook reworded (learn 2026-12-20: 90-98 words; not "That ..." after two
+  "That ..." hooks); free voice 30.90 s.
+- Fact review: none (owner's automatic flow, 2026-12-05).
+- Frames looked at: stills while building (fixes: the cord no longer turns over with the plug, the plug body drawn
+  in glass so the blades show, the back view moved behind-left so the fat blade is seen, shorter contact leaves,
+  OLD PLUG label, the wrong-way push retimed so the red stop shows on "fits"), the draft's and the final's contact
+  sheets, and the thumbnail (2026-12-20). One fix round on looks: lamp close-ups reframed so the bulb clears the
+  wordmark. Title changed from "That fat prong is guarding your fingers" (too close to the scheduled "That door box
+  is guarding your fingers").
