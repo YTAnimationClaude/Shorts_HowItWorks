@@ -1,0 +1,55 @@
+{
+  "id": "026-safe-hinge-side-bolts",
+  "title": "Safes are designed to lose their hinges",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Cut the hinges off a safe. It was designed for that.",
+      "emph": { "hinges": "accent", "designed": "accent" }
+    },
+    {
+      "id": "part",
+      "text": "Those hinges only swing the door. They don't hold it shut.",
+      "emph": { "swing": "accent" }
+    },
+    {
+      "id": "bolts",
+      "text": "Turn the handle, and steel bolts shoot into the frame on the far side.",
+      "emph": { "bolts": "hot" }
+    },
+    {
+      "id": "bars",
+      "text": "On the hinge side, steel bars are fixed to the door's edge.",
+      "emph": { "bars": "cold", "fixed": "accent" }
+    },
+    {
+      "id": "shut",
+      "text": "Every time it shuts, they slide into holes in the frame.",
+      "emph": { "holes": "accent" }
+    },
+    {
+      "id": "cut",
+      "text": "Now cut off both hinges.",
+      "emph": { "cut": "stop" }
+    },
+    {
+      "id": "payoff",
+      "text": "Pull, and the door doesn't move at all.",
+      "emph": { "doesn't move": "stop" }
+    },
+    {
+      "id": "twist",
+      "text": "Bars on one side, bolts on the other. The door is trapped in steel.",
+      "emph": { "bars": "cold", "bolts": "hot", "trapped": "stop" }
+    },
+    {
+      "id": "loop",
+      "text": "So if those hinges look like the weak spot,",
+      "gap_after": 0.0
+    }
+  ]
+}
