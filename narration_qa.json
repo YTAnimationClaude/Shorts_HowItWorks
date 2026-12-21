@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "Your earbuds make silence by secretly playing more noise.",
+  "heard": "Your earbuds make silence by secretly playing more noise.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "leak",
+  "script": "The hum of the bus still leaks into your ear.",
+  "heard": "The hum of the bus still leaks into your ear.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "mic",
+  "script": "A tiny microphone on the outside hears it coming.",
+  "heard": "A tiny microphone on the outside hears it coming.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "wave",
+  "script": "That hum is a wave: the air pushes in, then pulls out.",
+  "heard": "That hum is a wave. The air pushes in, then pulls out.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "flip",
+  "script": "A chip copies the wave and flips it, pulling wherever the hum pushes.",
+  "heard": "A chip copies the wave and flips it, pulling wherever the hum pushes.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "speaker",
+  "script": "The speaker plays that flipped wave into your ear, at the same moment.",
+  "heard": "The speaker plays that flipped wave into your ear, at the same moment.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "The two waves cancel. Silence.",
+  "heard": "The two waves cancel. Silence.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "It only beats steady hums. A sudden voice still slips through.",
+  "heard": "It only beats steady hums. A sudden voice still slips through.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So every time you turn on noise cancelling,",
+  "heard": "So every time you turn on noise cancelling,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

@@ -1,0 +1,745 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "earbuds",
+    "start": 0.12,
+    "end": 0.62
+   }
+  ],
+  "start": 0.0,
+  "end": 0.62
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "make",
+    "start": 0.62,
+    "end": 0.86
+   },
+   {
+    "text": "silence",
+    "start": 0.86,
+    "end": 1.3
+   },
+   {
+    "text": "by",
+    "start": 1.3,
+    "end": 1.58
+   }
+  ],
+  "start": 0.62,
+  "end": 1.58
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "secretly",
+    "start": 1.58,
+    "end": 2.02
+   },
+   {
+    "text": "playing",
+    "start": 2.02,
+    "end": 2.46
+   }
+  ],
+  "start": 1.58,
+  "end": 2.46
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "more",
+    "start": 2.46,
+    "end": 2.7,
+    "emph": "accent"
+   },
+   {
+    "text": "noise",
+    "start": 2.7,
+    "end": 2.98,
+    "emph": "accent"
+   }
+  ],
+  "start": 2.46,
+  "end": 3.18
+ },
+ {
+  "line": "leak",
+  "words": [
+   {
+    "text": "The",
+    "start": 3.43,
+    "end": 3.55
+   },
+   {
+    "text": "hum",
+    "start": 3.55,
+    "end": 3.67,
+    "emph": "accent"
+   },
+   {
+    "text": "of",
+    "start": 3.67,
+    "end": 3.81
+   }
+  ],
+  "start": 3.43,
+  "end": 3.81
+ },
+ {
+  "line": "leak",
+  "words": [
+   {
+    "text": "the",
+    "start": 3.81,
+    "end": 3.93
+   },
+   {
+    "text": "bus",
+    "start": 3.93,
+    "end": 4.17
+   },
+   {
+    "text": "still",
+    "start": 4.17,
+    "end": 4.45
+   }
+  ],
+  "start": 3.81,
+  "end": 4.45
+ },
+ {
+  "line": "leak",
+  "words": [
+   {
+    "text": "leaks",
+    "start": 4.45,
+    "end": 4.75,
+    "emph": "stop"
+   },
+   {
+    "text": "into",
+    "start": 4.75,
+    "end": 4.99
+   },
+   {
+    "text": "your",
+    "start": 4.99,
+    "end": 5.17
+   }
+  ],
+  "start": 4.45,
+  "end": 5.17
+ },
+ {
+  "line": "leak",
+  "words": [
+   {
+    "text": "ear",
+    "start": 5.17,
+    "end": 5.41
+   }
+  ],
+  "start": 5.17,
+  "end": 5.73
+ },
+ {
+  "line": "mic",
+  "words": [
+   {
+    "text": "A",
+    "start": 5.73,
+    "end": 5.89
+   },
+   {
+    "text": "tiny",
+    "start": 5.89,
+    "end": 6.17
+   }
+  ],
+  "start": 5.73,
+  "end": 6.17
+ },
+ {
+  "line": "mic",
+  "words": [
+   {
+    "text": "microphone",
+    "start": 6.17,
+    "end": 6.75,
+    "emph": "cold"
+   },
+   {
+    "text": "on",
+    "start": 6.75,
+    "end": 7.09
+   }
+  ],
+  "start": 6.17,
+  "end": 7.09
+ },
+ {
+  "line": "mic",
+  "words": [
+   {
+    "text": "the",
+    "start": 7.09,
+    "end": 7.21
+   },
+   {
+    "text": "outside",
+    "start": 7.21,
+    "end": 7.67
+   }
+  ],
+  "start": 7.09,
+  "end": 7.67
+ },
+ {
+  "line": "mic",
+  "words": [
+   {
+    "text": "hears",
+    "start": 7.67,
+    "end": 8.15
+   },
+   {
+    "text": "it",
+    "start": 8.15,
+    "end": 8.35
+   },
+   {
+    "text": "coming",
+    "start": 8.35,
+    "end": 8.53
+   }
+  ],
+  "start": 7.67,
+  "end": 8.8
+ },
+ {
+  "line": "wave",
+  "words": [
+   {
+    "text": "That",
+    "start": 8.8,
+    "end": 8.98
+   },
+   {
+    "text": "hum",
+    "start": 8.98,
+    "end": 9.2
+   },
+   {
+    "text": "is",
+    "start": 9.2,
+    "end": 9.36
+   }
+  ],
+  "start": 8.8,
+  "end": 9.36
+ },
+ {
+  "line": "wave",
+  "words": [
+   {
+    "text": "a",
+    "start": 9.36,
+    "end": 9.5
+   },
+   {
+    "text": "wave",
+    "start": 9.5,
+    "end": 9.84
+   }
+  ],
+  "start": 9.36,
+  "end": 10.04
+ },
+ {
+  "line": "wave",
+  "words": [
+   {
+    "text": "the",
+    "start": 10.4,
+    "end": 10.46
+   },
+   {
+    "text": "air",
+    "start": 10.46,
+    "end": 10.68
+   }
+  ],
+  "start": 10.4,
+  "end": 10.68
+ },
+ {
+  "line": "wave",
+  "words": [
+   {
+    "text": "pushes",
+    "start": 10.68,
+    "end": 10.98,
+    "emph": "accent"
+   },
+   {
+    "text": "in",
+    "start": 10.98,
+    "end": 11.42,
+    "emph": "accent"
+   }
+  ],
+  "start": 10.68,
+  "end": 11.62
+ },
+ {
+  "line": "wave",
+  "words": [
+   {
+    "text": "then",
+    "start": 11.92,
+    "end": 12.0
+   },
+   {
+    "text": "pulls",
+    "start": 12.0,
+    "end": 12.3,
+    "emph": "accent"
+   },
+   {
+    "text": "out",
+    "start": 12.3,
+    "end": 12.58,
+    "emph": "accent"
+   }
+  ],
+  "start": 11.92,
+  "end": 12.81
+ },
+ {
+  "line": "flip",
+  "words": [
+   {
+    "text": "A",
+    "start": 12.81,
+    "end": 12.99
+   },
+   {
+    "text": "chip",
+    "start": 12.99,
+    "end": 13.21,
+    "emph": "air"
+   },
+   {
+    "text": "copies",
+    "start": 13.21,
+    "end": 13.69
+   }
+  ],
+  "start": 12.81,
+  "end": 13.69
+ },
+ {
+  "line": "flip",
+  "words": [
+   {
+    "text": "the",
+    "start": 13.69,
+    "end": 13.87
+   },
+   {
+    "text": "wave",
+    "start": 13.87,
+    "end": 14.13
+   },
+   {
+    "text": "and",
+    "start": 14.13,
+    "end": 14.45
+   }
+  ],
+  "start": 13.69,
+  "end": 14.45
+ },
+ {
+  "line": "flip",
+  "words": [
+   {
+    "text": "flips",
+    "start": 14.45,
+    "end": 14.67,
+    "emph": "hot"
+   },
+   {
+    "text": "it",
+    "start": 14.67,
+    "end": 15.07
+   }
+  ],
+  "start": 14.45,
+  "end": 15.23
+ },
+ {
+  "line": "flip",
+  "words": [
+   {
+    "text": "pulling",
+    "start": 15.23,
+    "end": 15.63
+   },
+   {
+    "text": "wherever",
+    "start": 15.63,
+    "end": 15.95
+   }
+  ],
+  "start": 15.23,
+  "end": 15.95
+ },
+ {
+  "line": "flip",
+  "words": [
+   {
+    "text": "the",
+    "start": 15.95,
+    "end": 16.19
+   },
+   {
+    "text": "hum",
+    "start": 16.19,
+    "end": 16.37
+   },
+   {
+    "text": "pushes",
+    "start": 16.37,
+    "end": 16.69
+   }
+  ],
+  "start": 15.95,
+  "end": 16.89
+ },
+ {
+  "line": "speaker",
+  "words": [
+   {
+    "text": "The",
+    "start": 17.16,
+    "end": 17.28
+   },
+   {
+    "text": "speaker",
+    "start": 17.28,
+    "end": 17.54,
+    "emph": "hot"
+   }
+  ],
+  "start": 17.16,
+  "end": 17.54
+ },
+ {
+  "line": "speaker",
+  "words": [
+   {
+    "text": "plays",
+    "start": 17.54,
+    "end": 17.96
+   },
+   {
+    "text": "that",
+    "start": 17.96,
+    "end": 18.32
+   }
+  ],
+  "start": 17.54,
+  "end": 18.32
+ },
+ {
+  "line": "speaker",
+  "words": [
+   {
+    "text": "flipped",
+    "start": 18.32,
+    "end": 18.74,
+    "emph": "hot"
+   },
+   {
+    "text": "wave",
+    "start": 18.74,
+    "end": 19.14,
+    "emph": "hot"
+   }
+  ],
+  "start": 18.32,
+  "end": 19.14
+ },
+ {
+  "line": "speaker",
+  "words": [
+   {
+    "text": "into",
+    "start": 19.14,
+    "end": 19.58
+   },
+   {
+    "text": "your",
+    "start": 19.58,
+    "end": 19.78
+   },
+   {
+    "text": "ear",
+    "start": 19.78,
+    "end": 20.18
+   }
+  ],
+  "start": 19.14,
+  "end": 20.34
+ },
+ {
+  "line": "speaker",
+  "words": [
+   {
+    "text": "at",
+    "start": 20.34,
+    "end": 20.62
+   },
+   {
+    "text": "the",
+    "start": 20.62,
+    "end": 20.78
+   },
+   {
+    "text": "same",
+    "start": 20.78,
+    "end": 20.96
+   }
+  ],
+  "start": 20.34,
+  "end": 20.96
+ },
+ {
+  "line": "speaker",
+  "words": [
+   {
+    "text": "moment",
+    "start": 20.96,
+    "end": 21.12
+   }
+  ],
+  "start": 20.96,
+  "end": 21.35
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "The",
+    "start": 21.35,
+    "end": 21.45
+   },
+   {
+    "text": "two",
+    "start": 21.45,
+    "end": 21.65
+   },
+   {
+    "text": "waves",
+    "start": 21.65,
+    "end": 22.01
+   }
+  ],
+  "start": 21.35,
+  "end": 22.01
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "cancel",
+    "start": 22.01,
+    "end": 22.51,
+    "emph": "go"
+   }
+  ],
+  "start": 22.01,
+  "end": 22.71
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Silence",
+    "start": 23.01,
+    "end": 23.27,
+    "emph": "go"
+   }
+  ],
+  "start": 23.01,
+  "end": 23.47
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "It",
+    "start": 23.77,
+    "end": 23.89
+   },
+   {
+    "text": "only",
+    "start": 23.89,
+    "end": 24.15
+   },
+   {
+    "text": "beats",
+    "start": 24.15,
+    "end": 24.51
+   }
+  ],
+  "start": 23.77,
+  "end": 24.51
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "steady",
+    "start": 24.51,
+    "end": 25.07,
+    "emph": "accent"
+   },
+   {
+    "text": "hums",
+    "start": 25.07,
+    "end": 25.93,
+    "emph": "accent"
+   }
+  ],
+  "start": 24.51,
+  "end": 26.19
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "A",
+    "start": 26.19,
+    "end": 26.33
+   },
+   {
+    "text": "sudden",
+    "start": 26.33,
+    "end": 26.61
+   },
+   {
+    "text": "voice",
+    "start": 26.61,
+    "end": 26.99
+   }
+  ],
+  "start": 26.19,
+  "end": 26.99
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "still",
+    "start": 26.99,
+    "end": 27.27
+   },
+   {
+    "text": "slips",
+    "start": 27.27,
+    "end": 27.53,
+    "emph": "stop"
+   }
+  ],
+  "start": 26.99,
+  "end": 27.53
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "through",
+    "start": 27.53,
+    "end": 27.79,
+    "emph": "stop"
+   }
+  ],
+  "start": 27.53,
+  "end": 28.08
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 28.08,
+    "end": 28.26
+   },
+   {
+    "text": "every",
+    "start": 28.26,
+    "end": 28.56
+   },
+   {
+    "text": "time",
+    "start": 28.56,
+    "end": 28.78
+   }
+  ],
+  "start": 28.08,
+  "end": 28.78
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "you",
+    "start": 28.78,
+    "end": 28.96
+   },
+   {
+    "text": "turn",
+    "start": 28.96,
+    "end": 29.14
+   },
+   {
+    "text": "on",
+    "start": 29.14,
+    "end": 29.3
+   }
+  ],
+  "start": 28.78,
+  "end": 29.3
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "noise",
+    "start": 29.3,
+    "end": 29.5
+   },
+   {
+    "text": "cancelling",
+    "start": 29.5,
+    "end": 30.0
+   }
+  ],
+  "start": 29.3,
+  "end": 30.25
+ }
+]

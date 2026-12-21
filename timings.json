@@ -1,0 +1,673 @@
+{
+ "episode": "026-noise-cancelling-anti-sound",
+ "fps": 30,
+ "frames": 904,
+ "duration": 30.133333333333333,
+ "words": 90,
+ "wpm": 179.2,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.23,
+  "hook:your": 0.0,
+  "hook:earbuds": 0.12,
+  "hook:make": 0.62,
+  "hook:silence": 0.86,
+  "hook:by": 1.3,
+  "hook:secretly": 1.58,
+  "hook:playing": 2.02,
+  "hook:more": 2.46,
+  "hook:noise": 2.7,
+  "leak": 3.43,
+  "leak.end": 5.53,
+  "leak:the": 3.43,
+  "leak:hum": 3.55,
+  "leak:of": 3.67,
+  "leak:the#2": 3.81,
+  "leak:bus": 3.93,
+  "leak:still": 4.17,
+  "leak:leaks": 4.45,
+  "leak:into": 4.75,
+  "leak:your": 4.99,
+  "leak:ear": 5.17,
+  "mic": 5.73,
+  "mic.end": 8.6,
+  "mic:a": 5.73,
+  "mic:tiny": 5.89,
+  "mic:microphone": 6.17,
+  "mic:on": 6.75,
+  "mic:the": 7.09,
+  "mic:outside": 7.21,
+  "mic:hears": 7.67,
+  "mic:it": 8.15,
+  "mic:coming": 8.35,
+  "wave": 8.8,
+  "wave.end": 12.61,
+  "wave:that": 8.8,
+  "wave:hum": 8.98,
+  "wave:is": 9.2,
+  "wave:a": 9.36,
+  "wave:wave": 9.5,
+  "wave:the": 10.4,
+  "wave:air": 10.46,
+  "wave:pushes": 10.68,
+  "wave:in": 10.98,
+  "wave:then": 11.92,
+  "wave:pulls": 12.0,
+  "wave:out": 12.3,
+  "flip": 12.81,
+  "flip.end": 16.96,
+  "flip:a": 12.81,
+  "flip:chip": 12.99,
+  "flip:copies": 13.21,
+  "flip:the": 13.69,
+  "flip:wave": 13.87,
+  "flip:and": 14.13,
+  "flip:flips": 14.45,
+  "flip:it": 14.67,
+  "flip:pulling": 15.23,
+  "flip:wherever": 15.63,
+  "flip:the#2": 15.95,
+  "flip:hum": 16.19,
+  "flip:pushes": 16.37,
+  "speaker": 17.16,
+  "speaker.end": 21.15,
+  "speaker:the": 17.16,
+  "speaker:speaker": 17.28,
+  "speaker:plays": 17.54,
+  "speaker:that": 17.96,
+  "speaker:flipped": 18.32,
+  "speaker:wave": 18.74,
+  "speaker:into": 19.14,
+  "speaker:your": 19.58,
+  "speaker:ear": 19.78,
+  "speaker:at": 20.34,
+  "speaker:the#2": 20.62,
+  "speaker:same": 20.78,
+  "speaker:moment": 20.96,
+  "payoff": 21.35,
+  "payoff.end": 23.57,
+  "payoff:the": 21.35,
+  "payoff:two": 21.45,
+  "payoff:waves": 21.65,
+  "payoff:cancel": 22.01,
+  "payoff:silence": 23.01,
+  "twist": 23.77,
+  "twist.end": 27.88,
+  "twist:it": 23.77,
+  "twist:only": 23.89,
+  "twist:beats": 24.15,
+  "twist:steady": 24.51,
+  "twist:hums": 25.07,
+  "twist:a": 26.19,
+  "twist:sudden": 26.33,
+  "twist:voice": 26.61,
+  "twist:still": 26.99,
+  "twist:slips": 27.27,
+  "twist:through": 27.53,
+  "loop": 28.08,
+  "loop.end": 30.11,
+  "loop:so": 28.08,
+  "loop:every": 28.26,
+  "loop:time": 28.56,
+  "loop:you": 28.78,
+  "loop:turn": 28.96,
+  "loop:on": 29.14,
+  "loop:noise": 29.3,
+  "loop:cancelling": 29.5
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your earbuds make silence by secretly playing more noise.",
+   "start": 0.0,
+   "end": 3.23,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "text": "earbuds",
+     "start": 0.12,
+     "end": 0.62
+    },
+    {
+     "text": "make",
+     "start": 0.62,
+     "end": 0.86
+    },
+    {
+     "text": "silence",
+     "start": 0.86,
+     "end": 1.3
+    },
+    {
+     "text": "by",
+     "start": 1.3,
+     "end": 1.58
+    },
+    {
+     "text": "secretly",
+     "start": 1.58,
+     "end": 2.02
+    },
+    {
+     "text": "playing",
+     "start": 2.02,
+     "end": 2.46
+    },
+    {
+     "text": "more",
+     "start": 2.46,
+     "end": 2.7
+    },
+    {
+     "text": "noise.",
+     "start": 2.7,
+     "end": 2.98
+    }
+   ],
+   "emph": {
+    "more noise": "accent"
+   }
+  },
+  {
+   "id": "leak",
+   "text": "The hum of the bus still leaks into your ear.",
+   "start": 3.43,
+   "end": 5.53,
+   "words": [
+    {
+     "text": "The",
+     "start": 3.43,
+     "end": 3.55
+    },
+    {
+     "text": "hum",
+     "start": 3.55,
+     "end": 3.67
+    },
+    {
+     "text": "of",
+     "start": 3.67,
+     "end": 3.81
+    },
+    {
+     "text": "the",
+     "start": 3.81,
+     "end": 3.93
+    },
+    {
+     "text": "bus",
+     "start": 3.93,
+     "end": 4.17
+    },
+    {
+     "text": "still",
+     "start": 4.17,
+     "end": 4.45
+    },
+    {
+     "text": "leaks",
+     "start": 4.45,
+     "end": 4.75
+    },
+    {
+     "text": "into",
+     "start": 4.75,
+     "end": 4.99
+    },
+    {
+     "text": "your",
+     "start": 4.99,
+     "end": 5.17
+    },
+    {
+     "text": "ear.",
+     "start": 5.17,
+     "end": 5.41
+    }
+   ],
+   "emph": {
+    "hum": "accent",
+    "leaks": "stop"
+   }
+  },
+  {
+   "id": "mic",
+   "text": "A tiny microphone on the outside hears it coming.",
+   "start": 5.73,
+   "end": 8.6,
+   "words": [
+    {
+     "text": "A",
+     "start": 5.73,
+     "end": 5.89
+    },
+    {
+     "text": "tiny",
+     "start": 5.89,
+     "end": 6.17
+    },
+    {
+     "text": "microphone",
+     "start": 6.17,
+     "end": 6.75
+    },
+    {
+     "text": "on",
+     "start": 6.75,
+     "end": 7.09
+    },
+    {
+     "text": "the",
+     "start": 7.09,
+     "end": 7.21
+    },
+    {
+     "text": "outside",
+     "start": 7.21,
+     "end": 7.67
+    },
+    {
+     "text": "hears",
+     "start": 7.67,
+     "end": 8.15
+    },
+    {
+     "text": "it",
+     "start": 8.15,
+     "end": 8.35
+    },
+    {
+     "text": "coming.",
+     "start": 8.35,
+     "end": 8.53
+    }
+   ],
+   "emph": {
+    "microphone": "cold"
+   }
+  },
+  {
+   "id": "wave",
+   "text": "That hum is a wave: the air pushes in, then pulls out.",
+   "start": 8.8,
+   "end": 12.61,
+   "words": [
+    {
+     "text": "That",
+     "start": 8.8,
+     "end": 8.98
+    },
+    {
+     "text": "hum",
+     "start": 8.98,
+     "end": 9.2
+    },
+    {
+     "text": "is",
+     "start": 9.2,
+     "end": 9.36
+    },
+    {
+     "text": "a",
+     "start": 9.36,
+     "end": 9.5
+    },
+    {
+     "text": "wave:",
+     "start": 9.5,
+     "end": 9.84
+    },
+    {
+     "text": "the",
+     "start": 10.4,
+     "end": 10.46
+    },
+    {
+     "text": "air",
+     "start": 10.46,
+     "end": 10.68
+    },
+    {
+     "text": "pushes",
+     "start": 10.68,
+     "end": 10.98
+    },
+    {
+     "text": "in,",
+     "start": 10.98,
+     "end": 11.42
+    },
+    {
+     "text": "then",
+     "start": 11.92,
+     "end": 12.0
+    },
+    {
+     "text": "pulls",
+     "start": 12.0,
+     "end": 12.3
+    },
+    {
+     "text": "out.",
+     "start": 12.3,
+     "end": 12.58
+    }
+   ],
+   "emph": {
+    "pushes in": "accent",
+    "pulls out": "accent"
+   }
+  },
+  {
+   "id": "flip",
+   "text": "A chip copies the wave and flips it, pulling wherever the hum pushes.",
+   "start": 12.81,
+   "end": 16.96,
+   "words": [
+    {
+     "text": "A",
+     "start": 12.81,
+     "end": 12.99
+    },
+    {
+     "text": "chip",
+     "start": 12.99,
+     "end": 13.21
+    },
+    {
+     "text": "copies",
+     "start": 13.21,
+     "end": 13.69
+    },
+    {
+     "text": "the",
+     "start": 13.69,
+     "end": 13.87
+    },
+    {
+     "text": "wave",
+     "start": 13.87,
+     "end": 14.13
+    },
+    {
+     "text": "and",
+     "start": 14.13,
+     "end": 14.45
+    },
+    {
+     "text": "flips",
+     "start": 14.45,
+     "end": 14.67
+    },
+    {
+     "text": "it,",
+     "start": 14.67,
+     "end": 15.07
+    },
+    {
+     "text": "pulling",
+     "start": 15.23,
+     "end": 15.63
+    },
+    {
+     "text": "wherever",
+     "start": 15.63,
+     "end": 15.95
+    },
+    {
+     "text": "the",
+     "start": 15.95,
+     "end": 16.19
+    },
+    {
+     "text": "hum",
+     "start": 16.19,
+     "end": 16.37
+    },
+    {
+     "text": "pushes.",
+     "start": 16.37,
+     "end": 16.69
+    }
+   ],
+   "emph": {
+    "chip": "air",
+    "flips": "hot"
+   }
+  },
+  {
+   "id": "speaker",
+   "text": "The speaker plays that flipped wave into your ear, at the same moment.",
+   "start": 17.16,
+   "end": 21.15,
+   "words": [
+    {
+     "text": "The",
+     "start": 17.16,
+     "end": 17.28
+    },
+    {
+     "text": "speaker",
+     "start": 17.28,
+     "end": 17.54
+    },
+    {
+     "text": "plays",
+     "start": 17.54,
+     "end": 17.96
+    },
+    {
+     "text": "that",
+     "start": 17.96,
+     "end": 18.32
+    },
+    {
+     "text": "flipped",
+     "start": 18.32,
+     "end": 18.74
+    },
+    {
+     "text": "wave",
+     "start": 18.74,
+     "end": 19.14
+    },
+    {
+     "text": "into",
+     "start": 19.14,
+     "end": 19.58
+    },
+    {
+     "text": "your",
+     "start": 19.58,
+     "end": 19.78
+    },
+    {
+     "text": "ear,",
+     "start": 19.78,
+     "end": 20.18
+    },
+    {
+     "text": "at",
+     "start": 20.34,
+     "end": 20.62
+    },
+    {
+     "text": "the",
+     "start": 20.62,
+     "end": 20.78
+    },
+    {
+     "text": "same",
+     "start": 20.78,
+     "end": 20.96
+    },
+    {
+     "text": "moment.",
+     "start": 20.96,
+     "end": 21.12
+    }
+   ],
+   "emph": {
+    "speaker": "hot",
+    "flipped wave": "hot"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "The two waves cancel. Silence.",
+   "start": 21.35,
+   "end": 23.57,
+   "words": [
+    {
+     "text": "The",
+     "start": 21.35,
+     "end": 21.45
+    },
+    {
+     "text": "two",
+     "start": 21.45,
+     "end": 21.65
+    },
+    {
+     "text": "waves",
+     "start": 21.65,
+     "end": 22.01
+    },
+    {
+     "text": "cancel.",
+     "start": 22.01,
+     "end": 22.51
+    },
+    {
+     "text": "Silence.",
+     "start": 23.01,
+     "end": 23.27
+    }
+   ],
+   "emph": {
+    "cancel": "go",
+    "silence": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "It only beats steady hums. A sudden voice still slips through.",
+   "start": 23.77,
+   "end": 27.88,
+   "words": [
+    {
+     "text": "It",
+     "start": 23.77,
+     "end": 23.89
+    },
+    {
+     "text": "only",
+     "start": 23.89,
+     "end": 24.15
+    },
+    {
+     "text": "beats",
+     "start": 24.15,
+     "end": 24.51
+    },
+    {
+     "text": "steady",
+     "start": 24.51,
+     "end": 25.07
+    },
+    {
+     "text": "hums.",
+     "start": 25.07,
+     "end": 25.93
+    },
+    {
+     "text": "A",
+     "start": 26.19,
+     "end": 26.33
+    },
+    {
+     "text": "sudden",
+     "start": 26.33,
+     "end": 26.61
+    },
+    {
+     "text": "voice",
+     "start": 26.61,
+     "end": 26.99
+    },
+    {
+     "text": "still",
+     "start": 26.99,
+     "end": 27.27
+    },
+    {
+     "text": "slips",
+     "start": 27.27,
+     "end": 27.53
+    },
+    {
+     "text": "through.",
+     "start": 27.53,
+     "end": 27.79
+    }
+   ],
+   "emph": {
+    "steady hums": "accent",
+    "slips through": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So every time you turn on noise cancelling,",
+   "start": 28.08,
+   "end": 30.11,
+   "words": [
+    {
+     "text": "So",
+     "start": 28.08,
+     "end": 28.26
+    },
+    {
+     "text": "every",
+     "start": 28.26,
+     "end": 28.56
+    },
+    {
+     "text": "time",
+     "start": 28.56,
+     "end": 28.78
+    },
+    {
+     "text": "you",
+     "start": 28.78,
+     "end": 28.96
+    },
+    {
+     "text": "turn",
+     "start": 28.96,
+     "end": 29.14
+    },
+    {
+     "text": "on",
+     "start": 29.14,
+     "end": 29.3
+    },
+    {
+     "text": "noise",
+     "start": 29.3,
+     "end": 29.5
+    },
+    {
+     "text": "cancelling,",
+     "start": 29.5,
+     "end": 30.0
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
