@@ -34,6 +34,9 @@
 - Hook "more noise": the anti-noise is extra sound played on purpose (engineers call it "anti-noise").
 
 ## QA record
-- Automated checks: (see below)
+- Automated checks (final, Tyler take, 2026-12-21): ALL AUTOMATED CHECKS PASSED — 30.13 s, 90 words, 179 wpm,
+  -14.2 LUFS / -1.4 dBTP, 38/38 caption cards in sync, recogniser match 98.9%, loop difference 2.21.
 - Fact review: none (automatic production, owner 2026-12-05: "no checker").
-- Frames looked at: contact sheets before the paid take.
+- Frames looked at: draft contact sheets 1–4 before the paid take; final sheet 1 and the thumbnail after it.
+- Engine note: the wave ribbons set `isLine2` so the ambient-occlusion pass skips them (otherwise the outside
+  line rendered grey at final quality).
