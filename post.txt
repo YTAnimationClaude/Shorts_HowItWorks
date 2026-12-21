@@ -1,0 +1,12 @@
+TITLE
+Your bank card steals the shop's power
+
+DESCRIPTION
+A contactless bank card has no battery. A coil of wire runs round the inside of the card; the reader's magnetic field, flipping millions of times a second, pushes electricity around it and wakes the chip, which answers by flickering that same field.
+
+Sources: ISO/IEC 14443, Identification cards - Contactless proximity cards (the card is powered by the reader's 13.56 MHz alternating magnetic field through its antenna coil; it answers by load modulation of that field; the working range is up to about 10 cm, in practice about 4 cm for payment cards per EMV) - https://www.iso.org/standard/73599.html; Wikipedia, "Near-field communication" (passive cards have no power source and are powered by the reader's field through inductive coupling between two loop antennas; the passive device answers by modulating the field; range of a few centimeters) - https://en.wikipedia.org/wiki/Near-field_communication
+
+#howitworks #engineering #contactless
+
+PINNED COMMENT
+Sources: ISO/IEC 14443 (contactless proximity cards); EMV Contactless specifications; Wikipedia, "Near-field communication". Simplified: the field really flips 13.56 million times a second, here slowed down enormously; the field lines and the current are drawn, they are invisible; the chip really sits under the gold pad and the coil has a few turns more or less depending on the card; the reader works up to about 4 cm, and the card goes dead beyond that.
