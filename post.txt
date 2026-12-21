@@ -1,0 +1,12 @@
+TITLE
+Safes are designed to lose their hinges
+
+DESCRIPTION
+Cutting the outside hinges off a safe does not open it. Fixed steel bars on the hinge edge slide into holes in the frame every time the door shuts, and the bolts lock the other side, so the door stays trapped even with no hinges.
+
+Sources: Wikipedia, "Safe": safe doors are held by boltwork thrown into the body or frame, and many safes with external hinges add fixed hinge-side bolts (dead bars) so that removing the hinges does not free the door — https://en.wikipedia.org/wiki/Safe; UL 687 (burglary-resistant safes) and gun-safe makers' construction pages (e.g. Liberty Safe, Fort Knox): doors carry active locking bolts on the opening side and fixed or active bolts on the hinge side that engage the frame, so cutting the external hinges leaves the door locked in place
+
+#howitworks #engineering #safes
+
+PINNED COMMENT
+Sources: Wikipedia "Safe"; UL 687 and gun-safe makers' construction notes on hinge-side bolts. Simplified: one bolt bar with three live bolts and three fixed bars; real safes vary (some have moving bolts on all four sides, some have internal hinges). Hinge-side bars enter the frame along the door's arc as it swings shut.
