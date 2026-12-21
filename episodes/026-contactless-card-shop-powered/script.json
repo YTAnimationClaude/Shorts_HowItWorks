@@ -3,7 +3,7 @@
   "title": "Your bank card steals the shop's power",
   "voice": "am_michael",
   "speed": 1.0,
-  "gap": 0.2,
+  "gap": 0.15,
   "tail": 0.0,
   "lines": [
     {

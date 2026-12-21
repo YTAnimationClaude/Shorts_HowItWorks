@@ -42,4 +42,14 @@ known. Not a repeat: no earlier video, branch or upload is about bank cards, NFC
 | loop | A (whip) | The card drops back over the reader; card and terminal turn solid again |
 
 ## QA record
-- Free voice: 31.47 s, 94 words, 179 wpm, every line heard word-for-word.
+- Free voice: 31.47 s, 94 words, 179 wpm, every line heard word-for-word. Draft (free voice): ALL AUTOMATED CHECKS PASSED
+  (31.47 s, -14.0 LUFS / -2.3 dBTP, 41/41 caption cards in sync, speech in mix 98.9 %).
+- Paid take: Tyler, one ElevenLabs take, 504 characters, every line heard word-for-word; saved on branch
+  `voice/026-contactless-card-shop-powered` as generated (gap 0.2 s, 32.87 s). It ran over the 32.5 s target, so the
+  gaps of this same take were tightened to 0.15 s (script `gap` 0.15) by re-assembling the saved lines: 32.47 s, 174 wpm.
+- Final (Tyler): 32.47 s, 174 wpm (94 words), -14.3 LUFS / -1.4 dBTP, 41/41 caption cards in sync, loop difference 2.23
+  (normal step p90 4.99), speech in mix 100 %: ALL AUTOMATED CHECKS PASSED. Final contact sheet 4 and the thumbnail looked at.
+- Fact review: none (owner's automatic flow, 2026-12-05).
+- Frames looked at: stills every half second of the free-voice timings (one fix round: frame-0 beads hidden under the
+  solid card, a teal frame round the chip pad so "wakes up" shows from above, a larger red ring on "dead"), the draft's
+  QA contact sheet 2.

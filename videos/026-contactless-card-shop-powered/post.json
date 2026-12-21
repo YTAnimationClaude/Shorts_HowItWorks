@@ -1,0 +1,13 @@
+{
+  "approved": true,
+  "publish_at": "2026-12-23 14:00",
+  "youtube": {
+    "title": "Your bank card steals the shop's power",
+    "description": "A contactless bank card has no battery. A coil of wire runs round the inside of the card; the reader's magnetic field, flipping millions of times a second, pushes electricity around it and wakes the chip, which answers by flickering that same field.\n\n#howitworks #engineering #contactless",
+    "tags": [],
+    "category_id": "28",
+    "made_for_kids": false,
+    "synthetic_media": false,
+    "thumbnail": "thumbnail.jpg"
+  }
+}
