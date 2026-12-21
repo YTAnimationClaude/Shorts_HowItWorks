@@ -1,0 +1,763 @@
+[
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "Cut",
+    "start": 0.0,
+    "end": 0.1
+   },
+   {
+    "text": "the",
+    "start": 0.1,
+    "end": 0.26
+   },
+   {
+    "text": "hinges",
+    "start": 0.26,
+    "end": 0.52,
+    "emph": "accent"
+   }
+  ],
+  "start": 0.0,
+  "end": 0.52
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "off",
+    "start": 0.52,
+    "end": 0.92
+   },
+   {
+    "text": "a",
+    "start": 0.92,
+    "end": 1.2
+   },
+   {
+    "text": "safe",
+    "start": 1.2,
+    "end": 1.5
+   }
+  ],
+  "start": 0.52,
+  "end": 1.86
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "It",
+    "start": 1.86,
+    "end": 1.94
+   },
+   {
+    "text": "was",
+    "start": 1.94,
+    "end": 2.06
+   },
+   {
+    "text": "designed",
+    "start": 2.06,
+    "end": 2.48,
+    "emph": "accent"
+   }
+  ],
+  "start": 1.86,
+  "end": 2.48
+ },
+ {
+  "line": "hook",
+  "words": [
+   {
+    "text": "for",
+    "start": 2.48,
+    "end": 2.74
+   },
+   {
+    "text": "that",
+    "start": 2.74,
+    "end": 2.94
+   }
+  ],
+  "start": 2.48,
+  "end": 3.17
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "Those",
+    "start": 3.17,
+    "end": 3.35
+   },
+   {
+    "text": "hinges",
+    "start": 3.35,
+    "end": 3.73
+   }
+  ],
+  "start": 3.17,
+  "end": 3.73
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "only",
+    "start": 3.73,
+    "end": 4.23
+   },
+   {
+    "text": "swing",
+    "start": 4.23,
+    "end": 4.57,
+    "emph": "accent"
+   },
+   {
+    "text": "the",
+    "start": 4.57,
+    "end": 4.73
+   }
+  ],
+  "start": 3.73,
+  "end": 4.73
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "door",
+    "start": 4.73,
+    "end": 4.95
+   }
+  ],
+  "start": 4.73,
+  "end": 5.17
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "They",
+    "start": 5.17,
+    "end": 5.25
+   },
+   {
+    "text": "don't",
+    "start": 5.25,
+    "end": 5.45
+   },
+   {
+    "text": "hold",
+    "start": 5.45,
+    "end": 5.57
+   }
+  ],
+  "start": 5.17,
+  "end": 5.57
+ },
+ {
+  "line": "part",
+  "words": [
+   {
+    "text": "it",
+    "start": 5.57,
+    "end": 5.73
+   },
+   {
+    "text": "shut",
+    "start": 5.73,
+    "end": 5.93
+   }
+  ],
+  "start": 5.57,
+  "end": 6.22
+ },
+ {
+  "line": "bolts",
+  "words": [
+   {
+    "text": "Turn",
+    "start": 6.22,
+    "end": 6.42
+   },
+   {
+    "text": "the",
+    "start": 6.42,
+    "end": 6.56
+   },
+   {
+    "text": "handle",
+    "start": 6.56,
+    "end": 6.88
+   }
+  ],
+  "start": 6.22,
+  "end": 7.3
+ },
+ {
+  "line": "bolts",
+  "words": [
+   {
+    "text": "and",
+    "start": 7.3,
+    "end": 7.5
+   },
+   {
+    "text": "steel",
+    "start": 7.5,
+    "end": 7.78
+   },
+   {
+    "text": "bolts",
+    "start": 7.78,
+    "end": 8.14,
+    "emph": "hot"
+   }
+  ],
+  "start": 7.3,
+  "end": 8.14
+ },
+ {
+  "line": "bolts",
+  "words": [
+   {
+    "text": "shoot",
+    "start": 8.14,
+    "end": 8.46
+   },
+   {
+    "text": "into",
+    "start": 8.46,
+    "end": 8.84
+   },
+   {
+    "text": "the",
+    "start": 8.84,
+    "end": 9.02
+   }
+  ],
+  "start": 8.14,
+  "end": 9.02
+ },
+ {
+  "line": "bolts",
+  "words": [
+   {
+    "text": "frame",
+    "start": 9.02,
+    "end": 9.28
+   },
+   {
+    "text": "on",
+    "start": 9.28,
+    "end": 9.58
+   },
+   {
+    "text": "the",
+    "start": 9.58,
+    "end": 9.72
+   }
+  ],
+  "start": 9.02,
+  "end": 9.72
+ },
+ {
+  "line": "bolts",
+  "words": [
+   {
+    "text": "far",
+    "start": 9.72,
+    "end": 9.92
+   },
+   {
+    "text": "side",
+    "start": 9.92,
+    "end": 10.24
+   }
+  ],
+  "start": 9.72,
+  "end": 10.54
+ },
+ {
+  "line": "bars",
+  "words": [
+   {
+    "text": "On",
+    "start": 10.54,
+    "end": 10.68
+   },
+   {
+    "text": "the",
+    "start": 10.68,
+    "end": 10.78
+   },
+   {
+    "text": "hinge",
+    "start": 10.78,
+    "end": 10.98
+   }
+  ],
+  "start": 10.54,
+  "end": 10.98
+ },
+ {
+  "line": "bars",
+  "words": [
+   {
+    "text": "side",
+    "start": 10.98,
+    "end": 11.36
+   }
+  ],
+  "start": 10.98,
+  "end": 11.56
+ },
+ {
+  "line": "bars",
+  "words": [
+   {
+    "text": "steel",
+    "start": 11.86,
+    "end": 12.0
+   },
+   {
+    "text": "bars",
+    "start": 12.0,
+    "end": 12.44,
+    "emph": "cold"
+   },
+   {
+    "text": "are",
+    "start": 12.44,
+    "end": 12.68
+   }
+  ],
+  "start": 11.86,
+  "end": 12.68
+ },
+ {
+  "line": "bars",
+  "words": [
+   {
+    "text": "fixed",
+    "start": 12.68,
+    "end": 12.96,
+    "emph": "accent"
+   },
+   {
+    "text": "to",
+    "start": 12.96,
+    "end": 13.22
+   },
+   {
+    "text": "the",
+    "start": 13.22,
+    "end": 13.34
+   }
+  ],
+  "start": 12.68,
+  "end": 13.34
+ },
+ {
+  "line": "bars",
+  "words": [
+   {
+    "text": "door's",
+    "start": 13.34,
+    "end": 13.66
+   },
+   {
+    "text": "edge",
+    "start": 13.66,
+    "end": 13.84
+   }
+  ],
+  "start": 13.34,
+  "end": 14.19
+ },
+ {
+  "line": "shut",
+  "words": [
+   {
+    "text": "Every",
+    "start": 14.19,
+    "end": 14.43
+   },
+   {
+    "text": "time",
+    "start": 14.43,
+    "end": 14.65
+   },
+   {
+    "text": "it",
+    "start": 14.65,
+    "end": 14.85
+   }
+  ],
+  "start": 14.19,
+  "end": 14.85
+ },
+ {
+  "line": "shut",
+  "words": [
+   {
+    "text": "shuts",
+    "start": 14.85,
+    "end": 15.21
+   }
+  ],
+  "start": 14.85,
+  "end": 15.41
+ },
+ {
+  "line": "shut",
+  "words": [
+   {
+    "text": "they",
+    "start": 15.71,
+    "end": 15.91
+   },
+   {
+    "text": "slide",
+    "start": 15.91,
+    "end": 16.31
+   },
+   {
+    "text": "into",
+    "start": 16.31,
+    "end": 16.63
+   }
+  ],
+  "start": 15.71,
+  "end": 16.63
+ },
+ {
+  "line": "shut",
+  "words": [
+   {
+    "text": "holes",
+    "start": 16.63,
+    "end": 16.97,
+    "emph": "accent"
+   },
+   {
+    "text": "in",
+    "start": 16.97,
+    "end": 17.29
+   },
+   {
+    "text": "the",
+    "start": 17.29,
+    "end": 17.41
+   }
+  ],
+  "start": 16.63,
+  "end": 17.41
+ },
+ {
+  "line": "shut",
+  "words": [
+   {
+    "text": "frame",
+    "start": 17.41,
+    "end": 17.63
+   }
+  ],
+  "start": 17.41,
+  "end": 17.86
+ },
+ {
+  "line": "cut",
+  "words": [
+   {
+    "text": "Now",
+    "start": 17.86,
+    "end": 18.06
+   },
+   {
+    "text": "cut",
+    "start": 18.06,
+    "end": 18.32,
+    "emph": "stop"
+   },
+   {
+    "text": "off",
+    "start": 18.32,
+    "end": 18.52
+   }
+  ],
+  "start": 17.86,
+  "end": 18.52
+ },
+ {
+  "line": "cut",
+  "words": [
+   {
+    "text": "both",
+    "start": 18.52,
+    "end": 18.84
+   },
+   {
+    "text": "hinges",
+    "start": 18.84,
+    "end": 19.22
+   }
+  ],
+  "start": 18.52,
+  "end": 19.66
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "Pull",
+    "start": 19.66,
+    "end": 19.88
+   }
+  ],
+  "start": 19.66,
+  "end": 20.16
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "and",
+    "start": 20.16,
+    "end": 20.22
+   },
+   {
+    "text": "the",
+    "start": 20.22,
+    "end": 20.32
+   },
+   {
+    "text": "door",
+    "start": 20.32,
+    "end": 20.46
+   }
+  ],
+  "start": 20.16,
+  "end": 20.46
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "doesn't",
+    "start": 20.46,
+    "end": 20.8,
+    "emph": "stop"
+   },
+   {
+    "text": "move",
+    "start": 20.8,
+    "end": 20.92,
+    "emph": "stop"
+   },
+   {
+    "text": "at",
+    "start": 20.92,
+    "end": 21.04
+   }
+  ],
+  "start": 20.46,
+  "end": 21.04
+ },
+ {
+  "line": "payoff",
+  "words": [
+   {
+    "text": "all",
+    "start": 21.04,
+    "end": 21.18
+   }
+  ],
+  "start": 21.04,
+  "end": 21.4
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "Bars",
+    "start": 21.4,
+    "end": 21.6,
+    "emph": "cold"
+   },
+   {
+    "text": "on",
+    "start": 21.6,
+    "end": 21.78
+   },
+   {
+    "text": "one",
+    "start": 21.78,
+    "end": 22.02
+   }
+  ],
+  "start": 21.4,
+  "end": 22.02
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "side",
+    "start": 22.02,
+    "end": 22.38
+   }
+  ],
+  "start": 22.02,
+  "end": 22.58
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "bolts",
+    "start": 22.88,
+    "end": 22.96,
+    "emph": "hot"
+   },
+   {
+    "text": "on",
+    "start": 22.96,
+    "end": 23.2
+   },
+   {
+    "text": "the",
+    "start": 23.2,
+    "end": 23.34
+   }
+  ],
+  "start": 22.88,
+  "end": 23.34
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "other",
+    "start": 23.34,
+    "end": 23.58
+   }
+  ],
+  "start": 23.34,
+  "end": 23.78
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "The",
+    "start": 24.06,
+    "end": 24.16
+   },
+   {
+    "text": "door",
+    "start": 24.16,
+    "end": 24.36
+   },
+   {
+    "text": "is",
+    "start": 24.36,
+    "end": 24.52
+   }
+  ],
+  "start": 24.06,
+  "end": 24.52
+ },
+ {
+  "line": "twist",
+  "words": [
+   {
+    "text": "trapped",
+    "start": 24.52,
+    "end": 24.84,
+    "emph": "stop"
+   },
+   {
+    "text": "in",
+    "start": 24.84,
+    "end": 25.18
+   },
+   {
+    "text": "steel",
+    "start": 25.18,
+    "end": 25.58
+   }
+  ],
+  "start": 24.52,
+  "end": 25.9
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "So",
+    "start": 25.9,
+    "end": 26.14
+   },
+   {
+    "text": "if",
+    "start": 26.14,
+    "end": 26.42
+   },
+   {
+    "text": "those",
+    "start": 26.42,
+    "end": 26.64
+   }
+  ],
+  "start": 25.9,
+  "end": 26.64
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "hinges",
+    "start": 26.64,
+    "end": 27.02
+   },
+   {
+    "text": "look",
+    "start": 27.02,
+    "end": 27.34
+   },
+   {
+    "text": "like",
+    "start": 27.34,
+    "end": 27.54
+   }
+  ],
+  "start": 26.64,
+  "end": 27.54
+ },
+ {
+  "line": "loop",
+  "words": [
+   {
+    "text": "the",
+    "start": 27.54,
+    "end": 27.66
+   },
+   {
+    "text": "weak",
+    "start": 27.66,
+    "end": 27.84
+   },
+   {
+    "text": "spot",
+    "start": 27.84,
+    "end": 28.14
+   }
+  ],
+  "start": 27.54,
+  "end": 28.39
+ }
+]

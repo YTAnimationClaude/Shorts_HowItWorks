@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "Cut the hinges off a safe. It was designed for that.",
+  "heard": "Cut the hinges off a safe. It was designed for that.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Those hinges only swing the door. They don't hold it shut.",
+  "heard": "Those hinges only swing the door. They don't hold it shut.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "bolts",
+  "script": "Turn the handle, and steel bolts shoot into the frame on the far side.",
+  "heard": "Turn the handle, and steel bolts shoot into the frame on the far side.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "bars",
+  "script": "On the hinge side, steel bars are fixed to the door's edge.",
+  "heard": "On the hinge side, steel bars are fixed to the door's edge.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "shut",
+  "script": "Every time it shuts, they slide into holes in the frame.",
+  "heard": "Every time it shuts, they slide into holes in the frame.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "cut",
+  "script": "Now cut off both hinges.",
+  "heard": "Now cut off both hinges.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "Pull, and the door doesn't move at all.",
+  "heard": "Pull, and the door doesn't move at all.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Bars on one side, bolts on the other. The door is trapped in steel.",
+  "heard": "Bars on one side, bolts on the other. The door is trapped in steel.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So if those hinges look like the weak spot,",
+  "heard": "So if those hinges look like the weak spot,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]
