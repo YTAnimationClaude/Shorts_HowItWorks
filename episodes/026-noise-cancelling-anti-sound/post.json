@@ -1,0 +1,11 @@
+{
+  "title": "Your earbuds secretly add more noise",
+  "description": "Noise-cancelling earbuds hear the hum around you with a tiny microphone, and a chip plays a flipped copy of it through the speaker, so the two waves cancel. It only beats steady hums: a sudden voice still slips through.",
+  "hashtags": ["#howitworks", "#engineering", "#earbuds"],
+  "sources": [
+    "Wikipedia, \"Active noise control\" (a microphone picks up the noise; a waveform of the same amplitude with inverted phase is played by a speaker and the two cancel; works best on steady low-frequency sound) - https://en.wikipedia.org/wiki/Active_noise_control",
+    "S. M. Kuo and D. R. Morgan, \"Active noise control: a tutorial review\", Proceedings of the IEEE 87(6), 1999 (feedforward ANC: a reference microphone, a controller and a loudspeaker producing anti-noise; effective at low frequencies) - https://doi.org/10.1109/5.763310"
+  ],
+  "pinned_comment": "Sources: Wikipedia, \"Active noise control\"; Kuo & Morgan, \"Active noise control: a tutorial review\", Proc. IEEE, 1999. Simplified: the waves are slowed down enormously and drawn as a pressure graph; real cancellation cuts a steady hum a lot (roughly 20-30 dB) but not to perfect zero; many earbuds also have a second microphone inside the ear to correct the result.",
+  "thumbnail": { "cue": "speaker:ear", "offset": 0.1 }
+}

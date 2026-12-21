@@ -1,0 +1,27 @@
+{
+  "id": "026-noise-cancelling-anti-sound",
+  "title": "Your earbuds secretly add more noise",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    { "id": "hook", "text": "Your earbuds make silence by secretly playing more noise.",
+      "emph": { "more noise": "accent" } },
+    { "id": "leak", "text": "The hum of the bus still leaks into your ear.",
+      "emph": { "hum": "accent", "leaks": "stop" } },
+    { "id": "mic", "text": "A tiny microphone on the outside hears it coming.",
+      "emph": { "microphone": "cold" } },
+    { "id": "wave", "text": "That hum is a wave: the air pushes in, then pulls out.",
+      "emph": { "pushes in": "accent", "pulls out": "accent" } },
+    { "id": "flip", "text": "A chip copies the wave and flips it, pulling wherever the hum pushes.",
+      "emph": { "chip": "air", "flips": "hot" } },
+    { "id": "speaker", "text": "The speaker plays that flipped wave into your ear, at the same moment.",
+      "emph": { "speaker": "hot", "flipped wave": "hot" } },
+    { "id": "payoff", "text": "The two waves cancel. Silence.",
+      "emph": { "cancel": "go", "silence": "go" } },
+    { "id": "twist", "text": "It only beats steady hums. A sudden voice still slips through.",
+      "emph": { "steady hums": "accent", "slips through": "stop" } },
+    { "id": "loop", "text": "So every time you turn on noise cancelling,", "gap_after": 0.0 }
+  ]
+}
