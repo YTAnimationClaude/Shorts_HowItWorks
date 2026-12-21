@@ -53,6 +53,6 @@ Made by the automatic Idea Board worker (automatic Keep, 2026-12-21): no reviewe
 - Safes with internal hinges exist too; the video is about the common kind with hinges on the outside.
 
 ## QA record
-- Automated checks: (filled in after the final build)
+- Automated checks: final build (ElevenLabs Tyler, one take, line gaps re-spaced to 0.36 s from the same take): ALL AUTOMATED CHECKS PASSED — 29.57 s, 192.8 wpm, 95 words, -14.2 LUFS / -1.7 dBTP, 38/38 caption cards in sync, recogniser match 100%
 - Fact review: none (owner's automatic flow, 2026-12-05)
-- Frames looked at: stills every 0.5 s during the scene build; final contact sheets
+- Frames looked at: stills every 0.5 s during the scene build; all four final contact sheets and the thumbnail
