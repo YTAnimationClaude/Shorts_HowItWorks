@@ -1,0 +1,13 @@
+{
+  "approved": true,
+  "publish_at": "2026-12-23 08:00",
+  "youtube": {
+    "title": "Your earbuds secretly add more noise",
+    "description": "Noise-cancelling earbuds hear the hum around you with a tiny microphone, and a chip plays a flipped copy of it through the speaker, so the two waves cancel. It only beats steady hums: a sudden voice still slips through.\n\n#howitworks #engineering #earbuds",
+    "tags": [],
+    "category_id": "28",
+    "made_for_kids": false,
+    "synthetic_media": false,
+    "thumbnail": "thumbnail.jpg"
+  }
+}
