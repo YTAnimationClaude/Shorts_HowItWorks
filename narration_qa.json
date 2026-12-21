@@ -1,0 +1,65 @@
+[
+ {
+  "id": "hook",
+  "script": "Your bank card has no battery. It steals power from the shop.",
+  "heard": "Your bank card has no battery. It steals power from the shop.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "part",
+  "script": "Hidden inside, a long coil of wire loops around your card.",
+  "heard": "Hidden inside, a long coil of wire loops around your card.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "problem",
+  "script": "It's wired to a tiny chip, but nothing powers it.",
+  "heard": "It's wired to a tiny chip, but nothing powers it.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "field",
+  "script": "The card reader hums with an invisible magnetic field, flipping millions of times a second.",
+  "heard": "The card reader hums with an invisible magnetic field, flipping millions of times a second.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "tap",
+  "script": "Tap, and that field pushes electricity around your coil.",
+  "heard": "Tap, and that field pushes electricity around your coil.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "answer",
+  "script": "The chip wakes up and answers by flickering the shop's own field.",
+  "heard": "The chip wakes up and answers by flickering the shop's own field.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "payoff",
+  "script": "The reader feels that flicker. You've paid.",
+  "heard": "The reader feels that flicker. You've paid.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "twist",
+  "script": "Pull it a hand's width away, and the chip goes dead.",
+  "heard": "Pull it a hand's width away, and the chip goes dead.",
+  "match": 1.0,
+  "stray_cut": []
+ },
+ {
+  "id": "loop",
+  "script": "So every time you tap to pay,",
+  "heard": "So every time you tap to pay,",
+  "match": 1.0,
+  "stray_cut": []
+ }
+]

@@ -1,0 +1,698 @@
+{
+ "episode": "026-contactless-card-shop-powered",
+ "fps": 30,
+ "frames": 986,
+ "duration": 32.86666666666667,
+ "words": 94,
+ "wpm": 171.6,
+ "cues": {
+  "hook": 0.0,
+  "hook.end": 3.17,
+  "hook:your": 0.0,
+  "hook:bank": 0.12,
+  "hook:card": 0.32,
+  "hook:has": 0.56,
+  "hook:no": 0.76,
+  "hook:battery": 0.96,
+  "hook:it": 1.7,
+  "hook:steals": 1.8,
+  "hook:power": 2.04,
+  "hook:from": 2.4,
+  "hook:the": 2.66,
+  "hook:shop": 2.84,
+  "part": 3.37,
+  "part.end": 7.48,
+  "part:hidden": 3.37,
+  "part:inside": 3.51,
+  "part:a": 4.57,
+  "part:long": 4.67,
+  "part:coil": 5.03,
+  "part:of": 5.39,
+  "part:wire": 5.57,
+  "part:loops": 6.05,
+  "part:around": 6.57,
+  "part:your": 6.87,
+  "part:card": 7.07,
+  "problem": 7.68,
+  "problem.end": 10.73,
+  "problem:it's": 7.68,
+  "problem:wired": 7.88,
+  "problem:to": 8.16,
+  "problem:a": 8.38,
+  "problem:tiny": 8.54,
+  "problem:chip": 8.78,
+  "problem:but": 9.64,
+  "problem:nothing": 9.82,
+  "problem:powers": 10.06,
+  "problem:it": 10.48,
+  "field": 10.93,
+  "field.end": 16.32,
+  "field:the": 10.93,
+  "field:card": 11.05,
+  "field:reader": 11.23,
+  "field:hums": 11.49,
+  "field:with": 11.99,
+  "field:an": 12.19,
+  "field:invisible": 12.33,
+  "field:magnetic": 12.77,
+  "field:field": 13.41,
+  "field:flipping": 14.41,
+  "field:millions": 14.71,
+  "field:of": 15.21,
+  "field:times": 15.51,
+  "field:a": 15.79,
+  "field:second": 16.01,
+  "tap": 16.52,
+  "tap.end": 20.7,
+  "tap:tap": 16.52,
+  "tap:and": 17.2,
+  "tap:that": 17.42,
+  "tap:field": 17.56,
+  "tap:pushes": 18.06,
+  "tap:electricity": 18.62,
+  "tap:around": 19.28,
+  "tap:your": 20.12,
+  "tap:coil": 20.4,
+  "answer": 20.9,
+  "answer.end": 24.49,
+  "answer:the": 20.9,
+  "answer:chip": 21.02,
+  "answer:wakes": 21.24,
+  "answer:up": 21.6,
+  "answer:and": 21.88,
+  "answer:answers": 22.18,
+  "answer:by": 22.56,
+  "answer:flickering": 22.88,
+  "answer:the#2": 23.26,
+  "answer:shop's": 23.54,
+  "answer:own": 23.96,
+  "answer:field": 24.16,
+  "payoff": 24.69,
+  "payoff.end": 27.1,
+  "payoff:the": 24.69,
+  "payoff:reader": 24.81,
+  "payoff:feels": 25.03,
+  "payoff:that": 25.39,
+  "payoff:flicker": 25.77,
+  "payoff:you've": 26.65,
+  "payoff:paid": 26.83,
+  "twist": 27.3,
+  "twist.end": 30.67,
+  "twist:pull": 27.3,
+  "twist:it": 27.46,
+  "twist:a": 27.6,
+  "twist:hand's": 27.72,
+  "twist:width": 28.06,
+  "twist:away": 28.24,
+  "twist:and": 29.24,
+  "twist:the": 29.34,
+  "twist:chip": 29.46,
+  "twist:goes": 29.8,
+  "twist:dead": 30.28,
+  "loop": 30.87,
+  "loop.end": 32.85,
+  "loop:so": 30.87,
+  "loop:every": 31.11,
+  "loop:time": 31.63,
+  "loop:you": 31.83,
+  "loop:tap": 32.03,
+  "loop:to": 32.29,
+  "loop:pay": 32.49
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your bank card has no battery. It steals power from the shop.",
+   "start": 0.0,
+   "end": 3.17,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "text": "bank",
+     "start": 0.12,
+     "end": 0.32
+    },
+    {
+     "text": "card",
+     "start": 0.32,
+     "end": 0.56
+    },
+    {
+     "text": "has",
+     "start": 0.56,
+     "end": 0.76
+    },
+    {
+     "text": "no",
+     "start": 0.76,
+     "end": 0.96
+    },
+    {
+     "text": "battery.",
+     "start": 0.96,
+     "end": 1.34
+    },
+    {
+     "text": "It",
+     "start": 1.7,
+     "end": 1.8
+    },
+    {
+     "text": "steals",
+     "start": 1.8,
+     "end": 2.04
+    },
+    {
+     "text": "power",
+     "start": 2.04,
+     "end": 2.4
+    },
+    {
+     "text": "from",
+     "start": 2.4,
+     "end": 2.66
+    },
+    {
+     "text": "the",
+     "start": 2.66,
+     "end": 2.84
+    },
+    {
+     "text": "shop.",
+     "start": 2.84,
+     "end": 3.08
+    }
+   ],
+   "emph": {
+    "no battery": "stop",
+    "steals power": "accent"
+   }
+  },
+  {
+   "id": "part",
+   "text": "Hidden inside, a long coil of wire loops around your card.",
+   "start": 3.37,
+   "end": 7.48,
+   "words": [
+    {
+     "text": "Hidden",
+     "start": 3.37,
+     "end": 3.51
+    },
+    {
+     "text": "inside,",
+     "start": 3.51,
+     "end": 4.01
+    },
+    {
+     "text": "a",
+     "start": 4.57,
+     "end": 4.67
+    },
+    {
+     "text": "long",
+     "start": 4.67,
+     "end": 5.03
+    },
+    {
+     "text": "coil",
+     "start": 5.03,
+     "end": 5.39
+    },
+    {
+     "text": "of",
+     "start": 5.39,
+     "end": 5.57
+    },
+    {
+     "text": "wire",
+     "start": 5.57,
+     "end": 6.05
+    },
+    {
+     "text": "loops",
+     "start": 6.05,
+     "end": 6.57
+    },
+    {
+     "text": "around",
+     "start": 6.57,
+     "end": 6.87
+    },
+    {
+     "text": "your",
+     "start": 6.87,
+     "end": 7.07
+    },
+    {
+     "text": "card.",
+     "start": 7.07,
+     "end": 7.37
+    }
+   ],
+   "emph": {
+    "coil of wire": "hot"
+   }
+  },
+  {
+   "id": "problem",
+   "text": "It's wired to a tiny chip, but nothing powers it.",
+   "start": 7.68,
+   "end": 10.73,
+   "words": [
+    {
+     "text": "It's",
+     "start": 7.68,
+     "end": 7.88
+    },
+    {
+     "text": "wired",
+     "start": 7.88,
+     "end": 8.16
+    },
+    {
+     "text": "to",
+     "start": 8.16,
+     "end": 8.38
+    },
+    {
+     "text": "a",
+     "start": 8.38,
+     "end": 8.54
+    },
+    {
+     "text": "tiny",
+     "start": 8.54,
+     "end": 8.78
+    },
+    {
+     "text": "chip,",
+     "start": 8.78,
+     "end": 9.14
+    },
+    {
+     "text": "but",
+     "start": 9.64,
+     "end": 9.82
+    },
+    {
+     "text": "nothing",
+     "start": 9.82,
+     "end": 10.06
+    },
+    {
+     "text": "powers",
+     "start": 10.06,
+     "end": 10.48
+    },
+    {
+     "text": "it.",
+     "start": 10.48,
+     "end": 10.7
+    }
+   ],
+   "emph": {
+    "tiny chip": "air",
+    "nothing powers it": "stop"
+   }
+  },
+  {
+   "id": "field",
+   "text": "The card reader hums with an invisible magnetic field, flipping millions of times a second.",
+   "start": 10.93,
+   "end": 16.32,
+   "words": [
+    {
+     "text": "The",
+     "start": 10.93,
+     "end": 11.05
+    },
+    {
+     "text": "card",
+     "start": 11.05,
+     "end": 11.23
+    },
+    {
+     "text": "reader",
+     "start": 11.23,
+     "end": 11.49
+    },
+    {
+     "text": "hums",
+     "start": 11.49,
+     "end": 11.99
+    },
+    {
+     "text": "with",
+     "start": 11.99,
+     "end": 12.19
+    },
+    {
+     "text": "an",
+     "start": 12.19,
+     "end": 12.33
+    },
+    {
+     "text": "invisible",
+     "start": 12.33,
+     "end": 12.77
+    },
+    {
+     "text": "magnetic",
+     "start": 12.77,
+     "end": 13.41
+    },
+    {
+     "text": "field,",
+     "start": 13.41,
+     "end": 13.95
+    },
+    {
+     "text": "flipping",
+     "start": 14.41,
+     "end": 14.71
+    },
+    {
+     "text": "millions",
+     "start": 14.71,
+     "end": 15.21
+    },
+    {
+     "text": "of",
+     "start": 15.21,
+     "end": 15.51
+    },
+    {
+     "text": "times",
+     "start": 15.51,
+     "end": 15.79
+    },
+    {
+     "text": "a",
+     "start": 15.79,
+     "end": 16.01
+    },
+    {
+     "text": "second.",
+     "start": 16.01,
+     "end": 16.21
+    }
+   ],
+   "emph": {
+    "card reader": "cold",
+    "magnetic field": "cold",
+    "millions": "accent"
+   }
+  },
+  {
+   "id": "tap",
+   "text": "Tap, and that field pushes electricity around your coil.",
+   "start": 16.52,
+   "end": 20.7,
+   "words": [
+    {
+     "text": "Tap,",
+     "start": 16.52,
+     "end": 16.8
+    },
+    {
+     "text": "and",
+     "start": 17.2,
+     "end": 17.42
+    },
+    {
+     "text": "that",
+     "start": 17.42,
+     "end": 17.56
+    },
+    {
+     "text": "field",
+     "start": 17.56,
+     "end": 18.06
+    },
+    {
+     "text": "pushes",
+     "start": 18.06,
+     "end": 18.62
+    },
+    {
+     "text": "electricity",
+     "start": 18.62,
+     "end": 19.28
+    },
+    {
+     "text": "around",
+     "start": 19.28,
+     "end": 20.12
+    },
+    {
+     "text": "your",
+     "start": 20.12,
+     "end": 20.4
+    },
+    {
+     "text": "coil.",
+     "start": 20.4,
+     "end": 20.62
+    }
+   ],
+   "emph": {
+    "pushes electricity": "accent",
+    "coil": "hot"
+   }
+  },
+  {
+   "id": "answer",
+   "text": "The chip wakes up and answers by flickering the shop's own field.",
+   "start": 20.9,
+   "end": 24.49,
+   "words": [
+    {
+     "text": "The",
+     "start": 20.9,
+     "end": 21.02
+    },
+    {
+     "text": "chip",
+     "start": 21.02,
+     "end": 21.24
+    },
+    {
+     "text": "wakes",
+     "start": 21.24,
+     "end": 21.6
+    },
+    {
+     "text": "up",
+     "start": 21.6,
+     "end": 21.88
+    },
+    {
+     "text": "and",
+     "start": 21.88,
+     "end": 22.18
+    },
+    {
+     "text": "answers",
+     "start": 22.18,
+     "end": 22.56
+    },
+    {
+     "text": "by",
+     "start": 22.56,
+     "end": 22.88
+    },
+    {
+     "text": "flickering",
+     "start": 22.88,
+     "end": 23.26
+    },
+    {
+     "text": "the",
+     "start": 23.26,
+     "end": 23.54
+    },
+    {
+     "text": "shop's",
+     "start": 23.54,
+     "end": 23.96
+    },
+    {
+     "text": "own",
+     "start": 23.96,
+     "end": 24.16
+    },
+    {
+     "text": "field.",
+     "start": 24.16,
+     "end": 24.46
+    }
+   ],
+   "emph": {
+    "wakes up": "air",
+    "flickering": "accent"
+   }
+  },
+  {
+   "id": "payoff",
+   "text": "The reader feels that flicker. You've paid.",
+   "start": 24.69,
+   "end": 27.1,
+   "words": [
+    {
+     "text": "The",
+     "start": 24.69,
+     "end": 24.81
+    },
+    {
+     "text": "reader",
+     "start": 24.81,
+     "end": 25.03
+    },
+    {
+     "text": "feels",
+     "start": 25.03,
+     "end": 25.39
+    },
+    {
+     "text": "that",
+     "start": 25.39,
+     "end": 25.77
+    },
+    {
+     "text": "flicker.",
+     "start": 25.77,
+     "end": 26.17
+    },
+    {
+     "text": "You've",
+     "start": 26.65,
+     "end": 26.83
+    },
+    {
+     "text": "paid.",
+     "start": 26.83,
+     "end": 27.01
+    }
+   ],
+   "emph": {
+    "paid": "go"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Pull it a hand's width away, and the chip goes dead.",
+   "start": 27.3,
+   "end": 30.67,
+   "words": [
+    {
+     "text": "Pull",
+     "start": 27.3,
+     "end": 27.46
+    },
+    {
+     "text": "it",
+     "start": 27.46,
+     "end": 27.6
+    },
+    {
+     "text": "a",
+     "start": 27.6,
+     "end": 27.72
+    },
+    {
+     "text": "hand's",
+     "start": 27.72,
+     "end": 28.06
+    },
+    {
+     "text": "width",
+     "start": 28.06,
+     "end": 28.24
+    },
+    {
+     "text": "away,",
+     "start": 28.24,
+     "end": 28.6
+    },
+    {
+     "text": "and",
+     "start": 29.24,
+     "end": 29.34
+    },
+    {
+     "text": "the",
+     "start": 29.34,
+     "end": 29.46
+    },
+    {
+     "text": "chip",
+     "start": 29.46,
+     "end": 29.8
+    },
+    {
+     "text": "goes",
+     "start": 29.8,
+     "end": 30.28
+    },
+    {
+     "text": "dead.",
+     "start": 30.28,
+     "end": 30.58
+    }
+   ],
+   "emph": {
+    "hand's width": "accent",
+    "dead": "stop"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So every time you tap to pay,",
+   "start": 30.87,
+   "end": 32.85,
+   "words": [
+    {
+     "text": "So",
+     "start": 30.87,
+     "end": 31.11
+    },
+    {
+     "text": "every",
+     "start": 31.11,
+     "end": 31.63
+    },
+    {
+     "text": "time",
+     "start": 31.63,
+     "end": 31.83
+    },
+    {
+     "text": "you",
+     "start": 31.83,
+     "end": 32.03
+    },
+    {
+     "text": "tap",
+     "start": 32.03,
+     "end": 32.29
+    },
+    {
+     "text": "to",
+     "start": 32.29,
+     "end": 32.49
+    },
+    {
+     "text": "pay,",
+     "start": 32.49,
+     "end": 32.71
+    }
+   ],
+   "emph": null
+  }
+ ]
+}
