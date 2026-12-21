@@ -1,0 +1,78 @@
+{
+  "id": "026-contactless-card-shop-powered",
+  "title": "Your bank card steals the shop's power",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "gap": 0.2,
+  "tail": 0.0,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Your bank card has no battery. It steals power from the shop.",
+      "emph": {
+        "no battery": "stop",
+        "steals power": "accent"
+      }
+    },
+    {
+      "id": "part",
+      "text": "Hidden inside, a long coil of wire loops around your card.",
+      "emph": {
+        "coil of wire": "hot"
+      }
+    },
+    {
+      "id": "problem",
+      "text": "It's wired to a tiny chip, but nothing powers it.",
+      "emph": {
+        "tiny chip": "air",
+        "nothing powers it": "stop"
+      }
+    },
+    {
+      "id": "field",
+      "text": "The card reader hums with an invisible magnetic field, flipping millions of times a second.",
+      "emph": {
+        "card reader": "cold",
+        "magnetic field": "cold",
+        "millions": "accent"
+      }
+    },
+    {
+      "id": "tap",
+      "text": "Tap, and that field pushes electricity around your coil.",
+      "emph": {
+        "pushes electricity": "accent",
+        "coil": "hot"
+      }
+    },
+    {
+      "id": "answer",
+      "text": "The chip wakes up and answers by flickering the shop's own field.",
+      "emph": {
+        "wakes up": "air",
+        "flickering": "accent"
+      }
+    },
+    {
+      "id": "payoff",
+      "text": "The reader feels that flicker. You've paid.",
+      "emph": {
+        "paid": "go"
+      }
+    },
+    {
+      "id": "twist",
+      "text": "Pull it a hand's width away, and the chip goes dead.",
+      "emph": {
+        "hand's width": "accent",
+        "dead": "stop"
+      }
+    },
+    {
+      "id": "loop",
+      "text": "So every time you tap to pay,",
+      "gap_after": 0.0
+    }
+  ]
+}
